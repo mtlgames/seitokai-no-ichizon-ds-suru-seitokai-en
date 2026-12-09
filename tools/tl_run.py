@@ -1,0 +1,72 @@
+"""tl_run.py: run translator sessions over the batches that have no passing output yet (Orca workers can't nest
+subagents, so each translator is a headless `claude -p` session given the one-line dispatch of the skill).
+
+    python -X utf8 tools/tl_run.py [--per 4] [-j 6] [--only b001,b002] [--model claude-opus-5-5] [--dry]
+
+A batch is done when work/tl/<b>.out.tsv exists and `tools/batches.py check <b>` passes. Pending batches are dealt
+out in order, --per to a session; at most -j sessions run at once. Logs: work/tl/logs/<first batch>.log (the
+translator's final report: NEW TERM / UNSURE / LONG lines). Exit 1 if any batch is still failing at the end.
+"""
+import argparse
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+TL = ROOT / "work/tl"
+LOGS = TL / "logs"
+
+
+def passing(batch):
+    if not (TL / f"{batch}.out.tsv").exists():
+        return False
+    r = subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "check", batch], cwd=ROOT,
+                       capture_output=True, text=True, encoding="utf-8")
+    return r.returncode == 0
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--per", type=int, default=4)
+    ap.add_argument("-j", type=int, default=6)
+    ap.add_argument("--only", default="")
+    ap.add_argument("--model", default="claude-opus-5-5")
+    ap.add_argument("--dry", action="store_true")
+    a = ap.parse_args()
+    names = sorted(p.stem for p in TL.glob("b[0-9][0-9][0-9].tsv"))
+    if a.only:
+        names = [n for n in names if n in a.only.split(",")]
+    pending = [n for n in names if not passing(n)]
+    groups = [pending[i:i + a.per] for i in range(0, len(pending), a.per)]
+    print(f"{len(pending)} pending batches in {len(groups)} sessions", flush=True)
+    if a.dry:
+        print("\n".join(" ".join(g) for g in groups))
+        return 0
+    LOGS.mkdir(parents=True, exist_ok=True)
+    running = []
+    while groups or running:
+        while groups and len(running) < a.j:
+            g = groups.pop(0)
+            prompt = f"Read docs/translator-brief.md and follow it for batches {' '.join(g)}."
+            log = open(LOGS / f"{g[0]}.log", "w", encoding="utf-8")
+            cmd = [shutil.which("claude") or "claude", "-p", prompt, "--model", a.model, "--permission-mode", "bypassPermissions",
+                   "--tools", "Read,Write,Edit,Bash"]
+            running.append((g, subprocess.Popen(cmd, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL), log))
+            print(f"started {' '.join(g)}", flush=True)
+        time.sleep(20)
+        for item in running[:]:
+            g, p, log = item
+            if p.poll() is not None:
+                log.close()
+                running.remove(item)
+                print(f"finished {' '.join(g)} rc={p.returncode}: " +
+                      " ".join(f"{b}={'ok' if passing(b) else 'FAIL'}" for b in g), flush=True)
+    bad = [n for n in names if not passing(n)]
+    print(f"done: {len(names) - len(bad)}/{len(names)} batches pass" + (f"; failing: {' '.join(bad)}" if bad else ""))
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

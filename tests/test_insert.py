@@ -26,7 +26,8 @@ def docs():
 def test_no_english_changes_nothing(docs):
     rom = extract.load_rom()
     before = {s: bytes(rom.getFileByName(s)) for s, _ in docs if s.startswith("_Data/")}
-    assert insert.apply(rom, insert.en_text, docs=docs) == 0
+    blank = [(s, [{**e, "en": ""} for e in es]) for s, es in docs]  # the repo's English, emptied
+    assert insert.apply(rom, insert.en_text, docs=blank) == 0
     assert all(bytes(rom.getFileByName(s)) == b for s, b in before.items())
 
 

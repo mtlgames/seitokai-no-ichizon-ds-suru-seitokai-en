@@ -21,7 +21,10 @@ def main():
     lint = ROOT / "tools" / "lint.py"
     if lint.exists():
         rc = subprocess.call([sys.executable, "-X", "utf8", str(lint)], cwd=ROOT)
-    return rc
+    if rc:
+        return rc
+    # merged English: control codes, glossary, honorifics, encodable characters (tools/batches.py)
+    return subprocess.call([sys.executable, "-X", "utf8", str(ROOT / "tools" / "batches.py"), "check"], cwd=ROOT)
 
 
 if __name__ == "__main__":

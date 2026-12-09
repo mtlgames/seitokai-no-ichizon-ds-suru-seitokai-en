@@ -4,197 +4,236 @@
   {
    "id": "CharaName:00",
    "jp": "杉崎鍵",
-   "en": ""
+   "en": "Ken",
+   "status": "done"
   },
   {
    "id": "CharaName:01",
    "jp": "桜野くりむ",
-   "en": ""
+   "en": "Kurimu",
+   "status": "done"
   },
   {
    "id": "CharaName:02",
    "jp": "紅葉知弦",
-   "en": ""
+   "en": "Chizuru",
+   "status": "done"
   },
   {
    "id": "CharaName:03",
    "jp": "椎名深夏",
-   "en": ""
+   "en": "Minatsu",
+   "status": "done"
   },
   {
    "id": "CharaName:04",
    "jp": "椎名真冬",
-   "en": ""
+   "en": "Mafuyu",
+   "status": "done"
   },
   {
    "id": "CharaName:05",
    "jp": "真儀瑠紗鳥",
-   "en": ""
+   "en": "Magiru-sensei",
+   "status": "done"
   },
   {
    "id": "CharaName:06",
    "jp": "藤堂リリシア",
-   "en": ""
+   "en": "Lilicia",
+   "status": "done"
   },
   {
    "id": "CharaName:07",
    "jp": "宇宙巡",
-   "en": ""
+   "en": "Meguru",
+   "status": "done"
   },
   {
    "id": "CharaName:08",
    "jp": "宇宙守",
-   "en": ""
+   "en": "Mamoru",
+   "status": "done"
   },
   {
    "id": "CharaName:09",
    "jp": "中目黒善樹",
-   "en": ""
+   "en": "Zenki",
+   "status": "done"
   },
   {
    "id": "CharaName:10",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "CharaName:11",
    "jp": "声",
-   "en": ""
+   "en": "Voice",
+   "status": "done"
   },
   {
    "id": "CharaName:12",
    "jp": "みんな",
-   "en": ""
+   "en": "Everyone",
+   "status": "done"
   },
   {
    "id": "CharaName:13",
    "jp": "杉崎以外",
-   "en": ""
+   "en": "All but Ken",
+   "status": "done"
   },
   {
    "id": "CharaName:14",
    "jp": "会長以外",
-   "en": ""
+   "en": "All but Kurimu",
+   "status": "done"
   },
   {
    "id": "CharaName:15",
    "jp": "真冬以外",
-   "en": ""
+   "en": "All but Mafuyu",
+   "status": "done"
   },
   {
    "id": "CharaName:16",
    "jp": "くりむ＆知弦",
-   "en": ""
+   "en": "Kurimu & Chizuru",
+   "status": "done"
   },
   {
    "id": "CharaName:17",
    "jp": "深夏＆真冬",
-   "en": ""
+   "en": "Minatsu, Mafuyu",
+   "status": "done"
   },
   {
    "id": "CharaName:18",
    "jp": "深夏＆健",
-   "en": ""
+   "en": "Minatsu & Ken",
+   "status": "done"
   },
   {
    "id": "CharaName:19",
    "jp": "巡＆善樹",
-   "en": ""
+   "en": "Meguru & Zenki",
+   "status": "done"
   },
   {
    "id": "CharaName:20",
    "jp": "アナウンス",
-   "en": ""
+   "en": "Announcement",
+   "status": "done"
   },
   {
    "id": "CharaName:21",
    "jp": "スターター",
-   "en": ""
+   "en": "Starter",
+   "status": "done"
   },
   {
    "id": "CharaName:22",
    "jp": "男子生徒１",
-   "en": ""
+   "en": "Schoolboy 1",
+   "status": "done"
   },
   {
    "id": "CharaName:23",
    "jp": "男子生徒２",
-   "en": ""
+   "en": "Schoolboy 2",
+   "status": "done"
   },
   {
    "id": "CharaName:24",
    "jp": "男子生徒３",
-   "en": ""
+   "en": "Schoolboy 3",
+   "status": "done"
   },
   {
    "id": "CharaName:25",
    "jp": "男子生徒４",
-   "en": ""
+   "en": "Schoolboy 4",
+   "status": "done"
   },
   {
    "id": "CharaName:26",
    "jp": "男子生徒５",
-   "en": ""
+   "en": "Schoolboy 5",
+   "status": "done"
   },
   {
    "id": "CharaName:27",
    "jp": "男子生徒６",
-   "en": ""
+   "en": "Schoolboy 6",
+   "status": "done"
   },
   {
    "id": "CharaName:28",
    "jp": "女子生徒１",
-   "en": ""
+   "en": "Schoolgirl 1",
+   "status": "done"
   },
   {
    "id": "CharaName:29",
    "jp": "女子生徒２",
-   "en": ""
+   "en": "Schoolgirl 2",
+   "status": "done"
   },
   {
    "id": "CharaName:30",
    "jp": "男子生徒３７",
-   "en": ""
+   "en": "Schoolboy 37",
+   "status": "done"
   },
   {
    "id": "CharaName:31",
    "jp": "くりむ＆紗鳥",
-   "en": ""
+   "en": "Kurimu & Magiru",
+   "status": "done"
   },
   {
    "id": "CharaName:32",
    "jp": "鍵＆善樹",
-   "en": ""
+   "en": "Ken & Zenki",
+   "status": "done"
   },
   {
    "id": "CharaName:33",
    "jp": "知弦以外",
-   "en": ""
+   "en": "All but Chizuru",
+   "status": "done"
   },
   {
    "id": "CharaName:34",
    "jp": "深夏以外",
-   "en": ""
+   "en": "All but Minatsu",
+   "status": "done"
   },
   {
    "id": "CharaName:35",
    "jp": "みんな",
-   "en": ""
+   "en": "Everyone",
+   "status": "done"
   },
   {
    "id": "CharaName:36",
    "jp": "鍵の脳",
-   "en": ""
+   "en": "Ken's Brain",
+   "status": "done"
   },
   {
    "id": "CharaName:37",
    "jp": "鍵の舌",
-   "en": ""
+   "en": "Ken's Tongue",
+   "status": "done"
   },
   {
    "id": "CharaName:38",
    "jp": "鍵の手足",
-   "en": ""
+   "en": "Ken's Limbs",
+   "status": "done"
   }
  ]
 }
