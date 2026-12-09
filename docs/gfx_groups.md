@@ -16,7 +16,7 @@ Survey corrections: row 179's card is `Event_00_540` (not 541: 541 is a blank pa
 | emblems | `Compo/PocketBook/PocketBook_Emblem_00..19` | 20 four-kanji nicknames (small) | same English as the arm9 epithet strings (script/arm9 json) | todo |
 | nicknames | `Title/Title_TEX_00_m`, `Title_TEX_01_m`, `Title_Contents_TEX_00..19_m`, `Title_BG_00_m` | 20 nickname cards (title, katakana reading, description), これが俺の二つ名だ・・・！ はい いいえ, 二つ名 | cards: heavy text; reuse the arm9 epithet English | todo |
 | backup | `BackUp/Backup_TEX_00_m`, `Backup_TEX_01_m.NCBR/.NCGR`, `Backup_BG_00..07_s`, `Backup_OBJ_01_s` | セーブ / ロード, save/load prompts, 公認 seal, logo | buttons, prompts (two twins: NCBR + NCGR) | todo |
-| options | `Option/Option_BG_00_m`, `Option_OBJ_00_m` | option names, 右手 左手 既読 未読 通常 分割 | buttons | todo |
+| options | `Option/Option_BG_00_m`, `Option_OBJ_00_m` | option names, 右手 左手 既読 未読 通常 分割 | buttons | **done** 2026-12-10 (seen in game, `work/qa/gfx_opt`; the third Daydream View option "LL" is Latin in the original, kept) |
 | talk_ui | `AdvTalk/Interface_00_m`, `AdvTalk/EyeContact_00`, `AdvMove/Image/AdvMove_Info_m`, `Memo/MemoOBJ.NCGR` | メモ アイコンタクト もどる, heroine names, 生徒会室へ行く, memo save prompts | buttons | todo |
 | harem | `Status/Status_BG_00_m`, `Status_Chara_00..11_m`, Harem Vision event files (re-check paths) | ハーレムビジョン, heroine names | titles | todo |
 | title | `MainTitle/MainTitle_Obj_d.NCGR`, `MainTitle_Tex05_u.NCBR`, `bg_00..03.NCGR`, `Title03.NCGR`, `word_00.NCBR` | menu items, logo 生徒会の一存 ～DSする生徒会～, 碧陽学園生徒会公認, 画面をタッチして下さい | logo: "The Student Council's Discretion" (official anime title) | todo |
