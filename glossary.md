@@ -84,6 +84,71 @@ be in the English; spellings in the Avoid column fail. Terms match whole kanji/k
 | 二つ名 | epithet / title / nickname | | | |
 | 湿布 | compress | | the medicated compress running gag | |
 | 主人様 | master | | ご主人様 in maid talk: "Master" | |
+| オールナイト | All Night | | the council's radio show 『オールナイト全時空』 | |
+| 全時空 | Omniverse | | "All Night Omniverse" (Kurimu's show) | All-Spacetime |
+| 超時空 | Hyperspace | | "All Night Hyperspace" (Ken's version) | |
+| 神時空 | Godspace | | "All Night Godspace" | |
+| ハーレムビジョン | Harem Vision | | the status screen | |
+| ハーレム王 | Harem King | | Ken's self-title | |
+| 鍵盤連合 | Keyboard Alliance | | Ken's old gang, a pun on 鍵 "key" | Key Syndicate |
+| ダメ男 | Loser | | Ken's class in the RPG ("Loser Ken") | |
+| 最終兵器 | Ultimate Weapon | | Minatsu's nickname | |
+| 残響死滅 | Reverb Annihilation | | Minatsu's special move | |
+| 湿布道 | Way of the Compress | | | |
+| 蕩れ | tore | | Ken's buzzword, "beyond moe" | |
+| 萌え | moe | | | |
+| 瑠璃色の堕天使 | Lapis Fallen Angel | | Mafuyu's online handle | |
+| ウィンター | Winter | | Mafuyu's online-game name | |
+| サマー | Summer | | Minatsu's online-game name | |
+| モミジ | Maple | | Chizuru's online-game name (紅葉 = maple) | |
+| カイチョー | PREZ | | Kurimu's phoenix character | |
+| きなこ太郎 | Kinako Taro | | | |
+| 中目黒マン | Nakameguro-Man | | | |
+| 名無権兵 | John Doe | | the default epithet (8-byte arm9 slot) | |
+| 内地 | mainland | | where Minatsu and Mafuyu would move | |
+| 新聞部 | newspaper club | | Lilicia's club | |
+| 保健室 | nurse | | "nurse's office" | |
+| 執事喫茶 | butler cafe | | | |
+| メイド喫茶 | maid cafe | | | |
+| 腐女子 | fujoshi | | | |
+| 中二病 | chuunibyou | | | |
+| 乙女ゲー | otome game | | | |
+| 両思い | mutual | | "the feeling's mutual" (Mafuyu's confession, Week/025) | |
+| 秘孔 | pressure point | | Fist of the North Star parody | |
+| 世界樹 | World Tree | | | |
+| もみの木 | fir | | the legendary fir tree | |
+| やれやれだぜ | Good grief | | Minatsu's JoJo catchphrase, not "Gimme a break" | |
+| どんと、たっち、みー | Don't, touch, me | | Mafuyu's trial running gag: "Don't, touch, me!" | Don't. Touch. Me |
+| 捏造イクナイ | Fakery iz bad | | Ken's minutes catchphrase, net-slang spelling kept | Fabrication: NOT COOL / Faking it is a no-no / No fakin' it |
 
 ## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
+Translator NEW TERM reports, merged after phase 6 (2026-12-10). Recurring terms are in the tables above; these are
+the one-scene or context-dependent ones. Keep them when a line comes back for polish.
+- Laughs (D13): "Ufufu" is Chizuru's フフッ and anyone's literal うふふ (Mafuyu's fujoshi giggle); other speakers'
+  ふふ/ふふっ get their own laugh ("Hehehe", "Fufufu" for Lilicia's haughty ふふふ).
+- The meeting-closing call 終了～～っ！ -> "...is ooover!" (e.g. "Today's student council meeting! Is ooover!").
+- じっちゃんの名にかけて (Kindaichi) -> "I swear on my grandpa's name!!" in every use.
+- 攻略対象 -> romanceable (攻略対象外 -> non-romanceable), not "capturable".
+- 優良枠 -> the honor student seat; 好感度 -> affection (affection meter), "approval ratings" only for the council's
+  popularity (Theme/006); 五月病 -> May sickness; 体育祭 -> sports festival.
+- People: 林檎 -> Ringo-chan (Ken's sister); 星野巡 -> Meguru Hoshino (stage name); 香澄さん -> Kasumi-san; 南ちゃん ->
+  Minami-chan; 日向君 -> Hyuga-kun; 坂崎先輩 -> Sakazaki-senpai; 紅葉先輩 -> Akaba-senpai; 藤堂さん -> Todo-san.
+- Plates: 鍵＆知弦 -> "Ken, Chizuru" (D9 pattern); 杉崎以外 -> "All but Ken"; みんな -> "Everyone"; 椎名（姉）/（妹） ->
+  "Shiina (elder)" / "Shiina (younger)".
+- Media names: BGM 駄弁り Idle Chatter, 妄想タッチ Daydream Touch, 議事録作成 Writing the Minutes, 和らぎ Tranquility,
+  思惑 Ulterior Motives, 悲愛 Tragic Love, 〇〇のテーマ "<Name>'s Theme"; backgrounds 廊下 Hallway, 体育館 Gym, 屋上
+  Rooftop, 生徒玄関 School Entrance, 校庭 Schoolyard, 校門前 School Gate, 電算室 Computer Room, 伝説のもみの木 Legendary
+  Fir, 妄想中 Daydreaming, 星空 Starry Sky; voice lists 会話NN Conversation NN, システムNN System NN, 妄想ボイスNN
+  Daydream Voice NN, タイトルコール Title Call, 格言NN Motto NN; faces 恍惚 Ecstatic, 尊大 Haughty, 尊敬 Admiring, 意地悪
+  Mean, 懇願 Pleading, 驚き Surprised, 笑い Laughing, 燃え Fired Up, 企み Scheming.
+- Titles: 『せい☆ぞん』 Sei☆Zon; 『内臓破裂』 Ruptured Organs (Mafuyu's blog); 『深夏ズ・ブート・キャンプ』 Minatsu's Boot
+  Camp; ふつおた Reg-Mail; ラクラククエスト Easy-Peasy Quest; 真儀瑠の一存 "Magiru's Discretion"; 杉崎の愚の三日間
+  Sugisaki's Three Days of Folly; 終わらない夏休み Endless Summer Vacation; 校内一武道会 School Martial Arts Tournament;
+  クラブ対抗仮装リレー Inter-Club Costume Relay; 全国壁新聞サミット優秀賞 National Wall Newspaper Summit Excellence Award.
+- Parodies: マギえもん Magi-emon, 五次元ポケット Fifth-Dimensional Pocket; ネズミーランド Mousey Land; 帝都バナナ Capital
+  Banana; 小宇宙/第七感 Cosmo / Seventh Sense; スケバン刑事 Sukeban Deka; 守護者/守護聖 guardians / Holy Guardians (the
+  mismatch is the joke); 閃閃風神 the Flashing Wind God; 世紀末救世主伝説 the Savior of the Century's End legend.
+- Words: 社長 -> CEO (never "President"); 主任 -> Chief; 受け/攻め -> uke/seme; ドＳ/ドＭ -> hardcore sadist/masochist;
+  俺の嫁 -> my waifu; 甘酸っぱい (Ken on Zenki) -> "So sappy!"; 煮物 -> stew; アホ毛 -> cowlick; 大和撫子 -> Yamato
+  Nadeshiko; 道民 -> Hokkaido people; 禁則事項です -> "That's classified information."; 続きはwebで -> "to be continued on
+  the web!"; 夏休みボケ -> summer airheads (ボケ/ツッコミ = airhead / straight man); 適当に書く -> "Write it as I see fit".

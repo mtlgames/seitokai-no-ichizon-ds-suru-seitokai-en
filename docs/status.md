@@ -8,6 +8,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
   **Phase 7 start:** build `tools/build.py` with the English and work the two Phase-7 items below (arm9 relocation for
   `insert.ARM9_DEFERRED`, save-slot date labels), then width/overflow lint, control codes, `romdiff.py`.
   Any line changed now costs its chapter its story verdict (re-run `chapters.py`, `qa_gate init`, re-review that chapter).
+- **Phase-6 review follow-up (2026-12-10, harness review `phase6.md`):** the 196 translator NEW TERM reports are
+  merged: 36 recurring terms are new lint-enforced glossary rows, the rest are under "Decisions from earlier batches".
+  The translator brief has reviewer lessons, and both reviewer briefs now say a voice finding is never Minor. D13 sets
+  who says "Ufufu"; D8 is back in order. `tools/fix_run.py FINDINGS.tsv --tag T` applies controller findings line by
+  line (fixer, merge, re-check per chapter). Run `p6r` (`work/qa/story/p6r_findings.tsv`, 157 findings, 147 ids,
+  33 chapters) fixed the term drift (全時空, どんと、たっち、みー, やれやれだぜ, 捏造イクナイ, closing call, 攻略対象,
+  Theme/003:0121), 64 of Mafuyu's 66 "I" lines (the other 2 are an idiom and a quote), 54 voice lines from polish.md
+  rated Important, Meguru's laugh, and Zenki's "Sugisaki-kun" (Chara/31:0240, Week/026:0124). The re-checks flagged
+  4 lines, fixed by hand. Story gate 42/42 current, `check.py` 0 problems.
+  polish.md: 55 lines ticked, 6 duplicates merged, 652 open (UNSURE triage and the rest of the Zenki lines were added).
+  work/tl outputs were re-synced to script/ first: D12 had been edited in script/ only, so a merge would have
+  reverted it. `review_run.py` now passes each batch's UNSURE notes to its reviewer.
+  **D4 cuts for the end-of-run report** (shortened to fit, from UNSURE triage): Chara/16:0245.c0-c2 ("...apart" without
+  "from you", 1 px over 168), Chara/26:0189 "vice president" (kept full; check), Chara/33:0188.c0-c2, Chara/34:0085
+  ("bewitching" without "beauty"), Other/Room/1004_99:0032.c1 and 0080.c2, Theme/002/099:0069.c2, Theme/007
+  0036/0063/0378 (rows of dots), save-slot dates "Mo./Wk." (phase 7).
 - **Phase 6 pipeline (2026-12-09):** `glossary.md` (names, terms; lint-enforced), `docs/synopsis.md`,
   `docs/style-reference.md` (voices + prologue pilot pairs), `docs/translator-brief.md`, `docs/reviewer-brief.md`.
   Name plates done by hand (D9: given names). `tools/batches.py split` made b001-b137 in `work/tl/` (gitignored:

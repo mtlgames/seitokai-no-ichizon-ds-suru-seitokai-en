@@ -29,6 +29,8 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 #### Critical (continuity break, reveal given away, wrong speaker)
 #### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
 #### Minor (deferred to the polish pass)
+Never file a voice finding here, however small: a lost whine (よぅ, ぅ), Minatsu's slang, Mafuyu saying "I", a
+laugh borrowed from another character, Lilicia's register slipping. Voice flattened = Important.
 Each finding on one line, starting with the full id: `- <id> - JP gist - problem - suggested EN`.
 ### Assessment
 `ok` (no Critical/Important) | `issue` - one sentence why. The controller writes this word into the chapter's verdict.

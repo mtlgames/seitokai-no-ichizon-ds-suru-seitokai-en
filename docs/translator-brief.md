@@ -53,7 +53,16 @@ Never edit `glossary.md`, other batches or anything under script/ or tools/. For
 glossary, pick a form, use it consistently, and report it.
 
 ## Notes from earlier batches
-- (none yet)
+Reviewer lessons from phase 6 (all 137 batches, story pass, follow-up review 2026-12-10):
+- Mafuyu says "Mafuyu", not "I", and never switches inside one line; she doesn't call herself "she" either. She calls
+  Minatsu "Big Sis" (D12).
+- Keep the whines: Kurimu's よぅ/ぅ/もん stretch the word ("whaaat?", "discuuuss"), they don't vanish into neutral prose.
+- Minatsu is shonen-hero blunt ("Hell no!", "Good grief..."), not a rural drawl (no "ain't", "bein'", "leavin'").
+- Lilicia keeps her formal ojou-sama register; avoid casual contractions in her gloating.
+- "Ufufu" is Chizuru's laugh (D13); give other speakers' ふふ their own laugh.
+- Running gags and catchphrases keep one wording across files: check the glossary's "Decisions from earlier batches"
+  and grep `script/` for the JP before you coin a form.
+- Zenki calls Ken "Sugisaki-kun"; keep it where the JP uses the name.
 
 ## Report (reply with only this)
 Files written and entry count per batch; then any lines: `NEW TERM: jp -> en`, `UNSURE: id - note`,

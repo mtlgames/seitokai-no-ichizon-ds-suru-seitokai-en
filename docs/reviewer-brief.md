@@ -27,6 +27,9 @@ the controller saves it.
 #### Critical (meaning reversed, wrong speaker, broken joke that makes the next line nonsense)
 #### Important (clear mistranslation, glossary inconsistency, abbreviation, a voice flattened, joke dead)
 #### Minor (style - deferred to one polish pass)
+Never file a voice finding here, however small: a lost whine (よぅ, ぅ), Minatsu's slang, Mafuyu saying "I", a
+laugh borrowed from another character, Lilicia's register slipping. Voice flattened = Important (the phase-6
+review found 60 voice findings filed as Minor).
 Each on one line: `id - JP gist - problem - suggested EN` (the suggested EN with `[n]` breaks, within the limits).
 ### Assessment
 Approved | Needs fixes - one sentence why.
