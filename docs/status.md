@@ -22,6 +22,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `work/qa/story/reports/`, fixer on work/tl + merge + `chapters.py` + `qa_gate init`, read-only re-check ->
   `work/qa/story/verdicts/<ch>.fix.tsv`. Re-run resumes. Gate: `qa_gate.py check work/qa/story/manifest.tsv
   work/qa/story/verdicts`.
+  Story run 1 (2026-12-09): room06_2 reviewed `ok`; the full `-j 4` run was killed by Claude Code for low system memory
+  before any other chapter finished (another project, himiko-den-renge-en, was running its own `claude -p` agents at
+  the same time; 2.4 GB free with none of ours running). **Next:** `python -X utf8 tools/story_run.py -j 2` (or `-j 1`
+  if memory is still short; it resumes, 41 chapters left), fix any FIX FAILED chapters by hand, then the gate passes
+  and phase 6 is done.
   work/ is gitignored: if work/tl is lost, `batches.py split` re-batches whatever has no English in script/.
   Phase-7 item from review: save-slot date labels `arm9:0BEEA8/B0/B8` are "Mo.0%d"/"Mo.%d"/"Wk.%d" to fit 34 px;
   full "Month %d"/"Week %d" needs the slot card's date fields moved or the strings repointed (D4).
