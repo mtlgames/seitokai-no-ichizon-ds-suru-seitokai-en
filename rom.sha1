@@ -1,2 +1,2 @@
-# SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+# SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). Seitokai no Ichizon - DS Suru Seitokai (Japan), 134217728 bytes.
+ffc5f6f3f4a991c0206bfce499209690d78754f7  rom/Seitokai no Ichizon - DS Suru Seitokai (Japan).nds

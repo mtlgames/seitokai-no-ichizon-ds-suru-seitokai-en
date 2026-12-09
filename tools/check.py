@@ -1,0 +1,28 @@
+"""check.py: the repo's one-command check (tests + text lint). The pre-commit hook runs it.
+
+    python -X utf8 tools/check.py            # fast tests (ROM tests skip when rom/ is absent)
+    python -X utf8 tools/check.py --slow     # also the slow tests (full rebuilds)
+
+Exit code is pytest's (then the lint's, once tools/lint.py exists)."""
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def main():
+    args = [sys.executable, "-X", "utf8", "-m", "pytest", "-q", str(ROOT / "tests")]
+    if "--slow" not in sys.argv:
+        args += ["-m", "not slow"]
+    rc = subprocess.call(args, cwd=ROOT)
+    if rc:
+        return rc
+    lint = ROOT / "tools" / "lint.py"
+    if lint.exists():
+        rc = subprocess.call([sys.executable, "-X", "utf8", str(lint)], cwd=ROOT)
+    return rc
+
+
+if __name__ == "__main__":
+    sys.exit(main())
