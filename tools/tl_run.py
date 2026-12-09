@@ -26,8 +26,14 @@ def claude_cmd(prompt, model):
     exe = shutil.which("claude")
     if not exe or Path(exe).resolve().is_relative_to(ROOT):
         sys.exit(f"claude not found on PATH outside the repo: {exe}")
-    return [exe, "-p", prompt, "--model", model, "--permission-mode", "acceptEdits",
-            "--tools", "Read,Write,Edit,Bash", "--allowedTools", "Bash(python -X utf8 tools/batches.py:*)"]
+    # default mode: anything not allowed below is denied in -p; writes only to the batch outputs, so the
+    # allowlisted checker (and anything else it could execute) can't be edited by the session
+    # project settings only: user-level allow rules (e.g. Bash(*)) must not widen the session
+    return [exe, "-p", prompt, "--model", model, "--permission-mode", "default", "--setting-sources", "project",
+            "--tools", "Read,Write,Edit,Bash",
+            "--allowedTools", "Read", "Write(work/tl/*.out.tsv)", "Edit(work/tl/*.out.tsv)",
+            "Bash(python -X utf8 tools/batches.py:*)",
+            "--disallowedTools", "Write(tools/**)", "Edit(tools/**)", "Write(.claude/**)", "Edit(.claude/**)"]
 
 
 def passing(batch):
