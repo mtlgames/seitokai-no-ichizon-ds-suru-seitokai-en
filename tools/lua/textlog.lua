@@ -44,4 +44,7 @@ L.on_exec(0x0207668C, function()
   local n, arr = memory.readbyte(o + 0x14), memory.readdword(o + 0x1C)
   if arr < 0x02000000 or arr >= 0x02400000 then return end
   for k = 0, n - 1 do log(memory.readdword(arr + 4 * k)) end
+  if TL_CHOICE_ARR ~= arr then   -- TL_CHOICE_AT / TL_CHOICE_N: warp.lua CHOICE_PICK
+    TL_CHOICE_ARR, TL_CHOICE_AT, TL_CHOICE_N = arr, L.frame, n
+  end
 end)

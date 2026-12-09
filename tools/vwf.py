@@ -37,11 +37,100 @@ PATCHES = [
     (0x02072B14, "mov r0, #0xc", "mov r0, #1"),      # draw x = x0 + column (pixels)
     (0x02072A8C, "mov r0, #0xa", "mov r0, #1"),      # rotated: y = y0 + column
     (0x02072FB8, "mov r0, #0xc", "mov r0, #1"),      # wait cursor x
+    # name plate: the game centres the speaker name at base - len*12/4 (6 px a byte, 0x0207CE40..0x0207CE78;
+    # r7 = name, r4 = its byte length); the hooks return r1 = 2 * the name's pixel width instead
+    (0x0207CE60, "mov r0, #0xc", "mov r0, r0"),
+    (0x0207CE64, "mul r1, r4, r0", 4),               # BL HOOK_AT+4: namew
+    (0x0207CE40, "mov r0, #0xa", "mov r0, r0"),      # rotated (sideways scenes): y = base - len*10/4
+    (0x0207CE44, "mul r1, r4, r0", 8),               # BL HOOK_AT+8: namew_rot
+    # save-slot card: the epithet (line 3) and the new-game label are centred at 0x41 - strlen*12/4; slotw returns
+    # 2 * the pixel width in place of strlen, and the multiplier becomes 1
+    (0x02091EF8, "bl #0x2014edc", 12),               # new-game label: BL HOOK_AT+12: slotw
+    (0x02091EFC, "mov r1, #0xc", "mov r1, #1"),
+    (0x02092040, "bl #0x2014edc", 12),               # epithet
+    (0x02092044, "mov r1, #0xc", "mov r1, #1"),
 ]
 
-# r3 = read position (Msg+0x668), unit at sl+4+r3; sl = Msg object. Adds the unit's width to r1 and r2.
+# Entry table: HOOK_AT+0 the layout hook, +4 / +8 the name-plate width hooks, +12 the slot-card width hook
+# (r0 = string -> r0 = 2 * pixel width; replaces a strlen call, so r1-r3, ip are free) (PATCHES: int = BL to
+# HOOK_AT+int).
+# Layout hook: r3 = read position (Msg+0x668), unit at sl+4+r3; sl = Msg object. Adds the unit's width to r1 and r2.
 # Keeps r0, r3, r4, sl. ip and lr are free here (lr is reloaded by the caller's pop).
+# Name hooks: r7 = name, r4 = byte length; return r1 = 2 * pixel width (full-width SJIS = one cell, single bytes
+# from the table; less 2 px: the last letter's trailing advance pixel, measured on the slot card, so the ink
+# centres within 1 px). Free at both call sites: r0, r2, r3, r4, ip (all reloaded after; r4 is set to 1 next).
 HOOK_ASM = """
+    b layout
+    b namew
+    b namew_rot
+    b slotw
+slotw:
+    mov r2, r0
+    adr ip, table
+    mov r1, #0
+swloop:
+    ldrb r0, [r2], #1
+    cmp r0, #0
+    beq swend
+    cmp r0, #0x81
+    blo swone
+    cmp r0, #0x9f
+    bls swfull
+    cmp r0, #0xe0
+    blo swone
+    cmp r0, #0xfc
+    bls swfull
+swone:
+    ldrb r0, [ip, r0]
+    add r1, r1, r0
+    b swloop
+swfull:
+    add r2, r2, #1
+    add r1, r1, #12
+    b swloop
+swend:
+    sub r1, r1, #2
+    lsl r0, r1, #1
+    bx lr
+namew:
+    adr ip, table
+    mov r3, #12
+    b nw
+namew_rot:
+    adr ip, table
+    add ip, ip, #0x100
+    mov r3, #10
+nw:
+    mov r1, #0
+    mov r2, r7
+nwloop:
+    subs r4, r4, #1
+    bmi nwend
+    ldrb r0, [r2], #1
+    cmp r0, #0
+    beq nwend
+    cmp r0, #0x81
+    blo nwone
+    cmp r0, #0x9f
+    bls nwfull
+    cmp r0, #0xe0
+    blo nwone
+    cmp r0, #0xfc
+    bls nwfull
+nwone:
+    ldrb r0, [ip, r0]
+    add r1, r1, r0
+    b nwloop
+nwfull:
+    add r2, r2, #1
+    sub r4, r4, #1
+    add r1, r1, r3
+    b nwloop
+nwend:
+    sub r1, r1, #2
+    lsl r1, r1, #1
+    bx lr
+layout:
     push {r5, r6, r7}
     add r5, sl, r3
     ldrb r6, [r5, #4]
@@ -121,7 +210,9 @@ def apply(rom, log=None):
         have = f"{ins.mnemonic} {ins.op_str}"
         if have.replace(" ", "") != orig.replace(" ", ""):
             raise ValueError(f"vwf: {addr:#x} is '{have}', expected '{orig}'")
-        arm9log.put(arm9, addr, _bl(addr, HOOK_AT) if new is None else _asm(new, addr), "vwf patch")
+        new = _bl(addr, HOOK_AT) if new is None else _bl(addr, HOOK_AT + new) if isinstance(new, int) else \
+            _asm(new, addr)
+        arm9log.put(arm9, addr, new, "vwf patch")
     data = blob(font, font_rot)
     size = (len(data) + 31) & ~31
     data += bytes(size - len(data))

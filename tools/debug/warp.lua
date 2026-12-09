@@ -236,7 +236,19 @@ L.on_frame(function(f)
       local due = (WARP_LAST_PRESS or landed_at) + MASH_TEXT
       if TL_MSG_AT then due = math.max(due, TL_MSG_AT + 30 + math.floor(2.2 * TL_MSG_LEN)) end
       if SHOT_TEXT and f == due - 2 then L.shot(string.format("t%06d.png", f)) end
-      if f >= due then L.press("a", 6); WARP_LAST_PRESS = f end
+      if f >= due then
+        -- CHOICE_PICK=k (with textlog.lua): at a choice that came up since the last press, move the cursor down k
+        -- times (wrapping at the option count) before A, so a run takes option k's branch
+        if CHOICE_PICK and TL_CHOICE_AT and TL_CHOICE_AT > (WARP_LAST_PRESS or 0) then
+          for _ = 1, CHOICE_PICK % math.max(TL_CHOICE_N or 1, 1) do L.press("down", 6); L.press("-", 6) end
+          L.log(string.format("CHOICE_PICK %d of %d f%d", CHOICE_PICK % math.max(TL_CHOICE_N or 1, 1),
+                              TL_CHOICE_N or 0, f))
+          WARP_LAST_PRESS = f + 12 * CHOICE_PICK
+        else
+          WARP_LAST_PRESS = f
+        end
+        L.press("a", 6)
+      end
     end
     if f - landed_at == proof then L.shot("warp.png"); L.log("WARP_SHOT f" .. f) end
     if EXIT_AFTER and f - landed_at >= proof then L.log("final frame " .. f); L.finish(0) end

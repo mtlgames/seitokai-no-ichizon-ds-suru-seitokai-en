@@ -72,7 +72,10 @@ def rects(group, row):
 
 
 def groups():
-    return sorted(p.stem for p in GFX.glob("*.tsv") if style(p.stem))
+    """Every group with a gfx/<group>.tsv; env GFX_ONLY=a,b limits it (build while agents draw other groups)."""
+    import os
+    only = [g for g in os.environ.get("GFX_ONLY", "").split(",") if g]
+    return sorted(p.stem for p in GFX.glob("*.tsv") if style(p.stem) and (not only or p.stem in only))
 
 
 # --- RGCN pixels <-> index image ---------------------------------------------------------------------------------

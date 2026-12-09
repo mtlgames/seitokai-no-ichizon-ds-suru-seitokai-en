@@ -2,6 +2,7 @@
 line and log which strings ran (text coverage).
 
     python -X utf8 tools/tour.py [--rom build/seitokai_en.nds] [--only REGEX] [-j 3] [--out work/qa/tour] [--mash 40]
+        [--resume]   (a killed run: re-run with --resume; scenes done on the same ROM file are reused)
 
 Per scene <out>/<scene>/: t<frame>.png (one shot 2 frames before each A press: tools/debug/warp.lua SHOT_TEXT),
 log.txt with "TEXT <key>" lines (tools/lua/textlog.lua), and sheet*.png: the message box (bottom screen, name plate
@@ -17,7 +18,7 @@ import argparse
 import re
 import subprocess
 import sys
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,37 +30,57 @@ import insert  # noqa: E402
 import strings  # noqa: E402
 import warp_all  # noqa: E402
 
-BOX = "0,302,256,82"   # message box + name plate on the bottom screen (y 110..192 of 192)
+PICK = 0   # --pick
+BOX = "0,302,256,82"  # message box + name plate on the bottom screen (y 110..192 of 192)
 
 
-def run(rom, out, scene, sav, frames, mash, keys):
-    d = out / scene
-    cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(rom), "--out", str(d),
-           "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{scene}'",
-           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1",
-           "--script", str(ROOT / "tools/lua/textlog.lua"),
-           "--frames", str(frames), "--timeout", "3600"]
-    if sav != "none":
-        cmd += ["--sav", str(ROOT / f"work/saves/{sav}.dsv")]
-    p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+def tally(d, p_rc, p_out, keys):
+    """(result, strings, shown) of a scene from its log and the emulator's exit code (None: reused run)."""
     log = (d / "log.txt").read_text(encoding="utf-8", errors="replace") if (d / "log.txt").exists() else ""
     fail = re.search(r"WARP_FAIL (.*)", log)
     if fail:
         res = "FAIL " + fail.group(1)
-    elif p.returncode != 0:
-        res = f"FAIL exit {p.returncode}: " + ((p.stdout + p.stderr).strip().splitlines() or [""])[-1][:120]
+    elif p_rc:
+        res = f"FAIL exit {p_rc}: " + (p_out.strip().splitlines() or [""])[-1][:120]
     elif "WARP_LANDED" not in log:
         res = "FAIL never landed"
     else:
         res = "ok"
+    seen = {int(k, 16) for k in re.findall(r"^TEXT ([0-9A-F]+)", log, re.M)}
+    return res, str(len(keys)), str(sum(1 for k in keys if k in seen))
+
+
+def done(d, rom):
+    """A finished run of this ROM: --resume reuses it (stamp written after the run, sheets made)."""
+    st = d / "_done.txt"
+    return st.exists() and st.read_text(encoding="utf-8").strip() == str(Path(rom).stat().st_size) + " " + \
+        str(Path(rom).stat().st_mtime_ns)
+
+
+def run(rom, out, scene, sav, frames, mash, keys, resume=False):
+    d = out / scene
+    if resume and done(d, rom):
+        return (scene,) + tally(d, 0, "", keys)
+    cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(rom), "--out", str(d),
+           "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{scene}'",
+           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1", *(["--var", f"CHOICE_PICK={PICK}"] if PICK else []),
+           "--script", str(ROOT / "tools/lua/textlog.lua"),
+           "--frames", str(frames), "--timeout", "3600"]
+    if sav != "none":
+        cmd += ["--sav", str(ROOT / f"work/saves/{sav}.dsv")]
+    for f in list(d.glob("t*.png")) + list(d.glob("sheet*.png")) + [d / "_done.txt"]:
+        f.unlink(missing_ok=True)   # a killed or older run's shots must not mix into this one's sheets
+    p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     shots = sorted(d.glob("t*.png"))
     if shots:
         subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/sheet.py"), str(d / "t*.png"),
                         "--crop", BOX, "--div", "1", "--cols", "4", "--max", "40", "--changed", "0.01",
                         "--out", str(d / "sheet.png")], capture_output=True, check=False)
-    seen = {int(k, 16) for k in re.findall(r"^TEXT ([0-9A-F]+)", log, re.M)}
-    shown = sum(1 for k in keys if k in seen)
-    return scene, res, str(len(keys)), str(shown)
+    r = tally(d, p.returncode, p.stdout + p.stderr, keys)
+    if r[0] == "ok":
+        rs = Path(rom).stat()
+        (d / "_done.txt").write_text(f"{rs.st_size} {rs.st_mtime_ns}\n", encoding="utf-8")
+    return (scene,) + r
 
 
 def main():
@@ -69,13 +90,21 @@ def main():
     ap.add_argument("-j", type=int, default=3)
     ap.add_argument("--out", default=str(ROOT / "work/qa/tour"))
     ap.add_argument("--mash", type=int, default=40)
+    ap.add_argument("--resume", action="store_true",
+                    help="reuse scenes already toured ok on this same ROM file (size + mtime stamp)")
+    ap.add_argument("--pick", type=int, default=0,
+                    help="take option N (0-based, wraps) at every choice; only scenes whose file has choices")
     a = ap.parse_args()
+    global PICK
+    PICK = a.pick
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     strings.main()
     docs = insert.load_docs()
     keys, budget = {}, {}   # script source -> [key of each string], frames to page through it
     for source, ents in docs:
+        if a.pick and not any(e.get("kind") == "choice" for e in ents):
+            continue
         rs = list(strings.rows([(source, ents)]))
         keys[source] = [k for _, k, _ in rs]
         budget[source] = int(1500 + sum(max(a.mash, 40 + 2.4 * n) for _, _, n in rs))
@@ -84,10 +113,17 @@ def main():
         if s[1] != "script" or not re.search(a.only, s[0]):
             continue
         src = s[3].strip()
+        if a.pick and src not in keys:
+            continue
         sav = (re.search(r"\bsav=(\w+)", s[2]) or [None, "blank"])[1]
         todo.append((s[0], sav, keys.get(src, []), budget.get(src, 3000)))
+    rows = []
     with ThreadPoolExecutor(a.j) as ex:
-        rows = list(ex.map(lambda t: run(a.rom, out, t[0], t[1], t[3], a.mash, t[2]), todo))
+        futs = [ex.submit(run, a.rom, out, t[0], t[1], t[3], a.mash, t[2], a.resume) for t in todo]
+        for f in as_completed(futs):
+            rows.append(f.result())
+            print(f"[{len(rows)}/{len(todo)}] " + "\t".join(rows[-1]), flush=True)
+    rows.sort()
     (out / "summary.tsv").write_text("scene\tresult\tstrings\tshown\n" + "".join("\t".join(r) + "\n" for r in rows),
                                      encoding="utf-8")
     bad = [r for r in rows if r[1] != "ok"]
