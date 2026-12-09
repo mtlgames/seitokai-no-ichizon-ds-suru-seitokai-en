@@ -1,0 +1,905 @@
+{
+ "file": "_Data/Script/Trial/PackScript03.dat",
+ "entries": [
+  {
+   "id": "Trial/PackScript03#0:0005",
+   "speaker": "",
+   "jp": "ふぇ？[n]帽子の中には、ないよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#0:0012",
+   "speaker": "",
+   "jp": "あぅ……。[n]帽子をとったらダメだよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#0:0019",
+   "speaker": "",
+   "jp": "えへへー。[n]似合ってるかな？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#1:0005",
+   "speaker": "",
+   "jp": "あ……やん！[n]そんなに強く掴んじゃダメだよぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#1:0012",
+   "speaker": "",
+   "jp": "帽子の中になんて入ってないでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#1:0019",
+   "speaker": "",
+   "jp": "やん！　帽子が取れちゃうから[n]気をつけてよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#2:0005",
+   "speaker": "",
+   "jp": "か、髪はどうでもいいから、[n]探すの手伝ってよね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#2:0012",
+   "speaker": "",
+   "jp": "や、やだ……。[n]私の髪で遊んじゃダメだよぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#3:0005",
+   "speaker": "",
+   "jp": "あぅ……。[n]か、髪に隠れるほど小さくないよぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#3:0012",
+   "speaker": "",
+   "jp": "私がサンタさんなんだから、[n]頭をなでるのは、私の役目だよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#3:0019",
+   "speaker": "",
+   "jp": "あぅ……。[n]撫でてないで探そうよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#4:0005",
+   "speaker": "",
+   "jp": "ふぇ？[n]ちゃんと見えてるよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#4:0012",
+   "speaker": "",
+   "jp": "べ、べつに、目が悪いから[n]見つからないわけじゃないよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#4:0019",
+   "speaker": "",
+   "jp": "な、なによ……。[n]大丈夫よ！　ちゃんと見つかるから！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#5:0005",
+   "speaker": "",
+   "jp": "な、なによぉ……。[n]そんなに見られたら恥ずかしいよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#5:0012",
+   "speaker": "",
+   "jp": "は、恥ずかしいから[n]もう見ちゃダメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#5:0019",
+   "speaker": "",
+   "jp": "て、手伝うなら、[n]早く手伝ってよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#6:0005",
+   "speaker": "",
+   "jp": "にゃわっ！[n]ほ、ほっぺたを突かないでよぉ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#6:0012",
+   "speaker": "",
+   "jp": "にゃっ！？[n]い、痛いよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#7:0005",
+   "speaker": "",
+   "jp": "あぅ……。[n]私の顔で遊ばないでよぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#7:0012",
+   "speaker": "",
+   "jp": "にゃっ！？[n]い、悪戯しちゃダメだよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#8:0005",
+   "speaker": "",
+   "jp": "ひゃん！[n]遊ばないの！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#8:0012",
+   "speaker": "",
+   "jp": "ふぇ？[n]なにしてるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#8:0019",
+   "speaker": "",
+   "jp": "やん！[n]悪戯しちゃダメだよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#9:0005",
+   "speaker": "",
+   "jp": "や、やだ……。[n]くすぐったいからダメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#9:0012",
+   "speaker": "",
+   "jp": "く、くすぐったい！[n]耳は禁止！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#9:0019",
+   "speaker": "",
+   "jp": "遊んでないで、[n]ちゃんと手伝ってよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#10:0005",
+   "speaker": "",
+   "jp": "ひゃん！[n]ちゃんと探さないと知らないよわ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#10:0012",
+   "speaker": "",
+   "jp": "……にゃわっ！[n]いきなりはびっくりするでしょ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#11:0005",
+   "speaker": "",
+   "jp": "ちょ、ちょっと、[n]真面目に探しなさい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#11:0012",
+   "speaker": "",
+   "jp": "だ、ダメ。[n]そこにあるわけないでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#12:0005",
+   "speaker": "",
+   "jp": "やん！[n]なに背中つついてるのよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#12:0012",
+   "speaker": "",
+   "jp": "こ、こら！[n]背中にあるわけないでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#13:0005",
+   "speaker": "",
+   "jp": "にゃわっ！[n]手を入れようとしてない！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#13:0012",
+   "speaker": "",
+   "jp": "チャックはずそうなんて[n]思ってないわよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#13:0019",
+   "speaker": "",
+   "jp": "せ、背中は、[n]くすぐったいから禁止！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#14:0005",
+   "speaker": "",
+   "jp": "く、くすぐったいよ。[n]そんなとこに入ってないよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#14:0012",
+   "speaker": "",
+   "jp": "ひゃん！[n]そこにはないわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#15:0005",
+   "speaker": "",
+   "jp": "探してくれるのはいいけど[n]くすぐったいよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#15:0012",
+   "speaker": "",
+   "jp": "まさか、くすぐってるだけ……[n]なんてことないわよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#15:0019",
+   "speaker": "",
+   "jp": "っ……。[n]く、くすぐったい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#16:0005",
+   "speaker": "",
+   "jp": "ふぇ？　なにか用？[n]はやく見つけたいんだけど……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#16:0012",
+   "speaker": "",
+   "jp": "肩叩きなら、[n]見つけてからお願いね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#17:0005",
+   "speaker": "",
+   "jp": "ほら、早く探すの！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#17:0012",
+   "speaker": "",
+   "jp": "どこかなぁ……。[n]見つからないなぁ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#18:0005",
+   "speaker": "",
+   "jp": "ふぇ？[n]なにしたいの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#18:0012",
+   "speaker": "",
+   "jp": "な、なによ……、[n]早く探そ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#18:0019",
+   "speaker": "",
+   "jp": "あぅ……。[n]は、早く探そうよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#19:0005",
+   "speaker": "",
+   "jp": "そんなとこ掴んでないで、[n]は、はやく探そうよぉ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#19:0012",
+   "speaker": "",
+   "jp": "こ、こら！[n]ちゃんと探してよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#19:0019",
+   "speaker": "",
+   "jp": "や、やだ……。[n]お、お願い、ちゃんと探して。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#20:0005",
+   "speaker": "",
+   "jp": "それはプレゼントじゃないわよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#20:0012",
+   "speaker": "",
+   "jp": "取れちゃうから、[n]あんまり触っちゃ、ダーメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#20:0019",
+   "speaker": "",
+   "jp": "えへへー。[n]可愛いベルでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#21:0005",
+   "speaker": "",
+   "jp": "もぅ。[n]遊んでないで、早く探してね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#21:0012",
+   "speaker": "",
+   "jp": "こ、こら！[n]馴らしちゃダメだよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#21:0019",
+   "speaker": "",
+   "jp": "な、なによ……あげないからね。[n]ねぇ、早くプレゼント探そ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#22:0005",
+   "speaker": "",
+   "jp": "ひゃん！[n]そこに隠れてるわけないでしょ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#22:0012",
+   "speaker": "",
+   "jp": "こ、こら！[n]関係ないとこは禁止！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#23:0005",
+   "speaker": "",
+   "jp": "だから！[n]そんなとこにないってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#23:0012",
+   "speaker": "",
+   "jp": "もう！[n]ちゃんと探さないとやめちゃうよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#23:0019",
+   "speaker": "",
+   "jp": "にゃわっ！[n]どさくさに紛れて、なにしてんの！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#100:0005",
+   "speaker": "",
+   "jp": "こら！[n]もう帽子はいいの！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#100:0012",
+   "speaker": "",
+   "jp": "何してんのよ！[n]帽子を取ったらダメよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#100:0019",
+   "speaker": "",
+   "jp": "めっ！[n]もう帽子はほっときなさい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#101:0005",
+   "speaker": "",
+   "jp": "何してんのよ！[n]帽子はもういいの！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#101:0012",
+   "speaker": "",
+   "jp": "帽子はもうほっといてよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#101:0019",
+   "speaker": "",
+   "jp": "むー！[n]帽子には何もなかったでしょ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#102:0005",
+   "speaker": "",
+   "jp": "リボンなんてどうでもいいでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#102:0012",
+   "speaker": "",
+   "jp": "リボンが気になるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#102:0019",
+   "speaker": "",
+   "jp": "リボンなんか気にしないで[n]早く探してよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#103:0005",
+   "speaker": "",
+   "jp": "めっ！[n]解けちゃうでしょ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#103:0012",
+   "speaker": "",
+   "jp": "こらっ！[n]取っちゃダメだからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#103:0019",
+   "speaker": "",
+   "jp": "そんなに触らないで！[n]解けたらどうすんのよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#104:0005",
+   "speaker": "",
+   "jp": "こら！[n]もう髪に触っちゃダメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#104:0012",
+   "speaker": "",
+   "jp": "私の髪はどうでもいいの！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#105:0005",
+   "speaker": "",
+   "jp": "うー！[n]私の髪で遊ばないでよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#105:0012",
+   "speaker": "",
+   "jp": "もうっ！[n]髪が乱れちゃうでしょっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#106:0005",
+   "speaker": "",
+   "jp": "私の目はちゃんと見えてるわよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#106:0012",
+   "speaker": "",
+   "jp": "私の目はどうでもいいの！[n]早く探しなさいよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#107:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]もう、見ちゃダメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#107:0012",
+   "speaker": "",
+   "jp": "むー、なによ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#107:0019",
+   "speaker": "",
+   "jp": "何時まで見てるつもり？[n]手伝うなら、早くしてよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#110:0005",
+   "speaker": "",
+   "jp": "いやっ！[n]やめてって言ってるでしょっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#110:0012",
+   "speaker": "",
+   "jp": "これ以上ふざけると、[n]もうプレゼントあげないよっ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#110:0019",
+   "speaker": "",
+   "jp": "むー！[n]悪い子にはプレゼントあげないよ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#111:0005",
+   "speaker": "",
+   "jp": "むきゃー！[n]もう怒るわよ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#111:0012",
+   "speaker": "",
+   "jp": "これ以上つづけるなら、[n]杉崎には、プレゼントあげない！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#111:0019",
+   "speaker": "",
+   "jp": "こらっ！[n]プレゼント見つけても没収！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#114:0005",
+   "speaker": "",
+   "jp": "……はあ。[n]スカートの中にあるわけ無いでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#114:0012",
+   "speaker": "",
+   "jp": "むー！[n]スカートいじらないでよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#114:0019",
+   "speaker": "",
+   "jp": "こらっ！[n]スカートに触ったらダメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#115:0005",
+   "speaker": "",
+   "jp": "「服を脱いで調べましょう」[n]とか言ったら怒るからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#115:0012",
+   "speaker": "",
+   "jp": "何してんのよ！[n]そんなとこに、あるわけないでしょ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#115:0019",
+   "speaker": "",
+   "jp": "うー！[n]杉崎はそんなとこ探さなくていいの！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#116:0005",
+   "speaker": "",
+   "jp": "鳴らしたら怒るからね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#116:0012",
+   "speaker": "",
+   "jp": "遊ぶのは後！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#117:0005",
+   "speaker": "",
+   "jp": "めっ！[n]そんなに乱暴に触ったら取れちゃう！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#117:0012",
+   "speaker": "",
+   "jp": "むー、うるさいよ！[n]もう触っちゃダメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#118:0005",
+   "speaker": "",
+   "jp": "……はぁ。[n]ねぇ、はやく探そうよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#118:0012",
+   "speaker": "",
+   "jp": "……はぁ。[n]そろそろ、真面目に探してよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#118:0019",
+   "speaker": "",
+   "jp": "……はぁ。[n]真面目に探してよね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#119:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]いつまでも触ってないの！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#119:0012",
+   "speaker": "",
+   "jp": "いつまで触ってるつもり？[n]真面目にやってよね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#119:0019",
+   "speaker": "",
+   "jp": "むー！[n]ちゃんと探してよー！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#120:0005",
+   "speaker": "",
+   "jp": "ぐす……。[n]うぅ……ひどいよ杉崎ぃ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#120:0012",
+   "speaker": "",
+   "jp": "もう、いいかげんにしてよ！[n]手伝わないなら、あっち行ってて！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#120:0019",
+   "speaker": "",
+   "jp": "いやだって言ってるでしょ！[n]もういいかげんにして！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#121:0005",
+   "speaker": "",
+   "jp": "さいあくー。[n]自分で手伝うって言ったくせに……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#121:0012",
+   "speaker": "",
+   "jp": "うぅぅぅ、[n]手伝う気ないなら、邪魔しないで！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#121:0019",
+   "speaker": "",
+   "jp": "嫌だっていってるのに！[n]ひどいよ杉崎……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#700:0005",
+   "speaker": "桜野くりむ",
+   "jp": "ハァーイ！[n]今年もいい子にしてたかなー？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#700:0009",
+   "speaker": "杉崎鍵",
+   "jp": "おお！[n]およそらしからぬサンタさん！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#700:0012",
+   "speaker": "桜野くりむ",
+   "jp": "そんなこと言っていいのかなー？[n]プレゼントあげないわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#700:0015",
+   "speaker": "杉崎鍵",
+   "jp": "っと、[n]失礼しました！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#700:0018",
+   "speaker": "桜野くりむ",
+   "jp": "よしよし、素直だねー。[n]じゃあさっそく……あれ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#700:0021",
+   "speaker": "杉崎鍵",
+   "jp": "……どうしました？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#700:0024",
+   "speaker": "桜野くりむ",
+   "jp": "杉崎へのプレゼント……あれっ？[n]どこにしまったかなぁ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#700:0027",
+   "speaker": "杉崎鍵",
+   "jp": "………………。[n]なんなら、一緒に探しましょうか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#700:0030",
+   "speaker": "桜野くりむ",
+   "jp": "う、うん……お願い。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#700:0035",
+   "speaker": "桜野くりむ",
+   "jp": "ご、ごめんね、探させちゃって……。[n]でも、ありがとう。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0007",
+   "speaker": "",
+   "jp": "だ、ダメっ！[n]や、やめてよっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0015",
+   "speaker": "",
+   "jp": "ひゃん！[n]や、やめてよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0024",
+   "speaker": "",
+   "jp": "ひゃん！[n]ま、まってよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0032",
+   "speaker": "",
+   "jp": "だ、ダメっ。[n]そんなことしちゃ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0040",
+   "speaker": "",
+   "jp": "はぅ！[n]やり過ぎだよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0053",
+   "speaker": "",
+   "jp": "んっ！[n]もうヤメっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0061",
+   "speaker": "",
+   "jp": "だ、ダメっ！[n]いやだよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0069",
+   "speaker": "",
+   "jp": "ひゃん！[n]ちょ、ちょっと！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0082",
+   "speaker": "",
+   "jp": "んっ！[n]やめてってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0090",
+   "speaker": "",
+   "jp": "はぅ！[n]そうじゃなくて。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0098",
+   "speaker": "",
+   "jp": "んっ！[n]ダメだってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#890:0111",
+   "speaker": "",
+   "jp": "はぅ！[n]もう終わりっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#900:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]ここにはないわよっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#900:0012",
+   "speaker": "",
+   "jp": "な、なに疑ってんのよ！？[n]ここには隠してないわよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#900:0019",
+   "speaker": "",
+   "jp": "な、なんにも入れてないわよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#901:0005",
+   "speaker": "",
+   "jp": "わざわざ調べなくても分かるでしょ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#901:0012",
+   "speaker": "",
+   "jp": "むー！[n]なにその哀れみの目は！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#901:0019",
+   "speaker": "",
+   "jp": "ここに入るわけないでしょ！[n]うぅ……自分で言ってて悲しいよぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#902:0005",
+   "speaker": "",
+   "jp": "何してんのよ！[n]真面目に探しなさい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#902:0012",
+   "speaker": "",
+   "jp": "……はぁ。[n]杉崎サイテー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#902:0019",
+   "speaker": "",
+   "jp": "こらっ！[n]いいかげん怒るわよ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#903:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]それは良い子のする事じゃないでしょ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#903:0012",
+   "speaker": "",
+   "jp": "ちゃんと探さないなら[n]プレゼント没収だからねっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#903:0019",
+   "speaker": "",
+   "jp": "なにしてんのよ！[n]そんなとこにあるわけないでしょ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#995:0005",
+   "speaker": "",
+   "jp": "ねぇ、はやくぅ。[n]一緒に探してくれるんでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#995:0012",
+   "speaker": "",
+   "jp": "……もう一緒に探してくれないの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#998:0005",
+   "speaker": "",
+   "jp": "な、なんてことするのよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#998:0008",
+   "speaker": "",
+   "jp": "こんな悪い子には[n]プレゼント上げません！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript03#999:0006",
+   "speaker": "",
+   "jp": "見つけたー！　これよこれ！[n]じゃあ改めて……はい、プレゼント！",
+   "en": ""
+  }
+ ]
+}

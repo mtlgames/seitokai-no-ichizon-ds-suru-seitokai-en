@@ -50,17 +50,46 @@ def rtti_name(vt):
     return None
 
 
-def ctor_name(ctor, depth=0):
-    names = []
+def ctor_vtable(ctor):
+    """the last RTTI-named vtable literal the constructor loads (base constructors store theirs first)"""
+    vts = []
     for i in insns(ctor, 48):
         v = lit(i)
-        if v and BASE <= v < BASE + len(ARM9):
-            n = rtti_name(v)
-            if n:
-                names.append(n)
+        if v and BASE <= v < BASE + len(ARM9) and rtti_name(v):
+            vts.append(v)
         if i.mnemonic in ("bx",) or (i.mnemonic.startswith("pop") and "pc" in i.op_str):
             break
-    return names[-1] if names else None
+    return vts[-1] if vts else None
+
+
+def ctor_name(ctor):
+    vt = ctor_vtable(ctor)
+    return rtti_name(vt) if vt else None
+
+
+def case_ctor(op, table=FACTORY + 0x18):
+    """(size, constructor) of factory case `op`"""
+    return case_info(op, table)[1]
+
+
+def case_info(op, table=FACTORY + 0x18):
+    b = insns(table + 4 * op, 1)[0]
+    tgt = int(b.op_str.lstrip("#"), 0)
+    size, ctor = None, None
+    for i in insns(tgt, 10):
+        if i.mnemonic == "mov" and i.op_str.startswith("r0, #") and size is None:
+            size = int(i.op_str[5:], 0)
+        if i.mnemonic == "ldr" and i.op_str.startswith("r0, [pc") and size is None:
+            size = lit(i)
+        if i.mnemonic == "pop" or (i.mnemonic == "b" and i.address != tgt and ctor is None and
+                                   int(i.op_str.lstrip("#"), 0) > tgt + 0x40):
+            break
+        if i.mnemonic == "bl":
+            t = int(i.op_str.lstrip("#"), 0)
+            if t != ALLOC:
+                ctor = t
+                break
+    return size, ctor
 
 
 def main():
@@ -68,22 +97,7 @@ def main():
     # --procs: the proc (screen) factory 0x020237DC instead; its id is what 0x020237D4(mgr, id) queues
     table, ncases = (0x020237F0, 0x17) if "--procs" in sys.argv else (FACTORY + 0x18, NCASES)
     for op in range(ncases):
-        b = insns(table + 4 * op, 1)[0]
-        tgt = int(b.op_str.lstrip("#"), 0)
-        size, ctor = None, None
-        for i in insns(tgt, 10):
-            if i.mnemonic == "mov" and i.op_str.startswith("r0, #") and size is None:
-                size = int(i.op_str[5:], 0)
-            if i.mnemonic == "ldr" and i.op_str.startswith("r0, [pc") and size is None:
-                size = lit(i)
-            if i.mnemonic == "pop" or (i.mnemonic == "b" and i.address != tgt and ctor is None and
-                                       int(i.op_str.lstrip("#"), 0) > tgt + 0x40):
-                break
-            if i.mnemonic == "bl":
-                t = int(i.op_str.lstrip("#"), 0)
-                if t != ALLOC:
-                    ctor = t
-                    break
+        size, ctor = case_info(op, table)
         name = ctor_name(ctor) if ctor else None
         rows.append((op, size, ctor, name))
     out = ["op\tsize\tctor\tclass"] + [f"{op:02X}\t{s if s is not None else ''}\t{c:08X}\t{n or '?'}" if c else

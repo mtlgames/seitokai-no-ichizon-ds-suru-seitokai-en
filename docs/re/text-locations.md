@@ -7,26 +7,33 @@ the end.
 
 | Where | Size | Format | Notes |
 |---|---|---|---|
-| `_Data/Script/**.dat` (214 files) | ~17,100 strings, ~411k chars | bytecode, length-prefixed strings | `script.md` (verified) |
-| `_Data/AdvTalk/CharaName.dat` | 38 names | records: `u8 ?, u8 ?/id, u8 len, sjis[len], u8[...]` (name + plate params) | name plates; **guess** at the non-text fields |
-| `_Data/Book/book01_chara.bin` | 8 names | `u32 count`, then `u16 id, u8 len, sjis[len]` | "book" (gallery) character list |
-| `_Data/Book/book02_face.bin` | 202 | `u32 count`, `u32[count]` (per-character counts?), then `u16 id, u8 len, sjis` | expression names 制服：微笑 ... |
-| `_Data/Book/book03_voice.bin` | 338 | same family | voice-line titles |
-| `_Data/Book/book04_bgm.bin` | 18 | same family | BGM titles |
-| `_Data/Book/book05_bg.bin` | 27 | `u32 count`, then `u16 id, u8 len, sjis` | background names 生徒会室1, 廊下1 ... |
-| `_Data/Proposal/proposal_str.bin` | 28 | `u32 count (11)`, `u32 sizes[11]`, then `u8 ?, u8 ?, u8 len, sjis` groups | 企画 (proposal) slogans + Ken's asides |
-| arm9 0x0B1CF8-0x0B2520, 0x0BD440, 0x0BED70-0x0BEE80 (file offsets in decompressed arm9 = RAM - 0x02000000) | ~25 | NUL-terminated sjis, pointed to from code | save/load errors, unlock notices (杉崎チャプターが追加されました) |
-| arm9 0x0BDCF0-0x0BDDE0 | 20 x 12 bytes | fixed 12-byte slots, NUL-padded | 四字熟語 nicknames (自称 field: 名無権兵, 一方通行 ...): 8 bytes of text each. Also drawn as graphics (`Title_TEX_00_m`), see `graphics.md` |
-| arm9 0x0BDDFC-0x0BE800 | 50 | NUL-terminated, 4-aligned | Kurimu's mottos (今日の名言?) |
-| arm9 0x0BABA4 | 1 | | 選択肢 (debug?) |
-| Cartridge banner (ROM 0xBB200, also `_Data/Banner/Student.bnr`) | 1 x 6 slots | UTF-16LE, 0x100 bytes per language | "せいとかいのいちぞん / DSするせいとかい / かどかわしょてん" in all six language slots; translate the English slot at least |
+Phase 4 (verified: every format below parses to its exact end and rebuilds byte-identically, `tests/test_extract.py`;
+extracted by `tools/extract.py` into `script/`, 223 JSON files, 20,337 strings):
+
+| Where | Strings | Format (`tools/datafiles.py`) | Notes |
+|---|---|---|---|
+| `_Data/Script/**.dat` (240 files) | 19,187 | bytecode, length-prefixed strings | `script.md` |
+| `_Data/AdvTalk/CharaName.dat` | 39 | `u8 count`; count x `{u8 len, sjis, u8 params[8], u8 n, u8 members[n]}` | name plates; Msg speaker s = record s-1; records 12+ are groups (みんな, 会長以外, 男子生徒１) |
+| `_Data/Book/book01_chara.bin` | 8 | `u32 count`; count x `{u16 id, u8 len, sjis}` | "book" (gallery) character list |
+| `_Data/Book/book02_face.bin` | 202 | `u32 groups`; `u32 bytes[groups]`; per group (character): `u32 count` + records as above | expression names 制服：微笑 ... |
+| `_Data/Book/book03_voice.bin` | 707 | same as book02 | voice-line titles (システム01, 会話25 ...) |
+| `_Data/Book/book04_bgm.bin` | 20 | same as book01 | BGM titles |
+| `_Data/Book/book05_bg.bin` | 47 | same as book01 | background names 生徒会室1, 廊下1 ... |
+| `_Data/Proposal/proposal_str.bin` | 28 | `u32 groups`; `u32 bytes[groups]`; group: `u8 records`; record: `u8 lines`, lines x `{u8 len, sjis}` | 11 企画 (proposals): slogan record + Ken's aside record (2-line asides are 2 strings) |
+| arm9 0x0B1CF8-0x0BEEC0 (decompressed arm9 file offsets = RAM - 0x02000000) | 98 | NUL-terminated sjis (0x0A = line break, `[n]`), each reached by exactly one pointer (the `ptrs` field) | save/load errors, unlock notices, 選択肢, fullwidth digits ０-９ and ．, 20 四字熟語 nicknames (12-byte slots, also drawn as graphics `Title_TEX_00_m`, `graphics.md`), 50 Kurimu mottos, `%d月` / `%d週` date formats, "New ☆ Game" (save-slot label, measured and drawn by 0x02091EF4) |
+| Cartridge banner (ROM 0xBB200; `_Data/Banner/Student.bnr` is a byte-identical copy) | 1 | UTF-16LE, 6 language slots of 0x100 bytes at +0x240 | the same kana title in all six slots; insertion should write the English into every non-Japanese slot of both copies |
+
+Coverage (verified, `tests/test_extract.py`): no Japanese in any non-string script field; every NUL-terminated
+Japanese string in arm9 0x0B1000-0x0BF000 is extracted, and no pointer outside that range reaches Japanese (one
+function-pointer literal at 0x0204EF4C decodes as 限仙: code); overlay 0 has none; every other NitroFS file with a
+kana run is graphics/font/audio (extension list in the test).
 
 Not text (survey noise): `_Data/TalkChara/TalkCharaPack.spp` (7.6 MB portrait pack: graphics bytes that happen to
 look like Shift-JIS), `Sound/**` (audio), `sound_data.sdat`, every `.NCBR/.NCGR/.NCLR`.
 
-Short arm9 strings (1-2 characters, e.g. single-kanji labels) and strings built at run time are not fully listed yet:
-the phase-4 extractor must take arm9 strings by pointer (xref every NUL-terminated sjis run in 0x0B0000-0x0C0000 and
-in overlay 0) and the phase-8 `textcover.py` run will catch what is left.
+Single-character arm9 strings are taken by pointer like the rest (０-９, ．, ☆). Not covered by the static sweep:
+strings built at run time from pieces (e.g. a date from `%d月` + `%d週`) and any text drawn from glyph codes held as
+instruction immediates; the marker build (phase 5) and the phase-8 `textcover.py` run catch those.
 
 ## Free space
 

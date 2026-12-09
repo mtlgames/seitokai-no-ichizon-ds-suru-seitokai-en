@@ -1,0 +1,1037 @@
+{
+ "file": "_Data/Script/Trial/PackScript07.dat",
+ "entries": [
+  {
+   "id": "Trial/PackScript07#0:0005",
+   "speaker": "",
+   "jp": "うふふ。どうしたの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#0:0012",
+   "speaker": "",
+   "jp": "ふふ。みつかるかしら？[n]キー君、がんばって。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#0:0019",
+   "speaker": "",
+   "jp": "あら。そこにもないのね。[n]どこにいったのかしら…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#1:0005",
+   "speaker": "",
+   "jp": "！？　なんでもないわ。[n]気にしないで…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#1:0012",
+   "speaker": "",
+   "jp": "っ！？　も、もう…。[n]そういうのはダメよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#1:0019",
+   "speaker": "",
+   "jp": "！？　もう、キー君ったら…。[n]そこにはなにもないわ。いい？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#2:0005",
+   "speaker": "",
+   "jp": "…！？　ダメ…！[n]そこは…お願い。やめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#2:0012",
+   "speaker": "",
+   "jp": "……！？　なに…変な感じ…。[n]なに…これっ…！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#2:0019",
+   "speaker": "",
+   "jp": "ダメよ……。[n]そんなところには、ないわ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#2:0026",
+   "speaker": "",
+   "jp": "キー君？[n]真面目に探して…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#3:0005",
+   "speaker": "",
+   "jp": "なーに？　どうしたのかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#3:0012",
+   "speaker": "",
+   "jp": "みつかるかしら？[n]ふふふ。どこにあるかな～？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#3:0019",
+   "speaker": "",
+   "jp": "あらあら。見つからないわね…。[n]どこにいったのかしら…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#4:0005",
+   "speaker": "",
+   "jp": "ふふ……。[n]そんなところじゃないわ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#4:0012",
+   "speaker": "",
+   "jp": "じっくり調べるのはいいけど…[n]早くみつけてね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#4:0019",
+   "speaker": "",
+   "jp": "大胆ね？　でも、残念。[n]そこにはないわ。ふふ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#5:0005",
+   "speaker": "",
+   "jp": "あっ……。そこにはないわね…。[n]早くみつけて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#5:0012",
+   "speaker": "",
+   "jp": "ダメよ……。[n]そんなところじゃないわね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#5:0019",
+   "speaker": "",
+   "jp": "キー君、どこを探してるの？[n]そんな簡単じゃないわよ……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#6:0005",
+   "speaker": "",
+   "jp": "あら、私の髪が気になるの？[n]うふふ。好きにしていいわ。なんてね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#6:0012",
+   "speaker": "",
+   "jp": "見直したわ。[n]髪型が気になるなんて……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#6:0019",
+   "speaker": "",
+   "jp": "なーに？　ふふ。そこにはないわ。[n]どこかしらね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#7:0005",
+   "speaker": "",
+   "jp": "意外と大胆なのね？[n]ふふふ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#7:0012",
+   "speaker": "",
+   "jp": "うふふ。楽しそうね。[n]私？　そうね、楽しいわ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#7:0019",
+   "speaker": "",
+   "jp": "かくれんぼの気分……？[n]そうかもね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#7:0026",
+   "speaker": "",
+   "jp": "うふふ。まさかキー君に、[n]方程式を教えるなんて……ね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#8:0005",
+   "speaker": "",
+   "jp": "なーに？　どうしたの？[n]うふふ。遠慮しなくていいのよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#8:0012",
+   "speaker": "",
+   "jp": "うふふ。チラチラ見ていないで、[n]しっかり見て…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#8:0019",
+   "speaker": "",
+   "jp": "んっ…。そんなふうに見られると、[n]ちょっと恥ずかしいわね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#9:0005",
+   "speaker": "",
+   "jp": "うふふ。真剣な目ね…。[n]でも、見てるだけじゃダメよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#9:0012",
+   "speaker": "",
+   "jp": "あらあら。そんなふうに見つめられたら[n]ちょっと困るわ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#9:0019",
+   "speaker": "",
+   "jp": "見つめたって、見つからないわよ？[n]ふふっ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#10:0005",
+   "speaker": "",
+   "jp": "あら。私の顔を見たって、[n]どこにあるか、わからないわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#10:0012",
+   "speaker": "",
+   "jp": "うふふ。どうしたの？[n]私の顔が気になるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#10:0019",
+   "speaker": "",
+   "jp": "きゃっ！　び、びっくりしたわ…。[n]いきなりはやめてね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#11:0005",
+   "speaker": "",
+   "jp": "そんなに見つめても、[n]答えは教えられないわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#11:0012",
+   "speaker": "",
+   "jp": "うふふ。キー君がねぇ……。[n]でも、悪くないわよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#11:0019",
+   "speaker": "",
+   "jp": "ふふっ。なんでかしら。[n]なぜか楽しい気がするわ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#12:0005",
+   "speaker": "",
+   "jp": "……！？[n]そこにないのは分かってるわよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#12:0012",
+   "speaker": "",
+   "jp": "！？　びっくりしたわ…。[n]首はダメよ…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#12:0019",
+   "speaker": "",
+   "jp": "うふふ。そこは首よ。[n]さぁ、どこにあるのかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#13:0005",
+   "speaker": "",
+   "jp": "こら……。[n]わざとかしら？　怒られたいの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#13:0012",
+   "speaker": "",
+   "jp": "……くすぐったい。[n]そこにはないわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#13:0019",
+   "speaker": "",
+   "jp": "キー君、首はくすぐったいわ。[n]そこにはないじゃないの……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#14:0005",
+   "speaker": "",
+   "jp": "ふふっ。どうしたの？[n]腕が気になるのかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#14:0012",
+   "speaker": "",
+   "jp": "そうね。そこには、なさそうよ？[n]うふふ。早くみつけてね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#14:0019",
+   "speaker": "",
+   "jp": "もう、びっくりしたじゃない…。[n]腕をいきなりつっついちゃ、ダメよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#15:0005",
+   "speaker": "",
+   "jp": "あらあら。どうしたの？[n]寂しいのかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#15:0012",
+   "speaker": "",
+   "jp": "なーに？　どうしたの？[n]袖の中？　ありえないわね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#15:0019",
+   "speaker": "",
+   "jp": "こーら。[n]そこじゃないと思うわ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#18:0005",
+   "speaker": "",
+   "jp": "あら。スカートが気になるのかしら？[n]でも、残念。そこにはないわ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#18:0012",
+   "speaker": "",
+   "jp": "きゃっ！　もう、スカートはダメ。[n]そこにはないわ。他を探して？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#18:0019",
+   "speaker": "",
+   "jp": "こらっ！　なにをしているの！[n]調子に乗っちゃダメよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#19:0005",
+   "speaker": "",
+   "jp": "こら。ないと言ったはずよ？[n]ひっぱっちゃダメ、いい？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#19:0012",
+   "speaker": "",
+   "jp": "うふふ。いいところに目をつけたみたい[n]だけど、そこにはないの。残念ね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#19:0019",
+   "speaker": "",
+   "jp": "ダメよ。そこにはないわ。[n]だから、スカートから手を離して。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#20:0005",
+   "speaker": "",
+   "jp": "あら。私の手がどうかしたの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#20:0012",
+   "speaker": "",
+   "jp": "ふふ。そんなことしてると、[n]時間切れになるわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#20:0019",
+   "speaker": "",
+   "jp": "んっ…。なにか、[n]よからぬことを企んでない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#21:0005",
+   "speaker": "",
+   "jp": "こーら。[n]早く探さないとしらないわよ……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#21:0012",
+   "speaker": "",
+   "jp": "うふふ。それもいいけど、[n]目的を忘れてないかしら……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#21:0019",
+   "speaker": "",
+   "jp": "あら？　キー君……？[n]まさか諦めたわけじゃないわよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#100:0005",
+   "speaker": "",
+   "jp": "…そこにはないわ。[n]さぁ、時間がなくなるわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#100:0012",
+   "speaker": "",
+   "jp": "ほら、そこにはなにもないわ。[n]そろそろギブアップかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#100:0019",
+   "speaker": "",
+   "jp": "やめてくれるかしら？[n]もうギブアップしたら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#101:0005",
+   "speaker": "",
+   "jp": "もうあきらめるの？[n]だらしないわね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#101:0012",
+   "speaker": "",
+   "jp": "……ガッカリね。[n]キー君がこんな男だったなんて。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#101:0019",
+   "speaker": "",
+   "jp": "キー君、みつからなければ[n]ハーレムも夢のまた夢……。ふふ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#102:0005",
+   "speaker": "",
+   "jp": "もうそろそろタイムアップね……。[n]残念……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#102:0012",
+   "speaker": "",
+   "jp": "……はぁ。キー君、あなたの[n]そういう姿、見たくなかったわ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#102:0019",
+   "speaker": "",
+   "jp": "……はぁ。[n]もう少し、手際よく探せないのかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#103:0005",
+   "speaker": "",
+   "jp": "これ以上は、お仕置きを[n]覚悟しておくのね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#103:0012",
+   "speaker": "",
+   "jp": "怒るわよ？　もう終わり……。[n]いいわね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#103:0019",
+   "speaker": "",
+   "jp": "サイテー。所詮はキー君ね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#105:0005",
+   "speaker": "",
+   "jp": "いい加減、飽きてきたわ。[n]もう終わりにしましょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#105:0012",
+   "speaker": "",
+   "jp": "そこにはなにもないわ。[n]違うところを探しなさい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#105:0019",
+   "speaker": "",
+   "jp": "遊んでいないで、[n]きちんと探しなさい。いい？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#106:0005",
+   "speaker": "",
+   "jp": "……はぁ。もうやめてくれる？[n]聞いてるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#106:0012",
+   "speaker": "",
+   "jp": "怒るわよ？　なにをしてるか、[n]わかってやっているのよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#106:0019",
+   "speaker": "",
+   "jp": "……はぁ。[n]メモも満足に探せないなんて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#107:0005",
+   "speaker": "",
+   "jp": "キー君……？[n]お遊びはほどほどにね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#107:0012",
+   "speaker": "",
+   "jp": "……はぁ。[n]がっかりね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#107:0019",
+   "speaker": "",
+   "jp": "……はぁ。[n]真面目に探す気あるのかしら…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#108:0005",
+   "speaker": "",
+   "jp": "これ以上は、お仕置きを[n]覚悟しておくのね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#108:0012",
+   "speaker": "",
+   "jp": "真剣に探しているのかしら？[n]怪しいわね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#108:0019",
+   "speaker": "",
+   "jp": "まだみつからないの？[n]あきらめが肝心よ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#110:0005",
+   "speaker": "",
+   "jp": "…なにがしたいの？[n]理解不能だわ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#110:0012",
+   "speaker": "",
+   "jp": "もういいかしら？　[n]自分の行動、わかってる？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#110:0019",
+   "speaker": "",
+   "jp": "見てるヒマがあるなら[n]探しなさいよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#111:0005",
+   "speaker": "",
+   "jp": "……いつまで見ているの？[n]そろそろ、終わりにするわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#111:0012",
+   "speaker": "",
+   "jp": "なにをしたいのか、キー君の[n]考えが手に取るようにわかるわ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#111:0019",
+   "speaker": "",
+   "jp": "どうやら私の言うことが[n]聞けないようね……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#112:0005",
+   "speaker": "",
+   "jp": "…しつこいわよ。[n]いつまでやる気かしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#112:0012",
+   "speaker": "",
+   "jp": "残念だわ。[n]キー君がそんな男だったなんて。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#112:0019",
+   "speaker": "",
+   "jp": "くすぐったいわ。[n]やめてちょうだい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#113:0005",
+   "speaker": "",
+   "jp": "調子に乗らない！[n]いつまで続ける気かしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#113:0012",
+   "speaker": "",
+   "jp": "……ガッカリね。[n]しつこい男は嫌われるわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#113:0019",
+   "speaker": "",
+   "jp": "やめてと言っているのが[n]聞こえないのかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#116:0005",
+   "speaker": "",
+   "jp": "あら。私の顔を見ていないで、[n]真面目に探してくれるかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#116:0012",
+   "speaker": "",
+   "jp": "……いつまでやってるつもり？[n]楽しいのかしら？　ふーん…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#116:0019",
+   "speaker": "",
+   "jp": "ふーん、そういうことするんだ……。[n]あきれるわね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#117:0005",
+   "speaker": "",
+   "jp": "もういいかしら？[n]十分でしょう？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#117:0012",
+   "speaker": "",
+   "jp": "やめてくれるかしら？[n]そこには、なにもないわ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#117:0019",
+   "speaker": "",
+   "jp": "キー君、[n]しつこいわよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#118:0005",
+   "speaker": "",
+   "jp": "……はぁ。それで？[n]キー君は、なにがしたいの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#118:0012",
+   "speaker": "",
+   "jp": "いい加減にしないと、怒るわよ？[n]私にも我慢の限度があるわ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#118:0019",
+   "speaker": "",
+   "jp": "調子に乗らない！[n]本当、すぐ調子に乗るんだから…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#119:0005",
+   "speaker": "",
+   "jp": "女の子にこんなことして…。[n]自分で最低だとは思わない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#119:0012",
+   "speaker": "",
+   "jp": "あら。調子に乗るのも大概にしないと、[n]いつか命を落とすわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#119:0019",
+   "speaker": "",
+   "jp": "どう見てもそこにはないのに、[n]どういうことかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#120:0005",
+   "speaker": "",
+   "jp": "ダメよ。[n]もう終わりにするわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#120:0012",
+   "speaker": "",
+   "jp": "怒るわよ？　そこまで。[n]今すぐやめなさい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#120:0019",
+   "speaker": "",
+   "jp": "あのねぇ……！　真面目に探す気[n]あるのかしら？　疑わしいわね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#121:0005",
+   "speaker": "",
+   "jp": "やめてくれるかしら？[n]腕が痛いわ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#121:0012",
+   "speaker": "",
+   "jp": "あのねぇ……、[n]私が喜んでるとでも？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#121:0019",
+   "speaker": "",
+   "jp": "……ガッカリね。[n]なにがしたいのかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#124:0005",
+   "speaker": "",
+   "jp": "やめてくれるかしら？[n]そういうこと、嫌いよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#124:0012",
+   "speaker": "",
+   "jp": "残念だわ。[n]こんなことするなんて。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#124:0019",
+   "speaker": "",
+   "jp": "スカートに、さわらないでちょうだい。[n]汚れてしまうわ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#125:0005",
+   "speaker": "",
+   "jp": "……いつまでやっているの？[n]怒るわよ？　もう終わり！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#125:0012",
+   "speaker": "",
+   "jp": "調子に乗らない！[n]もう…。本当、ダメね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#125:0019",
+   "speaker": "",
+   "jp": "ふーん、そういうことするんだ……。[n]本当、サイテーね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#128:0005",
+   "speaker": "",
+   "jp": "やめてくれるかしら？[n]そこにあるわけないでしょう？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#128:0012",
+   "speaker": "",
+   "jp": "……ガッカリね。[n]過大評価だったかしら……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#128:0019",
+   "speaker": "",
+   "jp": "怒るわよ？[n]真剣に探していないでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#129:0005",
+   "speaker": "",
+   "jp": "サイテー……。[n]なにがしたいか分からないわ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#129:0012",
+   "speaker": "",
+   "jp": "やめてくれるかしら？[n]お遊びはほどほどにね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#129:0019",
+   "speaker": "",
+   "jp": "いつまで握っているつもりかしら？[n]そこにあるわけないでしょう？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0002",
+   "speaker": "紅葉知弦",
+   "jp": "キー君……知りたくない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0007",
+   "speaker": "杉崎鍵",
+   "jp": "（よぉぉぉし、キタキタキター！）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0010",
+   "speaker": "紅葉知弦",
+   "jp": "私、キー君になら[n]教えてあげてもいいわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0013",
+   "speaker": "杉崎鍵",
+   "jp": "な、なにをです、知弦さん？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0016",
+   "speaker": "紅葉知弦",
+   "jp": "恋愛の方程式と、その解法♪",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0019",
+   "speaker": "杉崎鍵",
+   "jp": "し、知りたいです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0022",
+   "speaker": "紅葉知弦",
+   "jp": "フフッ、素直ね……いいわよΩ",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0025",
+   "speaker": "杉崎鍵",
+   "jp": "やったー！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0028",
+   "speaker": "紅葉知弦",
+   "jp": "………………あら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0031",
+   "speaker": "杉崎鍵",
+   "jp": "……どうしました。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0034",
+   "speaker": "紅葉知弦",
+   "jp": "公式を書いたメモが……[n]どこにしまったのかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0037",
+   "speaker": "紅葉知弦",
+   "jp": "……一緒に探してくれる？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0040",
+   "speaker": "杉崎鍵",
+   "jp": "よ、よろこんでーーーー！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#700:0045",
+   "speaker": "紅葉知弦",
+   "jp": "どこにいっちゃったのかしら……。[n]うふふっ、ちゃんと探してね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0007",
+   "speaker": "",
+   "jp": "んっ！[n]そこにはないわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0015",
+   "speaker": "",
+   "jp": "だ、ダメよ。[n]そんなことじゃないのよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0024",
+   "speaker": "",
+   "jp": "ああっ。[n]ちょっと…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0032",
+   "speaker": "",
+   "jp": "んっ！[n]どこを探してるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0040",
+   "speaker": "",
+   "jp": "ああっ。[n]キー君怒るわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0053",
+   "speaker": "",
+   "jp": "だ、ダメよ。[n]そんなことじゃ試験に……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0061",
+   "speaker": "",
+   "jp": "んっ！[n]そうじゃないでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0069",
+   "speaker": "",
+   "jp": "だ、ダメよ。[n]勘違いしてない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0082",
+   "speaker": "",
+   "jp": "ああっ。[n]まったく……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0090",
+   "speaker": "",
+   "jp": "んっ！[n]ダメよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0098",
+   "speaker": "",
+   "jp": "ああっ。[n]もう許さないわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#890:0111",
+   "speaker": "",
+   "jp": "だ、ダメよ。[n]なにを考えているのかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#900:0005",
+   "speaker": "",
+   "jp": "ドサクサにまぎれて……。[n]サイテーね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#900:0012",
+   "speaker": "",
+   "jp": "……ガッカリだわ。やっぱり、[n]そういう男なのね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#900:0019",
+   "speaker": "",
+   "jp": "お仕置き、覚悟してるわよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#901:0005",
+   "speaker": "",
+   "jp": "やめてくれるかしら……？[n]怒るわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#901:0012",
+   "speaker": "",
+   "jp": "残念だわ……。[n]怒られるまで分からないようね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#901:0019",
+   "speaker": "",
+   "jp": "サイテー。[n]……ガッカリね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#901:0026",
+   "speaker": "",
+   "jp": "あのねぇ……、[n]調子に乗らないっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#902:0005",
+   "speaker": "",
+   "jp": "キー君……、[n]調子に乗りすぎじゃないかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#902:0012",
+   "speaker": "",
+   "jp": "真剣に探しているのかしら？[n]怪しいわね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#902:0019",
+   "speaker": "",
+   "jp": "そこまでしてみつからないなら、[n]もうあきらめた方がよくないかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#903:0005",
+   "speaker": "",
+   "jp": "キー君……、[n]調子に乗りすぎじゃないかしら？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#903:0012",
+   "speaker": "",
+   "jp": "そこにはなにもないわ。[n]違うところを探しなさい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#903:0019",
+   "speaker": "",
+   "jp": "……はぁ。どうやら[n]真面目に探す気なさそうね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#995:0005",
+   "speaker": "",
+   "jp": "もうお終いかしら？[n]まだ、見つけてないわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#995:0012",
+   "speaker": "",
+   "jp": "どうしたの？　探さないの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#995:0019",
+   "speaker": "",
+   "jp": "もうお終いかしら？[n]早く見つけてくれる？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#998:0005",
+   "speaker": "",
+   "jp": "結局、タッチだけが目的なのね……。[n]もういいわ、さよなら。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript07#999:0006",
+   "speaker": "",
+   "jp": "これで恋愛問題は満点確実ね。[n]……ふふっ、楽しみにしているわよ？",
+   "en": ""
+  }
+ ]
+}

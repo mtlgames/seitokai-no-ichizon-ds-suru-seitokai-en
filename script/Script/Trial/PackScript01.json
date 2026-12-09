@@ -1,0 +1,803 @@
+{
+ "file": "_Data/Script/Trial/PackScript01.dat",
+ "entries": [
+  {
+   "id": "Trial/PackScript01#0:0005",
+   "speaker": "",
+   "jp": "な、なによ……。[n]あんまり、み、見ないでよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#0:0012",
+   "speaker": "",
+   "jp": "は、恥ずかしいから[n]もう見ちゃダメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#0:0019",
+   "speaker": "",
+   "jp": "は、早く塗ってよね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#1:0005",
+   "speaker": "",
+   "jp": "そうそう、そんな感じ。[n]そこはそっとやってね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#1:0012",
+   "speaker": "",
+   "jp": "ひゃん！[n]も、もうちょっと丁寧に塗ってね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#1:0019",
+   "speaker": "",
+   "jp": "くすぐったくなっちゃうから、[n]そーっと塗ってね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#2:0005",
+   "speaker": "",
+   "jp": "そ、そんな塗り方したら、[n]くすぐったいよぉ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#2:0012",
+   "speaker": "",
+   "jp": "こ、こら！[n]くすぐったいから、もっと丁寧に！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#2:0019",
+   "speaker": "",
+   "jp": "そ、そんなに乱暴にしちゃダメだって！[n]あ、あははは！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#3:0005",
+   "speaker": "",
+   "jp": "ひゃん！[n]あ、足の裏はくすぐったいよぉ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#3:0012",
+   "speaker": "",
+   "jp": "く、くすぐったいよ。[n]塗るならそーっと塗ってよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#3:0019",
+   "speaker": "",
+   "jp": "くすぐったいから、そ～っとよ？[n]そ～っと塗ってね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#4:0005",
+   "speaker": "",
+   "jp": "あ、あははははは！[n]足の裏は塗らなくてもいいんじゃない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#4:0012",
+   "speaker": "",
+   "jp": "ちょ、ちょっとまってよ！[n]くすぐったいから、足の裏は禁止！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#4:0019",
+   "speaker": "",
+   "jp": "んにゃぁ！[n]く、くすぐってるだけじゃないの！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#7:0005",
+   "speaker": "",
+   "jp": "えへへー、もしかして緊張してる？[n]ちゃんと塗ってよー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#7:0012",
+   "speaker": "",
+   "jp": "ちゃんと塗らないと[n]日焼けしちゃうからね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#7:0019",
+   "speaker": "",
+   "jp": "んんっ！[n]ちゃ、ちゃんと塗ってほしいな。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#8:0005",
+   "speaker": "",
+   "jp": "んんっ……。[n]そうそう、その調子……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#8:0012",
+   "speaker": "",
+   "jp": "えへへー。[n]杉崎は塗るの上手だねー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#8:0019",
+   "speaker": "",
+   "jp": "そうそう、そんな感じで[n]しっかり塗ってねー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#8:0026",
+   "speaker": "",
+   "jp": "ひゃん！[n]も、もう充分じゃない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#9:0005",
+   "speaker": "",
+   "jp": "うーん。[n]なんか、ぎこちないわねー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#9:0012",
+   "speaker": "",
+   "jp": "ほらほら、しっかり塗ってね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#9:0019",
+   "speaker": "",
+   "jp": "つっつくんじゃなくて[n]ちゃんと塗るんだよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#10:0005",
+   "speaker": "",
+   "jp": "やけに丁寧にぬるのね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#10:0012",
+   "speaker": "",
+   "jp": "えへへー。[n]乱暴にしちゃダメだからね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#10:0019",
+   "speaker": "",
+   "jp": "うんうん、いい感じ。[n]その調子でよろしくね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#10:0026",
+   "speaker": "",
+   "jp": "にゃわっ！[n]へ、へんな塗り方しないでよね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#11:0005",
+   "speaker": "",
+   "jp": "や、やだ……。[n]くすぐったいよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#11:0012",
+   "speaker": "",
+   "jp": "こ、こら！[n]塗るならちゃんと塗ってよね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#11:0019",
+   "speaker": "",
+   "jp": "ふぇ？[n]ちゃんと塗らないと焼けちゃうよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#12:0005",
+   "speaker": "",
+   "jp": "脚もちゃんと塗らないと[n]日焼けしちゃうからね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#12:0012",
+   "speaker": "",
+   "jp": "ん……！[n]急に脚に塗るからびっくりしたよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#12:0019",
+   "speaker": "",
+   "jp": "ん……ふぅー。[n]……そのまま丁寧に塗るんだよー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#12:0026",
+   "speaker": "",
+   "jp": "んんっ……んー！[n]なんかいい気持ち……眠いかも。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#13:0005",
+   "speaker": "",
+   "jp": "ん……、[n]肩までちゃんと塗ってね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#13:0012",
+   "speaker": "",
+   "jp": "く、くすぐったいよ。[n]もっとべたーって感じでいいよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#13:0019",
+   "speaker": "",
+   "jp": "もっと満遍なく塗らないとダメだよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#14:0005",
+   "speaker": "",
+   "jp": "えへへー。[n]マッサージみたい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#14:0012",
+   "speaker": "",
+   "jp": "そうそう。[n]ちゃーんと塗ってねー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#14:0019",
+   "speaker": "",
+   "jp": "これで、ゆーぶいかっとは完璧ね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#15:0005",
+   "speaker": "",
+   "jp": "んー、いい感じ。[n]あんまり塗りすぎないでね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#15:0012",
+   "speaker": "",
+   "jp": "えへへー。[n]優しく塗らないとダメだからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#15:0019",
+   "speaker": "",
+   "jp": "乱暴にしたらダメだよ？[n]優しく塗ってね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#16:0005",
+   "speaker": "",
+   "jp": "み、耳は自分で出来るわよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#16:0012",
+   "speaker": "",
+   "jp": "や、やだ……。[n]く、くすぐったいよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#17:0005",
+   "speaker": "",
+   "jp": "だから耳はいいってばっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#17:0012",
+   "speaker": "",
+   "jp": "くすぐったいってば！[n]耳はいいのっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#100:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]そんな手で触らないでよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#100:0012",
+   "speaker": "",
+   "jp": "ダメよ！[n]今、髪に触ろうとしたでしょ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#100:0019",
+   "speaker": "",
+   "jp": "こ、こらっ！[n]そんな手で触っちゃダメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#100:0026",
+   "speaker": "",
+   "jp": "ほらっ！[n]手にクリームついてる！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#100:0033",
+   "speaker": "",
+   "jp": "ちょ、触らないでよ！[n]髪がベトベトになっちゃうでしょ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#101:0005",
+   "speaker": "",
+   "jp": "何してんのよ！[n]髪がベトベトじゃないのよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#101:0012",
+   "speaker": "",
+   "jp": "ぐす……。[n]髪がベトベトだよぉ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#101:0019",
+   "speaker": "",
+   "jp": "うぅぅぅ！[n]どーすんのよ、この髪！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#101:0026",
+   "speaker": "",
+   "jp": "いやっ！[n]あぁ……髪が……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#103:0005",
+   "speaker": "",
+   "jp": "うー！[n]つけ過ぎでベトベトじゃないのよぅ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#103:0012",
+   "speaker": "",
+   "jp": "ちょっと！　塗りすぎよ！[n]むー、ベタベタする……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#103:0019",
+   "speaker": "",
+   "jp": "そんなにつけたら[n]気持ち悪いじゃない！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#104:0005",
+   "speaker": "",
+   "jp": "にっがぁーい！[n]なんてことすんのよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#104:0012",
+   "speaker": "",
+   "jp": "うー！[n]ぺっぺっぺ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#104:0019",
+   "speaker": "",
+   "jp": "うぅぅぅ！[n]なんてもの口にいれんのよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#104:0026",
+   "speaker": "",
+   "jp": "ぐす……。[n]うぇぇ、にがいよぉ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#105:0005",
+   "speaker": "",
+   "jp": "使用上の注意に読んでないの！？[n]それ、目に入ったら危ないんだからね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#105:0012",
+   "speaker": "",
+   "jp": "こらっ！[n]目に入ったらどうすんのよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#105:0019",
+   "speaker": "",
+   "jp": "ふ、ふざけないで！[n]目に入ったら危ないでしょ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#105:0026",
+   "speaker": "",
+   "jp": "めっ！[n]危ないからもうやめなさい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#106:0005",
+   "speaker": "",
+   "jp": "めっ！[n]見てないで、早く塗りなさいよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#106:0012",
+   "speaker": "",
+   "jp": "もう！[n]いつまで見てるつもりよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#106:0019",
+   "speaker": "",
+   "jp": "こっち見ないで！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#113:0005",
+   "speaker": "",
+   "jp": "またくすぐるつもり？[n]他の場所やってね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#113:0012",
+   "speaker": "",
+   "jp": "もうそこは充分よ。[n]他の場所よろしくー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#113:0019",
+   "speaker": "",
+   "jp": "こらっ！[n]くすぐろうとしない！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#114:0005",
+   "speaker": "",
+   "jp": "丁寧なのはいいけどさ、[n]それじゃ終わらないんじゃない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#114:0012",
+   "speaker": "",
+   "jp": "……はぁ。[n]もうちょっとしっかり塗ってよね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#114:0019",
+   "speaker": "",
+   "jp": "むー！[n]そんな塗り方じゃ全然ダメね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#115:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]くすぐらないの！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#115:0012",
+   "speaker": "",
+   "jp": "く、くすぐってるだけじゃないの！[n]はやく、日焼け止め塗って！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#115:0019",
+   "speaker": "",
+   "jp": "くすぐってばかりいないで[n]真面目にやりなさい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#116:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]そこはもう充分よ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#116:0012",
+   "speaker": "",
+   "jp": "同じとこばっかじゃなくて[n]他のところもちゃんと塗ってよね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#116:0019",
+   "speaker": "",
+   "jp": "もう充分塗れてるでしょ？[n]他の場所をよろしくね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#117:0005",
+   "speaker": "",
+   "jp": "いい加減にしてよ！[n]そこはもう嫌だって言ったでしょ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#117:0012",
+   "speaker": "",
+   "jp": "ダメだって言ったでしょ！[n]しつこいわよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#117:0019",
+   "speaker": "",
+   "jp": "サイテー。[n]真面目にやらないとクビよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#118:0005",
+   "speaker": "",
+   "jp": "ぐす……。[n]やめてって言ってるじゃない！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#118:0012",
+   "speaker": "",
+   "jp": "い、嫌だってば！[n]わ、わざとやってない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#118:0019",
+   "speaker": "",
+   "jp": "うぅ……うわーん！[n]やめてって言ってるでしょ…！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#118:0026",
+   "speaker": "",
+   "jp": "ダメだって言ってるじゃない！[n]本当に杉崎はサイテーだよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#700:0001",
+   "speaker": "杉崎鍵",
+   "jp": "それじゃあ日焼け止め、[n]塗っていきますね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#700:0004",
+   "speaker": "杉崎鍵",
+   "jp": "ちょっとぬるっとしますが、[n]我慢してくださいよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#700:0007",
+   "speaker": "桜野くりむ",
+   "jp": "はーい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#700:0012",
+   "speaker": "桜野くりむ",
+   "jp": "ちゃーんと塗ってねー。[n]よろしくー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0007",
+   "speaker": "",
+   "jp": "だ、ダメっ！[n]や、やめてよっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0015",
+   "speaker": "",
+   "jp": "ひゃん！[n]や、やめてよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0024",
+   "speaker": "",
+   "jp": "ひゃん！[n]ま、まってよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0032",
+   "speaker": "",
+   "jp": "だ、ダメっ。[n]そんなことしちゃ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0040",
+   "speaker": "",
+   "jp": "はぅ！[n]やり過ぎだよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0053",
+   "speaker": "",
+   "jp": "んっ！[n]もうヤメっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0061",
+   "speaker": "",
+   "jp": "だ、ダメっ！[n]いやだよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0069",
+   "speaker": "",
+   "jp": "ひゃん！[n]ちょ、ちょっと！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0082",
+   "speaker": "",
+   "jp": "んっ！[n]やめてってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0090",
+   "speaker": "",
+   "jp": "はぅ！[n]そうじゃなくて。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0098",
+   "speaker": "",
+   "jp": "んっ！[n]ダメだってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#890:0111",
+   "speaker": "",
+   "jp": "はぅ！[n]もう終わりっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#900:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]そこは自分でやれるからいいわよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#900:0012",
+   "speaker": "",
+   "jp": "だめっ！[n]悪いこと考えてるでしょ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#900:0019",
+   "speaker": "",
+   "jp": "めっ！[n]調子に乗らないっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#900:0026",
+   "speaker": "",
+   "jp": "なにしてんの！[n]ダメだからね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#901:0005",
+   "speaker": "",
+   "jp": "むきゃー！[n]そこは塗らなくていいの！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#901:0012",
+   "speaker": "",
+   "jp": "そこはいいの！　……って、なによ、[n]その露骨にがっかりした顔は！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#901:0019",
+   "speaker": "",
+   "jp": "こ、こら……！[n]なに考え込んでるのよっ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#901:0026",
+   "speaker": "",
+   "jp": "こらっ！[n]別んとこ塗りなさいよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#902:0005",
+   "speaker": "",
+   "jp": "日焼け止め塗るだけなんだからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#902:0012",
+   "speaker": "",
+   "jp": "そこは自分で塗るからいいわよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#902:0019",
+   "speaker": "",
+   "jp": "あぅ……。[n]し、信頼は裏切っちゃダメだよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#903:0005",
+   "speaker": "",
+   "jp": "や、ダメ！[n]そこはいいから……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#903:0012",
+   "speaker": "",
+   "jp": "え、えっ？　そこはいいから！[n]こ、これだから杉崎は……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#903:0019",
+   "speaker": "",
+   "jp": "うんっ？[n]そこは塗らなくていいわよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#903:0026",
+   "speaker": "",
+   "jp": "こ、こら！[n]もういいってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#904:0005",
+   "speaker": "",
+   "jp": "むー！[n]そこ違う！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#904:0012",
+   "speaker": "",
+   "jp": "こらっ！！[n]変なこと考えてるでしょ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#904:0019",
+   "speaker": "",
+   "jp": "……はぁ。[n]杉崎ってホントにろくでなしね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#905:0005",
+   "speaker": "",
+   "jp": "むー！[n]もうそこはいいのっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#905:0012",
+   "speaker": "",
+   "jp": "こらっ！！[n]調子に乗るなっ！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#905:0019",
+   "speaker": "",
+   "jp": "うぅぅぅ！[n]手を放しなさいよぅ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#905:0026",
+   "speaker": "",
+   "jp": "むー！[n]絶対許さないわよっ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#995:0005",
+   "speaker": "",
+   "jp": "ねぇ、はやく塗ってよぉ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#995:0012",
+   "speaker": "",
+   "jp": "どうかした……？[n]日焼け止め、塗ってくれないの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#998:0005",
+   "speaker": "",
+   "jp": "せっかくお願いしてあげたのに！[n]もう二度と頼まないからね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript01#999:0006",
+   "speaker": "",
+   "jp": "あ、終わったのね？[n]えへへー、ありがとう！",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,1025 @@
+{
+ "file": "_Data/Script/Trial/PackScript21.dat",
+ "entries": [
+  {
+   "id": "Trial/PackScript21#0:0005",
+   "speaker": "",
+   "jp": "こんなふうに、看病してくれるなんて[n]嬉しいな…。ありがとう。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#0:0012",
+   "speaker": "",
+   "jp": "く…くすぐったいよ…[n]杉崎君…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#0:0019",
+   "speaker": "",
+   "jp": "！？　う、ううん。なんでもないよ。[n]大丈夫。気にしないで。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#1:0005",
+   "speaker": "",
+   "jp": "ま、待って…！[n]だ、ダメだよっ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#1:0012",
+   "speaker": "",
+   "jp": "…！？　ふぅ…。[n]あっ…。き、気にしないで！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#1:0019",
+   "speaker": "",
+   "jp": "そ、そんなところ…。[n]だ…ダメだよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#2:0005",
+   "speaker": "",
+   "jp": "…！？[n]や、やめて…ダメだよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#2:0012",
+   "speaker": "",
+   "jp": "ま、待って……！[n]や…やめて…お願い…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#2:0019",
+   "speaker": "",
+   "jp": "お願いだよ…。そこには触らないで…。[n]その…なんていうか…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#3:0005",
+   "speaker": "",
+   "jp": "あたたかい…。[n]杉崎君の手、暖かいね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#3:0012",
+   "speaker": "",
+   "jp": "うん…。[n]なんだかほっとするよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#3:0019",
+   "speaker": "",
+   "jp": "杉崎君の看病なら、[n]すぐ元気になれる気がするよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#4:0005",
+   "speaker": "",
+   "jp": "ありがとう…。[n]ボクは、本当にいい友達を持ったよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#4:0012",
+   "speaker": "",
+   "jp": "ごめんね…。[n]杉崎君の手を煩わせちゃって…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#4:0019",
+   "speaker": "",
+   "jp": "…！？　な、なんでもないよ…。[n]うん…。か、看病だもんね。大丈夫…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#5:0005",
+   "speaker": "",
+   "jp": "っ！？　そ、そこは大丈夫だから…！[n]や、やめて…！　杉崎君っ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#5:0012",
+   "speaker": "",
+   "jp": "！？[n]そんなとこ看病しなくていいから…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#5:0019",
+   "speaker": "",
+   "jp": "なんだろう…。不思議な感じ…。[n]体調が悪いせいかな…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#6:0005",
+   "speaker": "",
+   "jp": "ボクの髪に[n]なにかついてた…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#6:0012",
+   "speaker": "",
+   "jp": "ボクの髪が気になるの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#6:0019",
+   "speaker": "",
+   "jp": "髪は…、関係ないと思う…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#7:0005",
+   "speaker": "",
+   "jp": "あたたかい…。[n]なんか安心できるよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#7:0012",
+   "speaker": "",
+   "jp": "やっぱり、杉崎君は優しいね…。[n]ボクの思ったとおりの人だ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#7:0019",
+   "speaker": "",
+   "jp": "えと…、す、杉崎君…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#8:0005",
+   "speaker": "",
+   "jp": "えと…。[n]ボクのメガネが気になるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#8:0012",
+   "speaker": "",
+   "jp": "ええと…へ、ヘンなところはないよ。[n]メガネだし…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#8:0019",
+   "speaker": "",
+   "jp": "…！？　どうしたの…？[n]メガネつつかれるとびっくりするよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#9:0005",
+   "speaker": "",
+   "jp": "ええと…。そんなことされると[n]照れちゃうよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#9:0012",
+   "speaker": "",
+   "jp": "うん…。すごく真面目に[n]みてくれてるんだね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#9:0019",
+   "speaker": "",
+   "jp": "そんなに見つめられたら、[n]どうしていいか、困るよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#12:0005",
+   "speaker": "",
+   "jp": "く、くすぐったいよ…！[n]お腹をつつかないでよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#12:0012",
+   "speaker": "",
+   "jp": "んっ…！[n]突然そんなとこ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#12:0019",
+   "speaker": "",
+   "jp": "や、やめて…。ふふ…ふふふっ…！[n]く…くすぐったいってば…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#13:0005",
+   "speaker": "",
+   "jp": "あ…。す、杉崎君…。[n]お、お腹は…やめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#13:0012",
+   "speaker": "",
+   "jp": "だ、ダメだよ…。[n]お腹ばっかり…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#13:0019",
+   "speaker": "",
+   "jp": "い、いきなり…。[n]びっくりしちゃったよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#18:0005",
+   "speaker": "",
+   "jp": "っ！？　くすぐったいよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#18:0012",
+   "speaker": "",
+   "jp": "くすぐったいてば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#18:0019",
+   "speaker": "",
+   "jp": "や、やめてよ…！[n]首は…関係ないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#19:0005",
+   "speaker": "",
+   "jp": "っ！？　だ、ダメ…だよ…！[n]首は関係ないってば…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#19:0012",
+   "speaker": "",
+   "jp": "…！？　ふぅ…。[n]え、えと…なんでもないよ…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#19:0019",
+   "speaker": "",
+   "jp": "お願いだよ…。[n]そこはやめてよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#20:0005",
+   "speaker": "",
+   "jp": "…！？[n]も、もう…どうしたの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#20:0012",
+   "speaker": "",
+   "jp": "……っ！？[n]今、ぞわってした…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#20:0019",
+   "speaker": "",
+   "jp": "…！？[n]えっ…！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#21:0005",
+   "speaker": "",
+   "jp": "…っ！？[n]な、なんで耳ばっかり…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#21:0012",
+   "speaker": "",
+   "jp": "耳は関係ないってば…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#21:0019",
+   "speaker": "",
+   "jp": "そこは大丈夫だから…。[n]くすぐったいし…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#24:0005",
+   "speaker": "",
+   "jp": "ボクの服が気になるの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#24:0012",
+   "speaker": "",
+   "jp": "あっ…。どうかした…？[n]そこには、なにもないけど…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#24:0019",
+   "speaker": "",
+   "jp": "なにが気になってるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#25:0005",
+   "speaker": "",
+   "jp": "そんなにボクの服が気になるなら、[n]じっくり見てもいいよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#25:0012",
+   "speaker": "",
+   "jp": "そういうところにも[n]気がいくなんて、やっぱりすごいや…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#25:0019",
+   "speaker": "",
+   "jp": "ええと、どうしたの？[n]そんなに気になるの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#100:0005",
+   "speaker": "",
+   "jp": "えと…なにを……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#100:0012",
+   "speaker": "",
+   "jp": "い、痛いよ…！[n]そういうことしないで…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#100:0019",
+   "speaker": "",
+   "jp": "やめてよ…。[n]うん…。あんまり好きじゃないんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#101:0005",
+   "speaker": "",
+   "jp": "や…やめてよ…。[n]くすぐったいよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#101:0012",
+   "speaker": "",
+   "jp": "あっ…。い、いや…[n]その…そこは嫌だな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#101:0019",
+   "speaker": "",
+   "jp": "そこは…そこにはやめて…。[n]その…嫌なんだ…。ごめんね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#102:0005",
+   "speaker": "",
+   "jp": "そんなこと…やめてよ…。[n]その…あんまり…好きじゃないんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#102:0012",
+   "speaker": "",
+   "jp": "あっ…。[n]そ、そこはやめてってば…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#102:0019",
+   "speaker": "",
+   "jp": "酷いよ…。なんでこんなこと…。[n]ボクのこと、嫌いになの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#103:0005",
+   "speaker": "",
+   "jp": "ボ、ボクだって、[n]怒るときはあるんだよ…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#103:0012",
+   "speaker": "",
+   "jp": "じょ、冗談でやってるだけ…[n]だよ…ね…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#103:0019",
+   "speaker": "",
+   "jp": "うぅ…。もうやめて…。[n]ボクが悪かったから…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#104:0005",
+   "speaker": "",
+   "jp": "そんな人だったなんて…。[n]やめてって言ってるのに…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#104:0012",
+   "speaker": "",
+   "jp": "や…やめてよ…。[n]もう…十分だよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#104:0019",
+   "speaker": "",
+   "jp": "そんなことが楽しいの…？[n]ひどいよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#104:0026",
+   "speaker": "",
+   "jp": "嫌だって言ってるのに…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#105:0005",
+   "speaker": "",
+   "jp": "ええと…もう[n]やめて…くれないかな…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#105:0012",
+   "speaker": "",
+   "jp": "ええと…なにをしたいの…？[n]よくわからないんだけど…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#105:0019",
+   "speaker": "",
+   "jp": "や、やめてよ…。[n]そういうの好きじゃないんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#106:0005",
+   "speaker": "",
+   "jp": "あっ…！[n]こ、これは看病じゃ…ないよ…ね……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#106:0012",
+   "speaker": "",
+   "jp": "や…やめて…やめてよ…。[n]そこはいいから…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#106:0019",
+   "speaker": "",
+   "jp": "看病してくれる、って[n]言ってたのに…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#107:0005",
+   "speaker": "",
+   "jp": "これは看病じゃないと思うよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#107:0012",
+   "speaker": "",
+   "jp": "こ、これは…。[n]看病と関係ないよね…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#107:0019",
+   "speaker": "",
+   "jp": "そんなこと……。ボク、[n]杉崎君がよく分からない…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#107:0026",
+   "speaker": "",
+   "jp": "す、杉崎君、[n]もう、やめてよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#108:0005",
+   "speaker": "",
+   "jp": "す、杉崎君だから…[n]信用してたのに…こんな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#108:0012",
+   "speaker": "",
+   "jp": "ボクのこと…嫌い…なの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#108:0019",
+   "speaker": "",
+   "jp": "もう、やめようよ…？[n]嫌だって言ってるのに…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#108:0026",
+   "speaker": "",
+   "jp": "ねぇ、ボクなにか[n]悪いことしたかな…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#109:0005",
+   "speaker": "",
+   "jp": "ひ…ひどいよ…。[n]もうやめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#109:0012",
+   "speaker": "",
+   "jp": "なんでこんなこと…。[n]もうやめて…杉崎君…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#109:0019",
+   "speaker": "",
+   "jp": "ボクたち…友達だよね…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#109:0026",
+   "speaker": "",
+   "jp": "もうイヤだよ…。[n]やめてよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#110:0005",
+   "speaker": "",
+   "jp": "も、もう、やめようよ…。[n]ね？　お願いだから…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#110:0012",
+   "speaker": "",
+   "jp": "そ、そんなことしないでよ…。[n]どうしちゃったの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#110:0019",
+   "speaker": "",
+   "jp": "えと…ボクのこと嫌いなの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#111:0005",
+   "speaker": "",
+   "jp": "め、メガネに指紋が…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#111:0012",
+   "speaker": "",
+   "jp": "えと…メガネが汚れちゃうから[n]やめて…くれないかな…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#111:0019",
+   "speaker": "",
+   "jp": "そ、そんなふうにしないでよ…。[n]メガネこわれちゃうよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#112:0005",
+   "speaker": "",
+   "jp": "そ、そこは、[n]つっつかないでよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#112:0012",
+   "speaker": "",
+   "jp": "い、痛いよ…！　やめてよ…。[n]すごく悲しいよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#112:0019",
+   "speaker": "",
+   "jp": "も、もう…やめて…。嫌だよ…。[n]杉崎君、ど、どうして…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#113:0005",
+   "speaker": "",
+   "jp": "それは看病って言わないよね…。[n]も、もうやめない…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#113:0012",
+   "speaker": "",
+   "jp": "そ、そこは…えと…[n]さ…さわらないでほしいな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#113:0019",
+   "speaker": "",
+   "jp": "もういいよ…。[n]もう看病はいいから、やめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#114:0005",
+   "speaker": "",
+   "jp": "い、痛いよ…。[n]胸をつつかないでよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#114:0012",
+   "speaker": "",
+   "jp": "そ、それも、看病…なんだよね…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#114:0019",
+   "speaker": "",
+   "jp": "し、信じてるから…ね…？[n]ボク、信じてるからね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#115:0005",
+   "speaker": "",
+   "jp": "か、看病にしては、[n]ちょっとおかしくない…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#115:0012",
+   "speaker": "",
+   "jp": "ほ、本当に看病なの…？[n]や、やめてくれないかな…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#115:0019",
+   "speaker": "",
+   "jp": "な、なに！？[n]看病じゃないんじゃない…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#116:0005",
+   "speaker": "",
+   "jp": "ほ、本当に看病なんだよね…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#116:0012",
+   "speaker": "",
+   "jp": "ええと…、おへそは関係ないよね…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#116:0019",
+   "speaker": "",
+   "jp": "もうやめて！[n]どうしてそんなことするの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#117:0005",
+   "speaker": "",
+   "jp": "お、おへそは大丈夫…！[n]大丈夫だから、やめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#117:0012",
+   "speaker": "",
+   "jp": "なんでおへそを…。[n]そこは大丈夫だから…大丈夫だから…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#117:0019",
+   "speaker": "",
+   "jp": "やめて…。おへそに触らないで…。[n]く、くすぐったくて嫌なんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#118:0005",
+   "speaker": "",
+   "jp": "だ、だから首は嫌だって…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#118:0012",
+   "speaker": "",
+   "jp": "ええと…。[n]嫌だって言ったよね…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#118:0019",
+   "speaker": "",
+   "jp": "だから嫌だってば…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#119:0005",
+   "speaker": "",
+   "jp": "ええと…も、もうやめようよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#119:0012",
+   "speaker": "",
+   "jp": "ね、ねえ…、ホントにやめようよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#119:0019",
+   "speaker": "",
+   "jp": "ひどいよ…。[n]嫌だって言ってるのに…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#120:0005",
+   "speaker": "",
+   "jp": "えと…楽しい…？　ボクには[n]その気持ちがわからないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#120:0012",
+   "speaker": "",
+   "jp": "うーん…。[n]そろそろやめてほしい…かな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#120:0019",
+   "speaker": "",
+   "jp": "ダメだよ！　もう触らないで！[n]耳は嫌だってば…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#121:0005",
+   "speaker": "",
+   "jp": "ど、どうしてそんなこと…。[n]やめようよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#121:0012",
+   "speaker": "",
+   "jp": "なんでだろう…。[n]なんだか、悲しくなってきたよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#121:0019",
+   "speaker": "",
+   "jp": "ねぇ、もうやめてよ…。[n]耳は関係ないってば…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#124:0005",
+   "speaker": "",
+   "jp": "あんまり[n]つっつかないでほしいな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#124:0012",
+   "speaker": "",
+   "jp": "ええと…なにがしたいのか[n]全然わからないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#124:0019",
+   "speaker": "",
+   "jp": "な、なにをしたいの…？[n]なんだかよくわからないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#125:0005",
+   "speaker": "",
+   "jp": "服を引っ張るのはやめて。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#125:0012",
+   "speaker": "",
+   "jp": "服が伸びちゃうよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#125:0019",
+   "speaker": "",
+   "jp": "そ、そんなに[n]引っ張っちゃダメだよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0002",
+   "speaker": "杉崎鍵",
+   "jp": "さ、病人さん。[n]俺が来たからにはもう大丈夫。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0005",
+   "speaker": "杉崎鍵",
+   "jp": "きっちり看病するからね～Ω",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0012",
+   "speaker": "杉崎鍵",
+   "jp": "（な、中目黒ーー！？）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0015",
+   "speaker": "中目黒善樹",
+   "jp": "杉崎君……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0018",
+   "speaker": "杉崎鍵",
+   "jp": "（き、気分が悪いのって、まさか……。[n]　あ、あれ？　声が出ない……？）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0021",
+   "speaker": "中目黒善樹",
+   "jp": "嬉しいな、[n]杉崎君が看病してくれるなんて……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0024",
+   "speaker": "杉崎鍵",
+   "jp": "（い、いや、俺は……）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0027",
+   "speaker": "杉崎鍵",
+   "jp": "ああ、俺がちゃんと看病するよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0030",
+   "speaker": "杉崎鍵",
+   "jp": "（あ、あれ？[n]　俺、なに言ってるんだ！？）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0033",
+   "speaker": "杉崎鍵",
+   "jp": "中目黒、どこか苦しいところはあるか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0036",
+   "speaker": "杉崎鍵",
+   "jp": "（なんだ！？　口が勝手にしゃべる！[n]　俺の意志に反して……）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0039",
+   "speaker": "杉崎鍵",
+   "jp": "（ま、まさか……！　真冬ちゃんに[n]　誘導されたイメージだからか！？）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0042",
+   "speaker": "中目黒善樹",
+   "jp": "あ、あの、ボク……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0045",
+   "speaker": "杉崎鍵",
+   "jp": "大丈夫、俺がちゃんと看てやるから。[n]ほら……体を俺に見せてくれ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0048",
+   "speaker": "中目黒善樹",
+   "jp": "杉崎君っ……！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0051",
+   "speaker": "杉崎鍵",
+   "jp": "（やめてくれーーーーー！！）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#700:0056",
+   "speaker": "中目黒善樹",
+   "jp": "保健の先生じゃなくて[n]君でよかった…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0007",
+   "speaker": "",
+   "jp": "はぁ…んっ…。[n]な、なんでも…ないよ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0015",
+   "speaker": "",
+   "jp": "んんっ…！[n]なんで…こんな…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0024",
+   "speaker": "",
+   "jp": "はぁはぁ……。[n]ボ、ボク…もう…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0032",
+   "speaker": "",
+   "jp": "あっ……！　杉崎……君、[n]なにを考えてるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0040",
+   "speaker": "",
+   "jp": "あぁっ！　もう、やめてよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0053",
+   "speaker": "",
+   "jp": "はぁはぁ……。[n]もう終わりにしようよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0061",
+   "speaker": "",
+   "jp": "はぁ…んっ…。[n]も、もう…あぁ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0069",
+   "speaker": "",
+   "jp": "はぁはぁ……。[n]なにがしたいのかわからないよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0082",
+   "speaker": "",
+   "jp": "う……あ……、[n]なんか……ひどくない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0090",
+   "speaker": "",
+   "jp": "はぁ…。[n]なんで…こんな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0098",
+   "speaker": "",
+   "jp": "も…もう…！[n]す…杉崎…君っ…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#890:0111",
+   "speaker": "",
+   "jp": "はぁはぁ……。[n]だからもうやめようって……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#900:0005",
+   "speaker": "",
+   "jp": "え、えと…[n]今のって、看病とは違う…よね…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#900:0012",
+   "speaker": "",
+   "jp": "そ、そういう看病はちょっと…。[n]違う気が…するんだけど…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#900:0019",
+   "speaker": "",
+   "jp": "こういうの嫌だよ…。[n]どうして、こんなこと…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#901:0005",
+   "speaker": "",
+   "jp": "や、やめてよ…！[n]どうしてそんなこと…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#901:0012",
+   "speaker": "",
+   "jp": "それは看病って言わない気が…。[n]信じてる…けど…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#901:0019",
+   "speaker": "",
+   "jp": "も、もしかして…。[n]杉崎君、楽しんでない…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#995:0005",
+   "speaker": "",
+   "jp": "もう、少し…。[n]まだちょっと気分が…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#995:0012",
+   "speaker": "",
+   "jp": "ひとりで帰ったりは…、[n]しない、よね…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#995:0019",
+   "speaker": "",
+   "jp": "看病してくれるんだね…。[n]ありがとう…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#998:0005",
+   "speaker": "",
+   "jp": "か、看病してくれるんじゃなかったの？[n]も…もういいです…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript21#999:0006",
+   "speaker": "",
+   "jp": "もう大丈夫だよ…。",
+   "en": ""
+  }
+ ]
+}

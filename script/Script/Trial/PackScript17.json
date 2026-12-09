@@ -1,0 +1,767 @@
+{
+ "file": "_Data/Script/Trial/PackScript17.dat",
+ "entries": [
+  {
+   "id": "Trial/PackScript17#0:0005",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]髪は大丈夫ですよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#0:0012",
+   "speaker": "",
+   "jp": "あ、ゴミついてました？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#0:0019",
+   "speaker": "",
+   "jp": "ふぇ？[n]髪にダメージはありませんよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#1:0005",
+   "speaker": "",
+   "jp": "せ、先輩？[n]髪は回復の必要ありません。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#1:0012",
+   "speaker": "",
+   "jp": "あぅ……。[n]ど、どうして髪に触ってるんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#1:0019",
+   "speaker": "",
+   "jp": "先輩……、[n]治してくださいね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#2:0005",
+   "speaker": "",
+   "jp": "だ、大丈夫です。[n]ちゃんと見えてますよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#2:0012",
+   "speaker": "",
+   "jp": "目はなんとも無いみたいです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#2:0019",
+   "speaker": "",
+   "jp": "目は大丈夫ですよ。[n]先輩の顔、ちゃんと見えてます。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#3:0005",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]真冬は大丈夫ですよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#3:0012",
+   "speaker": "",
+   "jp": "ま、真冬のこと[n]そんなに心配してくれてるんですね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#3:0019",
+   "speaker": "",
+   "jp": "そ、そんなに心配しないでください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#4:0005",
+   "speaker": "",
+   "jp": "きゃっ！[n]いきなりでびっくりしました……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#4:0012",
+   "speaker": "",
+   "jp": "ふみゅっ！[n]分かります？　腕に傷が……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#4:0019",
+   "speaker": "",
+   "jp": "せ、先輩……、さすがです。[n]傷が分かるんですね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#5:0005",
+   "speaker": "",
+   "jp": "あ……。[n]ちょっと楽になってきました！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#5:0012",
+   "speaker": "",
+   "jp": "ああ……。[n]段々痛みが引いていきます……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#5:0019",
+   "speaker": "",
+   "jp": "どきどきします……。[n]先輩の魔法力、すごいです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#6:0005",
+   "speaker": "",
+   "jp": "はぅ。[n]そこは大丈夫です。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#6:0012",
+   "speaker": "",
+   "jp": "手に怪我は無いです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#6:0019",
+   "speaker": "",
+   "jp": "きゃっ！[n]手は無傷ですから。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#7:0005",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]真冬は大丈夫ですよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#7:0012",
+   "speaker": "",
+   "jp": "手を繋いでいるみたいで[n]なんだか緊張します……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#7:0019",
+   "speaker": "",
+   "jp": "真冬はだいじょうぶですよ、[n]先輩が治してくれるんですから。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#8:0005",
+   "speaker": "",
+   "jp": "あぅ……。[n]そこにも傷が……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#8:0012",
+   "speaker": "",
+   "jp": "あ、そんなところにも[n]傷があったんですね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#8:0019",
+   "speaker": "",
+   "jp": "せ、先輩……、さすがです。[n]傷が分かるんですね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#9:0005",
+   "speaker": "",
+   "jp": "はぅ……。[n]回復してる気がします……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#9:0012",
+   "speaker": "",
+   "jp": "えっと……。[n]先輩の魔法、優しいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#9:0019",
+   "speaker": "",
+   "jp": "あ、あぅ……。[n]ちょっと強いです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#10:0005",
+   "speaker": "",
+   "jp": "か、顔に傷とか出来ちゃってますか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#10:0012",
+   "speaker": "",
+   "jp": "きゃっ！[n]え？　顔にも傷が……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#10:0019",
+   "speaker": "",
+   "jp": "え、えっと……。[n]どんな感じですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#11:0005",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]傷まで消せるんでしょうか……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#11:0012",
+   "speaker": "",
+   "jp": "あの、その……。[n]ちょっと恥ずかしいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#11:0019",
+   "speaker": "",
+   "jp": "えっと……。[n]もう大丈夫だとおもいます！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#12:0005",
+   "speaker": "",
+   "jp": "きゃっ！[n]いきなりでびっくりしました！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#12:0012",
+   "speaker": "",
+   "jp": "ふぇ？[n]そこは、なんともないですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#12:0019",
+   "speaker": "",
+   "jp": "きゃん！[n]首は大丈夫ですよ……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#13:0005",
+   "speaker": "",
+   "jp": "えっと……、[n]そこは魔力の無駄遣いでは？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#13:0012",
+   "speaker": "",
+   "jp": "あ、あぅ……[n]首筋は無傷です……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#13:0019",
+   "speaker": "",
+   "jp": "はぅ……。[n]パワーは伝わりますが……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#14:0005",
+   "speaker": "",
+   "jp": "きゃっ！[n]聴覚には異常ありません！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#14:0012",
+   "speaker": "",
+   "jp": "はぅ。[n]耳はちゃんと聞こえてます……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#14:0019",
+   "speaker": "",
+   "jp": "く、くすぐったいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#15:0005",
+   "speaker": "",
+   "jp": "ふみゅっ！[n]こ、ここはダメージないですから！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#15:0012",
+   "speaker": "",
+   "jp": "うぅ……。[n]そ、そこは怪我してないですよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#15:0019",
+   "speaker": "",
+   "jp": "えっと……。[n]耳は大丈夫ですから他を……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#16:0005",
+   "speaker": "",
+   "jp": "ん……。[n]そ、そこもちょっと痛いです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#16:0012",
+   "speaker": "",
+   "jp": "えっと……。[n]治癒、できますか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#16:0019",
+   "speaker": "",
+   "jp": "ふみゅっ！[n]ちょっとダメージあるかもです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#17:0005",
+   "speaker": "",
+   "jp": "せ、先輩……、凄いです、[n]痛みが少しづつ消えていきます。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#17:0012",
+   "speaker": "",
+   "jp": "ふふふ。[n]先輩の回復魔法、さすがです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#17:0019",
+   "speaker": "",
+   "jp": "うぅ……。[n]ちょっと場所が違うかもです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#100:0005",
+   "speaker": "",
+   "jp": "あ、あの……。[n]リボンは関係ないんじゃ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#100:0012",
+   "speaker": "",
+   "jp": "リボンには触らないでくださいね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#100:0019",
+   "speaker": "",
+   "jp": "や、です。[n]リボンがとれちゃいます！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#101:0005",
+   "speaker": "",
+   "jp": "リボンで遊んでないで、[n]真冬の治療をお願いします……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#101:0012",
+   "speaker": "",
+   "jp": "とっちゃダメです！[n]早く治療して下さい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#101:0019",
+   "speaker": "",
+   "jp": "触らないでください！[n]リボンがとれちゃいます。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#102:0005",
+   "speaker": "",
+   "jp": "あぅ……。[n]先輩のせいで目が痛いです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#102:0012",
+   "speaker": "",
+   "jp": "ひ、ひどいです！[n]指が目に入りました！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#102:0019",
+   "speaker": "",
+   "jp": "や、やめて下さい！[n]痛いです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#103:0005",
+   "speaker": "",
+   "jp": "し、心配なのはわかりましたから。[n]……早く治してほしいです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#103:0012",
+   "speaker": "",
+   "jp": "み、見てばかりじゃなく[n]治療をお願いします……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#103:0019",
+   "speaker": "",
+   "jp": "ま、真冬は大丈夫ですから、[n]治療をお願いします！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#104:0005",
+   "speaker": "",
+   "jp": "か、髪はもういいです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#104:0012",
+   "speaker": "",
+   "jp": "いやです……、[n]髪ばかり触らないでください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#104:0019",
+   "speaker": "",
+   "jp": "やめてください……。[n]もう髪には触らないで下さい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#105:0005",
+   "speaker": "",
+   "jp": "い、痛いです。[n]ひっぱらないでください！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#105:0012",
+   "speaker": "",
+   "jp": "髪はもういいですから、[n]回復魔法をお願いします……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#105:0019",
+   "speaker": "",
+   "jp": "そんなに乱暴に触られたら、[n]か、髪が乱れちゃいます！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#110:0005",
+   "speaker": "",
+   "jp": "そこは怪我してないので、[n]治療は結構です！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#110:0012",
+   "speaker": "",
+   "jp": "そこはノーダメージです。[n]他をお願いします。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#110:0019",
+   "speaker": "",
+   "jp": "やめてください……。[n]そこは大丈夫って言いましたよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#111:0005",
+   "speaker": "",
+   "jp": "そこはなんともないですから、[n]手を近づけないでください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#111:0012",
+   "speaker": "",
+   "jp": "そこは怪我してない所です！[n]関係ないですからね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#111:0019",
+   "speaker": "",
+   "jp": "そこは怪我なんてしてない[n]ですからっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#112:0005",
+   "speaker": "",
+   "jp": "あぅ……。[n]もうそこは大丈夫みたいです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#112:0012",
+   "speaker": "",
+   "jp": "えっと……、[n]そこは大丈夫だと言ったはずです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#112:0019",
+   "speaker": "",
+   "jp": "はぅ。[n]そこは怪我とは関係ないです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#113:0005",
+   "speaker": "",
+   "jp": "そこは関係ないです！[n]さっきも言いました！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#113:0012",
+   "speaker": "",
+   "jp": "えっと……、もう大丈夫です。[n]終わりにしてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#113:0019",
+   "speaker": "",
+   "jp": "さ、最悪です……。[n]本当にもうやめてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#114:0005",
+   "speaker": "",
+   "jp": "あ、あの……。[n]もう大丈夫なんで離れてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#114:0012",
+   "speaker": "",
+   "jp": "もう回復しましたから。[n]終了してください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#114:0019",
+   "speaker": "",
+   "jp": "そこはもう痛くないですから、[n]終わりにしてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#115:0005",
+   "speaker": "",
+   "jp": "ひ、ひどいです。[n]真剣じゃないと思います！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#115:0012",
+   "speaker": "",
+   "jp": "うぅ。もしかして魔法が使えるって[n]嘘じゃないですよね……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#115:0019",
+   "speaker": "",
+   "jp": "えっと、本当に治せるんですか？[n]真冬、ちょっと怪しい気がします。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#700:0002",
+   "speaker": "椎名真冬",
+   "jp": "うう、痛いですぅ……。[n]遭遇した魔物にやられましたぁ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#700:0005",
+   "speaker": "杉崎鍵",
+   "jp": "大丈夫だよ、真冬ちゃん。[n]いや、ウィンター。[n]俺が湿布を貼ってあげるからね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#700:0008",
+   "speaker": "杉崎鍵",
+   "jp": "『湿布道』を極めた俺の前では、[n]この程度の傷……[n]湿布を貼るまでもない！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#700:0011",
+   "speaker": "椎名真冬",
+   "jp": "え？　湿布を貼らないんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#700:0014",
+   "speaker": "杉崎鍵",
+   "jp": "俺の右手は、すでに湿布の能力を[n]取得している。この手を傷にかざせば、[n]傷はたちどころに！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#700:0017",
+   "speaker": "椎名真冬",
+   "jp": "本当ですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#700:0020",
+   "speaker": "杉崎鍵",
+   "jp": "本当だよ。[n]ちょっと冷たいかもしれないけど、[n]おとなしくしていてね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#700:0023",
+   "speaker": "椎名真冬",
+   "jp": "はぅ、わかりましたぁ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#700:0028",
+   "speaker": "椎名真冬",
+   "jp": "ほ、本当に効果があるんですか？[n]……なんだか不安です。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0007",
+   "speaker": "",
+   "jp": "だ、ダメです。[n]やめてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0015",
+   "speaker": "",
+   "jp": "んん。[n]ま、待ってください！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0024",
+   "speaker": "",
+   "jp": "ああっ。[n]も、もうやめてください！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0032",
+   "speaker": "",
+   "jp": "だ、ダメです。[n]す、杉崎先輩……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0040",
+   "speaker": "",
+   "jp": "んん。[n]なんか変ですよ？　杉崎先輩。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0053",
+   "speaker": "",
+   "jp": "はぁ…はぁ…。[n]体力には自信がないのです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0061",
+   "speaker": "",
+   "jp": "だ、ダメです。[n]真冬はそういうの嫌です。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0069",
+   "speaker": "",
+   "jp": "ああっ。[n]ひ、ひどいと思います！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0082",
+   "speaker": "",
+   "jp": "はぁ…はぁ…。[n]もう、終わりにしてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0090",
+   "speaker": "",
+   "jp": "んん。[n]杉崎先輩…なにを考えてるんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0098",
+   "speaker": "",
+   "jp": "ああっ。[n]真冬はこんなお願いしてません！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#890:0111",
+   "speaker": "",
+   "jp": "はぁ…はぁ…。[n]なんか…ひどくないですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#900:0005",
+   "speaker": "",
+   "jp": "そこは大丈夫ですから。[n]ダメージないですからっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#900:0012",
+   "speaker": "",
+   "jp": "弱みに付け込んだら、[n]真冬でも怒りますからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#900:0019",
+   "speaker": "",
+   "jp": "ふみゅっ！[n]そこはダメージありません！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#901:0005",
+   "speaker": "",
+   "jp": "どんと、たっち、みー！[n]魔法が使えるようには見えません！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#901:0012",
+   "speaker": "",
+   "jp": "ひ、ひどいです！　モンスターより[n]先輩のほうがずっとひどいです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#901:0019",
+   "speaker": "",
+   "jp": "触らないでください！[n]手を触れなくても治せるはずです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#902:0005",
+   "speaker": "",
+   "jp": "ふぇ？[n]それは防具ですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#902:0012",
+   "speaker": "",
+   "jp": "その下は全然平気です。[n]防具ですから！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#902:0019",
+   "speaker": "",
+   "jp": "その辺りは大丈夫です！[n]他を治癒してください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#903:0005",
+   "speaker": "",
+   "jp": "やめてください！[n]それは防具だと言ったはずです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#903:0012",
+   "speaker": "",
+   "jp": "がっかりです……。[n]ちょっとだけ信用したのに……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#903:0019",
+   "speaker": "",
+   "jp": "それ以上手を近づけたら、[n]真冬の魔法で攻撃しますよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#995:0005",
+   "speaker": "",
+   "jp": "あ、あのー。[n]やるなら早くしてほしいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#995:0012",
+   "speaker": "",
+   "jp": "せ、先輩……？[n]治療してくれないんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#998:0005",
+   "speaker": "",
+   "jp": "やっぱり嘘だったんですね？[n]先輩……見損ないました。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript17#999:0006",
+   "speaker": "",
+   "jp": "ほ、本当に痛みが減ってます！[n]先輩、ありがとうございました！",
+   "en": ""
+  }
+ ]
+}

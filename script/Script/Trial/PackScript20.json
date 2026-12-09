@@ -1,0 +1,1181 @@
+{
+ "file": "_Data/Script/Trial/PackScript20.dat",
+ "entries": [
+  {
+   "id": "Trial/PackScript20#0:0005",
+   "speaker": "",
+   "jp": "そこは…か、関係ないよ…。[n]お、落ち着いて、ね…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#0:0012",
+   "speaker": "",
+   "jp": "……？[n]なにしてるの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#0:0019",
+   "speaker": "",
+   "jp": "え、ええと…[n]僕はどうしたらいいの…かな…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#0:0026",
+   "speaker": "",
+   "jp": "あれ？　そこは大丈夫だよ。[n]うん。本当。だから、安心して。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#1:0005",
+   "speaker": "",
+   "jp": "ま、待って…！[n]び、びっくりするよ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#1:0012",
+   "speaker": "",
+   "jp": "…！？　ふぅ…。[n]あっ…。なんでもないよ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#1:0019",
+   "speaker": "",
+   "jp": "杉崎君の気持ちが伝わってくる[n]ようだね…。嬉しいよ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#1:0026",
+   "speaker": "",
+   "jp": "ごめんね…。[n]杉崎君に迷惑かけて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#2:0005",
+   "speaker": "",
+   "jp": "ボクは杉崎君を守れたなら…[n]それでいいんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#2:0012",
+   "speaker": "",
+   "jp": "杉崎君が無事でよかった…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#2:0019",
+   "speaker": "",
+   "jp": "う…ん…！　ボクにとって[n]杉崎君はとても大切なんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#3:0005",
+   "speaker": "",
+   "jp": "ずっと…こういうふうになりたいって[n]思ってたんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#3:0012",
+   "speaker": "",
+   "jp": "こんなふうに、優しくしてくれるなんて[n]ボク…すごく嬉しいよ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#3:0019",
+   "speaker": "",
+   "jp": "杉崎君とずっと、こうしていたい…。[n]ダメ…かな…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#3:0026",
+   "speaker": "",
+   "jp": "そこは大丈夫。安心して。[n]だから、そんな悲しい顔しないで。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#4:0005",
+   "speaker": "",
+   "jp": "杉崎君を近くに感じることができて[n]ボクは今、すごく幸せだよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#4:0012",
+   "speaker": "",
+   "jp": "え、えと…。[n]杉崎君はなにを考えてるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#4:0019",
+   "speaker": "",
+   "jp": "ボクは杉崎君をいつまでも守るよ。[n]いつまでも友達でいたいんだ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#4:0026",
+   "speaker": "",
+   "jp": "…っ！？　杉崎…君…。[n]杉崎君を守れて、本当によかった…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#5:0005",
+   "speaker": "",
+   "jp": "うん…。あたたかい…。[n]杉崎君の手のぬくもり…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#5:0012",
+   "speaker": "",
+   "jp": "あったかいな…。[n]杉崎君…ボクは、杉崎君のこと…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#5:0019",
+   "speaker": "",
+   "jp": "やさしいね…。そんな杉崎君だから[n]ボクは守りたいと思えるんだ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#5:0026",
+   "speaker": "",
+   "jp": "！？　そ、そこは…。[n]そこは…やめてくれる？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#6:0005",
+   "speaker": "",
+   "jp": "もう…そんなふうに[n]いじっちゃダメだよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#6:0012",
+   "speaker": "",
+   "jp": "えと…髪じゃなくて…、[n]ちゃんと見てほしいな。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#6:0019",
+   "speaker": "",
+   "jp": "か、髪が乱れちゃうよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#7:0005",
+   "speaker": "",
+   "jp": "えと…心配してくれてるの…？[n]そうだったら、嬉しいな…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#7:0012",
+   "speaker": "",
+   "jp": "杉崎君…。[n]ボク、今、不思議な気分だよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#7:0019",
+   "speaker": "",
+   "jp": "髪を撫でられると安心するよ。[n]ヘン…かな…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#8:0005",
+   "speaker": "",
+   "jp": "大丈夫。メガネは壊れていないよ。[n]そこまで気にかけてくれるなんて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#8:0012",
+   "speaker": "",
+   "jp": "…！？　そんなつっついちゃ[n]ダメだよ…。いじわるだね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#8:0019",
+   "speaker": "",
+   "jp": "だ、ダメだよ…。[n]メガネをつっつかないで…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#9:0005",
+   "speaker": "",
+   "jp": "そんなに見つめられたら…[n]困っちゃうよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#9:0012",
+   "speaker": "",
+   "jp": "うん…。なんでかな…。[n]杉崎君から目が離せないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#9:0019",
+   "speaker": "",
+   "jp": "優しいね…。[n]ボクはそんな杉崎君が……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#9:0026",
+   "speaker": "",
+   "jp": "杉崎君となら…[n]ずっと、一緒にいられるかも…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#10:0005",
+   "speaker": "",
+   "jp": "そこは…心配しないで。[n]大丈夫、怪我はしていないよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#10:0012",
+   "speaker": "",
+   "jp": "うん…。足は大丈夫。[n]ちゃんと歩けるよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#10:0019",
+   "speaker": "",
+   "jp": "ふふふ…。くすぐったいよ、杉崎君…。[n]足は大丈夫だから…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#10:0026",
+   "speaker": "",
+   "jp": "！？　くすぐったいよ…。[n]お願い…太ももはやめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#11:0005",
+   "speaker": "",
+   "jp": "心配してくれて、ありがとう…。でも、[n]ボクは杉崎君を守りたかったんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#11:0012",
+   "speaker": "",
+   "jp": "そこには怪我はしていないよ。[n]安心して。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#11:0019",
+   "speaker": "",
+   "jp": "…うん、太ももは大丈夫。[n]杉崎君は心配性だね。ふふ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#11:0026",
+   "speaker": "",
+   "jp": "えと…優しいんだね…。杉崎君…。[n]心配かけてごめんね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#12:0005",
+   "speaker": "",
+   "jp": "あっ…。え、ええと……[n]お腹は大丈夫だよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#12:0012",
+   "speaker": "",
+   "jp": "んっ…！　あっ…。[n]痛くはないよ、大丈夫。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#12:0019",
+   "speaker": "",
+   "jp": "や、やめて…。ふふ…ふふふっ…！[n]く…くすぐったいよ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#13:0005",
+   "speaker": "",
+   "jp": "う…ん…。優しいね…。[n]ありがとう、杉崎君…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#13:0012",
+   "speaker": "",
+   "jp": "も、もう…。[n]いきなりでびっくりしたよ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#13:0019",
+   "speaker": "",
+   "jp": "だ…大胆なんだね…。[n]びっくりしちゃったよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#16:0005",
+   "speaker": "",
+   "jp": "！？[n]お、おへそはダメ…だよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#16:0012",
+   "speaker": "",
+   "jp": "ま、待って…！[n]おへそは……！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#16:0019",
+   "speaker": "",
+   "jp": "や、やめて…。[n]そこは嫌なんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#16:0026",
+   "speaker": "",
+   "jp": "そ、そんなところ…[n]さわっちゃダメだよ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#17:0005",
+   "speaker": "",
+   "jp": "っ！？　く、くすぐったいよ…。[n]おへそは…や、やめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#17:0012",
+   "speaker": "",
+   "jp": "お願いだよ…。[n]おへそはやめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#17:0019",
+   "speaker": "",
+   "jp": "！？　も、もう…！[n]くすぐったいってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#18:0005",
+   "speaker": "",
+   "jp": "んっ…。くすぐったいよ…。[n]やめて…。お願い…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#18:0012",
+   "speaker": "",
+   "jp": "く、首は関係ないよ…。[n]なんで…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#18:0019",
+   "speaker": "",
+   "jp": "あぁっ…！[n]う、うん、なんでもないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#18:0026",
+   "speaker": "",
+   "jp": "お願いだよ…。首には触らないで。[n]くすぐったいよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#19:0005",
+   "speaker": "",
+   "jp": "あぁ…。[n]そ、その…なんでも…ないよ…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#19:0012",
+   "speaker": "",
+   "jp": "う…ん…。そんなこと…。[n]く、くすぐったいってば…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#19:0019",
+   "speaker": "",
+   "jp": "そんなこと…。[n]お願いだよ、や、やめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#20:0005",
+   "speaker": "",
+   "jp": "…っ！？[n]も、もう…どうしたの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#20:0012",
+   "speaker": "",
+   "jp": "！？[n]今、ぞわってした…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#20:0019",
+   "speaker": "",
+   "jp": "え、えと…耳は大丈夫…だよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#21:0005",
+   "speaker": "",
+   "jp": "！？[n]な、なんでそこばかり…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#21:0012",
+   "speaker": "",
+   "jp": "…っ！？[n]くすぐったいってば…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#21:0019",
+   "speaker": "",
+   "jp": "んっ…。くすぐったいよ…。[n]やめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#21:0026",
+   "speaker": "",
+   "jp": "み、耳は関係ないってば…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#24:0005",
+   "speaker": "",
+   "jp": "ボクの服が気になるの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#24:0012",
+   "speaker": "",
+   "jp": "あっ…。どうかした…？[n]そこには、なにもないけど…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#24:0019",
+   "speaker": "",
+   "jp": "ど、どうしたいの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#25:0005",
+   "speaker": "",
+   "jp": "そんなにボクの服が気になるなら、[n]じっくり見てもいいよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#25:0012",
+   "speaker": "",
+   "jp": "そういうところにも[n]気がいくなんて、やっぱりすごいや…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#25:0019",
+   "speaker": "",
+   "jp": "ええと、どうしたの？[n]そんなに気になるの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#28:0005",
+   "speaker": "",
+   "jp": "え、ええと…[n]手をつっついてどうしたの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#28:0012",
+   "speaker": "",
+   "jp": "ボクの手が気になるの…？[n]でも、つつかれるのは嫌だな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#28:0019",
+   "speaker": "",
+   "jp": "く、くすぐったいよ…。[n]つつかないで……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#29:0005",
+   "speaker": "",
+   "jp": "あったかいな…。[n]杉崎君の手…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#29:0012",
+   "speaker": "",
+   "jp": "もう少し…。[n]う、うん、なんでもないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#29:0019",
+   "speaker": "",
+   "jp": "んっ…！　あっ…。[n]痛くはないよ、大丈夫。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#100:0005",
+   "speaker": "",
+   "jp": "えと…なにを……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#100:0012",
+   "speaker": "",
+   "jp": "あっ…。い、いや…[n]その…そこはあまり嬉しくない…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#100:0019",
+   "speaker": "",
+   "jp": "やめてよ…。[n]うん…。あんまり好きじゃないんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#101:0005",
+   "speaker": "",
+   "jp": "や…やめてよ…。[n]そこはダメだよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#101:0012",
+   "speaker": "",
+   "jp": "い、痛いよ…！[n]そ…そういうのはやめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#101:0019",
+   "speaker": "",
+   "jp": "そこは…そこには触らないで…。[n]その…嫌なんだ…。ごめんね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#102:0005",
+   "speaker": "",
+   "jp": "そんなこと…やめてよ…。[n]その…あんまり…好きじゃないんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#102:0012",
+   "speaker": "",
+   "jp": "うぅ…。[n]そ、そこにはさわらないで…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#102:0019",
+   "speaker": "",
+   "jp": "酷いよ…。なんでこんなこと…。[n]ボクのこと、嫌いになっちゃったの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#103:0005",
+   "speaker": "",
+   "jp": "やめてよ…。[n]どうして…杉崎君…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#103:0012",
+   "speaker": "",
+   "jp": "痛いよ…！[n]どうしてこんなこと…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#103:0019",
+   "speaker": "",
+   "jp": "ボク…なにか悪いことしたかな…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#104:0005",
+   "speaker": "",
+   "jp": "そんな人だったなんて…。[n]失望だよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#104:0012",
+   "speaker": "",
+   "jp": "や…やめてよ…。もう…十分だよ…。[n]もう、触らないで…。嫌なんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#104:0019",
+   "speaker": "",
+   "jp": "そんなこと…。[n]杉崎君のことがよくわからないや…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#104:0026",
+   "speaker": "",
+   "jp": "人の嫌がることをして[n]楽しいの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#105:0005",
+   "speaker": "",
+   "jp": "ええと…もうやめて…くれないかな…？[n]その…嫌なんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#105:0012",
+   "speaker": "",
+   "jp": "ええと…なにをしたいの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#105:0019",
+   "speaker": "",
+   "jp": "や、やめてよ…。[n]そういうの好きじゃないんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#106:0005",
+   "speaker": "",
+   "jp": "そんな意地悪な人じゃ[n]ないと思ったのになんで…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#106:0012",
+   "speaker": "",
+   "jp": "そ、そこはダメだよ…！[n]もう、やめてよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#106:0019",
+   "speaker": "",
+   "jp": "う、うん…。ごめん…。[n]でも、嫌なんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#107:0005",
+   "speaker": "",
+   "jp": "こんなこと、もうやめてよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#107:0012",
+   "speaker": "",
+   "jp": "い、痛いよ…！[n]やめて…やめてよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#107:0019",
+   "speaker": "",
+   "jp": "お願いだよ…。[n]もうやめて…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#108:0005",
+   "speaker": "",
+   "jp": "す、杉崎君が、こんなこと…。[n]嫌だって言ってるのに…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#108:0012",
+   "speaker": "",
+   "jp": "ボクのこと…きらい…なの…？[n]そうなんだよね…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#108:0019",
+   "speaker": "",
+   "jp": "もうやめてよ…？[n]その…ボクだって、怒るよ…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#108:0026",
+   "speaker": "",
+   "jp": "ねぇ、ボクなにか[n]悪いことしたかな…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#109:0005",
+   "speaker": "",
+   "jp": "ひ…ひどすぎるよ…。[n]もうやめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#109:0012",
+   "speaker": "",
+   "jp": "なんでこんなこと…。[n]もうやめて…杉崎君…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#109:0019",
+   "speaker": "",
+   "jp": "ボクたち…友達じゃなかったの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#109:0026",
+   "speaker": "",
+   "jp": "もうイヤだよ…。[n]やめてよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#109:0033",
+   "speaker": "",
+   "jp": "これが友達にすること…なの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#110:0005",
+   "speaker": "",
+   "jp": "も、もう、やめようよ…。[n]ね？　お願いだから…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#110:0012",
+   "speaker": "",
+   "jp": "そ、そんなことしないでよ…。[n]どうしちゃったの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#110:0019",
+   "speaker": "",
+   "jp": "えと…ボクのこと嫌いなの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#111:0005",
+   "speaker": "",
+   "jp": "め、メガネに指紋が…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#111:0012",
+   "speaker": "",
+   "jp": "えと…メガネが汚れちゃうから[n]やめて…くれないかな…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#111:0019",
+   "speaker": "",
+   "jp": "そ、そんなふうにしないでよ…。[n]メガネこわれちゃうよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#112:0005",
+   "speaker": "",
+   "jp": "あ、そこは…、[n]痛いからやめてよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#112:0012",
+   "speaker": "",
+   "jp": "い、痛いよ…！　やめて…！[n]お願いだから…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#112:0019",
+   "speaker": "",
+   "jp": "も、もう…やめて…。嫌だよ…。[n]杉崎君、どうして…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#113:0005",
+   "speaker": "",
+   "jp": "やめてってお願いしてるのに…。[n]悲しくなっちゃうよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#113:0012",
+   "speaker": "",
+   "jp": "い、痛いよ…！[n]そこ痛いからもうやめてよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#113:0019",
+   "speaker": "",
+   "jp": "優しかった杉崎君は、[n]どこに行っちゃったの…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#114:0005",
+   "speaker": "",
+   "jp": "う…ん…。[n]えと…その…やめてほしいな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#114:0012",
+   "speaker": "",
+   "jp": "も、もう…十分だよ。[n]だからこれ以上は…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#114:0019",
+   "speaker": "",
+   "jp": "ど、どうして…、[n]やめてくれないの、杉崎君…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#115:0005",
+   "speaker": "",
+   "jp": "こ、これ以上はホントやめて…。[n]ね…、お願いだから…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#115:0012",
+   "speaker": "",
+   "jp": "こ、こんなことされるなんて…[n]杉崎君のことが分からないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#115:0019",
+   "speaker": "",
+   "jp": "信じていたのに…。[n]どうしてこんなこと…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#116:0005",
+   "speaker": "",
+   "jp": "ええと…それ以上はやめて…。[n]でないと、失望しちゃうよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#116:0012",
+   "speaker": "",
+   "jp": "色々な意味ですごい人だね…。[n]こんな人とは思わなかったよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#116:0019",
+   "speaker": "",
+   "jp": "やめて！[n]やめてってお願いしてるのに…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#116:0026",
+   "speaker": "",
+   "jp": "痛いよ！　やめて…！[n]もうやめて…。悲しいよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#117:0005",
+   "speaker": "",
+   "jp": "な、なんでそこばっかり…。[n]やめてよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#117:0012",
+   "speaker": "",
+   "jp": "ボ、ボクの知ってる杉崎君じゃ[n]ないみたいだよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#117:0019",
+   "speaker": "",
+   "jp": "おへそばかり…。[n]もう…やめてほしいな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#118:0005",
+   "speaker": "",
+   "jp": "そんなところ、[n]つつかないでよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#118:0012",
+   "speaker": "",
+   "jp": "ええと…。[n]……ううん、なんでもないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#118:0019",
+   "speaker": "",
+   "jp": "こんなことして楽しいの…？[n]どうして…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#119:0005",
+   "speaker": "",
+   "jp": "ええと…こ、これ以上はもう…。[n]や、やめてほしいな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#119:0012",
+   "speaker": "",
+   "jp": "少し哀れに感じてきたよ…。[n]どうしてやめてくれないの…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#119:0019",
+   "speaker": "",
+   "jp": "ボク、すごく悲しいよ…。[n]こんなことするなんて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#120:0005",
+   "speaker": "",
+   "jp": "えと…楽しいのかなぁ…？[n]ボクにはその気持ちがわからないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#120:0012",
+   "speaker": "",
+   "jp": "うーん…。[n]そろそろやめてほしい…かな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#120:0019",
+   "speaker": "",
+   "jp": "ダメだよ…。もうやめて！[n]ひどいよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#121:0005",
+   "speaker": "",
+   "jp": "ど、どうしてそんなこと…。[n]やめようよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#121:0012",
+   "speaker": "",
+   "jp": "なんでだろう…。[n]なんだか、悲しくなってきたよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#121:0019",
+   "speaker": "",
+   "jp": "ねぇ、楽しいの？[n]ボクは全然楽しくないよ…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#124:0005",
+   "speaker": "",
+   "jp": "あんまり[n]つっつかないでほしいな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#124:0012",
+   "speaker": "",
+   "jp": "ええと…なにがしたいのか[n]全然わからないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#124:0019",
+   "speaker": "",
+   "jp": "な、なにをしたいの…？[n]なんだかよくわからないよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#124:0026",
+   "speaker": "",
+   "jp": "ええと…楽しい…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#125:0005",
+   "speaker": "",
+   "jp": "服を引っ張るのはやめて。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#125:0012",
+   "speaker": "",
+   "jp": "服が伸びちゃうよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#125:0019",
+   "speaker": "",
+   "jp": "そ、そんなに[n]引っ張っちゃダメだよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0002.name",
+   "kind": "name",
+   "jp": "？？？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0002",
+   "speaker": "中目黒善樹",
+   "jp": "……くん……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0005",
+   "speaker": "杉崎鍵",
+   "jp": "（この声は……）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0008.name",
+   "kind": "name",
+   "jp": "？？？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0008",
+   "speaker": "中目黒善樹",
+   "jp": "……杉崎、くん……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0011",
+   "speaker": "杉崎鍵",
+   "jp": "（聞き覚えのある、[n]　優しい声……）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0016",
+   "speaker": "杉崎鍵",
+   "jp": "（ぬおっ、中目黒！！）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0019",
+   "speaker": "中目黒善樹",
+   "jp": "杉崎君……頼むね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0022",
+   "speaker": "杉崎鍵",
+   "jp": "（ナニをだよ！[n]　……って、あれ？）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0025",
+   "speaker": "杉崎鍵",
+   "jp": "（くっ、声が出ない！[n]　手が、手が勝手に……！[n]　待て、早まるな、俺の手よ！）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0028",
+   "speaker": "杉崎鍵",
+   "jp": "（ぬおおおおぉぉぉ～！）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#700:0033",
+   "speaker": "中目黒善樹",
+   "jp": "ボク…君とこんなふうになるのを[n]ずっと待ってたんだ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0007",
+   "speaker": "",
+   "jp": "はぁ…んっ…。[n]な、なんでも…ないよ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0015",
+   "speaker": "",
+   "jp": "んんっ…！[n]なんで…こんな…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0024",
+   "speaker": "",
+   "jp": "はぁはぁ……。[n]ボ、ボク…もう…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0032",
+   "speaker": "",
+   "jp": "あっ……！　杉崎……君、[n]なにを考えてるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0040",
+   "speaker": "",
+   "jp": "あぁっ！　もう、やめてよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0053",
+   "speaker": "",
+   "jp": "はぁはぁ……。[n]もう終わりにしようよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0061",
+   "speaker": "",
+   "jp": "はぁ…んっ…。[n]も、もう…あぁ…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0069",
+   "speaker": "",
+   "jp": "はぁはぁ……。[n]なにがしたいのかわからないよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0082",
+   "speaker": "",
+   "jp": "う……あ……、[n]なんか……ひどくない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0090",
+   "speaker": "",
+   "jp": "はぁ…。[n]なんで…こんな…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0098",
+   "speaker": "",
+   "jp": "も…もう…！[n]す…杉崎…君っ…？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#890:0111",
+   "speaker": "",
+   "jp": "はぁはぁ……。[n]だからもうやめようって……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#900:0005",
+   "speaker": "",
+   "jp": "優しくして…。[n]その…すごくつらいよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#900:0012",
+   "speaker": "",
+   "jp": "や…やめてよ…。[n]なんでこんなこと…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#900:0019",
+   "speaker": "",
+   "jp": "ダメだよ！　そ、そこは嫌だよ…。[n]だから、お願い…！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#901:0005",
+   "speaker": "",
+   "jp": "ダメだよ…！　やめて…！[n]そういうのは、もうやめて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#901:0012",
+   "speaker": "",
+   "jp": "も、もう…やめて…。[n]そういうこと、イヤだよ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#901:0019",
+   "speaker": "",
+   "jp": "杉崎君はそんな人じゃなかったよね？[n]なのに、なんで……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#995:0005",
+   "speaker": "",
+   "jp": "ボクのこと…[n]おいていかないでね…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#995:0012",
+   "speaker": "",
+   "jp": "お願いだよ…。[n]ボクのこと…キライにならないで…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#995:0019",
+   "speaker": "",
+   "jp": "なんでだろう…。杉崎君を待っている[n]時間がこんなにも楽しいだなんて…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#998:0005",
+   "speaker": "",
+   "jp": "優しくしてって言ったのに…。[n]酷いです…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript20#999:0006",
+   "speaker": "",
+   "jp": "こんなふうに触れ合うことができて[n]嬉しいよ…。",
+   "en": ""
+  }
+ ]
+}

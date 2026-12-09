@@ -1,0 +1,145 @@
+{
+ "file": "_Data/Proposal/proposal_str.bin",
+ "entries": [
+  {
+   "id": "proposal_str:00",
+   "jp": "権力を振りかざせ！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:01",
+   "jp": "（権力…なんとなくいい響きだな！）",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:02",
+   "jp": "パーソナリティ杉崎鍵！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:03",
+   "jp": "（生徒会放送の杉崎鍵版、",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:04",
+   "jp": "　オールナイト超時空！）",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:05",
+   "jp": "誰かの意見を聴こう！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:06",
+   "jp": "（外の意見を取り入れることも大事！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:07",
+   "jp": "　某有名アイドル登場の予感！）",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:08",
+   "jp": "誰かを呼んでみよう！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:09",
+   "jp": "（外の意見を取り入れることも大事！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:10",
+   "jp": "　最近話題のあの二人が登場の予感！）",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:11",
+   "jp": "助けて！マギえもーん！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:12",
+   "jp": "（たまには真儀瑠先生に",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:13",
+   "jp": "　登場してもらうか。",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:14",
+   "jp": "　しかし…波乱の予感…）",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:15",
+   "jp": "新制服提案！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:16",
+   "jp": "（そういえばこの間、パンツが…）",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:17",
+   "jp": "奉仕活動提案！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:18",
+   "jp": "（奉仕活動…奉仕、か…。",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:19",
+   "jp": "　あの人になら是非ご奉仕したい！）",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:20",
+   "jp": "ウサギを飼おう！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:21",
+   "jp": "（ウサギ…？）",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:22",
+   "jp": "健康第一！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:23",
+   "jp": "（健康といえば、あの子しかいないな）",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:24",
+   "jp": "校則廃止！",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:25",
+   "jp": "（校則を廃止し、もっと自由を！）",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:26",
+   "jp": "やっぱりやめる",
+   "en": ""
+  },
+  {
+   "id": "proposal_str:27",
+   "jp": "提案することをやめます。",
+   "en": ""
+  }
+ ]
+}

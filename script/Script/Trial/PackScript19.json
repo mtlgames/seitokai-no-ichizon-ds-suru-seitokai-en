@@ -1,0 +1,893 @@
+{
+ "file": "_Data/Script/Trial/PackScript19.dat",
+ "entries": [
+  {
+   "id": "Trial/PackScript19#0:0005",
+   "speaker": "",
+   "jp": "真冬の一番のお気に入りです。[n]気に入っていただけましたか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#0:0012",
+   "speaker": "",
+   "jp": "こ、このリボン……似合ってますか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#1:0005",
+   "speaker": "",
+   "jp": "今の真冬を覚えていてほしいから、[n]とっちゃダメです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#1:0012",
+   "speaker": "",
+   "jp": "いや……。[n]とっちゃダメです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#2:0005",
+   "speaker": "",
+   "jp": "ま、真冬の髪……[n]おかしくありませんか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#2:0012",
+   "speaker": "",
+   "jp": "真冬は……先輩になら、[n]なでられても嫌じゃないんです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#2:0019",
+   "speaker": "",
+   "jp": "嬉しいです……。[n]先輩……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#3:0005",
+   "speaker": "",
+   "jp": "真冬の…髪は…、[n]どう…ですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#3:0012",
+   "speaker": "",
+   "jp": "せ、先輩……、[n]嬉しいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#4:0005",
+   "speaker": "",
+   "jp": "ん……。[n]せ、先輩……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#4:0012",
+   "speaker": "",
+   "jp": "あっ……。[n]真冬……幸せです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#5:0005",
+   "speaker": "",
+   "jp": "先輩の手……、[n]覚えておきますね……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#5:0012",
+   "speaker": "",
+   "jp": "せ、先輩……、[n]温かいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#5:0019",
+   "speaker": "",
+   "jp": "真冬に触れる男の人は、先輩だけです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#6:0005",
+   "speaker": "",
+   "jp": "だ、大丈夫です……。[n]真冬は泣きません。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#6:0012",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]真冬のこと忘れないで下さい……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#7:0005",
+   "speaker": "",
+   "jp": "先輩……。[n]真冬は先輩のこと、忘れません……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#7:0012",
+   "speaker": "",
+   "jp": "そ、そんなに見つめられたら、[n]どきどきしちゃいます……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#8:0005",
+   "speaker": "",
+   "jp": "うぅ……。[n]先輩、真冬は感謝しています。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#8:0012",
+   "speaker": "",
+   "jp": "ふぇ？[n]真冬の唇……気になりますか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#8:0019",
+   "speaker": "",
+   "jp": "はぅ……。[n]いきなりは……びっくりします。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#9:0005",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]嬉しいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#9:0012",
+   "speaker": "",
+   "jp": "あっ……。[n]ちょっと恥ずかしいです‥…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#9:0019",
+   "speaker": "",
+   "jp": "ちょっと……[n]どきどきしてます……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#10:0005",
+   "speaker": "",
+   "jp": "きゃっ！[n]い、いえ…。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#10:0012",
+   "speaker": "",
+   "jp": "ご、ごめんなさい……。[n]突然だから……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#10:0019",
+   "speaker": "",
+   "jp": "はぅ……。[n]いきなりは……びっくりします。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#11:0005",
+   "speaker": "",
+   "jp": "あ、あの……。[n]そこは、やめてください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#11:0012",
+   "speaker": "",
+   "jp": "せ、先輩……、[n]強くしないでくださいね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#12:0005",
+   "speaker": "",
+   "jp": "せ、先輩っ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#12:0012",
+   "speaker": "",
+   "jp": "えっと……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#13:0005",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]真冬、感謝しています……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#13:0012",
+   "speaker": "",
+   "jp": "先輩は……、[n]優しいひとです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#14:0005",
+   "speaker": "",
+   "jp": "えっ？[n]は、はい……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#14:0012",
+   "speaker": "",
+   "jp": "真冬なら……、[n]大丈夫ですから……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#15:0005",
+   "speaker": "",
+   "jp": "あぅ……。[n]先輩……手を……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#15:0012",
+   "speaker": "",
+   "jp": "せ、先輩が優しくて……、[n]真冬、どきどきします…‥。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#15:0019",
+   "speaker": "",
+   "jp": "真冬は……真冬は、[n]先輩のこと、忘れません……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#16:0005",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]手を握ってください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#16:0012",
+   "speaker": "",
+   "jp": "真冬の……真冬の、[n]手を……握ってもらえますか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#16:0019",
+   "speaker": "",
+   "jp": "ギュって、[n]してもらえますか……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#17:0005",
+   "speaker": "",
+   "jp": "温かいです……。[n]真冬の手……先輩に包まれてます……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#17:0012",
+   "speaker": "",
+   "jp": "あっ……。[n]そのまま離さないでいてください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#17:0019",
+   "speaker": "",
+   "jp": "そのまま……[n]そのまま握っていてください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#20:0005",
+   "speaker": "",
+   "jp": "や！[n]いたずら禁止ですよ……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#20:0012",
+   "speaker": "",
+   "jp": "んっ。[n]くすぐったらダメですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#21:0005",
+   "speaker": "",
+   "jp": "はぅ。[n]くすぐったいです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#21:0012",
+   "speaker": "",
+   "jp": "ふみゅっ！[n]くすぐったら……ダメですぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#22:0005",
+   "speaker": "",
+   "jp": "えっと……、[n]体温が、伝わっちゃいますね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#22:0012",
+   "speaker": "",
+   "jp": "真冬の体温、[n]覚えていてくださいね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#22:0019",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]そこはダメです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#23:0005",
+   "speaker": "",
+   "jp": "えっと……、[n]パジャマをいじっちゃダメですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#23:0012",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]ありがとうございました……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#23:0019",
+   "speaker": "",
+   "jp": "せ、先輩っ……！[n]やっぱりくすぐったいですぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#24:0005",
+   "speaker": "",
+   "jp": "あ、あぅ……。[n]そこはくすぐったいかも、です……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#24:0012",
+   "speaker": "",
+   "jp": "せ、先輩……、[n]優しいんですね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#24:0019",
+   "speaker": "",
+   "jp": "……ちょ、ちょっと驚いただけです。[n]大丈夫です……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#25:0005",
+   "speaker": "",
+   "jp": "えっと……、[n]やっぱりくすぐったいですぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#25:0012",
+   "speaker": "",
+   "jp": "せ、先輩……、[n]それ以上は、ダメですよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#25:0019",
+   "speaker": "",
+   "jp": "はぅ……。[n]せ、先輩……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#26:0005",
+   "speaker": "",
+   "jp": "ダメです……。[n]は、恥ずかしいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#26:0012",
+   "speaker": "",
+   "jp": "あ、あの……。[n]そこは、やめてくださいね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#27:0005",
+   "speaker": "",
+   "jp": "それ以上はダメです……。[n]恥ずかしくて死んじゃいます……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#27:0012",
+   "speaker": "",
+   "jp": "い、いくら先輩でもダメです……。[n]そこはやめてくださいね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#28:0005",
+   "speaker": "",
+   "jp": "きゃっ！[n]そこはやめてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#28:0012",
+   "speaker": "",
+   "jp": "あぅ……。せ、先輩……、[n]足は恥ずかしいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#28:0019",
+   "speaker": "",
+   "jp": "はぅ。[n]そこは、ダメですよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#29:0005",
+   "speaker": "",
+   "jp": "あぅ……。[n]やめてってお願いしてます！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#29:0012",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]やめてください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#29:0019",
+   "speaker": "",
+   "jp": "そ、そこは……[n]くすぐったいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#100:0005",
+   "speaker": "",
+   "jp": "も、もうリボンに触っちゃダメです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#100:0012",
+   "speaker": "",
+   "jp": "やめてください……。[n]リボンは、もう触っちゃダメです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#101:0005",
+   "speaker": "",
+   "jp": "も、もうやめてください！[n]取れちゃうからダメです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#101:0012",
+   "speaker": "",
+   "jp": "ひ、ひどいです。[n]もう触らないで下さい……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#102:0005",
+   "speaker": "",
+   "jp": "ちょっと乱暴です……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#102:0012",
+   "speaker": "",
+   "jp": "ぐす……。[n]痛いです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#103:0005",
+   "speaker": "",
+   "jp": "ぐす……、[n]乱暴すぎます！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#103:0012",
+   "speaker": "",
+   "jp": "い、痛いです……。[n]ひっぱらないでください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#104:0005",
+   "speaker": "",
+   "jp": "あぅ……。[n]目は危ないです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#104:0012",
+   "speaker": "",
+   "jp": "い、痛いです……。[n]先輩、ちょっと乱暴です。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#104:0019",
+   "speaker": "",
+   "jp": "なんで目を触ろうとするんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#105:0005",
+   "speaker": "",
+   "jp": "い、痛いです。[n]目元は触らないでください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#105:0012",
+   "speaker": "",
+   "jp": "もうやめて下さい……、[n]真冬、悲しくなってきました……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#106:0005",
+   "speaker": "",
+   "jp": "やめてください……。[n]口は……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#106:0012",
+   "speaker": "",
+   "jp": "や、やめてください……。[n]噛んじゃいますよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#107:0005",
+   "speaker": "",
+   "jp": "い、痛いです……。[n]唇が切れちゃいます……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#107:0012",
+   "speaker": "",
+   "jp": "ら、乱暴にしたら痛いです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#108:0005",
+   "speaker": "",
+   "jp": "せ、先輩……、[n]やめてください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#108:0012",
+   "speaker": "",
+   "jp": "きゃっ！[n]つっつかないでください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#109:0005",
+   "speaker": "",
+   "jp": "そ、そんなに強く握ったら痛いです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#109:0012",
+   "speaker": "",
+   "jp": "い、痛いです……。[n]手を離して下さい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#112:0005",
+   "speaker": "",
+   "jp": "や、やめてください……。[n]くすぐったらダメですからね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#112:0012",
+   "speaker": "",
+   "jp": "い、いやです……。[n]やめてください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#113:0005",
+   "speaker": "",
+   "jp": "もうやめてくださいって、[n]お願いしてるのに……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#113:0012",
+   "speaker": "",
+   "jp": "もうやめてください！[n]真冬がお願いしてるのに……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#116:0005",
+   "speaker": "",
+   "jp": "先輩、ひどいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#116:0012",
+   "speaker": "",
+   "jp": "もう、いいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#117:0005",
+   "speaker": "",
+   "jp": "真冬の気持ち、[n]全然分かってないです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#117:0012",
+   "speaker": "",
+   "jp": "先輩の気持ち……[n]真冬、分からないです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#118:0005",
+   "speaker": "",
+   "jp": "真冬のこと、[n]大事にしてくれないんですね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#118:0012",
+   "speaker": "",
+   "jp": "真冬のこと嫌いなんですね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#119:0005",
+   "speaker": "",
+   "jp": "い、痛いです……。[n]ひどいです、先輩……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#119:0012",
+   "speaker": "",
+   "jp": "や、やめて下さい……。[n]優しくないです、先輩……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0002",
+   "speaker": "椎名真冬",
+   "jp": "ごほっ、ごほっ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0007",
+   "speaker": "杉崎鍵",
+   "jp": "真冬ちゃん……大丈夫？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0010",
+   "speaker": "椎名真冬",
+   "jp": "せ、先輩……来てくれたんですね。[n]ごほっ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0013",
+   "speaker": "杉崎鍵",
+   "jp": "ああ、起きなくていいから。[n]寝ててよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0016",
+   "speaker": "椎名真冬",
+   "jp": "せっかく先輩がお見舞いに来てくれたの[n]ですから。お話したいです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0019",
+   "speaker": "椎名真冬",
+   "jp": "先輩には、かわいい真冬を、[n]ずっと覚えていてほしいから……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0022",
+   "speaker": "杉崎鍵",
+   "jp": "な、なにを言ってるんだ真冬ちゃん！[n]すぐ元気になるって！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0025",
+   "speaker": "椎名真冬",
+   "jp": "……真冬、知ってるんです。[n]ＢＬをこじらせた真冬は、[n]もう長くないことを……ごほっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0028",
+   "speaker": "杉崎鍵",
+   "jp": "真冬ちゃん……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0031",
+   "speaker": "椎名真冬",
+   "jp": "せ、先輩……、真冬のこと、[n]忘れないでくださいね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0034",
+   "speaker": "杉崎鍵",
+   "jp": "だ、大丈夫だよ、真冬ちゃんは！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0037",
+   "speaker": "椎名真冬",
+   "jp": "先輩……ありがとうございます。[n]最期まで……励ましてくれて……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#700:0042",
+   "speaker": "椎名真冬",
+   "jp": "お願いします……。[n]真冬の生きた証を、先輩の記憶に……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0007",
+   "speaker": "",
+   "jp": "だ、ダメです。[n]やめてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0015",
+   "speaker": "",
+   "jp": "んん。[n]ま、待ってください！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0024",
+   "speaker": "",
+   "jp": "ああっ。[n]も、もうやめてください！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0032",
+   "speaker": "",
+   "jp": "だ、ダメです。[n]す、杉崎先輩……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0040",
+   "speaker": "",
+   "jp": "んん。[n]なんか変ですよ？　杉崎先輩。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0053",
+   "speaker": "",
+   "jp": "はぁ…はぁ…。[n]体力には自信がないのです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0061",
+   "speaker": "",
+   "jp": "だ、ダメです。[n]真冬はそういうの嫌です。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0069",
+   "speaker": "",
+   "jp": "ああっ。[n]ひ、ひどいと思います！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0082",
+   "speaker": "",
+   "jp": "はぁ…はぁ…。[n]もう、終わりにしてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0090",
+   "speaker": "",
+   "jp": "んん。[n]杉崎先輩…なにを考えてるんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0098",
+   "speaker": "",
+   "jp": "ああっ。[n]真冬はこんなお願いしてません！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#890:0111",
+   "speaker": "",
+   "jp": "はぁ…はぁ…。[n]なんか…ひどくないですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#900:0005",
+   "speaker": "",
+   "jp": "やめてください……。[n]それは約束が違います。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#900:0012",
+   "speaker": "",
+   "jp": "あ……それは……、[n]め、ですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#901:0005",
+   "speaker": "",
+   "jp": "先輩……。[n]調子に乗るのが悪い癖ですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#901:0012",
+   "speaker": "",
+   "jp": "どんと、たっち、みー！[n]……ほら、また言われちゃいました。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#902:0005",
+   "speaker": "",
+   "jp": "や、やめてください！[n]先輩、サイテーです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#902:0012",
+   "speaker": "",
+   "jp": "ぐす……サイテーです。[n]ダメだって言ってるのに……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#902:0019",
+   "speaker": "",
+   "jp": "あ、あの……。[n]そこは、やめてくださいね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#903:0005",
+   "speaker": "",
+   "jp": "さ、最悪です……先輩は、[n]やっぱり変わらないんですね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#903:0012",
+   "speaker": "",
+   "jp": "さ、触らないで下さい。[n]ひ、ひどいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#903:0019",
+   "speaker": "",
+   "jp": "い、いくら先輩でもダメです……。[n]そこはやめてくださいね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#904:0005",
+   "speaker": "",
+   "jp": "さっきからやめてくださいって[n]お願いしてるのに……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#904:0012",
+   "speaker": "",
+   "jp": "や、です……。[n]先輩、やめてください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#904:0019",
+   "speaker": "",
+   "jp": "ダメです……。[n]は、恥ずかしいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#905:0005",
+   "speaker": "",
+   "jp": "だ、ダメだって言ってるのに……。[n]ひ、ひどいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#905:0012",
+   "speaker": "",
+   "jp": "どうして真冬のお願いを[n]聞いてくれないんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#905:0019",
+   "speaker": "",
+   "jp": "それ以上はダメです……。[n]恥ずかしくて死んじゃいます……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#995:0005",
+   "speaker": "",
+   "jp": "せ、先輩……お願いです。[n]真冬を忘れないでください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#995:0012",
+   "speaker": "",
+   "jp": "せ、先輩……。真冬は、[n]先輩のこと、ずっと忘れません……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#998:0005",
+   "speaker": "",
+   "jp": "せ、先輩は……真冬のことなんて[n]どうでもいいんですね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript19#999:0006",
+   "speaker": "",
+   "jp": "先輩、ありがとうございます……。[n]もう、思い残すことは…………がく。",
+   "en": ""
+  }
+ ]
+}

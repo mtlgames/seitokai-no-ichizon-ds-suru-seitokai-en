@@ -1,0 +1,947 @@
+{
+ "file": "_Data/Script/Trial/PackScript00.dat",
+ "entries": [
+  {
+   "id": "Trial/PackScript00#0:0005",
+   "speaker": "",
+   "jp": "整体なのに、髪も関係あるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#0:0012",
+   "speaker": "",
+   "jp": "あぅ……。[n]な、なんで髪触るのよぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#0:0019",
+   "speaker": "",
+   "jp": "ん……。[n]な、なによぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#1:0005",
+   "speaker": "",
+   "jp": "頭のマッサージ？[n]気持ちいいけど、整体関係なくない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#1:0012",
+   "speaker": "",
+   "jp": "えへへー。[n]なんか、なでられると嬉しいな。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#1:0019",
+   "speaker": "",
+   "jp": "ふぇ？[n]あ、なんか気持ちいいな……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#1:0026",
+   "speaker": "",
+   "jp": "な、なんで頭なでるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#2:0005",
+   "speaker": "",
+   "jp": "にゃわっ！　びっくりした！[n]でも、効いてる気がするわ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#2:0012",
+   "speaker": "",
+   "jp": "あ、そこいい気持ち。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#2:0019",
+   "speaker": "",
+   "jp": "乱暴にしちゃダメだからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#3:0005",
+   "speaker": "",
+   "jp": "えへへー。[n]はやく背が伸びないかなぁ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#3:0012",
+   "speaker": "",
+   "jp": "あぅ……はにゃー。[n]……んー、気持ちいいー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#3:0019",
+   "speaker": "",
+   "jp": "えへへー。私の背が伸びたら、[n]まさに完全無欠よね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#4:0005",
+   "speaker": "",
+   "jp": "目元も関係あるんだ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#4:0012",
+   "speaker": "",
+   "jp": "ね、ねぇ。[n]怖いから、目瞑っててもいい？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#4:0019",
+   "speaker": "",
+   "jp": "て、丁寧にやってね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#5:0005",
+   "speaker": "",
+   "jp": "み、見てないで、整体を続けなさいよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#5:0012",
+   "speaker": "",
+   "jp": "な、なによ……。[n]なんでそんなに見つめるのよぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#5:0019",
+   "speaker": "",
+   "jp": "こ、こら！[n]恥ずかしいから、もう見ちゃダメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#6:0005",
+   "speaker": "",
+   "jp": "手のひら……。[n]いかにもツボがありそうなところね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#6:0012",
+   "speaker": "",
+   "jp": "イタタ！[n]ふふふ、きっと効果がある証拠ね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#6:0019",
+   "speaker": "",
+   "jp": "あ、なんかいい感じ。[n]効果あるかも。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#7:0005",
+   "speaker": "",
+   "jp": "べ、別に、緊張とかしてないからね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#7:0012",
+   "speaker": "",
+   "jp": "な、なによ……。[n]なんで手を握ってるのよぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#7:0019",
+   "speaker": "",
+   "jp": "ツボがあるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#7:0026",
+   "speaker": "",
+   "jp": "は、恥ずかしいから手は禁止！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#8:0005",
+   "speaker": "",
+   "jp": "ひゃん！[n]そ、そこは強くしちゃダメだよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#8:0012",
+   "speaker": "",
+   "jp": "あっ！[n]いきなりびっくりさせないでよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#8:0019",
+   "speaker": "",
+   "jp": "ら、乱暴にしたらダメだからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#9:0005",
+   "speaker": "",
+   "jp": "く、くすぐったいけど我慢！[n]すべては身長のためよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#9:0012",
+   "speaker": "",
+   "jp": "まさか、くすぐってるだけ……[n]なんてこと無いわよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#9:0019",
+   "speaker": "",
+   "jp": "や、やっぱり、[n]く、くすぐったい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#10:0005",
+   "speaker": "",
+   "jp": "こ、こら！[n]急にびっくりするじゃない！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#10:0012",
+   "speaker": "",
+   "jp": "ここは整体と関係なくない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#10:0019",
+   "speaker": "",
+   "jp": "ちょ……、[n]ちょっと、違くない？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#11:0005",
+   "speaker": "",
+   "jp": "ねえねえ……。[n]整体っぽくないような……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#11:0012",
+   "speaker": "",
+   "jp": "お腹にツボがあるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#11:0019",
+   "speaker": "",
+   "jp": "へ、変な動きしちゃダメだからね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#12:0005",
+   "speaker": "",
+   "jp": "ちょっと痛いけど、[n]効果が期待出来そうね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#12:0012",
+   "speaker": "",
+   "jp": "足にはツボがあるらしいね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#12:0019",
+   "speaker": "",
+   "jp": "こ、こら！[n]ちょっと強いよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#13:0005",
+   "speaker": "",
+   "jp": "ひゃん！[n]な、なんだか効果がありそうね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#13:0012",
+   "speaker": "",
+   "jp": "えへへー。[n]その調子でがんばってね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#13:0019",
+   "speaker": "",
+   "jp": "えへへー。[n]いい感じね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#16:0005",
+   "speaker": "",
+   "jp": "ふぇ？[n]そんな所も関係あるんだ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#16:0012",
+   "speaker": "",
+   "jp": "ホントに関係あるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#16:0019",
+   "speaker": "",
+   "jp": "く、くすぐったいよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#17:0005",
+   "speaker": "",
+   "jp": "んー、いい感じね。[n]きっと効いてるわよね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#17:0012",
+   "speaker": "",
+   "jp": "そ、そこも効果があるんだ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#17:0019",
+   "speaker": "",
+   "jp": "にゃわ！[n]く、くすぐったいっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#18:0005",
+   "speaker": "",
+   "jp": "そこにも背を伸ばすツボがあるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#18:0012",
+   "speaker": "",
+   "jp": "にゃっ！？[n]なんだか、背が伸びてきた気がするわ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#18:0019",
+   "speaker": "",
+   "jp": "ひゃん！[n]強くしすぎちゃダメだよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#19:0005",
+   "speaker": "",
+   "jp": "や、やだ……。[n]そこはやめてよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#19:0012",
+   "speaker": "",
+   "jp": "変な感じ……。[n]まあいいけどね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#19:0019",
+   "speaker": "",
+   "jp": "こ、こら！[n]そこは関係ない気がするんだけど……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#20:0005",
+   "speaker": "",
+   "jp": "ムズムズする……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#20:0012",
+   "speaker": "",
+   "jp": "く、くすぐったいよ。[n]……効果、あるんだよね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#20:0019",
+   "speaker": "",
+   "jp": "うん、効いてる効いてる。[n]その調子でよろしくー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#21:0005",
+   "speaker": "",
+   "jp": "えへへー。[n]いい気持ちー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#21:0012",
+   "speaker": "",
+   "jp": "んんっ！[n]いい感じ、きっと効果あるわよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#21:0019",
+   "speaker": "",
+   "jp": "ん、その調子。[n]強くしたらダメなんだからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#100:0005",
+   "speaker": "",
+   "jp": "リボンなんてどうでもいいでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#100:0012",
+   "speaker": "",
+   "jp": "リボンが気になるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#100:0019",
+   "speaker": "",
+   "jp": "リボンなんか気にしないで[n]早く整体してよね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#101:0005",
+   "speaker": "",
+   "jp": "めっ！[n]解けちゃうでしょ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#101:0012",
+   "speaker": "",
+   "jp": "取っちゃダメだからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#101:0019",
+   "speaker": "",
+   "jp": "そんなに触らないで！[n]解けたらどうすんのよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#102:0005",
+   "speaker": "",
+   "jp": "「整体のために取りましょう」[n]とか言ったら怒るからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#102:0012",
+   "speaker": "",
+   "jp": "何してんのよ！[n]スカーフは関係ないでしょうが！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#102:0019",
+   "speaker": "",
+   "jp": "そんな物に気をとられてないで[n]早く整体してよね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#103:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]それは取る必要ないでしょっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#103:0012",
+   "speaker": "",
+   "jp": "どさくさに紛れて、[n]なにを取ろうとしてんのよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#103:0019",
+   "speaker": "",
+   "jp": "こらっ！[n]そんなに引っ張らないで！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#108:0005",
+   "speaker": "",
+   "jp": "めっ！[n]そういう事しないの！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#108:0012",
+   "speaker": "",
+   "jp": "むきゃー！[n]目に入ったわよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#108:0019",
+   "speaker": "",
+   "jp": "うー、目に入った！[n]もっと丁寧にやんなさいよね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#109:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]もう、見つめるの禁止！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#109:0012",
+   "speaker": "",
+   "jp": "むー、なによ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#109:0019",
+   "speaker": "",
+   "jp": "何時まで見てるつもり？[n]早く私の背を伸ばしてよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#110:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]またくすぐろうとして！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#110:0012",
+   "speaker": "",
+   "jp": "うー！[n]またくすぐろうとしたでしょ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#110:0019",
+   "speaker": "",
+   "jp": "くすぐるのはダメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#111:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]くすぐったいって言ってるでしょ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#111:0012",
+   "speaker": "",
+   "jp": "こらっ！[n]くすぐったいからもうやめなさい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#111:0019",
+   "speaker": "",
+   "jp": "うー！[n]いつまでくすぐってるつもりよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#112:0005",
+   "speaker": "",
+   "jp": "そこはもういいでしょ？[n]続きよろしく。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#112:0012",
+   "speaker": "",
+   "jp": "またそれ？[n]そろそろ真面目にやってよね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#112:0019",
+   "speaker": "",
+   "jp": "むー！[n]もうそこはいいってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#113:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]そろそろ、別のところもやってよね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#113:0012",
+   "speaker": "",
+   "jp": "もうそこはダメ！[n]他のところやってね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#113:0019",
+   "speaker": "",
+   "jp": "そこはもう飽きちゃった。[n]別のところをよろしくねー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#114:0005",
+   "speaker": "",
+   "jp": "もう、力入れすぎ！[n]痛いってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#114:0012",
+   "speaker": "",
+   "jp": "痛いじゃないのよ！[n]もっと丁寧にやりなさいよね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#114:0019",
+   "speaker": "",
+   "jp": "うー、痛いわよぅ。[n]もっと優しくしないと怒るからね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#115:0005",
+   "speaker": "",
+   "jp": "いや……！[n]もうやめてよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#115:0012",
+   "speaker": "",
+   "jp": "いいかげんにしなさいよ！[n]ちゃんとやんないなら、もうおしまい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#115:0019",
+   "speaker": "",
+   "jp": "いやだって言ってるでしょ！[n]もういいかげんにして！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#116:0005",
+   "speaker": "",
+   "jp": "こらっ！[n]そこは関係ない！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#116:0012",
+   "speaker": "",
+   "jp": "もうっ、ちゃんとやってよね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#116:0019",
+   "speaker": "",
+   "jp": "ダメよ！[n]もう手を放しなさい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#117:0005",
+   "speaker": "",
+   "jp": "……いつまで同じとこ？[n]そろそろ別の場所にしてよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#117:0012",
+   "speaker": "",
+   "jp": "飽きた。[n]別の場所お願いねー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#117:0019",
+   "speaker": "",
+   "jp": "むー。[n]それはもう飽きたよー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#118:0005",
+   "speaker": "",
+   "jp": "いたたたたた！[n]もっと優しくやんなさいよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#118:0012",
+   "speaker": "",
+   "jp": "むー！[n]痛いから、そこはもうダメ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#118:0019",
+   "speaker": "",
+   "jp": "ダメよ！[n]そんな乱暴にしたら痛いじゃない！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#119:0005",
+   "speaker": "",
+   "jp": "ふ、ふざけないで！[n]真面目にやらないなら帰んなさいよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#119:0012",
+   "speaker": "",
+   "jp": "うぅぅぅ！[n]いーやーだぁー！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0002.name",
+   "kind": "name",
+   "jp": "？？？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0002",
+   "speaker": "桜野くりむ",
+   "jp": "杉崎……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0005",
+   "speaker": "杉崎鍵",
+   "jp": "……ん？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0010",
+   "speaker": "桜野くりむ",
+   "jp": "整体してくれるんじゃなかったの？[n]早くしてよ。[n]早く……背を伸ばさなきゃ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0013",
+   "speaker": "杉崎鍵",
+   "jp": "（キターーーー！！[n]　すげー！　俺の妄想すげー！）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0016",
+   "speaker": "桜野くりむ",
+   "jp": "早くぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0019",
+   "speaker": "杉崎鍵",
+   "jp": "はいはい！[n]今いきますよー！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0022",
+   "speaker": "杉崎鍵",
+   "jp": "（妄想だ、なんの遠慮もないぞ！[n]　さぁさわりまくれ！！）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0025",
+   "speaker": "杉崎鍵",
+   "jp": "（……と思ったが、しかし……[n]　あまりにリアルに妄想しすぎて、[n]　ダメな反応まで想定してしまったぞ）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0028",
+   "speaker": "杉崎鍵",
+   "jp": "（さすが俺と言いたいところだが……[n]　ともあれ、ここは慎重に……）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0031",
+   "speaker": "桜野くりむ",
+   "jp": "杉崎？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0034",
+   "speaker": "杉崎鍵",
+   "jp": "はい、お待たせしました。[n]では始めましょうか。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0037",
+   "speaker": "桜野くりむ",
+   "jp": "お願いね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#700:0042",
+   "speaker": "桜野くりむ",
+   "jp": "わくわく……。[n]ねーねー、はやくはやくー！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0007",
+   "speaker": "",
+   "jp": "だ、ダメっ！[n]や、やめてよっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0015",
+   "speaker": "",
+   "jp": "ひゃん！[n]や、やめてよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0024",
+   "speaker": "",
+   "jp": "ひゃん！[n]ま、まってよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0032",
+   "speaker": "",
+   "jp": "だ、ダメっ。[n]そんなことしちゃ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0040",
+   "speaker": "",
+   "jp": "はぅ！[n]やり過ぎだよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0053",
+   "speaker": "",
+   "jp": "んっ！[n]もうヤメっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0061",
+   "speaker": "",
+   "jp": "だ、ダメっ！[n]いやだよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0069",
+   "speaker": "",
+   "jp": "ひゃん！[n]ちょ、ちょっと！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0082",
+   "speaker": "",
+   "jp": "んっ！[n]やめてってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0090",
+   "speaker": "",
+   "jp": "はぅ！[n]そうじゃなくて。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0098",
+   "speaker": "",
+   "jp": "んっ！[n]ダメだってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#890:0111",
+   "speaker": "",
+   "jp": "はぅ！[n]もう終わりっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#900:0005",
+   "speaker": "",
+   "jp": "……ここは関係ないでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#900:0012",
+   "speaker": "",
+   "jp": "ほんとに背が伸びるの？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#901:0005",
+   "speaker": "",
+   "jp": "絶対関係ないと思うわっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#901:0012",
+   "speaker": "",
+   "jp": "悪ふざけは禁止っ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#902:0005",
+   "speaker": "",
+   "jp": "サイテーだよ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#902:0012",
+   "speaker": "",
+   "jp": "いやっ！[n]触っちゃダメだよ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#902:0019",
+   "speaker": "",
+   "jp": "もう！[n]いいかげんにして！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#903:0005",
+   "speaker": "",
+   "jp": "……身長のためと思って、[n]我慢してれば調子に乗って……！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#903:0012",
+   "speaker": "",
+   "jp": "ぐす……。[n]杉崎、サイテーだよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#903:0019",
+   "speaker": "",
+   "jp": "うぅぅぅ！[n]サイテー！　人でなし！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#904:0005",
+   "speaker": "",
+   "jp": "めくろうと思っても、[n]そうはいかないわよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#904:0012",
+   "speaker": "",
+   "jp": "スカートなんか気にしてないで、[n]私の背を伸ばしなさい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#904:0019",
+   "speaker": "",
+   "jp": "……はぁ。[n]めくらせないからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#904:0026",
+   "speaker": "",
+   "jp": "「スカートが邪魔で整体出来ません」[n]とか言ったら怒るからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#905:0005",
+   "speaker": "",
+   "jp": "……いいかげんにしないと[n]警察呼ぶわよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#905:0012",
+   "speaker": "",
+   "jp": "スカート触るのやめなさいよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#905:0019",
+   "speaker": "",
+   "jp": "何してんのよ！[n]今すぐ手を放しなさい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#995:0005",
+   "speaker": "",
+   "jp": "ねぇ、はやくう。[n]整体してくれるんでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#995:0012",
+   "speaker": "",
+   "jp": "どうかした……？[n]もしかして、疲れた？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#995:0019",
+   "speaker": "",
+   "jp": "…………。[n]これで終わりじゃないでしょ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#998:0005",
+   "speaker": "",
+   "jp": "こんなのが整体のわけないでしょ！？[n]嘘つき！　もう、サイテーだよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript00#999:0006",
+   "speaker": "",
+   "jp": "これで背が伸びるんだよね！[n]ありがとう！",
+   "en": ""
+  }
+ ]
+}

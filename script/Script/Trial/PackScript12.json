@@ -1,0 +1,695 @@
+{
+ "file": "_Data/Script/Trial/PackScript12.dat",
+ "entries": [
+  {
+   "id": "Trial/PackScript12#0:0005",
+   "speaker": "",
+   "jp": "こ、こら！[n]髪なんか狙って、どういうつもりだ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#0:0012",
+   "speaker": "",
+   "jp": "わあっ！？[n]そう簡単には触れさせねーぜ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#1:0005",
+   "speaker": "",
+   "jp": "お、おい！？[n]なんで、髪を触ってるんだよ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#1:0012",
+   "speaker": "",
+   "jp": "わあっ！？[n]な、なにが狙いだ……？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#2:0005",
+   "speaker": "",
+   "jp": "あうっ！[n]……よ、避けられねぇ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#2:0012",
+   "speaker": "",
+   "jp": "やるじゃねーか！[n]相手にとって不足はねーぜ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#3:0005",
+   "speaker": "",
+   "jp": "へ、変なとこ突くなよ！[n]ち、ちくしょう！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#3:0012",
+   "speaker": "",
+   "jp": "くぅ……振りほどけねぇだと！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#4:0005",
+   "speaker": "",
+   "jp": "や、やめろよ……。[n]そ、そんなに見たって手加減しねーぞ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#4:0012",
+   "speaker": "",
+   "jp": "そ、そんなに見るなよ……。[n]くっ……やりずれぇな……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#4:0019",
+   "speaker": "",
+   "jp": "こ、こら……ジロジロ見んなよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#5:0005",
+   "speaker": "",
+   "jp": "くっ！[n]ま、また変な秘孔を……！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#5:0012",
+   "speaker": "",
+   "jp": "軽く触られてるだけなのに……[n]か、体が……あぅ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#6:0005",
+   "speaker": "",
+   "jp": "あうっ……。[n]ま、また、変なとこを……！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#6:0012",
+   "speaker": "",
+   "jp": "んっ……。[n]ち、力が入らねぇ……あぅ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#7:0005",
+   "speaker": "",
+   "jp": "こ、攻撃は見えているのに……[n]なんで避けられねぇーんだ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#7:0012",
+   "speaker": "",
+   "jp": "くっ……また避けられなかった……！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#8:0005",
+   "speaker": "",
+   "jp": "んっ……はぅ！[n]な、なんで……あぅ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#8:0012",
+   "speaker": "",
+   "jp": "くぅ……妙な秘孔を突きやがって……。[n]はぁ……、はぁ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#9:0005",
+   "speaker": "",
+   "jp": "あ……くっ！[n]は、早え！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#9:0012",
+   "speaker": "",
+   "jp": "んっ……。[n]か、軽く突かれただけなのに……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#9:0019",
+   "speaker": "",
+   "jp": "あうっ！[n]鍵の攻撃は避けねーとダメか！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#10:0005",
+   "speaker": "",
+   "jp": "あたしの拳を受け止めただと！？[n]鍵……恐るべき男よ……！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#10:0012",
+   "speaker": "",
+   "jp": "やるじゃねーか！[n]それでこそ、あたしのライバルだ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#10:0019",
+   "speaker": "",
+   "jp": "へへっ、続けるならどちらかが死ぬな。[n]……あたしはかまわねーけどな！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#13:0005",
+   "speaker": "",
+   "jp": "こ、こら！[n]そこは秘孔じゃねーだろ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#13:0012",
+   "speaker": "",
+   "jp": "わあっ！？[n]く、くそっ、避けられねぇ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#13:0019",
+   "speaker": "",
+   "jp": "あうっ！[n]まだだ……まだやれる！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#14:0005",
+   "speaker": "",
+   "jp": "んっ……ひ、秘孔のせいで……[n]ち、力が……あぅ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#14:0012",
+   "speaker": "",
+   "jp": "さ、避けられねー……。[n]あ……くっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#14:0019",
+   "speaker": "",
+   "jp": "や、やめろよ！[n]く、くすぐってぇー！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#15:0005",
+   "speaker": "",
+   "jp": "あうっ！[n]くぅ……、力が入らねー……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#15:0012",
+   "speaker": "",
+   "jp": "あうっ！[n]……ボディが甘いってか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#16:0005",
+   "speaker": "",
+   "jp": "はぅ……ま、まだまだぁ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#16:0012",
+   "speaker": "",
+   "jp": "あっ……くぅ……。[n]はぁ……、はぁ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#17:0005",
+   "speaker": "",
+   "jp": "ぐっ！　蹴り足を……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#17:0012",
+   "speaker": "",
+   "jp": "あうっ！[n]こ、これが鍵の実力か……！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#18:0005",
+   "speaker": "",
+   "jp": "あうっ！[n]こ、これ以上はやらせ……くっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#18:0012",
+   "speaker": "",
+   "jp": "突きの威力は大したことねーのに……[n]なんで、こんなに……くっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#19:0005",
+   "speaker": "",
+   "jp": "ん……ああっ！[n]くぅ……、また秘孔か！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#19:0012",
+   "speaker": "",
+   "jp": "こ、こうも簡単に当てられるとは。[n]……くそっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#20:0005",
+   "speaker": "",
+   "jp": "あ、あたしの……[n]蹴りを、止めた……だと！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#20:0012",
+   "speaker": "",
+   "jp": "やるじゃねーか！[n]あたしの蹴りを止められるとはな！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#100:0005",
+   "speaker": "",
+   "jp": "トドメはいつでも刺せるってか？[n]……バカにしやがって！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#100:0012",
+   "speaker": "",
+   "jp": "舐めてるのか！？[n]余裕じゃねぇか、この野郎！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#101:0005",
+   "speaker": "",
+   "jp": "ちっ！[n]あたしの髪をひっぱるんじゃねー！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#101:0012",
+   "speaker": "",
+   "jp": "見損なったぜっ！[n]髪は関係ねーだろ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#102:0005",
+   "speaker": "",
+   "jp": "リボン取ってどうしたいんだ？[n]取らせねーけどな！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#102:0012",
+   "speaker": "",
+   "jp": "ちっ！[n]そう簡単に取らせるかよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#103:0005",
+   "speaker": "",
+   "jp": "おい……。[n]そう簡単に取れるとおもうなよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#103:0012",
+   "speaker": "",
+   "jp": "ちっ！[n]こんなとこまで狙ってきやがる……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#104:0005",
+   "speaker": "",
+   "jp": "ちっ！　躊躇なく目を狙うのかよ！[n]間違っちゃいねーが、むかつくぜ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#104:0012",
+   "speaker": "",
+   "jp": "ちっ！[n]今のは危なかったぜ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#105:0005",
+   "speaker": "",
+   "jp": "おっと危ねぇ。[n]おまえの拳など見切れてるぜ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#105:0012",
+   "speaker": "",
+   "jp": "おい……来ないのか？[n]だったら、こっちから行くぜ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#105:0019",
+   "speaker": "",
+   "jp": "なに見てんだよ。[n]……手を抜いたら許さないからな？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#108:0005",
+   "speaker": "",
+   "jp": "それで気を散らそうってか？[n]くだらねぇ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#108:0012",
+   "speaker": "",
+   "jp": "情けないやつ……。[n]まともに戦えねーのか、てめーは！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#109:0005",
+   "speaker": "",
+   "jp": "卑怯者め！[n]正面から戦えっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#109:0012",
+   "speaker": "",
+   "jp": "情けないヤツ……。[n]真剣勝負で後ろからか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#112:0005",
+   "speaker": "",
+   "jp": "ちっ！[n]余裕かましやがって！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#112:0012",
+   "speaker": "",
+   "jp": "ちっ！[n]調子にのりやがって……！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#113:0005",
+   "speaker": "",
+   "jp": "おい……。[n]油断してっと、後悔するぜ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#113:0012",
+   "speaker": "",
+   "jp": "ちっ、なめやがって……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#114:0005",
+   "speaker": "",
+   "jp": "こ、こんな時でも、[n]あいつの性根は変わんねーのかよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#114:0012",
+   "speaker": "",
+   "jp": "ちっ！[n]はしゃぎすぎだぜ……鍵！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#115:0005",
+   "speaker": "",
+   "jp": "いつまで調子に乗ってやがる！[n]いい加減にしろよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#115:0012",
+   "speaker": "",
+   "jp": "しつこいぞ！[n]いい加減、手を離せ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#116:0005",
+   "speaker": "",
+   "jp": "ちっ、あんまり調子にのるなよ？[n]次はあたしの番だ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#116:0012",
+   "speaker": "",
+   "jp": "やれやれだぜ……。[n]次の一撃で沈めてやる！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#117:0005",
+   "speaker": "",
+   "jp": "おい……。[n]あたしを怒らせたこと後悔させてやる！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#117:0012",
+   "speaker": "",
+   "jp": "今度はあたしの番だぜ……！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#118:0005",
+   "speaker": "",
+   "jp": "ちっ！[n]真剣勝負だってのに、ふざけやがって！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#118:0012",
+   "speaker": "",
+   "jp": "ふざけた事ばっかしやがって……[n]もう許さねぇ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#119:0005",
+   "speaker": "",
+   "jp": "いい加減にしろよ？[n]あたしを馬鹿にしてんだな！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#119:0012",
+   "speaker": "",
+   "jp": "死ぬしかないな……鍵。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#700:0000",
+   "speaker": "杉崎鍵",
+   "jp": "ついにおまえと戦う日が来たか、深夏。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#700:0003",
+   "speaker": "椎名深夏",
+   "jp": "この日を待ってたぜ、ケン。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#700:0006",
+   "speaker": "杉崎鍵",
+   "jp": "なぜカタカナ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#700:0009",
+   "speaker": "椎名深夏",
+   "jp": "細かいことを気にすんなよな！[n]それよりもさっさと始めよーぜ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#700:0012",
+   "speaker": "杉崎鍵",
+   "jp": "そっちがその気なら…いくぞ、深夏！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#700:0017",
+   "speaker": "椎名深夏",
+   "jp": "誰が最強かわからねーみてーだな……。[n]かかってきな、一秒で星にしてやるぜ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0007",
+   "speaker": "",
+   "jp": "だ、ダメだって。[n]や、やめろよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0015",
+   "speaker": "",
+   "jp": "んっ！[n]おい、変なこと考えてねえか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0024",
+   "speaker": "",
+   "jp": "んっ！[n]そこは違うだろっ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0032",
+   "speaker": "",
+   "jp": "ま、待って。[n]ちょい待ち！　ストップ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0040",
+   "speaker": "",
+   "jp": "だ、ダメだって。[n]なに考えてんだおまえ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0053",
+   "speaker": "",
+   "jp": "ああっ！[n]おい、やめやがれっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0061",
+   "speaker": "",
+   "jp": "ま、待って。[n]おい、ちょっと待てって！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0069",
+   "speaker": "",
+   "jp": "だ、ダメだって。[n]いい加減にしろよっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0082",
+   "speaker": "",
+   "jp": "ああっ！[n]なにがしてえんだ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0090",
+   "speaker": "",
+   "jp": "ああっ！[n]悪だくみしてねえか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0098",
+   "speaker": "",
+   "jp": "んっ！[n]もう終わりにしとけって！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#890:0111",
+   "speaker": "",
+   "jp": "んっ！[n]そろそろ怒るぞ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#891:0017",
+   "speaker": "",
+   "jp": "ちっ！　殺す！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#891:0023",
+   "speaker": "",
+   "jp": "おい……。[n]あたしを怒らせたこと後悔させてやる！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#891:0029",
+   "speaker": "",
+   "jp": "やめろよ！[n]この外道が！　あの世で後悔しやがれ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#900:0005",
+   "speaker": "",
+   "jp": "お、おい！？[n]わ、わざとじゃねーだろうな！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#900:0012",
+   "speaker": "",
+   "jp": "こ、この！[n]わ、わざとだったら許さねーからな！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#901:0005",
+   "speaker": "",
+   "jp": "て、てめぇー、絶対許さねーぞっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#901:0012",
+   "speaker": "",
+   "jp": "こ、こんなところに秘孔が？[n]嘘をつけ、この野郎っ！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#902:0005",
+   "speaker": "",
+   "jp": "見損なったぜ……！[n]そんな手でくるとはなっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#902:0012",
+   "speaker": "",
+   "jp": "いい加減にしろよ？[n]絶対わざとだろ！　許せねー。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#902:0019",
+   "speaker": "",
+   "jp": "ちっ！[n]そう何度もやらせると思うなよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#903:0005",
+   "speaker": "",
+   "jp": "そこは秘孔じゃねぇ！[n]舐めやがって！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#903:0012",
+   "speaker": "",
+   "jp": "見損なったぜ……。[n]このゲスが！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#903:0019",
+   "speaker": "",
+   "jp": "ちくしょー、あたしのガードを[n]かいくぐりやがるっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#904:0005",
+   "speaker": "",
+   "jp": "おい……。[n]いい加減に……しやがれ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#904:0012",
+   "speaker": "",
+   "jp": "なにしやがる！[n]くだらねぇことしてんじゃねぇ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#905:0005",
+   "speaker": "",
+   "jp": "卑怯者め！[n]正面から戦えねーのかっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#905:0012",
+   "speaker": "",
+   "jp": "えーいっ！[n]この野郎、許せねぇ！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#995:0005",
+   "speaker": "",
+   "jp": "なんだ、もうおしまいか？[n]伝説の暗殺拳も大したことねーな！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#995:0012",
+   "speaker": "",
+   "jp": "ん……どうした？[n]いつでもかかってきていいんだぜ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#998:0005",
+   "speaker": "",
+   "jp": "てめーの敗因はたったひとつだぜ。[n]……てめーはあたしを怒らせた。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript12#999:0006",
+   "speaker": "",
+   "jp": "わ、我が生涯に一遍の悔い無し！[n]……がくっ。",
+   "en": ""
+  }
+ ]
+}

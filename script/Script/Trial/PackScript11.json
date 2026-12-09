@@ -1,0 +1,761 @@
+{
+ "file": "_Data/Script/Trial/PackScript11.dat",
+ "entries": [
+  {
+   "id": "Trial/PackScript11#0:0005",
+   "speaker": "",
+   "jp": "うふふ……綺麗だろ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#0:0012",
+   "speaker": "",
+   "jp": "んっ……。[n]ら、乱暴に触るなよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#0:0019",
+   "speaker": "",
+   "jp": "な、なぁ……。[n]あ、あたし、おかしくないよな？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#1:0005",
+   "speaker": "",
+   "jp": "ま、まだ取ったらダメだからな？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#1:0012",
+   "speaker": "",
+   "jp": "んっ……。[n]サラサラで、さわり心地いいだろ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#1:0019",
+   "speaker": "",
+   "jp": "お……お嫁さんってさ……[n]こ、子供の頃の夢だったんだよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#2:0005",
+   "speaker": "",
+   "jp": "らしくねーな。[n]そんなに遠慮しなくてもいいぜ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#2:0012",
+   "speaker": "",
+   "jp": "な、なんだよ。[n]も、もっとちゃんと触ってくれよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#3:0005",
+   "speaker": "",
+   "jp": "ふふ……。[n]なんか……いいな、こういうの。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#3:0012",
+   "speaker": "",
+   "jp": "んっ……。[n]そのまま……続けてくれよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#4:0005",
+   "speaker": "",
+   "jp": "あ……。[n]な、なんか照れる、な。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#4:0012",
+   "speaker": "",
+   "jp": "んっ……。[n]な、なんか用か？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#4:0019",
+   "speaker": "",
+   "jp": "あ、あたしだって緊張くらいするさ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#5:0005",
+   "speaker": "",
+   "jp": "んっ……。[n]な、なんだよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#5:0012",
+   "speaker": "",
+   "jp": "……べ、別に緊張なんかしてねーよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#5:0019",
+   "speaker": "",
+   "jp": "は……ふぅ……。[n]なんか……安心するな……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#6:0005",
+   "speaker": "",
+   "jp": "べ、別に泣いたりなんかしないぞ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#6:0012",
+   "speaker": "",
+   "jp": "な、なに緊張してんだよ……。[n]ちょっと落ち着けって。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#7:0005",
+   "speaker": "",
+   "jp": "そ、そんなに見つめるなよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#7:0012",
+   "speaker": "",
+   "jp": "な、なんだよ。[n]そ……そんなに見るなよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#7:0019",
+   "speaker": "",
+   "jp": "な、なあ……。[n]なんか……あ、暑くねーか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#8:0005",
+   "speaker": "",
+   "jp": "ん？[n]あたしの唇になんかついてるか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#8:0012",
+   "speaker": "",
+   "jp": "んっ……。[n]ゴミでもついてたか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#8:0019",
+   "speaker": "",
+   "jp": "お、おい……。[n]ちょっと落ち着けよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#9:0005",
+   "speaker": "",
+   "jp": "んっ……。[n]くすぐったいぞ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#9:0012",
+   "speaker": "",
+   "jp": "や、やめろよ……。[n]そんなに気になるのか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#10:0005",
+   "speaker": "",
+   "jp": "あぅ……。[n]び、びっくりするだろ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#10:0012",
+   "speaker": "",
+   "jp": "わあっ！？[n]くすぐったいぞ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#10:0019",
+   "speaker": "",
+   "jp": "こ、こら！[n]いたずらするなよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#11:0005",
+   "speaker": "",
+   "jp": "うぁ……だ、ダメだって……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#11:0012",
+   "speaker": "",
+   "jp": "や、やめろよ……。[n]も、もう……いいだろ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#11:0019",
+   "speaker": "",
+   "jp": "く、くすぐったいってば。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#12:0005",
+   "speaker": "",
+   "jp": "こんな日が来るなんてな……。[n]夢でもみてるみたいだ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#12:0012",
+   "speaker": "",
+   "jp": "うふふ。[n]花嫁衣装……か。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#13:0005",
+   "speaker": "",
+   "jp": "おい！？[n]衣装が崩れないようにな？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#13:0012",
+   "speaker": "",
+   "jp": "あー、そこそこ。[n]花嫁衣装って肩がこるのな？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#14:0005",
+   "speaker": "",
+   "jp": "ふふ……緊張してんのか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#14:0012",
+   "speaker": "",
+   "jp": "な、なんだよ……。[n]おまえの方が緊張してんじゃねーか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#15:0005",
+   "speaker": "",
+   "jp": "あぅ……その……。[n]は、恥ずかしいから、さ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#15:0012",
+   "speaker": "",
+   "jp": "手を繋ぐってーのも[n]悪いもんじゃねーな。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#16:0005",
+   "speaker": "",
+   "jp": "お、おい！？[n]い、いきなりびっくりするだろ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#16:0012",
+   "speaker": "",
+   "jp": "あうっ！[n]……くすぐったいよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#16:0019",
+   "speaker": "",
+   "jp": "んっ……。[n]足とか触るなよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#17:0005",
+   "speaker": "",
+   "jp": "こ、こら！[n]そこ触るな！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#17:0012",
+   "speaker": "",
+   "jp": "くすぐったいって……。[n]やめろよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#17:0019",
+   "speaker": "",
+   "jp": "お、おい！[n]もうすぐ式が始まるんだからな？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#18:0005",
+   "speaker": "",
+   "jp": "お、おい！[n]衣装が崩れるからやめろよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#18:0012",
+   "speaker": "",
+   "jp": "こ、こら！[n]動きにくいんだらやめろよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#19:0005",
+   "speaker": "",
+   "jp": "結構ウエストを絞るんだな、[n]ウェディングドレスってのは。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#19:0012",
+   "speaker": "",
+   "jp": "お、落ち着けよ……。[n]ドレスが乱れるだろ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#20:0005",
+   "speaker": "",
+   "jp": "い、いつも通りにしてろよ……。[n]あたしまで緊張してくるじゃんかよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#20:0012",
+   "speaker": "",
+   "jp": "あうっ！[n]な……なんでもねーって。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#21:0005",
+   "speaker": "",
+   "jp": "その……は、恥ずかしいから……[n]そろそろ終わりにしてくれよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#21:0012",
+   "speaker": "",
+   "jp": "うぅ……。[n]いつまで衣装に触れてるんだよ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#100:0005",
+   "speaker": "",
+   "jp": "汚れるから、もう触んな。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#100:0012",
+   "speaker": "",
+   "jp": "もういいだろ？[n]汚れたら困るからやめてくれ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#101:0005",
+   "speaker": "",
+   "jp": "もうやめろって！[n]そんなに触ったら崩れちゃうだろ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#101:0012",
+   "speaker": "",
+   "jp": "いつまで触ってるつもりだよ！[n]汚したら怒るからな！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#102:0005",
+   "speaker": "",
+   "jp": "髪ばっか触んなよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#102:0012",
+   "speaker": "",
+   "jp": "髪はもういいだろ？[n]セットが崩れちまう。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#103:0005",
+   "speaker": "",
+   "jp": "おい……。[n]髪が乱れるからそろそろ離せよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#103:0012",
+   "speaker": "",
+   "jp": "おい……。[n]そろそろ終わりにしねーか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#104:0005",
+   "speaker": "",
+   "jp": "いてっ！[n]なにしやがる！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#104:0012",
+   "speaker": "",
+   "jp": "おい、目に入ったぞ！[n]気をつけろよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#105:0005",
+   "speaker": "",
+   "jp": "こ、こら！[n]メイクが崩れるだろ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#105:0012",
+   "speaker": "",
+   "jp": "おい、もうこっち見るなよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#105:0019",
+   "speaker": "",
+   "jp": "なんか、落ち着かねーからさ、[n]そんなにじっと見るないでくれよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#106:0005",
+   "speaker": "",
+   "jp": "あう！[n]痛いからやめろよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#106:0012",
+   "speaker": "",
+   "jp": "おい！[n]口紅が手につくぞ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#107:0005",
+   "speaker": "",
+   "jp": "おい！[n]メイクが崩れるってば！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#107:0012",
+   "speaker": "",
+   "jp": "こら！　いい加減にしないと[n]指をちょん切るぞ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#107:0019",
+   "speaker": "",
+   "jp": "おい……。[n]調子に乗りすぎだ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#112:0005",
+   "speaker": "",
+   "jp": "あたしに触るんじゃねぇ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#112:0012",
+   "speaker": "",
+   "jp": "もう触らせねーぞ？[n]指一本、動かすなよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#113:0005",
+   "speaker": "",
+   "jp": "おい……。[n]いい加減にしろよ！？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#113:0012",
+   "speaker": "",
+   "jp": "やれやれだぜ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#114:0005",
+   "speaker": "",
+   "jp": "おいっ！　もう終わりだっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#114:0012",
+   "speaker": "",
+   "jp": "おい……。[n]そろそろ、あたしの堪忍袋も限界だぜ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#114:0019",
+   "speaker": "",
+   "jp": "怒られるのが分かってて[n]やってるんだろうなっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#115:0005",
+   "speaker": "",
+   "jp": "それ以上やったら殴るぞ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#115:0012",
+   "speaker": "",
+   "jp": "おまえを信用した、[n]あたしがバカだったな。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#116:0005",
+   "speaker": "",
+   "jp": "いい加減にしろよ？[n]本気で怒るぞ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#116:0012",
+   "speaker": "",
+   "jp": "しつこいぞ！[n]殴られねーとわかんねーのか！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#117:0005",
+   "speaker": "",
+   "jp": "……喧嘩うってんのか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#117:0012",
+   "speaker": "",
+   "jp": "てめぇとうとう本性現しやがったな！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#117:0019",
+   "speaker": "",
+   "jp": "何回言えば分かるんだ？[n]もう許せねぇ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0002",
+   "speaker": "杉崎鍵",
+   "jp": "深夏……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0005",
+   "speaker": "椎名深夏",
+   "jp": "鍵……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0008",
+   "speaker": "椎名深夏",
+   "jp": "あ、あの、似合わなくないか？[n]あたしがこんな……、[n]ウェディングドレスなんて……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0011",
+   "speaker": "杉崎鍵",
+   "jp": "きれいだよ。[n]世界で一番、いや宇宙一の花嫁だ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0014",
+   "speaker": "椎名深夏",
+   "jp": "よ、よせよ、[n]おまえがそんなこと言うと、[n]照れるだろ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0017",
+   "speaker": "杉崎鍵",
+   "jp": "花婿が花嫁を褒めて、なにが悪い！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0020",
+   "speaker": "椎名深夏",
+   "jp": "え……。おまえが花婿なの？[n]うわー、テンション下がりまくり。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0023",
+   "speaker": "杉崎鍵",
+   "jp": "えぇ！？　なにその反応！！[n]俺の妄想内なのに、やけにリアル！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0026",
+   "speaker": "椎名深夏",
+   "jp": "だってよう……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0029",
+   "speaker": "杉崎鍵",
+   "jp": "（いかん、このままでは、[n]　先に進まないぞ！！）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0032",
+   "speaker": "杉崎鍵",
+   "jp": "（ここはギャルゲで学んだ方式で…[n]　まずは心と身体をほぐしてあげて…）",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#700:0037",
+   "speaker": "椎名深夏",
+   "jp": "結婚か……しかも花婿がお前だろ？[n]嘘じゃねーって証拠を見せてくれよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0007",
+   "speaker": "",
+   "jp": "ま、待って。[n]ちょい待ち！　ストップ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0015",
+   "speaker": "",
+   "jp": "んっ！[n]そこは違うだろっ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0024",
+   "speaker": "",
+   "jp": "ま、待って。[n]もうやめだ、やめ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0032",
+   "speaker": "",
+   "jp": "だ、ダメだって。[n]なに考えてんだおまえ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0040",
+   "speaker": "",
+   "jp": "ま、待って。[n]もう、やめてくれよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0053",
+   "speaker": "",
+   "jp": "ああっ！[n]おい、やめやがれっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0061",
+   "speaker": "",
+   "jp": "だ、ダメだって。[n]いい加減にしろよっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0069",
+   "speaker": "",
+   "jp": "ま、待って。[n]おい、ちょっと待てって！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0082",
+   "speaker": "",
+   "jp": "んっ！[n]そろそろ怒るぞ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0090",
+   "speaker": "",
+   "jp": "だ、ダメだって。[n]や、やめろよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0098",
+   "speaker": "",
+   "jp": "んっ！[n]もう終わりにしとけって！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#890:0111",
+   "speaker": "",
+   "jp": "ああっ！[n]もう終わりだ終わり！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#900:0005",
+   "speaker": "",
+   "jp": "おい！[n]どこ触ろうとしてんだよ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#900:0012",
+   "speaker": "",
+   "jp": "やるってぇのか？　いい度胸だ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#900:0019",
+   "speaker": "",
+   "jp": "気安く触ったら[n]ブっ飛ばす！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#901:0005",
+   "speaker": "",
+   "jp": "こ、こらっ！[n]図に乗りすぎだって！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#901:0012",
+   "speaker": "",
+   "jp": "なにしやがるっ！[n]調子に乗るなって！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#901:0019",
+   "speaker": "",
+   "jp": "清々しいほど外道だな、てめぇ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#902:0005",
+   "speaker": "",
+   "jp": "こんな時だっつーのにさ、[n]何やってんだよ、鍵。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#902:0012",
+   "speaker": "",
+   "jp": "まさか捲ろうだなんて[n]思ってねーだろうな？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#903:0005",
+   "speaker": "",
+   "jp": "なにしやがる！[n]こんな時くらい空気読めよな！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#903:0012",
+   "speaker": "",
+   "jp": "や、やめろよっ！[n]汚れたらどうするんだよっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#995:0005",
+   "speaker": "",
+   "jp": "ん……どうした？[n]証明して見せるんじゃなかったのか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#995:0012",
+   "speaker": "",
+   "jp": "……なにボケっとしてんだ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#995:0019",
+   "speaker": "",
+   "jp": "どうした？[n]あたしはまだ信じてねーぜ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#998:0005",
+   "speaker": "",
+   "jp": "やっぱりてめーは、[n]あたしの花婿じゃねぇ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#998:0008",
+   "speaker": "",
+   "jp": "さっさと消えやがれ、[n]この嘘つき野郎がー！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript11#999:0006",
+   "speaker": "",
+   "jp": "認めるよ……お前が花婿だって。[n]ん……。",
+   "en": ""
+  }
+ ]
+}

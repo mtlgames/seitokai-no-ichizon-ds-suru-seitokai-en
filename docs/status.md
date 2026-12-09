@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract next (phase 3 identity build done 2026-12-09). Last build: `build/seitokai_en.nds`
-  (no edits yet, = original, sha1 ffc5f6f3...), smoke ok.
+- **Phase:** 5. Engine spike and marker build next (phase 4 extract done 2026-12-09). Last build:
+  `build/seitokai_en.nds` (no edits yet, = original, sha1 ffc5f6f3...), smoke ok.
 - **Done:**
   - Step 0: DeSmuME QA fork `qa-3` in `tools/desmume/desmume-qa/`, guard hook, pre-commit runs `tools/check.py`,
     `rom.sha1`, AGENTS.md. Smoke and scripted input work.
@@ -29,9 +29,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `orig[0x1000:0x1004]`, pad 0xFF to 128 MiB); `--identity` writes `build/identity.nds` and checks it.
     `tests/test_build.py`: byte-identical, also with every file written back; arm9 BLZ recompress is not byte-exact
     but decodes to the same code (docs/re/rom.md). No nested archives to roundtrip.
-- **Next (phase 4, extract):** opcode field layouts (each class's parse method via its vtable +0xC, see
-  `tools/opnames.py`), a script `.dat` parser/writer with a per-file byte-identical roundtrip test, extractor to
-  `script/*.json`, text-range coverage check; insertion later plugs into `build.apply_edits()`.
+  - Phase 4 extract: `tools/script.py` (script parser/writer + Shift-JIS codec: `[n]` = 1B 01, `[c:XX]` = other
+    1B codes, `[$XX]` = raw byte), `tools/script_emu.py` (the game's own parse methods in unicorn = layout oracle),
+    `tools/datafiles.py` (CharaName, Book x5, proposal_str, arm9 strings, banner), `tools/extract.py` ->
+    `script/**.json`: 223 files, 20,337 strings, 468,876 chars (19,187 script strings incl. 53 name overrides and 642
+    choices; 39 name plates; 1,004 book; 28 proposal; 98 arm9; banner). Tests: `tests/test_script.py` (240 files
+    byte-exact, command offsets = game parser's, codec, length changes, pack sizes), `tests/test_extract.py` (JSON jp =
+    ROM, data files byte-exact + length changes, coverage of arm9/overlay/every NitroFS file). Docs: `docs/re/script.md`,
+    `opcodes.md`, `text-locations.md`.
+- **Next (phase 5, engine spike + marker build):** insertion in `build.apply_edits()` (script JSON -> `script.build_file`,
+  pack sizes; data files via `datafiles.FILES[...][1]`; arm9 strings need relocation or in-place fit: `bytes` field is
+  the budget, `ptrs` the one pointer each; banner into both copies); font/VWF decision (`docs/re/fonts.md`: both NFTR
+  fonts map ASCII; check the renderer's advance for ASCII); marker build `[id]` per line; measure every text group's
+  box (Msg window, name plate, choice box, book lists, proposal, arm9 dialogs, nickname 12-byte slots) for `boxes.py`.
+  Speaker 0 lines in Trial packs are probably the heroine (guess; check in the marker build).
 - **Debug-tool gaps (add when a later phase needs them):** trial game over (`GameOver_00/01`) has no scene (needs the
   trial's fail state); gallery/杉崎チャプター entries are empty on a fresh save (unlock flags not mapped, nor where the
   G+0x480C block sits in the EEPROM); each ending's staff roll uses ending=0 only (G+0x5401, **guess**); week scripts

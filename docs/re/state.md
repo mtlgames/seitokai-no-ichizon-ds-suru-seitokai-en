@@ -61,4 +61,4 @@ Chara/98/00_3_000 are dispatchers (Switch on var 0x38 -> Week/028-030).
 
 Factory 0x02079B14 case -> constructor -> vtable ([vtable-4] = type_info `{vtable, name*, base*}`) -> class name
 (e.g. 03 Msg, 2F Choice, 91 ChangeWeekScript, 9C ChangeRoomScript, 9D ChangeThemeScript, B6 ChangeNextWeek). 21 cases
-have no name (`?`), mostly shared stub classes. Field layouts are still phase 4.
+have no name (`?`), mostly shared stub classes. Field layouts of the 100 used opcodes: `opcodes.md`.

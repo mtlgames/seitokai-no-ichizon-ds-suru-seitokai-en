@@ -1,68 +1,87 @@
 # Script files (`_Data/Script/**.dat`): bytecode with inline Shift-JIS strings
 
-214 files, ~1.1 MB, ~17,100 dialogue strings (op 0x03), ~411k Japanese characters. Uncompressed in NitroFS.
+240 files, ~1.1 MB, 19,187 strings (18,305 Msg lines, 187 MsgEx lines, 53 speaker-name overrides, 642 choice
+options), ~411k Japanese characters. Uncompressed in NitroFS. Parser/writer: `tools/script.py`; ground truth:
+`tools/script_emu.py` (the game's own parse methods run in unicorn).
 
 | Folder | Files | What |
 |---|---|---|
 | `Script/Other/Week/000-031.dat` | 32 | main story, one per week (000 = opening, 4月1週) |
 | `Script/Other/Room/MMWW_NN.dat` | 95 | room/talk events per month+week, `_99` = closing |
-| `Script/Other/Extra/00-22.dat` | 23 | tiny stubs (11/26 bytes, header `FF FF FF FF`) |
-| `Script/Chara/NN/01_3_000.dat` | 40 | per-character scripts (Chara/00/00_0_000 is a debug entry "これはキャラスクリプト０番です") |
+| `Script/Other/Extra/00-22.dat` | 23 | tiny stubs (11/26 bytes, header `FF FF FF FF`), no strings |
+| `Script/Chara/NN/<lv>_<x>_<idx>.dat` | 41 | per-character scripts (Chara/00/00_0_000 is a debug entry "これはキャラスクリプト０番です") |
 | `Script/Theme/NNN/000,001,099,900.dat` | 26 | "theme" (meeting topic) scripts |
-| `Script/Trial/PackScriptNN.dat` | 23 | trial (mini-game) scripts |
+| `Script/Trial/PackScriptNN.dat` | 23 | trial (mini-game) script packs, see below |
 
-## Container (verified: parser traced, below)
+## Container (verified: every file parses to its exact end with the game's parsers, `tests/test_script.py`)
 
 ```
 u32  script id      (stored at obj+0xB6C; >= 0x1000 is replaced by 0; FF FF FF FF in Extra stubs)
-u8   ?              (obj+0xB74; 0 means 0x100: probably a variable/slot count)
-u16  command count  (Week/000: 0x078A = 1930, matches the 1930 opcode reads logged)
-command[count]:  u8 opcode, then opcode-specific fields
+u8   slots          (obj+0xB74; 0 means 0x100: probably a variable/slot count, guess)
+u16  command count
+command[count]:  u8 opcode, then the opcode's fields (docs/re/opcodes.md)
 ```
 
-**How verified:** `tools/lua/streamlog.lua` (hook inside the memory-stream Read at 0x02049D54, `--debugger`) logged
-every field read while Week/000 loaded (frame 1564 of the boot route in `docs/status.md`). The loader is
-`0x0207B63C`: it reads the header, then loops `count` times: read opcode byte (lr 0x0207B6DC) → factory
-`0x02079B14(op)` (a `switch` over 0x00-0xCB, 204 cases) allocates a command object → its vtable+0xC `parse` reads the
-fields from the stream → the object is appended to a list. `tools/re_grammar.py LOG` turns such a log into per-opcode
-field patterns.
+Loader `0x0207B63C`: reads the header, then `count` times: opcode byte → factory `0x02079B14(obj, op)` (switch over
+0x00-0xCB) allocates the command object → its vtable+0xC `parse` reads the fields through `0x0207B5EC(obj, dst, n)`
+(memory-stream read `0x02049D3C`) → the object is appended to a list.
 
-**Consequence for insertion (verified by the above; confirm with the marker build in phase 5):** the file is parsed
-into objects at load and the byte stream is discarded. Nothing addresses commands by byte offset, so a string can grow
-or shrink freely as long as the command count and order stay the same. No pointer tables to fix. Jumps take ids
-(`op 5D 10 27` = label/target 10000), not offsets (**guess** for the exact meaning, harmless either way).
+**Trial packs** (verified: all 23 split exactly, every script inside parses to its end):
+`u16 count`, then count × `{u16 size, u16 index, script[size]}`. **The size field must be rewritten** when a script
+grows (`script.build_file` does it). The index is the script id the trial asks for (0..n, not always contiguous).
 
-## Text command: op 0x03 (verified: decoded known strings matching the screen, e.g. Week/000 @0x124
-"会長がいつものように小さな胸を張って…" shown at frame 2100)
+**One file has bytes after its last command:** `Chara/10/01_0_000.dat` ends in `9C 00 00` (a 23rd command, op 9C,
+outside the count of 22; the game never parses it). Kept as `Script.tail`.
+
+**Insertion (verified by the loader above; confirm in-game with the marker build in phase 5):** the file is parsed
+into objects at load and the byte stream is discarded. Nothing addresses commands by byte offset (jumps take label
+ids: op 00 Label / 01 Jump with a u8), so strings can grow or shrink freely as long as the command count and order
+stay the same. No pointer tables to fix; only the pack size fields.
+
+## How the layouts were found (verified)
+
+`tools/script_emu.py` maps the decompressed arm9 into unicorn, replaces only the stream read and the heap alloc with
+Python, and for each command calls the factory and the class's parse method; every field read is logged with its size.
+Some constructors touch game managers (null here): then a zeroed object with the class vtable (from
+`tools/opnames.py`) is used, which the parse methods accept. Run over every file: 100 opcodes used, every file ends
+exactly where its data ends (except the tail above). `tools/script.py` encodes the same layouts by hand (fixed sizes,
+plus the 8 variable ones below, read from the disassembly), and `tests/test_script.py` checks that both put every
+command boundary at the same offset in every file.
+
+## Text commands (verified: decoded strings match the screen, e.g. Week/000 "会長がいつものように小さな胸を張って…" at frame 2100)
 
 ```
-03  u8 speaker  u8 voice_lo  u8 voice_hi  u8 len  char[len]   (Shift-JIS, no terminator)
+03 Msg     u8 speaker, u8 voice?, u8 has_name; [if has_name == 1: Str name]; Str text      (parse 0x0207D9CC)
+A9 MsgEx   the Msg fields, then u8                                                          (parse 0x0207E120)
+2F Choice  u8 n; u8[n]; n x Str option                                                       (parse 0x02076460)
+Str        u8 len, char[len] (Shift-JIS, no terminator; 255 bytes max. Longest Japanese: 112)
 ```
-- speaker: 0 narration, 1 Ken, 2..10 main cast, up to 39 (`_Data/AdvTalk/CharaName.dat` holds the name plates' text).
-- voice: `FF 00` = no voice (16,304 of 17,118 strings); other pairs look like bank/id into `Sound/Voice` (**guess**).
-- len: u8, so 255 bytes max per string. Longest Japanese string: 112 bytes.
+- speaker: 0 = no name plate (narration; also most trial-pack lines, where the heroine speaks: guess), s >= 1 =
+  `_Data/AdvTalk/CharaName.dat` record s-1 (verified on Week/000: 1 Ken, 2 Kurimu "メディアの違いを理解せよ！",
+  3 Chizuru, 4 Minatsu). Records 12+ are group plates (みんな, 会長以外, 男子生徒１ ...).
+- voice?: `FF` on almost every line (**guess**: voice id; voiced lines are rare).
+- has_name = 1 (53 lines): a name-plate override string, e.g. `？？？` while the speaker is still unknown.
+- The other 97 opcodes with fields have no strings (`docs/re/opcodes.md`); no Japanese sits in any non-string field
+  (`test_no_japanese_outside_strings`).
 
-### Control codes inside strings: `1B xx` (two bytes)
+### Control codes inside strings: `1B xx` (two bytes); codec `tools/script.py` decode/encode
 
-| Code | Count | Meaning |
-|---|---|---|
-| `1B 01` | 16,238 | line break (verified: matches the on-screen breaks of Week/000 lines) |
-| `1B 14` + `1B nn` | 39 | always followed by another `1B nn` (nn 04-10): **guess** text speed / pause length |
-| `1B 03` ... `1B 02` | 3 | wraps a word (美**少女**): **guess** colour or emphasis on/off |
-| `1B 15`, `1B 16` | 5 each | at line end; **guess** shake / effect |
-| `1B 05..0E, 10` | few | only after `1B 14` (see above) |
+| Code | Text form | Count | Meaning |
+|---|---|---|---|
+| `1B 01` | `[n]` | 16,427 | line break (verified: matches the on-screen breaks of Week/000 lines) |
+| `1B 14` + `1B nn` | `[c:14][c:nn]` | 41 | always followed by another code (nn 04-10): **guess** text speed / pause length |
+| `1B 03` ... `1B 02` | `[c:03]..[c:02]` | 3/2 | wraps a word (美**少女**): **guess** colour or emphasis on/off |
+| `1B 15`, `1B 16` | `[c:15]`, `[c:16]` | 5 each | at line end; **guess** shake / effect |
 
-Everything else in a string is 2-byte Shift-JIS or ASCII (fonts map 0x20-0x7E). No other control bytes found in the
-17,118 strings (`tools/sjis_survey.py`, the op-03 scan in this file's history).
+Everything else is 2-byte Shift-JIS or ASCII (both fonts map 0x20-0x7E). A byte the codec cannot name would be
+`[$XX]`; none occur. ASCII `[` would be written `[$5B]` (none occur).
 
-## Opcode names (verified: RTTI, `tools/opnames.py`; table in state.md)
+## Variable-length opcodes without text (verified, disassembly + emulator)
 
-All 204 factory cases map to a `CScriptXxx` class (21 share unnamed stubs). Field layouts are still phase 4.
-
-## Other opcodes with strings (seen in Week/000; full list in phase 4)
-
-- `op 2F` (choice): `u8 u8 u8 u8? len text ... len text` (Week/000 @0x87: "飛ばす", "飛ばさない" after the question
-  "プロローグを飛ばしますか？"). Field reads logged: `1 1 1 1 6 1 10`.
-- Field sizes for the opcodes seen in Week/000 are in `tools/re_grammar.py` output; the phase-4 extractor needs all 204.
-  Plan: read each case of the factory at 0x02079B14 → class vtable → parse function, and confirm by re-parsing every
-  file to its exact end with the command count matching (roundtrip test).
+```
+02 If      u8 u8 u8, then a condition tree: u8 n; if n: u8 ops[n-1]; n x {u8 kind: 0 = subtree, 1 = leaf u8 u8 u16 u16 u8}
+31         u8 n; u8[n]
+71         u8 u8 u8 n; n x {u8 u8 u16 u8 u16}
+73         u8 u16 u8 n; n x {u8 u16 u8}
+B8         u8 u8 n; n x {u8 u8 u8}
+```

@@ -1,0 +1,827 @@
+{
+ "file": "_Data/Script/Trial/PackScript18.dat",
+ "entries": [
+  {
+   "id": "Trial/PackScript18#0:0005",
+   "speaker": "",
+   "jp": "……な、なんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#0:0012",
+   "speaker": "",
+   "jp": "か、髪は関係ないと思うのですが……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#0:0019",
+   "speaker": "",
+   "jp": "あぅ……。[n]そんなに真冬の髪が気になります？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#1:0005",
+   "speaker": "",
+   "jp": "……引っ張っちゃダメですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#1:0012",
+   "speaker": "",
+   "jp": "はぅ。[n]ちょっと恥ずかしいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#1:0019",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]真冬の髪の、触り心地はどうですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#2:0005",
+   "speaker": "",
+   "jp": "あ、あの……。[n]何してるんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#2:0012",
+   "speaker": "",
+   "jp": "ふぇ？[n]ほっぺたつつかないで下さい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#2:0019",
+   "speaker": "",
+   "jp": "あぅ……。[n]…………。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#3:0005",
+   "speaker": "",
+   "jp": "あ……。[n]先輩の手、温かいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#3:0012",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]ほっぺたは関係ないですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#3:0019",
+   "speaker": "",
+   "jp": "…………。[n]……ちょっとだけ、気持ちいいです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#4:0005",
+   "speaker": "",
+   "jp": "目のストレッチ……。[n]な、なんか意味が違ってませんか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#4:0012",
+   "speaker": "",
+   "jp": "あ、あの……。[n]目のストレッチはまた今度で。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#4:0019",
+   "speaker": "",
+   "jp": "え、えっと……[n]今は体の柔軟をしてほしいです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#5:0005",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]真冬がんばります！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#5:0012",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]そんなにじっと見ないでください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#5:0019",
+   "speaker": "",
+   "jp": "真冬は……先輩のこと信じてます。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#6:0005",
+   "speaker": "",
+   "jp": "きゃっ！[n]やめてください……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#6:0012",
+   "speaker": "",
+   "jp": "ふぇ？[n]いきなりなんです？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#6:0019",
+   "speaker": "",
+   "jp": "ふみゅっ！[n]もう……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#7:0005",
+   "speaker": "",
+   "jp": "あぅ……。[n]首は大丈夫ですからっ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#7:0012",
+   "speaker": "",
+   "jp": "なんで、そんなとこ……[n]関係ないと思います！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#7:0019",
+   "speaker": "",
+   "jp": "うぅ……。[n]首は違うと思います！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#8:0005",
+   "speaker": "",
+   "jp": "え、えっと……。[n]肩のストレッチですね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#8:0012",
+   "speaker": "",
+   "jp": "か、肩のストレッチは……[n]こんな感じで大丈夫ですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#8:0019",
+   "speaker": "",
+   "jp": "うふふ、もしかして……[n]肩をマッサージして頂けるんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#9:0005",
+   "speaker": "",
+   "jp": "ふみゅ……。[n]……ストレッチって疲れますね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#9:0012",
+   "speaker": "",
+   "jp": "んんっ……。[n]ちょっと痛い……です。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#9:0019",
+   "speaker": "",
+   "jp": "んっ……。[n]ちょっと強いかも……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#10:0005",
+   "speaker": "",
+   "jp": "ふみゅっ！[n]急に触ったらびっくりします！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#10:0012",
+   "speaker": "",
+   "jp": "二の腕は柔軟体操と関係[n]ないですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#10:0019",
+   "speaker": "",
+   "jp": "ふみゅっ！[n]つついちゃダメです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#11:0005",
+   "speaker": "",
+   "jp": "あぅ……。[n]強く掴んじゃダメです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#11:0012",
+   "speaker": "",
+   "jp": "腕の筋肉も伸ばすんですか……？[n]くすぐったいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#11:0019",
+   "speaker": "",
+   "jp": "真冬の腕にだって、[n]少しは筋肉ついてるんですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#12:0005",
+   "speaker": "",
+   "jp": "ふぇ？　あ、はい！[n]指も一本ずつやるんですね。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#12:0012",
+   "speaker": "",
+   "jp": "え、えっと……。[n]手首はこんな感じでいいんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#12:0019",
+   "speaker": "",
+   "jp": "手は大丈夫だと思います！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#13:0005",
+   "speaker": "",
+   "jp": "ん……ふっ……。[n]指の筋を伸ばし……ます。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#13:0012",
+   "speaker": "",
+   "jp": "んんっ……。[n]手首をぐぐっと……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#13:0019",
+   "speaker": "",
+   "jp": "ん……くぅ……。[n]手首のストレッチ中……です。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#14:0005",
+   "speaker": "",
+   "jp": "はぁはぁ……。[n]こんな感じでいいですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#14:0012",
+   "speaker": "",
+   "jp": "うぅ……。[n]開脚中に膝を伸ばすのが辛いです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#14:0019",
+   "speaker": "",
+   "jp": "あ、あう……。[n]い、今膝を押したら痛いです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#15:0005",
+   "speaker": "",
+   "jp": "もっと開かないとダメなんですか？[n]これ以上は無理ですぅ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#15:0012",
+   "speaker": "",
+   "jp": "うぅ……。[n]そ、それ以上は無理です……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#15:0019",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]もうダメですぅ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#16:0005",
+   "speaker": "",
+   "jp": "えと……こ、この態勢のまま[n]つま先を掴むんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#16:0012",
+   "speaker": "",
+   "jp": "ん……しょっ……。[n]て、手が届かないです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#16:0019",
+   "speaker": "",
+   "jp": "ひ、膝を伸ばしたままで[n]つま先を掴むんですよね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#17:0005",
+   "speaker": "",
+   "jp": "んっ……や……。[n]ひ、膝が曲がっちゃいますぅ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#17:0012",
+   "speaker": "",
+   "jp": "んっ！[n]そんなに押したら痛いです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#17:0019",
+   "speaker": "",
+   "jp": "ん……しょ……。[n]はぁ……はぁ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#18:0005",
+   "speaker": "",
+   "jp": "きゃっ！[n]そ、そんなに強く押しちゃダメです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#18:0012",
+   "speaker": "",
+   "jp": "あ、あの……。[n]そ、そこは大丈夫だと思います……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#18:0019",
+   "speaker": "",
+   "jp": "えっと……、[n]もう無理ですよぅ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#19:0005",
+   "speaker": "",
+   "jp": "え、えっと……。[n]このまま、体を前に倒すんですね……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#19:0012",
+   "speaker": "",
+   "jp": "そ、そんなに押されたら……[n]真冬、ちょっと苦しいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#19:0019",
+   "speaker": "",
+   "jp": "えっと……、[n]真冬には腹筋がないと思います。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#20:0005",
+   "speaker": "",
+   "jp": "きゃっ！[n]くすぐったらダメですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#20:0012",
+   "speaker": "",
+   "jp": "はぅ。[n]わ、わき腹が伸びません！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#20:0019",
+   "speaker": "",
+   "jp": "……だ、ダメです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#20:0026",
+   "speaker": "",
+   "jp": "あ、あの……。[n]くすぐったらダメですからね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#21:0005",
+   "speaker": "",
+   "jp": "せ、先輩……。[n]くすぐらないで下さいね？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#21:0012",
+   "speaker": "",
+   "jp": "も、もう！[n]くすぐっちゃダメです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#21:0019",
+   "speaker": "",
+   "jp": "せ、先輩……、[n]もう、無理……です……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#100:0005",
+   "speaker": "",
+   "jp": "あ、あの……。[n]リボンは関係ないんじゃ……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#100:0012",
+   "speaker": "",
+   "jp": "あんまりリボンに触らないで下さい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#100:0019",
+   "speaker": "",
+   "jp": "取れちゃうから触っちゃダメです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#101:0005",
+   "speaker": "",
+   "jp": "リボンで遊んでないで、[n]柔軟をお願いします……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#101:0012",
+   "speaker": "",
+   "jp": "取っちゃダメです！[n]もう……早く柔軟して下さい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#101:0019",
+   "speaker": "",
+   "jp": "ダメです！[n]そんなに触ったら取れちゃいます！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#102:0005",
+   "speaker": "",
+   "jp": "やめて下さい……。[n]か、髪はもういいです。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#102:0012",
+   "speaker": "",
+   "jp": "髪ばかり触らないで下さい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#102:0019",
+   "speaker": "",
+   "jp": "い、いやです……。[n]もう髪には触らないで下さい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#103:0005",
+   "speaker": "",
+   "jp": "痛いです。[n]ひっぱらないで下さい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#103:0012",
+   "speaker": "",
+   "jp": "髪はもういいですから、[n]柔軟をお願いします……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#103:0019",
+   "speaker": "",
+   "jp": "そんなに乱暴に触られたら、[n]髪が乱れちゃいます！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#104:0005",
+   "speaker": "",
+   "jp": "い、痛いです……。[n]指が目に……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#104:0012",
+   "speaker": "",
+   "jp": "い、痛いです。[n]真冬のこと嫌いですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#104:0019",
+   "speaker": "",
+   "jp": "い、痛いです……。[n]目はやめてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#105:0005",
+   "speaker": "",
+   "jp": "あの……。[n]も、もう見ないで下さい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#105:0012",
+   "speaker": "",
+   "jp": "い、いつまで見てるつもりですか？[n]ちゃんと柔軟をしてください！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#105:0019",
+   "speaker": "",
+   "jp": "も、もう見ちゃダメです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#110:0005",
+   "speaker": "",
+   "jp": "も、もういいから、[n]はやく柔軟を手伝ってください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#110:0012",
+   "speaker": "",
+   "jp": "……もうっ！[n]真面目にお願いします。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#110:0019",
+   "speaker": "",
+   "jp": "や、です。[n]もう触っちゃダメですよ。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#111:0005",
+   "speaker": "",
+   "jp": "真面目にやらないなら、[n]触らないでください！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#111:0012",
+   "speaker": "",
+   "jp": "やめて下さい。[n]早く柔軟の続きをして下さい。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#111:0019",
+   "speaker": "",
+   "jp": "せ、先輩、遊んでないで、[n]真面目にやってください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#112:0005",
+   "speaker": "",
+   "jp": "や、やめてください……。[n]これ以上はもう無理です！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#112:0012",
+   "speaker": "",
+   "jp": "そ、そんなに強く押したら[n]痛いじゃないですか！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#112:0019",
+   "speaker": "",
+   "jp": "い、痛いですから！[n]そ、それ以上やっちゃダメです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#113:0005",
+   "speaker": "",
+   "jp": "い、痛いです……。[n]そんなに強くしないでください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#113:0012",
+   "speaker": "",
+   "jp": "ストップストップ！[n]い、痛いです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#113:0019",
+   "speaker": "",
+   "jp": "や、やめてください！[n]真冬、これ以上は無理です。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#114:0005",
+   "speaker": "",
+   "jp": "さ、最悪です……。[n]どうしてやめてくれないんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#114:0012",
+   "speaker": "",
+   "jp": "ひ、ひどいです。[n]手伝ってくれなくていいです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#114:0019",
+   "speaker": "",
+   "jp": "い、いやです。[n]ほんとにもうやめてください！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#115:0005",
+   "speaker": "",
+   "jp": "ひ、ひどいです。[n]どうしてやめてくれないんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#115:0012",
+   "speaker": "",
+   "jp": "ぐす……、[n]もういい加減にして下さい！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#115:0019",
+   "speaker": "",
+   "jp": "やめてください！[n]これ以上は曲がらないです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#115:0026",
+   "speaker": "",
+   "jp": "こ、こんなことされたら……[n]真冬、骨折しちゃいます……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#700:0002",
+   "speaker": "杉崎鍵",
+   "jp": "違う！[n]何度言ったら分かるんだ！？[n]開脚した膝は伸ばしたままっ！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#700:0005",
+   "speaker": "杉崎鍵",
+   "jp": "妥協せずに開かねば[n]一流の柔軟アスリート失格だぞ！！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#700:0008",
+   "speaker": "椎名真冬",
+   "jp": "はい、すみません！[n]マイスター・杉崎先輩！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#700:0013",
+   "speaker": "椎名真冬",
+   "jp": "ま、真冬頑張ります！[n]よろしくお願いします！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0007",
+   "speaker": "",
+   "jp": "だ、ダメです。[n]やめてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0015",
+   "speaker": "",
+   "jp": "んん。[n]ま、待ってください！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0024",
+   "speaker": "",
+   "jp": "ああっ。[n]も、もうやめてください！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0032",
+   "speaker": "",
+   "jp": "だ、ダメです。[n]す、杉崎先輩……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0040",
+   "speaker": "",
+   "jp": "んん。[n]なんか変ですよ？　杉崎先輩。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0053",
+   "speaker": "",
+   "jp": "はぁ…はぁ…。[n]体力には自信がないのです……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0061",
+   "speaker": "",
+   "jp": "だ、ダメです。[n]真冬はそういうの嫌です。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0069",
+   "speaker": "",
+   "jp": "ああっ。[n]ひ、ひどいと思います！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0082",
+   "speaker": "",
+   "jp": "はぁ…はぁ…。[n]もう、終わりにしてください。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0090",
+   "speaker": "",
+   "jp": "んん。[n]杉崎先輩…なにを考えてるんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0098",
+   "speaker": "",
+   "jp": "ああっ。[n]真冬はこんなお願いしてません！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#890:0111",
+   "speaker": "",
+   "jp": "はぁ…はぁ…。[n]なんか…ひどくないですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#900:0005",
+   "speaker": "",
+   "jp": "せ、先輩……？[n]変なとこ、つつかないでください？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#900:0012",
+   "speaker": "",
+   "jp": "やめてください！[n]お願いしてるのは柔軟体操です！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#900:0019",
+   "speaker": "",
+   "jp": "どんと、たっち、みー！[n]そこは関係ありません！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#901:0005",
+   "speaker": "",
+   "jp": "さ、最悪です……。[n]柔軟と関係ないと思います……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#901:0012",
+   "speaker": "",
+   "jp": "も、もうやめてください！[n]柔軟体操、お、終わりです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#901:0019",
+   "speaker": "",
+   "jp": "手伝ってくれるって、嘘なんですか？[n]ひどいです、先輩っ！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#902:0005",
+   "speaker": "",
+   "jp": "そこは関係ないですから！[n]触っちゃダメですからね！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#902:0012",
+   "speaker": "",
+   "jp": "えっと……、[n]ホントに触っちゃ、やですよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#902:0019",
+   "speaker": "",
+   "jp": "どんと、たっち、みー！[n]どこ触ろうとしてるんですか！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#903:0005",
+   "speaker": "",
+   "jp": "やめてくださいね？[n]それ以上したら、真冬怒りますよ？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#903:0012",
+   "speaker": "",
+   "jp": "ホントに柔軟体操なら、[n]真冬、我慢してもいいですけど……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#903:0019",
+   "speaker": "",
+   "jp": "せ、先輩……、[n]柔軟じゃないです。ひどいです！",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#995:0005",
+   "speaker": "",
+   "jp": "あ、あのー、先輩？[n]ぼーっとしてどうしたんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#995:0012",
+   "speaker": "",
+   "jp": "ど、どうかしましたか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#995:0019",
+   "speaker": "",
+   "jp": "え、えっと……続けないんですか？",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#998:0005",
+   "speaker": "",
+   "jp": "い、いい加減にしてください！[n]ぐす……。最悪です……。",
+   "en": ""
+  },
+  {
+   "id": "Trial/PackScript18#999:0006",
+   "speaker": "",
+   "jp": "ありがとうございました！[n]これで真冬も一流の仲間入りです！",
+   "en": ""
+  }
+ ]
+}
