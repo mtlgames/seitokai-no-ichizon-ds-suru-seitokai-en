@@ -109,5 +109,8 @@ def test_codec_tokens():
     assert sc.encode("あ[n]い[c:14][c:08]A[$5B]") == "あ".encode("cp932") + b"\x1b\x01" + "い".encode("cp932") + \
         b"\x1b\x14\x1b\x08A["
     assert sc.decode(b"a\nb", lf=True) == "a[n]b" and sc.encode("a[n]b", lf=True) == b"a\nb"
+    # 1B 14 takes the next 1B xx as its argument: 1B 14 1B 01 is speed 01, not a line break (Room/0404_01:0095)
+    assert sc.decode(b"\x1b\x14\x1b\x01\x81B\x1b\x01") == "[c:14][c:01]。[n]"
+    assert sc.encode("[c:14][c:01]") == b"\x1b\x14\x1b\x01"
     with pytest.raises(ValueError):
         sc.encode("é")

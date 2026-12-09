@@ -17,6 +17,8 @@ menu_harem	date	month=4 week=2 menu=2	menu > ハーレムビジョン
 menu_nickname	date	month=4 week=2 menu=3	menu > 二つ名 (nickname cards)
 menu_option	date	month=4 week=2 menu=4	menu > オプション
 status	proc	id=18 ng=1	CProcStatus (status screen / Harem Vision, in game)
+theme_select	script	type=room idx=5 month=4 week=2 id=0x134 props=1 select=30	theme selector (議題を提案してみる) with proposal 0 open, as on 4/2
+theme_select_all	script	type=room idx=0 month=6 week=3 id=0x25d props=21111111111 select=30	theme selector in Room/0603_00 with proposals 1-10 open (6/3: proposal_data.bin allows all)
 book_character	proc	id=20 keys=120:-,8:a,200:-,8:a,200:-	Book > tab 0 (character) with its entry list
 book_face	proc	id=20 keys=120:-,8:down,30:-,8:a,200:-,8:a,200:-	Book > tab 1 (face) with its entry list
 book_voice	proc	id=20 keys=120:-,8:down,30:-,8:down,30:-,8:a,200:-,8:a,200:-	Book > tab 2 (voice) with its entry list

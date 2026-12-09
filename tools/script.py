@@ -198,7 +198,8 @@ def build_file(name: str, units) -> bytes:
 
 
 # ---- text codec ---------------------------------------------------------------------------------------------
-# Shift-JIS (cp932) and ASCII, plus control codes 1B xx: 1B 01 = "[n]" (line break), any other = "[c:XX]".
+# Shift-JIS (cp932) and ASCII, plus control codes 1B xx: 1B 01 = "[n]" (line break), any other = "[c:XX]";
+# 1B 14 1B xx is one 4-byte code (xx its argument, 01 included): "[c:14][c:XX]".
 # A byte that is not valid Shift-JIS, or a character whose cp932 round trip is not exact, = "[$XX]" / "[$XXXX]".
 # "[" in ASCII text would be ambiguous: it is written "[$5B]".
 # lf=True (arm9 strings): the line break is 0x0A instead of 1B 01, also written "[n]".
@@ -213,7 +214,10 @@ def decode(b: bytes, lf: bool = False) -> str:
             out.append("[n]")
             i += 1
         elif c == 0x1B and i + 1 < len(b):
-            out.append("[n]" if b[i + 1] == 1 else f"[c:{b[i + 1]:02X}]")
+            # 1B 14 takes the next 1B xx as its argument (the layout parser 0x02072668 copies all 4 bytes as one
+            # token), so 1B 14 1B 01 is "[c:14][c:01]", not a line break
+            arg = i >= 2 and b[i - 2] == 0x1B and b[i - 1] == 0x14
+            out.append("[n]" if b[i + 1] == 1 and not arg else f"[c:{b[i + 1]:02X}]")
             i += 2
         elif 0x20 <= c <= 0x7E:
             out.append("[$5B]" if c == 0x5B else chr(c))

@@ -68,9 +68,15 @@ and forces state 6 on landing; the first notice then waits for A (docs/boxes/unl
 Theme select (op 7B CScriptSetThemeSelect, handler 0x0202E10C, in 21 Room scripts): builds a 0x158-byte selector
 (ctor 0x0208A43C) at [AdvTalk+0x1318], loads `Proposal/proposal_data.bin` (u32 36 weeks, u32 11; a byte per
 proposal per week, week index from 0x02022224/48) and `proposal_str.bin` (0x0208A510), sets it up on the AdvTalk
-layers (0x0208B418). Reached by warp (room_0402_05, f1613) the bottom screen stays black and draws no NNS text until
-a key moves on to the next script: the proposal list has not been seen yet (proposal_slogan / proposal_aside boxes
-unmeasured).
+layers (0x0208B418). The list (sel +0x100, count +0x104) holds proposal i when proposal_data.bin allows it this week
+(week index = (month-4)*4 + week-1, byte 1 or 2) and its state byte **play +0x450+i** (getter 0x02022158, setter
+0x02022170) is 1, and for i > 0 also proposal 0's byte is 2 (0 closed, 1 open, 2 done: guess for 2); the last
+proposal (10, やっぱりやめる) is always added. A list of only that entry sets sel +0x154 = 1 and the selector closes in 3
+frames (0x0208ABBC), which is what a plain warp to room_0402_05 showed. Warped in, the bottom screen also stays at
+full black brightness (the map's fade-in is skipped). Scenes: `theme_select` (4/2, props=1) and `theme_select_all`
+(Room/0603_00 on 6/3, proposals 1-10): warp.lua `props=` writes the state bytes, `select=N` mashes A until
+[AdvTalk +0x1318] is non-zero and then holds both brightness registers at 0. Probe: `tools/lua/themelog.lua`.
+Layout: slogan list (4 rows, scrolls) above a 2-line aside box, both on the bottom screen (docs/boxes.tsv).
 
 ## Script opcodes: `tools/opnames.py` (all 204 named from RTTI)
 

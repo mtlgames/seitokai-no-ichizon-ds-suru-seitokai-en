@@ -43,6 +43,11 @@ EXTRA = [
     # Switching straight to procs 7, 9, 12, 21, 22 in game leaves the top screen as garbage (VRAM not set up the
     # way the menu does): use the menu_* scenes. Status (18) switches cleanly.
     ("status", "proc", "id=18 ng=1", "CProcStatus (status screen / Harem Vision, in game)"),
+    # Theme selector (op 7B in Room/0402_05 cmd 213): lists only open proposals (play +0x450, docs/re/state.md)
+    ("theme_select", "script", "type=room idx=5 month=4 week=2 id=0x134 props=1 select=30",
+     "theme selector (議題を提案してみる) with proposal 0 open, as on 4/2"),
+    ("theme_select_all", "script", "type=room idx=0 month=6 week=3 id=0x25d props=21111111111 select=30",
+     "theme selector in Room/0603_00 with proposals 1-10 open (6/3: proposal_data.bin allows all)"),
 ]
 # The map screen (CProcAdvMapMove, proc 5) of every week that has room scripts: New Game started on that week.
 # List screens opened on an entry (keys= runs after landing; tools/debug/warp.lua).

@@ -69,7 +69,7 @@ Str        u8 len, char[len] (Shift-JIS, no terminator; 255 bytes max. Longest J
 | Code | Text form | Count | Meaning |
 |---|---|---|---|
 | `1B 01` | `[n]` | 16,427 | line break (verified: matches the on-screen breaks of Week/000 lines) |
-| `1B 14` + `1B nn` | `[c:14][c:nn]` | 41 | always followed by another code (nn 04-10): **guess** text speed / pause length |
+| `1B 14` + `1B nn` | `[c:14][c:nn]` | 41 | one 4-byte code, nn its argument (01, 03-10; verified: the layout parser 0x02072668 copies the 4 bytes as one token, so `1B 14 1B 01` is not a line break: Room/0404_01:0095, Room/1002_00:0193). **Guess** text speed |
 | `1B 03` ... `1B 02` | `[c:03]..[c:02]` | 3/2 | wraps a word (美**少女**): **guess** colour or emphasis on/off |
 | `1B 15`, `1B 16` | `[c:15]`, `[c:16]` | 5 each | at line end; **guess** shake / effect |
 

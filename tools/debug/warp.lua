@@ -9,6 +9,8 @@
 -- Scene kinds (column 2 of scenes.tsv; params in column 3 as key=value, space separated):
 --   title   [unlock=1]    stop at the title menu; unlock=1 sets the flags for its extra items
 --   boot    at=N          no warp: just the boot, proof shot at frame N (first-boot save formatting with sav=none)
+-- Script kind: props=DIGITS sets the proposal states (play +0x450..), select=N presses A every N frames until the
+-- theme selector (op 7B) opens, then keys= run from there and the proof shot follows them (120 frames with no keys).
 -- Any kind: keys=N:btn,N:btn.. presses after landing (proof shot 60 frames after the last); sav=NAME is read by
 -- warp_all.py, which boots with work/saves/NAME.dsv (default blank.dsv; tools/debug/make_saves.py makes them).
 --   script  type=week|room|theme|chara|extra idx=N [month= week= theme= chara= ca= cb=]
@@ -60,7 +62,7 @@ local function keys_len(k)
   for c in (k or ""):gmatch("(%d+):") do n = n + tonumber(c) end
   return n
 end
-local proof = PROOF or sc.p.at or (sc.p.keys and keys_len(sc.p.keys) + 60) or ((sc.kind == "script" or sc.kind == "newgame") and 800 or sc.p.menu and 700 or 240)
+local proof = sc.p.select and 1e9 or PROOF or sc.p.at or (sc.p.keys and keys_len(sc.p.keys) + 60) or ((sc.kind == "script" or sc.kind == "newgame") and 800 or sc.p.menu and 700 or 240)
 local state = "boot"          -- boot -> title -> newgame -> armed -> landed
 local title_at, landed_at = nil, nil
 
@@ -93,6 +95,13 @@ local function apply_script()
     memory.writebyte(G + 0x513C, p.cb or 3)
   end
   if t == 6 then memory.writeword(G + 0x5434, p.idx or 0) end
+  if p.props then
+    -- proposal states, a digit per proposal 0..10 (play +0x450+i: 0 closed, 1 open, 2 done). The theme selector
+    -- (op 7B) lists proposal 0 if its byte is 1, any other if its byte is 1 and proposal 0's is 2, and only those
+    -- proposal_data.bin allows in the current week; a list of just the last entry closes at once (docs/re/state.md)
+    local s = tostring(p.props)
+    for i = 1, #s do memory.writebyte(P + 0x450 + i - 1, tonumber(s:sub(i, i))) end
+  end
 end
 
 L.on_frame(function(f)
@@ -171,7 +180,7 @@ L.on_frame(function(f)
       end
     end
   elseif state == "landed" then
-    if f == landed_at + 1 and (AFTER or sc.p.menu or sc.p.keys) then
+    if f == landed_at + 1 and (AFTER or sc.p.menu or (sc.p.keys and not sc.p.select)) then
       -- keys=120:-,8:a,200:- in scenes.tsv is the same as AFTER='120 -;8 a;200 -'
       local seq = AFTER or (sc.p.keys and sc.p.keys:gsub(":", " "):gsub(",", ";"))
       if sc.p.menu then
@@ -192,6 +201,31 @@ L.on_frame(function(f)
       if sc.p.id and tonumber(sc.p.id) ~= id then
         L.log(string.format("WARP_FAIL script id 0x%X, expected 0x%X", id, sc.p.id))
         L.fail(string.format("%s: loaded script id 0x%X, expected 0x%X", sc.name, id, sc.p.id))
+      end
+    end
+    if sc.p.select then
+      -- page through the script with A every <select> frames until the theme selector (op 7B) opens: its object
+      -- sits at AdvTalk +0x1318 while it is up; then stop pressing, shoot it and run keys= from there
+      if not sc.sel_at then
+        if memory.readdword(memory.readdword(PROC_OBJ) + 0x1318) ~= 0 then
+          sc.sel_at = f; L.log("WARP_THEME_SELECT f" .. f)
+          proof = f - landed_at + (sc.p.keys and keys_len(sc.p.keys) + 60 or 120)
+          if sc.p.keys then
+            for step in sc.p.keys:gmatch("[^,]+") do
+              local n, b = step:match("^(%d+):(%S+)$")
+              L.press(b, tonumber(n))
+            end
+          end
+        elseif f - landed_at > 4000 then
+          L.fail(sc.name .. ": no theme selector within 4000 frames")
+        elseif (f - landed_at) % sc.p.select == 0 then
+          L.press("a", 6)
+        end
+      else
+        -- warped in, the selector's screen stays at full black brightness (the game's fade-in from the map is
+        -- skipped): hold both master brightness registers at 0 while it is up
+        memory.writeword(0x0400006C, 0)
+        memory.writeword(0x0400106C, 0)
       end
     end
     if MASH_TEXT and (f - landed_at) % MASH_TEXT == 0 then L.press("a", 6) end
