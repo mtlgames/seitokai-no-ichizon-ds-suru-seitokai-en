@@ -5,499 +5,582 @@
    "id": "Chara/25/01_3_000:0019",
    "speaker": "宇宙巡",
    "jp": "杉崎……[n]最近、変なの。",
-   "en": ""
+   "en": "Sugisaki...[n]Lately, something's weird.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0022",
    "speaker": "杉崎鍵",
    "jp": "山口さん家のツトム君がか？[n]ん、巡のこと？　おまえが変なのは[n]今に始まったことじゃねーだろ？",
-   "en": ""
+   "en": "Like Tsutomu-kun in that kids' song?[n]Oh, you mean you, Meguru? You being[n]weird is nothing new, is it?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0027",
    "speaker": "宇宙巡",
    "jp": "視線を……感じる。",
-   "en": ""
+   "en": "I can feel... eyes on me.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0032",
    "speaker": "杉崎鍵",
    "jp": "（ツッコミ無し！？[n]　ぼ、ボケが弱かったか！？）",
-   "en": ""
+   "en": "(No retort!?[n]W-was my gag too weak!?)",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0035",
    "speaker": "杉崎鍵",
    "jp": "刻が……見える。[n]みたいな感じか？",
-   "en": ""
+   "en": "\"I can see... time.\"[n]Something like that?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0038",
    "speaker": "宇宙巡",
    "jp": "誰かが……私を見てる？[n]この、アイドルの私を？",
-   "en": ""
+   "en": "Someone... is watching me?[n]Me, the idol?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0041",
    "speaker": "杉崎鍵",
    "jp": "（スルー再び！！？[n]　な、ならばリアクション芸人ばりの[n]　反応をもって……）",
-   "en": ""
+   "en": "(Ignored again!!?[n]Th-then I'll react like a pro[n]reaction comedian...)",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0045",
    "speaker": "杉崎鍵",
    "jp": "な、なんだってーー！？[n]では巡のアイドル進出は……宇宙人の[n]地球侵略の第一歩だったのかー！？",
-   "en": ""
+   "en": "Wh-what did you saaay!?[n]Then your idol debut was... the first step[n]of an alien invasion of Earth!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0051",
    "speaker": "宇宙巡",
    "jp": "ま、まさか！？[n]つけられてる！！？",
-   "en": ""
+   "en": "N-no way!?[n]Am I being followed!!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0055",
    "speaker": "杉崎鍵",
    "jp": "お～い、巡さ～ん、[n]無視ですか～？　シカトですか～？[n]今はそういうキャンペーン中ですか～？",
-   "en": ""
+   "en": "Hellooo, Meguru-saaan, are you[n]ignoring me~? Giving me the cold[n]shoulder~? Is that a campaign of yours~?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0059",
    "speaker": "宇宙巡",
    "jp": "あぁ！[n]なんてことなの！[n]杉崎、私怖いわ！！",
-   "en": ""
+   "en": "Ah![n]How could this happen![n]Sugisaki, I'm scared!!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0062",
    "speaker": "杉崎鍵",
    "jp": "巡……自分の世界に浸るのはイイが[n]もう少し空気読め。",
-   "en": ""
+   "en": "Meguru... getting lost in your own[n]world is fine, but read the room a bit.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0067",
    "speaker": "宇宙巡",
    "jp": "杉崎、学園のアイドルのピンチなのよ！[n]心配じゃないの？　心配でしょ！？[n]いいえ、心配に違いないはずよ！！？",
-   "en": ""
+   "en": "Sugisaki, the school idol is in danger![n]Aren't you worried? You are, right!?[n]No, you must be worried!!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0071",
    "speaker": "杉崎鍵",
    "jp": "正確には、[n]『偶然アイドルになった学園の一生徒』[n]だけどな。",
-   "en": ""
+   "en": "Technically, you're \"an ordinary[n]student who happened to become an idol,\"[n]though.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0076",
    "speaker": "宇宙巡",
    "jp": "あぁ……私の罪な美貌が[n]若者の旺盛な欲望を刺激して[n]人生まで狂わせてしまったのね！",
-   "en": ""
+   "en": "Ah... my sinful beauty has stirred[n]a young man's eager desires and[n]ruined his whole life!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0080",
    "speaker": "杉崎鍵",
    "jp": "聞けよ！[n]この学園内に巡に付きまとおうなんて[n]猛者はいねーって！",
-   "en": ""
+   "en": "Listen to me![n]Nobody at this school is brave enough[n]to stalk you!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0084",
    "speaker": "宇宙巡",
    "jp": "ああっ！　極限まで高めた麗しさが、[n]遂に他校の生徒まで虜にしたなんて……[n]なんて……なんて罪な女なの、私は！",
-   "en": ""
+   "en": "Ahh! My beauty, honed to its limit, has[n]finally captivated other schools' boys...[n]What... what a sinful woman I am!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0088",
    "speaker": "杉崎鍵",
    "jp": "アイドルなのに、そんな[n]『界隈で評判な一般美人女子高生』[n]くらいの評価でも満足なんだ……。",
-   "en": ""
+   "en": "You're an idol, and you're happy being[n]rated like \"a high school beauty famous[n]around the neighborhood\"...?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0092",
    "speaker": "宇宙巡",
    "jp": "けど、これで確信したわ。[n]いつそういう男が現れても大丈夫な[n]ようにストーカー対策は必要ね！",
-   "en": ""
+   "en": "But now I'm sure. I need stalker[n]countermeasures, so I'm ready whenever[n]a guy like that shows up!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0096",
    "speaker": "杉崎鍵",
    "jp": "今までの、全部想像かよ！？",
-   "en": ""
+   "en": "So that whole thing was imaginary!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0100",
    "speaker": "宇宙巡",
    "jp": "シミュレーションよ！[n]結果、私の魅力が危険すぎることが[n]再認識されたわ！",
-   "en": ""
+   "en": "It was a simulation![n]And it confirmed once again that[n]my charm is way too dangerous!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0103",
    "speaker": "杉崎鍵",
    "jp": "どれほど杜撰な分析だよ！？[n]ってか、どんだけ暇なんだよ！",
-   "en": ""
+   "en": "How sloppy is that analysis!?[n]And how much free time do you have!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0108",
    "speaker": "宇宙巡",
    "jp": "そういうわけだから、杉崎。[n]私を欲望渦巻く魔の手から救う為に[n]ストーカー対策を考えて頂戴。",
-   "en": ""
+   "en": "So that's that, Sugisaki. To save me[n]from the clutches of swirling desire,[n]come up with stalker countermeasures.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0112",
    "speaker": "杉崎鍵",
    "jp": "存在もしないストーカーの[n]何を対策するってんだ！？",
-   "en": ""
+   "en": "Countermeasures against what?[n]The stalker doesn't even exist!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0116",
    "speaker": "宇宙巡",
    "jp": "グダグダ言わない！[n]私という学園の至宝を[n]汚さないためなんだから！",
-   "en": ""
+   "en": "No whining![n]It's to keep me, the school's treasure,[n]from being sullied!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0119",
    "speaker": "杉崎鍵",
    "jp": "俺じゃなくても、守や中目黒だって[n]いるじゃねーか！",
-   "en": ""
+   "en": "It doesn't have to be me![n]There's Mamoru, and Nakameguro too!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0123",
    "speaker": "宇宙巡",
    "jp": "守は男として微妙。[n]善樹は、あいつ自身が[n]ストーカーの素質十分。",
-   "en": ""
+   "en": "Mamoru's iffy as a man.[n]And Zenki has plenty of stalker[n]potential himself.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0126",
    "speaker": "杉崎鍵",
    "jp": "実の弟とクラスメイトを[n]バッサリ斬り捨てやがった！",
-   "en": ""
+   "en": "She just cut down her own brother[n]and her classmate in one stroke!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0131",
    "speaker": "宇宙巡",
    "jp": "というわけで杉崎が最後の砦よ！",
-   "en": ""
+   "en": "So you're my last fortress, Sugisaki!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0135",
    "speaker": "杉崎鍵",
    "jp": "他の砦は戦闘前に[n]おまえが陥落させたんだろ！",
-   "en": ""
+   "en": "Because you took down the other[n]fortresses before the battle even started!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0138",
    "speaker": "杉崎鍵",
    "jp": "（だが……これ以上は[n]　なに言っても無駄っぽいな）",
-   "en": ""
+   "en": "(But... looks like nothing I say[n]will get through now.)",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0141",
    "speaker": "杉崎鍵",
    "jp": "わかったよ！[n]考えりゃイイんだろ、考えりゃ！[n]そうだな……。",
-   "en": ""
+   "en": "Fine![n]I just have to think of something, right!?[n]Let's see...",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0144.c0",
    "kind": "choice",
    "jp": "見た目の矯正だな！",
-   "en": ""
+   "en": "Change your look!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0144.c1",
    "kind": "choice",
    "jp": "囲い込み作戦だな！",
-   "en": ""
+   "en": "Keep your enemies closer!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0144.c2",
    "kind": "choice",
    "jp": "いざって時は俺が守ってやる！",
-   "en": ""
+   "en": "I'll protect you if need be!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0148",
    "speaker": "宇宙巡",
    "jp": "見た目？",
-   "en": ""
+   "en": "My look?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0151",
    "speaker": "杉崎鍵",
    "jp": "そうだ！　まずは第一段階として[n]『目立たない格好！』[n]これが一番だ！",
-   "en": ""
+   "en": "Right! Step one:[n]\"an outfit that doesn't stand out!\"[n]That's the best way!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0154",
    "speaker": "宇宙巡",
    "jp": "目立たない格好ねぇ。",
-   "en": ""
+   "en": "An outfit that doesn't stand out, huh.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0157",
    "speaker": "杉崎鍵",
    "jp": "まず髪型は、お下げかオカッパ！[n]瓶底メガネに、そばかすメイク、[n]極めつけは制服も長スカートに！！",
-   "en": ""
+   "en": "First, hair in braids or a bowl cut![n]Coke-bottle glasses, freckle makeup,[n]and to top it off, a long uniform skirt!!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0161",
    "speaker": "宇宙巡",
    "jp": "却下。",
-   "en": ""
+   "en": "Rejected.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0164",
    "speaker": "杉崎鍵",
    "jp": "なんでだよ！？　その格好してりゃ、[n]ストーカーの心配なんて、[n]たちどころになくなるだろ！？",
-   "en": ""
+   "en": "Why!? Dress like that, and[n]your stalker worries would[n]vanish in an instant!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0167",
    "speaker": "杉崎鍵",
    "jp": "アイドルとしてのプライドが[n]許さないのかもしれないが、[n]こんなときくらい我慢しろよな。",
-   "en": ""
+   "en": "Maybe your pride as an idol[n]won't allow it, but suck it up[n]at a time like this.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0172",
    "speaker": "宇宙巡",
    "jp": "そんなこざかしい手で[n]私の魅力が隠しきれるわけ[n]ないじゃない！",
-   "en": ""
+   "en": "As if a petty trick like that[n]could ever hide all my charm!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0177",
    "speaker": "杉崎鍵",
    "jp": "どこまでポジティブなんだよ！？",
-   "en": ""
+   "en": "How positive can you get!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0182",
    "speaker": "宇宙巡",
    "jp": "どんなに隠そうと[n]わかる人にはわかってしまうのよ。[n]……本当の魅力っていうのはね。",
-   "en": ""
+   "en": "No matter how you hide it,[n]those who can see will see it.[n]...True charm, that is.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0185",
    "speaker": "杉崎鍵",
    "jp": "ストーカーごときに[n]どんな眼力、要求してるんだ！？",
-   "en": ""
+   "en": "What kind of keen eye are you[n]expecting from a mere stalker!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0189",
    "speaker": "宇宙巡",
    "jp": "私をストーカーするという時点で[n]敵の眼力は大したもののはずよ？",
-   "en": ""
+   "en": "If they're stalking ME, the enemy[n]must have a pretty keen eye, right?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0192",
    "speaker": "杉崎鍵",
    "jp": "なにを認め合った雰囲気[n]かもしだしてんだよ！？[n]相手は犯罪行為してるんだぞ、一応！",
-   "en": ""
+   "en": "Why are you giving off this[n]mutual-respect vibe!? They're[n]committing a crime, technically!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0197",
    "speaker": "宇宙巡",
    "jp": "ふふっ……。[n]あなたの眼力には一目置いていたのよ。[n]以前から……。",
-   "en": ""
+   "en": "Ufufu...[n]I've always respected your keen eye.[n]For a long time now...",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0201",
    "speaker": "杉崎鍵",
    "jp": "俺か？　俺がストーカーなのか？[n]いつそんなフラグ立ったんだよ！？",
-   "en": ""
+   "en": "Me? I'm the stalker?[n]When did that flag get raised!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0208",
    "speaker": "宇宙巡",
    "jp": "囲い込み？",
-   "en": ""
+   "en": "Keep them closer?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0211",
    "speaker": "杉崎鍵",
    "jp": "そう、発想の転換だ！[n]まずは巡がストーカーに対して、[n]あえて近づくんだ！",
-   "en": ""
+   "en": "Yeah, flip the idea around![n]First, you deliberately get close[n]to the stalker, Meguru!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0215",
    "speaker": "宇宙巡",
    "jp": "私が？",
-   "en": ""
+   "en": "Me?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0218",
    "speaker": "杉崎鍵",
    "jp": "ストーカーと親密になり[n]巡の内面を知るにつれ、ストーカーは[n]巡への妙な勘違いを修正するはずだ！",
-   "en": ""
+   "en": "As the stalker gets close to you and[n]learns what you're like inside, he's sure[n]to correct his weird delusions about you!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0221",
    "speaker": "杉崎鍵",
    "jp": "そして、ストーカーと巡の関係が[n]友人関係に達した頃、ストーカーは[n]巡への興味を完全に失ってるだろう！！",
-   "en": ""
+   "en": "And once you and the stalker become[n]friends, he'll have lost all[n]interest in you!!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0226",
    "speaker": "宇宙巡",
    "jp": "そんなことしたら[n]相手の欲望が更に加速するでしょ！？",
-   "en": ""
+   "en": "If I did that, his desires[n]would just speed up even more!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0230",
    "speaker": "杉崎鍵",
    "jp": "保証する、[n]それは絶対に有り得ない！！",
-   "en": ""
+   "en": "I guarantee it,[n]that will NEVER happen!!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0234",
    "speaker": "宇宙巡",
    "jp": "あぁ！　なんて罪作りな私！[n]そうやって、第二、第三の杉崎が[n]生まれていってしまうのね！",
-   "en": ""
+   "en": "Ah! What a sinful woman I am![n]And that's how a second and third[n]Sugisaki will be born!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0238",
    "speaker": "杉崎鍵",
    "jp": "いつから俺が[n]ストーカーになったんだーー！？",
-   "en": ""
+   "en": "Since when[n]am I a stalker!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0245",
    "speaker": "宇宙巡",
    "jp": "え……杉崎……？",
-   "en": ""
+   "en": "Huh... Sugisaki...?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0248",
    "speaker": "杉崎鍵",
    "jp": "まぁ、どこまでできるかわからないけど[n]俺も男だ！　困ってる女の子を見て[n]ほっとくわけにはいかないからな！",
-   "en": ""
+   "en": "Well, I don't know how much I can do,[n]but I'm a man! I can't just leave[n]a girl in trouble alone!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0252",
    "speaker": "宇宙巡",
    "jp": "あ、あり……がと。",
-   "en": ""
+   "en": "Th-thank... you.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0256",
    "speaker": "杉崎鍵",
    "jp": "そんなにかしこまらなくてもいい。[n]『クラスメイト』なんだから[n]『友達』が手を貸すのは当たり前だろ！",
-   "en": ""
+   "en": "No need to get all formal.[n]We're \"classmates,\" so of course[n]a \"friend\" lends a hand!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0273",
    "speaker": "宇宙巡",
    "jp": "クラスメイト……友達……[n]杉崎にとっての……私は……。",
-   "en": ""
+   "en": "Classmates... friends...[n]To Sugisaki... I'm just...",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0276",
    "speaker": "杉崎鍵",
    "jp": "それに、そもそもストーカー話自体[n]巡の有り得ない妄想だもんな。",
-   "en": ""
+   "en": "Besides, this whole stalker thing is[n]one of your impossible delusions anyway.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0286",
    "speaker": "宇宙巡",
    "jp": "……。",
-   "en": ""
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0290",
    "speaker": "杉崎鍵",
    "jp": "こんな『ガサツ』で『攻撃的』なヤツに[n]ストーカーなんてしようもんなら[n]命が幾つあっても足りないしな。",
-   "en": ""
+   "en": "Anyone who tried to stalk someone[n]so \"crude\" and \"aggressive\" would need[n]more lives than a cat.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0306",
    "speaker": "宇宙巡",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0310",
    "speaker": "杉崎鍵",
    "jp": "とは言え、巡だって『一応』女の子……[n]ん？　どうした、黙りこくって？",
-   "en": ""
+   "en": "That said, Meguru, you're \"technically\"[n]a girl... Hm? What's wrong, why so quiet?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0317",
    "speaker": "宇宙巡",
    "jp": "黙って聞いてりゃ、言いたい放題……[n]ふ……っざけんなーー！！",
-   "en": ""
+   "en": "I keep quiet, and you just say whatever[n]you want... Don't you DARE mess with me!!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0322",
    "speaker": "杉崎鍵",
    "jp": "ぬぉ！？[n]いきなり、どうしたんだよ！？",
-   "en": ""
+   "en": "Whoa!?[n]What's gotten into you all of a sudden!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0325",
    "speaker": "宇宙巡",
    "jp": "私は、杉崎が犯罪に走っても[n]捕まったとしても絶～っ対に[n]手を差し伸べないからね！！",
-   "en": ""
+   "en": "Even if you turn to crime and get[n]caught, Sugisaki, I will NEVER[n]lend you a hand!!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0328",
    "speaker": "杉崎鍵",
    "jp": "なに軽く怒髪天を突いてるんだよ！？[n]それに、なんで俺は[n]加害者側になってるんだ！？",
-   "en": ""
+   "en": "Why are you blowing your top so casually!?[n]And why am I suddenly[n]the criminal here!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0331",
    "speaker": "宇宙巡",
    "jp": "杉崎なんて軽く無期懲役か[n]打ち首獄門になっちゃえばいいのよ！",
-   "en": ""
+   "en": "Sugisaki, you should just get life[n]in prison, or beheaded with your[n]head on display!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0334",
    "speaker": "杉崎鍵",
    "jp": "うぉい！[n]なんで幕府に裁かれてんだよ、俺！？",
-   "en": ""
+   "en": "Hey![n]Why am I being judged by the shogunate!?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0339",
    "speaker": "宇宙巡",
    "jp": "やっぱり杉崎なんかに[n]相談するんじゃなかった！",
-   "en": ""
+   "en": "I knew I shouldn't have asked[n]someone like you, Sugisaki!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0347",
    "speaker": "杉崎鍵",
    "jp": "お、おい、巡！？[n]……なん、だったんだ……？",
-   "en": ""
+   "en": "H-hey, Meguru!?[n]...What... was that about...?",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0354",
    "speaker": "宇宙巡",
    "jp": "隠さなくてもいいのよ。[n]本当は私、気付いてたの。[n]杉崎のその、熱く怪しい視線に。",
-   "en": ""
+   "en": "You don't have to hide it.[n]Actually, I noticed. That hot,[n]shady gaze of yours, Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0357",
    "speaker": "杉崎鍵",
    "jp": "いやいや、目配せひとつ送ってないし！",
-   "en": ""
+   "en": "No no, I haven't even winked at you!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0362",
    "speaker": "宇宙巡",
    "jp": "杉崎の愛の形をそこまで[n]歪ませてしまったのも、私のせい……[n]あぁ、どこまでも罪なのね、私って！！",
-   "en": ""
+   "en": "I'm the reason your love got so[n]twisted, Sugisaki... Ahh, my sins[n]know no bounds!!",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0366",
    "speaker": "杉崎鍵",
    "jp": "（面倒くさそうだし[n]　帰るとするか……）",
-   "en": ""
+   "en": "(This looks like a pain.[n]Guess I'll head home...)",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0382",
    "speaker": "宇宙巡",
    "jp": "でも大丈夫！[n]どんなに歪んでいても[n]それが杉崎なんだものねΩ",
-   "en": ""
+   "en": "But it's okay![n]No matter how twisted you are,[n]that's just who you are, SugisakiΩ",
+   "status": "done"
   },
   {
    "id": "Chara/25/01_3_000:0385",
    "speaker": "宇宙巡",
    "jp": "私は、そんな杉崎でも、[n]海のように広い心で……って[n]どこ行ったのよーー、杉崎ーー！！",
-   "en": ""
+   "en": "Even a Sugisaki like that, I'll accept[n]with a heart as wide as the sea... Hey,[n]where'd you gooo, Sugisakiii!!",
+   "status": "done"
   }
  ]
 }

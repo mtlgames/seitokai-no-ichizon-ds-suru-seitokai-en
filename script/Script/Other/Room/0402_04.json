@@ -335,229 +335,267 @@
    "id": "Other/Room/0402_04:0323",
    "speaker": "真儀瑠紗鳥",
    "jp": "（ちなみに、こんな画面のときは[n]　Ｌボタンを押してみろ。[n]　メモ機能を呼び出せる）",
-   "en": ""
+   "en": "(By the way, on a screen like this,[n]try pressing the L Button.[n]It brings up the memo function.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0326",
    "speaker": "真儀瑠紗鳥",
    "jp": "（線の太さや色なんかも[n]　変えてメモれるから、）",
-   "en": ""
+   "en": "(You can change the line thickness[n]and color while you take notes,)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0329",
    "speaker": "真儀瑠紗鳥",
    "jp": "（あとで説明する[n]　『議事録作成』パートなんかで[n]　役にたつだろう）",
-   "en": ""
+   "en": "(so it'll come in handy in things[n]like the \"Minutes\" Part,[n]which I'll explain later.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0332",
    "speaker": "真儀瑠紗鳥",
    "jp": "（…落書きばかりしてて[n]　会議をサボるんじゃないぞ）",
-   "en": ""
+   "en": "(...And don't go skipping the meeting[n]just to doodle.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0335",
    "speaker": "杉崎鍵",
    "jp": "（と、当然です！[n]　こっそり三目並べで遊ぼうなんて[n]　思ってません！）",
-   "en": ""
+   "en": "(O-of course not! I'd never dream[n]of sneaking in a game of[n]tic-tac-toe!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0338",
    "speaker": "真儀瑠紗鳥",
    "jp": "（……まぁいい。好きに使ってみろ）",
-   "en": ""
+   "en": "(......Fine, whatever.[n]Use it however you like.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0355",
    "speaker": "杉崎鍵",
    "jp": "（知ってます。ただ、[n]　先生とはめったにないから、[n]　ちょっとボケてみただけです）",
-   "en": ""
+   "en": "(I know. It's just, I hardly ever[n]get to do this with you, Sensei,[n]so I thought I'd play dumb a bit.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0359",
    "speaker": "真儀瑠紗鳥",
    "jp": "（そうか、ならば説明はいらんな）",
-   "en": ""
+   "en": "(I see. Then no explanation needed.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0363",
    "speaker": "杉崎鍵",
    "jp": "（はい、[n]　ありがとうございます）",
-   "en": ""
+   "en": "(Right. Thank you very much.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0369",
    "speaker": "真儀瑠紗鳥",
    "jp": "（あ、そうだ。[n]　ついでに『杉崎提案』について[n]　説明しておこうか？）",
-   "en": ""
+   "en": "(Oh, that's right. While I'm at it,[n]shall I explain the[n]\"Sugisaki Proposal\"?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0372.c0",
    "kind": "choice",
    "jp": "お願いします",
-   "en": ""
+   "en": "Please do",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0372.c1",
    "kind": "choice",
    "jp": "知ってます",
-   "en": ""
+   "en": "I know already",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0374",
    "speaker": "杉崎鍵",
    "jp": "（お願いします）",
-   "en": ""
+   "en": "(Please do.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0377",
    "speaker": "真儀瑠紗鳥",
    "jp": "（よかろう。[n]　『杉崎提案』というのは、要するに[n]　おまえから議題をふることだ）",
-   "en": ""
+   "en": "(Very well. The \"Sugisaki Proposal\"[n]simply means you're the one[n]who brings up the topic.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0382",
    "speaker": "真儀瑠紗鳥",
    "jp": "（その日の駄弁りパートの話題を[n]　変えたい時に使用するんだ）",
-   "en": ""
+   "en": "(You use it when you want to change[n]the subject of that day's[n]Chatter Part.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0385",
    "speaker": "真儀瑠紗鳥",
    "jp": "（提案の仕方は、難しいもんじゃない。[n]　画面の指示に従って選択するだけだ）",
-   "en": ""
+   "en": "(Proposing isn't hard. You just[n]follow the on-screen instructions[n]and pick.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0388",
    "speaker": "杉崎鍵",
    "jp": "（あ、手を抜きましたね）",
-   "en": ""
+   "en": "(Ah, you cut corners there.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0392",
    "speaker": "真儀瑠紗鳥",
    "jp": "（うるさい。本当に簡単なんだ。[n]　今日このあと、そういう機会も[n]　あるだろうから試してみろ）",
-   "en": ""
+   "en": "(Shut up. It really is that easy.[n]You'll get a chance later today,[n]so try it out.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0397",
    "speaker": "真儀瑠紗鳥",
    "jp": "（ただ、提案できる議題は[n]　ストック制になっている）",
-   "en": ""
+   "en": "(However, the topics you can propose[n]work on a stock system.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0400",
    "speaker": "真儀瑠紗鳥",
    "jp": "（当然、ストックがあるときにしか[n]　提案することはできないぞ）",
-   "en": ""
+   "en": "(Naturally, you can only propose[n]when you have some in stock.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0403",
    "speaker": "杉崎鍵",
    "jp": "（ストックはどうすれば[n]　増えるんですか？）",
-   "en": ""
+   "en": "(How do I get more in stock?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0407",
    "speaker": "真儀瑠紗鳥",
    "jp": "（イベントをこなしたり、[n]　ゲーム進行によって入手できる）",
-   "en": ""
+   "en": "(You get them by clearing events[n]and as the game progresses.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0411",
    "speaker": "真儀瑠紗鳥",
    "jp": "（最初から一つだけは持っているから、[n]　それをいつ提案するかは[n]　おまえの自由だ。ただし……）",
-   "en": ""
+   "en": "(You start with just one, and when[n]you propose it is up to you.[n]However...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0415",
    "speaker": "真儀瑠紗鳥",
    "jp": "（一度提案すると、その議題は[n]　もう使用できないことと……）",
-   "en": ""
+   "en": "(Once you propose a topic,[n]you can't use it again, and...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0418",
    "speaker": "真儀瑠紗鳥",
    "jp": "（その日の元の議題には二度と[n]　戻れないことに気をつけろ）",
-   "en": ""
+   "en": "(you can never go back to that[n]day's original topic. Keep that[n]in mind.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0422",
    "speaker": "真儀瑠紗鳥",
    "jp": "（ま、これだけ言ってわからないなら[n]　説明書なりネットの攻略サイトなり[n]　見てみることだな）",
-   "en": ""
+   "en": "(Well, if you still don't get it[n]after all that, go read the manual[n]or some strategy site online.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0425",
    "speaker": "杉崎鍵",
    "jp": "（あ、ついに説明を[n]　一般プレイヤーに頼りましたね）",
-   "en": ""
+   "en": "(Ah, you finally handed the[n]explaining off to the players.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0428",
    "speaker": "真儀瑠紗鳥",
    "jp": "（うるさいな。[n]　これ以上私に甘える気か？）",
-   "en": ""
+   "en": "(Shut up.[n]You want to lean on me even more?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0432",
    "speaker": "杉崎鍵",
    "jp": "（いえ、甘えるというか……[n]　なんでもないです。[n]　ありがとうございました）",
-   "en": ""
+   "en": "(No, it's not leaning so much as...[n]Never mind.[n]Thank you very much.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0440",
    "speaker": "杉崎鍵",
    "jp": "（知ってます）",
-   "en": ""
+   "en": "(I know already.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0444",
    "speaker": "真儀瑠紗鳥",
    "jp": "（なんだ、つまらんな。[n]　驚愕の新機能が開放されたのに[n]　大して興味もないか）",
-   "en": ""
+   "en": "(Hmph, how boring. An astonishing[n]new feature just unlocked and[n]you couldn't care less?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0448",
    "speaker": "杉崎鍵",
    "jp": "（ええっ！？）",
-   "en": ""
+   "en": "(Whaaat!?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0452",
    "speaker": "真儀瑠紗鳥",
    "jp": "（冗談だ）",
-   "en": ""
+   "en": "(Kidding.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0477",
    "speaker": "真儀瑠紗鳥",
    "jp": "……では、私は職員室へ戻る。",
-   "en": ""
+   "en": "......Well then, I'm heading back[n]to the staff room.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0482",
    "speaker": "桜野くりむ",
    "jp": "えっ、[n]なにか用事があったんじゃ？",
-   "en": ""
+   "en": "Huh?[n]Didn't you come here for something?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0488",
    "speaker": "真儀瑠紗鳥",
    "jp": "おまえらがダラダラやってないか[n]様子を見に来ただけだ。",
-   "en": ""
+   "en": "I just came to check you lot[n]weren't slacking off.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0494",
    "speaker": "桜野くりむ",
    "jp": "うっ……。",
-   "en": ""
+   "en": "Ugh......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0499",
    "speaker": "真儀瑠紗鳥",
    "jp": "じゃあな、しっかりやれ。",
-   "en": ""
+   "en": "See ya. Do it properly.",
+   "status": "done"
   }
  ]
 }

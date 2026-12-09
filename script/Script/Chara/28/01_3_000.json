@@ -5,607 +5,708 @@
    "id": "Chara/28/01_3_000:0016.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0016",
    "speaker": "真儀瑠紗鳥",
    "jp": "杉崎っ！！",
-   "en": ""
+   "en": "Sugisaki!!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0020",
    "speaker": "杉崎鍵",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0024",
    "speaker": "杉崎鍵",
    "jp": "真儀瑠先生！[n]どうしたんですか、慌てて。",
-   "en": ""
+   "en": "Magiru-sensei![n]What's wrong? You're in a hurry.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0032",
    "speaker": "真儀瑠紗鳥",
    "jp": "杉崎、私と一緒に来てくれ！",
-   "en": ""
+   "en": "Sugisaki, come with me!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0035",
    "speaker": "杉崎鍵",
    "jp": "どこにですか？[n]っていうか、腕に胸が……！",
-   "en": ""
+   "en": "Come where?[n]And, um, your chest is on my arm...!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0039",
    "speaker": "真儀瑠紗鳥",
    "jp": "こんなこと、他の生徒会役員には[n]頼めそうもない。[n]おまえだけが頼りだ。な？",
-   "en": ""
+   "en": "I can't ask the other council[n]members for something like this.[n]You're the only one I can count on. Okay?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0042",
    "speaker": "杉崎鍵",
    "jp": "だから何を！？[n]しかも顔近っ！[n]あっ、胸っΩ",
-   "en": ""
+   "en": "Count on for what!?[n]And your face is so close![n]Ah, the chestΩ",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0045",
    "speaker": "真儀瑠紗鳥",
    "jp": "聞いてくれるか？[n]私の話を、聞いてくれるのか？",
-   "en": ""
+   "en": "Will you hear me out?[n]Will you listen to what I have to say?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0048",
    "speaker": "杉崎鍵",
    "jp": "ぜひ聞かせてください！",
-   "en": ""
+   "en": "Please, tell me everything!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0052",
    "speaker": "真儀瑠紗鳥",
    "jp": "よし。よく言った。",
-   "en": ""
+   "en": "Good. Well said.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0055",
    "speaker": "杉崎鍵",
    "jp": "あっ……。[n]もう少し抱きついててくれても[n]よかったのに。",
-   "en": ""
+   "en": "Ah...[n]You could've kept hugging me[n]a little longer.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0060",
    "speaker": "真儀瑠紗鳥",
    "jp": "これ以上のサービスは追加料金だ。",
-   "en": ""
+   "en": "Any more service costs extra.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0064",
    "speaker": "杉崎鍵",
    "jp": "有料だったの？",
-   "en": ""
+   "en": "That was a paid service?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0068",
    "speaker": "真儀瑠紗鳥",
    "jp": "よく聞け。[n]……女子トイレで、[n]怪奇現象が起きている。",
-   "en": ""
+   "en": "Listen carefully.[n]...In the girls' bathroom,[n]something supernatural is happening.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0071",
    "speaker": "杉崎鍵",
    "jp": "怪奇現象！？",
-   "en": ""
+   "en": "Something supernatural!?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0074",
    "speaker": "真儀瑠紗鳥",
    "jp": "シッ。[n]こんなこと、一般生徒の耳に[n]入ったらパニックになるだろう。",
-   "en": ""
+   "en": "Shh.[n]If the regular students heard,[n]there'd be a panic.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0078",
    "speaker": "真儀瑠紗鳥",
    "jp": "そうなる前に、おまえと私で[n]解決してしまいたい。",
-   "en": ""
+   "en": "I want the two of us to solve it[n]before that happens.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0081",
    "speaker": "杉崎鍵",
    "jp": "確かにそうですね。[n]その、怪奇現象っていうのは[n]具体的にはどんな？",
-   "en": ""
+   "en": "Good point.[n]So, this supernatural thing,[n]what exactly is it?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0084",
    "speaker": "真儀瑠紗鳥",
    "jp": "この階にある女子トイレの、[n]いちばん奥の個室なんだが。",
-   "en": ""
+   "en": "It's the last stall in the back[n]of the girls' bathroom on this floor.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0087",
    "speaker": "杉崎鍵",
    "jp": "いかにも出そうですね。",
-   "en": ""
+   "en": "Sounds like a ghost would show up there.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0091",
    "speaker": "真儀瑠紗鳥",
    "jp": "……洋式便器の中蓋が上がっている。",
-   "en": ""
+   "en": "......The toilet seat is up.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0094",
    "speaker": "杉崎鍵",
    "jp": "…………。",
-   "en": ""
+   "en": "..........",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0099",
    "speaker": "真儀瑠紗鳥",
    "jp": "…………。",
-   "en": ""
+   "en": "..........",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0103",
    "speaker": "杉崎鍵",
    "jp": "え、それだけ！？",
-   "en": ""
+   "en": "Huh, that's it!?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0108",
    "speaker": "真儀瑠紗鳥",
    "jp": "馬鹿者！！[n]女子トイレの便器の中蓋が[n]上がっているんだぞ！！",
-   "en": ""
+   "en": "You fool!![n]The toilet seat in the girls' bathroom[n]is UP!!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0112",
    "speaker": "杉崎鍵",
    "jp": "それが何！？",
-   "en": ""
+   "en": "So what!?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0115",
    "speaker": "真儀瑠紗鳥",
    "jp": "便器の中蓋が上がっている意味を[n]よーく考えろ。[n]これは女子にとって地味に怖いぞ。",
-   "en": ""
+   "en": "Think hard about what it means[n]when the toilet seat is up.[n]For girls, that's quietly terrifying.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0118",
    "speaker": "杉崎鍵",
    "jp": "えーと……。あ、なるほど。[n]女子はトイレのとき、中蓋を上げる[n]必要はありませんね。",
-   "en": ""
+   "en": "Um...... Oh, I get it.[n]Girls never need to lift the seat[n]when they use the toilet.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0122",
    "speaker": "真儀瑠紗鳥",
    "jp": "そうだ。[n]すると犯人は……。",
-   "en": ""
+   "en": "Exactly.[n]Which means the culprit is...",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0125.c0",
    "kind": "choice",
    "jp": "当然、男ですよね",
-   "en": ""
+   "en": "A guy, obviously",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0125.c1",
    "kind": "choice",
    "jp": "女の可能性もある",
-   "en": ""
+   "en": "Could be a girl",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0125.c2",
    "kind": "choice",
    "jp": "人外かも",
-   "en": ""
+   "en": "Maybe not human",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0128",
    "speaker": "杉崎鍵",
    "jp": "当然、男ですよね。",
-   "en": ""
+   "en": "A guy, obviously.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0132",
    "speaker": "真儀瑠紗鳥",
    "jp": "そう、中蓋を開けて用を足すのは、[n]男しかいない。",
-   "en": ""
+   "en": "Right. Only a man lifts the seat[n]to do his business.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0135",
    "speaker": "杉崎鍵",
    "jp": "女子トイレに侵入か。[n]うらやまし……じゃなくて！",
-   "en": ""
+   "en": "Sneaking into the girls' bathroom, huh.[n]Lucky ba... I mean, how awful!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0138",
    "speaker": "杉崎鍵",
    "jp": "まさか真儀瑠先生、[n]俺のことを疑って…？",
-   "en": ""
+   "en": "Wait, Magiru-sensei,[n]you don't suspect me, do you...?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0141",
    "speaker": "真儀瑠紗鳥",
    "jp": "疑ってるならおまえを使うか！[n]生身の生徒かもしくは幽霊…。",
-   "en": ""
+   "en": "If I did, would I be using you?![n]A flesh-and-blood student, or a ghost...",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0144",
    "speaker": "杉崎鍵",
    "jp": "チクショウ！　うらやましい！[n]幽霊なのをいいことに[n]好き勝手やりやがって！",
-   "en": ""
+   "en": "Dammit! I'm so jealous![n]Using being a ghost as an excuse[n]to do whatever he wants!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0148",
    "speaker": "真儀瑠紗鳥",
    "jp": "落ち着け、まだ幽霊と[n]決まったわけじゃない。",
-   "en": ""
+   "en": "Calm down. We don't know[n]it's a ghost yet.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0154",
    "speaker": "杉崎鍵",
    "jp": "女の可能性もある。",
-   "en": ""
+   "en": "Could be a girl.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0159",
    "speaker": "真儀瑠紗鳥",
    "jp": "ほう。[n]どうしてそう思う？",
-   "en": ""
+   "en": "Hoh.[n]What makes you think so?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0163",
    "speaker": "杉崎鍵",
    "jp": "それは頻繁に起こっているんですよね？[n]そう何度も女子トイレに入ったら[n]さすがに男は怪しまれるでしょう。",
-   "en": ""
+   "en": "This happens a lot, right?[n]A guy going into the girls' bathroom[n]that often would get noticed.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0167",
    "speaker": "真儀瑠紗鳥",
    "jp": "なるほど。しかし女子の中にも、陶器の[n]ヒヤッとした感触を楽しみたいヤツも[n]いるからな。私みたいに。",
-   "en": ""
+   "en": "Fair. But some girls like the cool[n]feel of the porcelain too.[n]Like me.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0170",
    "speaker": "杉崎鍵",
    "jp": "とんだ癖を暴露しましたね！",
-   "en": ""
+   "en": "That's quite a kink to confess!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0174",
    "speaker": "真儀瑠紗鳥",
    "jp": "ウソに決まっているだろう。[n]しかし、女の勘だがな。[n]これはそんなに簡単な問題じゃない。",
-   "en": ""
+   "en": "Obviously I'm lying.[n]But call it a woman's intuition:[n]this is no simple problem.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0177",
    "speaker": "真儀瑠紗鳥",
    "jp": "もっと根の深い……。[n]事件の匂いがプンプンする。",
-   "en": ""
+   "en": "Something deeper...[n]It reeks of a real case.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0180",
    "speaker": "杉崎鍵",
    "jp": "事件の匂いねぇ……。",
-   "en": ""
+   "en": "Reeks of a case, huh...",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0185",
    "speaker": "杉崎鍵",
    "jp": "人外かも。",
-   "en": ""
+   "en": "Maybe not human.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0189",
    "speaker": "真儀瑠紗鳥",
    "jp": "と、いうと？",
-   "en": ""
+   "en": "Meaning?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0192",
    "speaker": "杉崎鍵",
    "jp": "例えば、犬とか。",
-   "en": ""
+   "en": "Like a dog, for example.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0196",
    "speaker": "真儀瑠紗鳥",
    "jp": "犬がなぜ女子トイレに！？",
-   "en": ""
+   "en": "Why would a dog be[n]in the girls' bathroom!?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0199",
    "speaker": "杉崎鍵",
    "jp": "よくあるじゃないですか。[n]世界びっくりペット大集合！[n]みたいな飼い主バカ番組。",
-   "en": ""
+   "en": "You know those shows.[n]\"The World's Most Amazing Pets!\"[n]Doting owners showing off.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0202",
    "speaker": "杉崎鍵",
    "jp": "自分の飼い犬の愛らしい姿を全国の[n]お茶の間に流すべく、日々奮闘している[n]人がいるのかもしれません。",
-   "en": ""
+   "en": "Someone out there might be working[n]day after day to get their adorable dog[n]into living rooms all over the country.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0206",
    "speaker": "真儀瑠紗鳥",
    "jp": "しかし犬のサイズなら、[n]むしろ中蓋は必要だろう？",
-   "en": ""
+   "en": "But a dog that size would[n]need the seat down, wouldn't it?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0209",
    "speaker": "杉崎鍵",
    "jp": "じゃあゴリラとか。",
-   "en": ""
+   "en": "Then maybe a gorilla.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0212",
    "speaker": "真儀瑠紗鳥",
    "jp": "おまえ、マトモに考える気ないな。",
-   "en": ""
+   "en": "You have no intention of[n]taking this seriously, do you?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0215",
    "speaker": "杉崎鍵",
    "jp": "ええ、まぁ。",
-   "en": ""
+   "en": "Yeah, pretty much.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0219",
    "speaker": "真儀瑠紗鳥",
    "jp": "よーし、では[n]まともに考える気にさせてやろう。",
-   "en": ""
+   "en": "Alright, then. I'll give you[n]a reason to take it seriously.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0225",
    "speaker": "真儀瑠紗鳥",
    "jp": "そこで、だ。[n]おまえ、私と組まないか？",
-   "en": ""
+   "en": "So here's the thing.[n]How about teaming up with me?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0228",
    "speaker": "杉崎鍵",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0231",
    "speaker": "真儀瑠紗鳥",
    "jp": "この学園で次々に起こる怪事件を[n]解決していくユニットを[n]組もうではないか。",
-   "en": ""
+   "en": "Let's form a duo that solves[n]the bizarre cases happening[n]one after another at this school.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0234",
    "speaker": "真儀瑠紗鳥",
    "jp": "いいだろう。[n]ワクワクするだろう。[n]カッコイイ予感がするだろう！",
-   "en": ""
+   "en": "Sounds great, right?[n]Exciting, right?[n]You can feel how cool it'll be, right!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0237",
    "speaker": "杉崎鍵",
    "jp": "いや、別に。",
-   "en": ""
+   "en": "No, not really.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0240",
    "speaker": "真儀瑠紗鳥",
    "jp": "その名も[n]『名探偵マギル！』[n]でどうだ。",
-   "en": ""
+   "en": "We'll call it...[n]\"Detective Magiru!\"[n]How's that?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0243",
    "speaker": "杉崎鍵",
    "jp": "まずは闇の組織に子どもの姿になる[n]薬を飲まされなければいけませんね。",
-   "en": ""
+   "en": "First a dark organization has to feed[n]you a drug that shrinks you into a kid.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0247",
    "speaker": "真儀瑠紗鳥",
    "jp": "『地獄先生ま～ぎ～』[n]でもいいぞ。",
-   "en": ""
+   "en": "Or \"Hell Sensei Ma-gi~\"[n]works too.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0250",
    "speaker": "杉崎鍵",
    "jp": "妖怪と戦うんですか？",
-   "en": ""
+   "en": "Are we fighting yokai?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0254",
    "speaker": "真儀瑠紗鳥",
    "jp": "『真儀瑠探偵団！』",
-   "en": ""
+   "en": "\"The Magiru Detective Squad!\"",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0257",
    "speaker": "真儀瑠紗鳥",
    "jp": "『火曜マギルサスペンス劇場！』",
-   "en": ""
+   "en": "\"Tuesday Magiru Suspense Theater!\"",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0260",
    "speaker": "真儀瑠紗鳥",
    "jp": "『学園探偵Ｍ！』",
-   "en": ""
+   "en": "\"School Detective M!\"",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0265",
    "speaker": "真儀瑠紗鳥",
    "jp": "どれでも好きなのを選んでいいぞ。",
-   "en": ""
+   "en": "Pick whichever one you like.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0269",
    "speaker": "杉崎鍵",
    "jp": "どれも嫌ですよ！",
-   "en": ""
+   "en": "I hate all of them!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0274",
    "speaker": "真儀瑠紗鳥",
    "jp": "ワガママだな、杉崎は。[n]それじゃあこれならどうだ。[n]『金田一真儀瑠の事件簿』。",
-   "en": ""
+   "en": "So picky, Sugisaki.[n]Then how about this one?[n]\"The Kindaichi Magiru Case Files.\"",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0278",
    "speaker": "杉崎鍵",
    "jp": "……もういいです。[n]犯人はわかりました。",
-   "en": ""
+   "en": "......That's enough.[n]I know who the culprit is.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0281",
    "speaker": "杉崎鍵",
    "jp": "犯人は……この中にいる！！",
-   "en": ""
+   "en": "The culprit... is among us!!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0285",
    "speaker": "真儀瑠紗鳥",
    "jp": "なにぃ！？[n]……って、この場合[n]それは私のセリフだろう！",
-   "en": ""
+   "en": "Whaaat!?[n]...Hey, in this situation[n]that's MY line!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0288",
    "speaker": "杉崎鍵",
    "jp": "犯人は真儀瑠先生、あなただっ！！",
-   "en": ""
+   "en": "The culprit is you, Magiru-sensei!!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0293",
    "speaker": "真儀瑠紗鳥",
    "jp": "……ほう。面白いことを言う。[n]聞こうじゃないか、その推理を。",
-   "en": ""
+   "en": "......Hoh. Interesting.[n]Let's hear this deduction of yours.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0297",
    "speaker": "杉崎鍵",
    "jp": "女子トイレの怪奇現象なんて[n]嘘ですよね？",
-   "en": ""
+   "en": "This supernatural thing in the[n]girls' bathroom is made up, right?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0300",
    "speaker": "杉崎鍵",
    "jp": "ただ自分が主役のタイトルを[n]連呼してみたかっただけですよね？[n]『ジサクジエンデシタ』ですよね？",
-   "en": ""
+   "en": "You just wanted to shout out titles[n]starring yourself, right?[n]You \"staged it all yourself,\" right?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0305",
    "speaker": "真儀瑠紗鳥",
    "jp": "むぅ……。",
-   "en": ""
+   "en": "Mmh...",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0309",
    "speaker": "杉崎鍵",
    "jp": "怪事件をジサクジエン……。[n]……わかりました。",
-   "en": ""
+   "en": "Staging bizarre cases yourself...[n]......I understand.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0312",
    "speaker": "杉崎鍵",
    "jp": "俺のハーレムのツンデレ枠は[n]埋まってますが、[n]ヤンデレ枠は空いています。",
-   "en": ""
+   "en": "The tsundere slot in my harem[n]is already filled,[n]but the yandere slot is open.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0315",
    "speaker": "杉崎鍵",
    "jp": "入りますか？　ヤンデレ枠。",
-   "en": ""
+   "en": "Want it? The yandere slot?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0320",
    "speaker": "真儀瑠紗鳥",
    "jp": "……フフン。[n]これしきのことを見破った程度で[n]調子に乗るとは、いい気なもんだな。",
-   "en": ""
+   "en": "......Hmph.[n]Getting cocky just for seeing through[n]something this trivial. How smug of you.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0324",
    "speaker": "杉崎鍵",
    "jp": "乗ってませんし、[n]ジサクジエンの人に[n]言われたくないです。",
-   "en": ""
+   "en": "I'm not cocky, and I don't want[n]to hear that from someone[n]who stages her own cases.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0327",
    "speaker": "真儀瑠紗鳥",
    "jp": "『美少女に囲まれる男がいないと[n]　話が進まないよねー』的理由だけで[n]なんとなく主役な男、杉崎。",
-   "en": ""
+   "en": "Sugisaki: the man who's the lead[n]for no reason but \"Well, someone has[n]to be surrounded by pretty girls~\"",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0330",
    "speaker": "杉崎鍵",
    "jp": "さりげなくヒドイことを[n]言われてる気がする！",
-   "en": ""
+   "en": "I feel like you just casually[n]said something awful about me!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0334",
    "speaker": "真儀瑠紗鳥",
    "jp": "おまえがいるから、このシリーズは[n]マンネリから抜けられないのだ！",
-   "en": ""
+   "en": "Because of you, this series[n]can never escape its rut!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0337",
    "speaker": "真儀瑠紗鳥",
    "jp": "今からこのシリーズのノベルおよび[n]ゲームは『真儀瑠の一存』に改名！[n]まさに真儀瑠の一存でいま改名！",
-   "en": ""
+   "en": "As of now, this series' novels and game[n]are renamed \"Magiru's Discretion\"![n]Renamed now, at Magiru's discretion!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0340",
    "speaker": "杉崎鍵",
    "jp": "ええっ！！[n]そんな横暴な！！",
-   "en": ""
+   "en": "Whaaat!![n]That's tyranny!!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0343",
    "speaker": "真儀瑠紗鳥",
    "jp": "こんな腑抜けにも主役が務まるんだ。[n]私が主役になったほうが、何千倍も[n]面白くなるに決まってるじゃないか。",
-   "en": ""
+   "en": "If a wimp like you can be the lead,[n]then with me as the lead, it's bound[n]to be thousands of times more fun.",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0346",
    "speaker": "杉崎鍵",
    "jp": "ちょっと待ってください。[n]スピンオフを待つという手もあります！",
-   "en": ""
+   "en": "Hold on a second.[n]You could always wait for a spin-off!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0351",
    "speaker": "真儀瑠紗鳥",
    "jp": "……スピンオフだぁ？",
-   "en": ""
+   "en": "......A spin-off, you say?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0356",
    "speaker": "真儀瑠紗鳥",
    "jp": "そんな、[n]いつ出るともわからないものなど[n]待っていられるか！",
-   "en": ""
+   "en": "Like I can wait around[n]for something that may[n]never even come out!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0359",
    "speaker": "杉崎鍵",
    "jp": "うわぁ、目が完全にイッてる……。",
-   "en": ""
+   "en": "Yikes, her eyes have totally lost it...",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0363",
    "speaker": "真儀瑠紗鳥",
    "jp": "今この瞬間から！[n]杉崎の名前など、徹底的に[n]削除削除削除！！",
-   "en": ""
+   "en": "From this very moment![n]The name Sugisaki shall be utterly[n]deleted, deleted, DELETED!!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0366",
    "speaker": "杉崎鍵",
    "jp": "……はい？",
-   "en": ""
+   "en": "......Come again?",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0371",
    "speaker": "真儀瑠紗鳥",
    "jp": "それではみなさん、[n]『真儀瑠の一存』でお会いしましょう！",
-   "en": ""
+   "en": "Well then, everyone,[n]see you in \"Magiru's Discretion\"!",
+   "status": "done"
   },
   {
    "id": "Chara/28/01_3_000:0374",
    "speaker": "杉崎鍵",
    "jp": "いや、ないから。",
-   "en": ""
+   "en": "Nope, not happening.",
+   "status": "done"
   }
  ]
 }

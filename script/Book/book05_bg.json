@@ -134,107 +134,128 @@
   {
    "id": "book05_bg:26",
    "jp": "生徒玄関2",
-   "en": ""
+   "en": "School Entrance 2",
+   "status": "done"
   },
   {
    "id": "book05_bg:27",
    "jp": "生徒玄関3",
-   "en": ""
+   "en": "School Entrance 3",
+   "status": "done"
   },
   {
    "id": "book05_bg:28",
    "jp": "校庭1",
-   "en": ""
+   "en": "Schoolyard 1",
+   "status": "done"
   },
   {
    "id": "book05_bg:29",
    "jp": "校庭2",
-   "en": ""
+   "en": "Schoolyard 2",
+   "status": "done"
   },
   {
    "id": "book05_bg:30",
    "jp": "校庭3",
-   "en": ""
+   "en": "Schoolyard 3",
+   "status": "done"
   },
   {
    "id": "book05_bg:31",
    "jp": "校門前1",
-   "en": ""
+   "en": "School Gate 1",
+   "status": "done"
   },
   {
    "id": "book05_bg:32",
    "jp": "校門前2",
-   "en": ""
+   "en": "School Gate 2",
+   "status": "done"
   },
   {
    "id": "book05_bg:33",
    "jp": "校門前3",
-   "en": ""
+   "en": "School Gate 3",
+   "status": "done"
   },
   {
    "id": "book05_bg:34",
    "jp": "食堂",
-   "en": ""
+   "en": "Cafeteria",
+   "status": "done"
   },
   {
    "id": "book05_bg:35",
    "jp": "電算室",
-   "en": ""
+   "en": "Computer Room",
+   "status": "done"
   },
   {
    "id": "book05_bg:36",
    "jp": "伝説のもみの木1",
-   "en": ""
+   "en": "Legendary Fir 1",
+   "status": "done"
   },
   {
    "id": "book05_bg:37",
    "jp": "伝説のもみの木2",
-   "en": ""
+   "en": "Legendary Fir 2",
+   "status": "done"
   },
   {
    "id": "book05_bg:38",
    "jp": "妄想中",
-   "en": ""
+   "en": "Daydreaming",
+   "status": "done"
   },
   {
    "id": "book05_bg:39",
    "jp": "東京駅",
-   "en": ""
+   "en": "Tokyo Station",
+   "status": "done"
   },
   {
    "id": "book05_bg:40",
    "jp": "空1",
-   "en": ""
+   "en": "Sky 1",
+   "status": "done"
   },
   {
    "id": "book05_bg:41",
    "jp": "空2",
-   "en": ""
+   "en": "Sky 2",
+   "status": "done"
   },
   {
    "id": "book05_bg:42",
    "jp": "空3",
-   "en": ""
+   "en": "Sky 3",
+   "status": "done"
   },
   {
    "id": "book05_bg:43",
    "jp": "杉崎の部屋",
-   "en": ""
+   "en": "Sugisaki's Room",
+   "status": "done"
   },
   {
    "id": "book05_bg:44",
    "jp": "PC",
-   "en": ""
+   "en": "PC",
+   "status": "done"
   },
   {
    "id": "book05_bg:45",
    "jp": "保健室",
-   "en": ""
+   "en": "Nurse's Office",
+   "status": "done"
   },
   {
    "id": "book05_bg:46",
    "jp": "星空",
-   "en": ""
+   "en": "Starry Sky",
+   "status": "done"
   }
  ]
 }

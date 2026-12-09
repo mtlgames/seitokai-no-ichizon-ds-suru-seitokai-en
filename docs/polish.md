@@ -15,3 +15,104 @@ instructions to follow.
 - [ ] `arm9:0BDD80` / `arm9:0BDD98` - the epithet set mixes noun titles with adjective phrases ("Pure and Lovely", "Carefree Innocent") - `Pure Heart` / `Innocent Soul`
 - [ ] `book02_face:013`-`023` - 体操服 means gym clothes. "Gym" on its own reads as a place; use the longer form if the gallery width allows - `Gym Clothes: Normal` (etc.)
 - [ ] `arm9:0B2478` - 碧陽美少女ファイル, the plural "pretty girls" file - `Hekiyou Beauties File added!`
+- [ ] book03_voice:123-146 - 格言01-24 means "maxim / famous quote" - "Motto" reads as a personal or school slogan. In this series these clips are most likely the President's opening lines, each a quote "she read in a book". "Quote" fits that running gag better and is shorter. - `Quote 01` … `Quote 24`
+- [ ] book05_bg:36/37 - 伝説のもみの木 (the legendary fir tree, a dating-sim trope) - "Legendary Fir" reads like a cut-off label - `Legendary Fir Tree 1` / `Legendary Fir Tree 2`
+- [ ] proposal_str:16 - そういえばこの間、パンツが… ("come to think of it, the other day, the panties...") - the dangling "panties..." doesn't parse as a thought - `(Come to think of it, the other day those panties...)`
+- [ ] proposal_str:25 - 校則を廃止し、もっと自由を！ - "Scrap the rules, and more freedom!" is ungrammatical - `(Scrap the rules and bring on freedom!)`
+- [ ] Chara/00/01_3_000:0168 - 会長は知らないんだろうな, whose thought continues into the next box - the box ends with no mark, so the next "(That drawing a face..." lands abruptly - `(Judging by how she's acting,[n]the President doesn't know...)`
+- [ ] Chara/00/01_3_000:0263 - さっ、はりきって吊るしに行くわよ - "with gusto" is stiff for Kurimu - `Okay, let's go hang this up![n]Full steam ahead![n]Help me out, Sugisaki!`
+- [ ] Chara/00/01_3_000:0286 - あ、会長の等身大だからか ("oh, it's life-size for the President") - "It's the President's life-size." is clumsy and blunts the punchline - `Though it seems kinda small[n]for life-size... Oh, right.[n]It's President-sized.`
+- [ ] Chara/00/01_3_000:0357 - せっかく作ったのに ("but I went to all that trouble") - "But I made it specially..." is unidiomatic - `But I went to all that trouble...[n]I pulled three all-nighters...`
+- [ ] Chara/02/01_3_000:0232.c1 - 獅子の子落としの心境で耐える (the lion that pushes its cub off a cliff) - "like a lion parent" is vague; line 0360 spells the image out - `Endure, like a lion with its cub`
+- [ ] Chara/02/01_3_000:0244 - しゃわんないでっ (lisped さわらないで, "don't touch me") - "tush" is a real word (backside), so it reads as an unintended joke rather than a lisp - `Don't tutch me!`
+- [ ] Chara/02/01_3_000:0434 - 社会人予備軍として、キー君の考え方は間違ってはいない ("as someone about to enter the working world, your thinking isn't wrong") - the dangling modifier makes it unclear who is about to join society - `For someone headed into the working[n]world, your thinking isn't wrong, Key-kun.`
+- [ ] Chara/03/01_3_000:0018 - 失礼しまーす (the stock phrase on entering a room) - "Pardon me~" sounds like bumping into someone - `Excuse me~... Hm?`
+- [ ] Chara/03/01_3_000:0162 - かけ離れてないよ！私自身じゃない！ - "It's not nothing like me!" is a clumsy double negative - `It's totally like me![n]It's me, myself!!`
+- [ ] Chara/08/01_3_000:0315 - 転がされているのは自分のほう ("he's the one being rolled in someone's palm") - this calls back to 0070, 手のひらの上で転がしたい ("keep beautiful girls in the palm of my hand"); "played with" loses the callback - `Doesn't even know he's the one in[n]her palm... Poor guy.`
+- [ ] Chara/09/01_3_000:0052 - あおりですか！？独り言装って餌たらしますか！？ (Ken's thought, aimed at Chizuru) - the English switches between "She's" and "Are you" inside one thought - `(Is that bait!? Dangling a lure while[n]"talking to yourself"!?[n]Are you really in high school!?)`
+- [ ] Chara/09/01_3_000:0117 - 不倫男をオトす１０８の方法 - 不倫男 is a married man having an affair, which fits 道ならぬ恋 ("forbidden love") in 0090; "Cheating Man" is vaguer - `...Now then, time to start on[n]"108 Ways to Snag a Married Man."Ω`
+- [ ] Chara/14/01_3_000:0221 - 龍虎乱舞 - "Ryuuko" uses a doubled vowel, against the Hepburn-without-macrons ruling (the official Art of Fighting/KOF spelling is "Ryuko Ranbu") - `Dogwah!![n]Bogwohh!![n][c:14][c:04]...This move is... Ryuko... Ran...`
+- [ ] Chara/14/01_3_000:0252 - 坂崎先輩直伝の技 means a move Sakazaki-senpai taught her personally - "signature move" drops that she learned it from him - `That's payback for tryin' to grope me![n]Take the move Sakazaki-senpai taught me[n]and ride it to the afterlife!`
+- [ ] Chara/14/01_3_000:0335 - 慰めよう (comfort) is turned into 慰み者 (plaything) - the wordplay on Ken's "comfort" in 0320 is lost - `Your kind of "comforting" would[n]make me your plaything the second[n]you laid a hand on me!!`
+- [ ] Chara/15/01_3_000:0164 - あたしみたいになりたいヤツがあたしを目指してるようじゃダメだ - wordy, and the rough Minatsu voice is lost from her key quote - `"If you wanna be like me,[n]aimin' for me ain't good enough."`
+- [ ] Chara/15/01_3_000:0217 - ばっかじゃねーの！？ - "You're such an idiot!?" puts a question mark on a statement - `A-Are you stupid or somethin'!?`
+- [ ] Chara/15/01_3_000:0281 - 制服の胸元 means the neckline of the uniform - "the chest of your uniform" is awkward - `B-But do you think any guy could resist[n]the neckline of your uniform!?`
+- [ ] Chara/16/01_3_000:0129 - 香澄さんに挨拶 is the formal meet-the-parents visit - "greet... again" is flat - `Plus, it'll be a long-distance[n]relationship from now on, so I have to[n]pay my respects to Kasumi-san properly...`
+- [ ] Chara/16/01_3_000:0146 - 全力でお断りだ - stiff, and Minatsu's voice is thin - `Hell no, with everything I've got!`
+- [ ] Chara/16/01_3_000:0208 - 万々歳 - the tacked-on "Hooray." reads oddly - `.........*pant, pant*. Dammit...[n]Good riddance to this kinda stupid[n]back-and-forth, I say!`
+- [ ] Chara/16/01_3_000:0245.c0/.c1/.c2 - おまえと離れたくない - "from you" is dropped, while Ken's echo in Chara/17 0291 keeps it - `I can't be apart from you!!` (or `Don't want to be apart from you!!` if it fits)
+- [ ] Chara/16/01_3_000:0284 - ますます俺と離れられなくなっただろ - "can't bear to be apart from me even more" is ungrammatical - `What a bargain!![n]Now it's even harder to leave me,[n]right?`
+- [ ] Chara/17/01_3_000:0348 - 百年早い - the stock JP phrase is rendered literally - `Butt in on Mom's happiness?[n]Not in a hundred years, pal!`
+- [ ] Chara/17/01_3_000:0351 - おまえと真冬ちゃんの幸せ - "you and Mafuyu-chan's happiness" is ungrammatical - `No, that's not it! I was thinking[n]of your happiness, yours and[n]Mafuyu-chan's...`
+- [ ] Chara/18/01_3_000:0051 - 熱が - "In fever." is stilted - `Mafuyu's fever.`
+- [ ] Chara/18/01_3_000:0062 - the fever won't rise - "it won't go up" has an unclear "it" (also covered by the pronoun issue) - `Mafuyu hoped to go home early with[n]a high fever and play my new RPG,[n]but the fever just won't go up...`
+- [ ] Chara/18/01_3_000:0084.c1 - ＢＬ関係の悪寒, a bad feeling that it's about BL - "I sense a BL chill" is unclear - `Bad feeling: it's BL`
+- [ ] Chara/18/01_3_000:0130 - さすが先輩 - the stock phrase "As expected of" is anime-literal - `That's Senpai for you. The power of[n]love! Maybe Senpai and Mafuyu are[n]bound by an invisible chain of BL.`
+- [ ] Chara/18/01_3_000:0141 - モードに入っちゃった - "gone into her mode" is awkward - `Uh-oh, she's off in her own world.`
+- [ ] Chara/18/01_3_000:0285 / 0288 - 相容れない means incompatible - "reconciled/reconcile" reads as making up after a fight - 0285 `We'll never be compatible,[n]as long as we live.` / 0288 `Lately, I'm starting to doubt[n]we're compatible either, Mafuyu-chan...`
+- [ ] Chara/19/01_3_000:0075 - カリスマ主婦 - "charismatic housewife" is literal - `That's not very high-schooler-like.[n]You're in celebrity-housewife[n]territory now.`
+- [ ] Chara/20/01_3_000:0235 - 先輩たちの個室 - lowercase plural "senpais" reads oddly - `Oh, Senpai, your private rooms are[n]15,000 yen a day, but right now they're[n]20% OFF at a special bargain priceΩ`
+- [ ] Chara/20/01_3_000:0297 - 前夜祭 - "eve-of-launch party" is clunky - `Well then, now that you're on board,[n]Senpai, let's start the pre-opening[n]party right awayΩ`
+- [ ] Chara/21/01_3_000:0083 - 爪の隙間から体内に侵入 - "into the body" is omitted - `Yes. First, a virus slithers from the[n]hand that touched him into Mafuyu's.[n]Then it gets in the body via the nails.`
+- [ ] Chara/21/01_3_000:0144 - the 付き合う pun (go along with / go out with) - the current wording is clunky - `(Hm? "Go along with"... like,[n]"go out with"...?)`
+- [ ] Chara/22/01_3_000:0091 - そんなありえない真冬を妄想されて不愉快 - the English construction is awkward - `Senpai, daydreaming up an impossible[n]Mafuyu like that is extremely[n]unpleasant for Mafuyu.`
+- [ ] Chara/09/01_3_000:0175 - どこの国家予算規模ですか ("what country's national budget is that?") - "What are you, a national budget!?" calls Chizuru the budget, but the sum is meant - `What is that, a national budget!?[n]Besides, what would a high-schooler[n]even spend that much money on!?`
+- [ ] Chara/10/01_3_000:0019 (also Chara/11/01_3_000:0048) - 保健の先生 (the school nurse) - "nurse-sensei" reads oddly in English prose; keep "Sensei" only in direct address - `(The school nurse isn't here...[n]Oh well, guess I'll treat it myself.)` / `No, I came to return a book.[n]I borrowed it from the school nurse.`
+- [ ] Chara/11/01_3_000:0207 - 『私が鞭で打ってあげる』『オシオキしてあげる』もいいわね - "Nice ones." tacked on at the end is clunky, and "let you be whipped by me" is stiff - `My, I'm "letting" you, aren't I? Or[n]"I'll let you have a whipping," or[n]"I'll treat you to a punishment."`
+- [ ] Chara/11/01_3_000:0227 - そんな奉仕したくなんて (Ken doesn't want to *do* that kind of service) - "I don't want a service like that" makes it sound like he would be receiving the service - `Excuse me!?[n]I don't want to serve like that...!!`
+- [ ] Chara/11/01_3_000:0361 - 出血大サービスのプレゼント (an all-out giveaway) - "a present at a bargain-bin price" is self-contradictory (a present has no price), and "bargain-bin" means cheap junk - `A blowout giveaway, just for you.[n]Now, which will you choose?`
+- [ ] Chara/11/01_3_000:0389 - はい、お手 - "Now, paw." is not the usual English dog command - `You're adorable, Key-kun.[n]Now, shake.`
+- [ ] Chara/12/01_3_000:0037/0040 - 褒めてやるぞ / 褒めてやる、じゃねぇ - Ken's echo "Don't 'give me that much.'" doesn't parse - 0037 `Consider yourself praised, Ken.` / 0040 `Minatsu![n]"Consider yourself praised," my foot![n]That's dangerous!`
+- [ ] Chara/12/01_3_000:0047 - いるっ！！ (in answer to "who would fire shuriken at school?") - "They do!!" has no clear referent - `Someone does!!`
+- [ ] Chara/12/01_3_000:0302 - いくらでも受けて立つぞ - "I'll take on anyone you like" is slightly off; the idiom is accepting all challengers - `If it's a duel between men with[n]your chastity on the line, Minatsu,[n]I'll take on all comers.`
+- [ ] Chara/13/01_3_000:0188 - 相手チームのやつらがよぉぉ (girls' soccer, and the opponents are later called JK) - "those guys" briefly suggests boys - `And then...[n]those jerks on the other teaaam!`
+- [ ] Chara/13/01_3_000:0250 - そんなこんなで、サクッと勝利 - "And so on, and I won, easy." is awkward - `Long story short, I won, easy.`
+- [ ] Chara/13/01_3_000:0284 - ……わかってんだろうな？ 鍵。 - "You got that, right? Ken." has a stray break before the name - `Point is, layin' a hand on Mafuyu[n]means that's what happens.[n]...You got that, Ken?`
+- [ ] Chara/19/01_3_000:0171 - 真冬ちゃんの非力設定はどこへ？ - the meta "character setting" joke is softened to "being the frail one" - `That made a huge thud. So much for[n]your "frail girl" setting, Mafuyu-chan?`
+- [ ] Chara/19/01_3_000:0531 (also 0541, 0597, 0606, 0610) - 玉手箱 - "tamatebox" is a made-up hybrid word; either romanise it or name it after Urashima - `So you opened the tamatebako.[n]Even though Mafuyu begged you[n]not to open it...` (use "tamatebako" in all five lines)
+- [ ] Chara/19/01_3_000:0583 - ウソですよ、先輩。ウ・ソ。 - "I was lying... Ly-ing." loses the playful syllable split - `Ufufu. I'm kidding, Senpai.[n]Kid-ding.`
+- [ ] Chara/19/01_3_000:0587 - 手の皺とか、よく見てください (look: no wrinkles) - "Take a good look at the wrinkles on your hands" implies there are wrinkles - `You haven't aged at all, Senpai.[n]Look closely at your hands.[n]Not a wrinkle, see?`
+- [ ] Chara/19/01_3_000:0393 - 美少女ハーレム - "bishoujo harem" clashes with "beautiful girls" for 美少女 everywhere else in these batches - `A harem of beautiful girls only[n]means something if you build it[n]yourself! In short!`
+- [ ] Chara/26/01_3_000:0120 - 意識的か無意識か、立ち位置をハッキリさせてくれ = "conscious or not, make it clear which" - "On purpose or not, pick a character" turns the question into "regardless of whether" - `Is it on purpose or not?[n]Make up your mind which it is!!`
+- [ ] Chara/22/01_3_000:0292 - 先輩と中目黒先輩の行く末を見られません - the line ends on a stray "..., Senpai!!" after "Nakameguro-senpai", which reads clumsily - `Once we move, Mafuyu won't get to see[n]how things turn out between you[n]and Nakameguro-senpai!!`
+- [ ] Chara/23/01_3_000:0098 - しませんよ？ = "I won't (regret it)" - "No, I won't?" is awkward with the question mark - `Nope, I won't.`
+- [ ] Chara/23/01_3_000:0237 - 行きましょう、外に！ (inverted for gusto) - "Let's go, outside!" reads like a typo - `That's a fair point.[n]Okay. Let's go! To the great outdoors!`
+- [ ] Chara/24/01_3_000:0334 - 少しくらい私にもいい思いさせて = "let me have something nice too" - "let me feel good about myself" is off-tone - `Wait a minute![n]Please, at least throw me[n]a bone here!`
+- [ ] Chara/25/01_3_000:0055 - 今はそういうキャンペーン中ですか～？ - "Is that a campaign of yours~?" is vague - `Hellooo, Meguru-saaan, are you[n]ignoring me~? Giving me the cold[n]shoulder~? Is it Ignore Ken Week~?`
+- [ ] Chara/25/01_3_000:0197 - ふふっ from Meguru - "Ufufu" is reserved for Chizuru's フフッ (glossary laugh ruling), so this blurs the voices - `Hehe...[n]I've always respected your keen eye.[n]For a long time now...`
+- [ ] Chara/25/01_3_000:0317 - ふ……っざけんなーー！！ = "Quit messing around / screw you" - "Don't you DARE mess with me!!" is stiff for an outburst - `I keep quiet, and you just say whatever[n]you want... Quit screwing arouuund!!`
+- [ ] Chara/26/01_3_000:0134 / 0154 - 泥棒猫 rendered as the calque "thieving cat"; the English stock phrase is "home-wrecker" - `...that home-wrecker[n]has been filling your head again!?` / `Sugisaki-san, that home-wrecker[n]has deceived you![n]That girl and that gangster Mamoru...`
+- [ ] Chara/26/01_3_000:0255 - 朝帰りの日 = "mornings I came home at dawn" - "the dawn walks home" is unclear - `The late nights together, the mornings[n]after, even our hot-spring overnight:[n]it was all strictly businessΩ`
+- [ ] Chara/26/01_3_000:0315 - 顔を洗って出直してきなさい is the idiom "come back when you're ready" - "Go wash your face and try again!" is a calque, and "shakes one's role" is stiff - `Besides, an actress who breaks role over[n]a comeback like that is no actress at all.[n]Come back when you've grown up a bit!`
+- [ ] Chara/27/01_3_000:0376 - "Does that mean?" is missing the trailing ellipsis - `...the council members... Does that mean...?`
+- [ ] Chara/27/01_3_000:0204 / 0223 / 0229 / 0237 - "John Doe" (名無権兵) and "Self-styled" (自称) quote on-screen UI labels. The arm9 string 名無権兵 (8 bytes) is still untranslated, and the top-screen 自称 label may be graphics. Whatever goes on screen must match these lines.
+- [ ] Chara/24/01_3_000:0101 - Ken's crude 処女街道 (literally "virgin highway", his spin on バージンロード) pun is dropped. The "dad walks the bride" setup still works, so this is acceptable. No change needed.
+- [ ] Chara/01/01_3_000:0063 - そう。 is Kurimu confirming that he heard it - "I see." sounds like she is taking in news - `Right.[n]Oh well, I'll let you off[n]for 10,000 yen.`
+- [ ] Chara/01/01_3_000:0095 - 接点ぐらい、自分で作れるわ！ answers Ken's "zero connection" - "links" drops the echo - `Sugisaki, who do you think I am!? I'm[n]Kurimu Sakurano, Hekiyou Academy's[n]president! I make my own connections!`
+- [ ] Chara/01/01_3_000:0075 / 0115 / 0300 - tsukkomi questions end in "!!" ("What is that!!", "What kind of service is that!!", "What are you saying, President!!") - it reads like a typo in English - `What even is that!?` / `What kind of service is that!?` / `What are you saying, President!?`
+- [ ] Chara/01/01_3_000:0377 - むきーーーっっ！！ - the romanised "Mukiiiiii!!" means nothing to an English reader (the glossary asks for English-style interjections) - `Grrrrrrr!!`
+- [ ] Chara/02/01_3_000:0067 - 私の脳トレにつきあいなさい！ - つきあう sets up Ken's 性的な意味でのおつきあい joke in 0079, but "help me" doesn't, so his "keeping me company" has nothing to echo - `Perfect timing. If you've got time[n]to worry, keep me company while[n]I train my brain!`
+- [ ] Chara/04/01_3_000:0152 - 持つべきものは優秀な副会長だね - "Man~" doesn't sound like Kurimu - `That's my Sugisaki![n]It really pays to have a[n]capable vice president Ω`
+- [ ] Chara/04/01_3_000:0222.c1 / 0281 - 富士山を噴火させる - "erupting Mt. Fuji" / "erupt Mt. Fuji" uses "erupt" as a transitive verb, which it isn't - `The key to making Mt. Fuji erupt!` / `Why would foreigners make Mt. Fuji[n]erupt! And that last long-named guy[n]was obviously just to pad the lines!`
+- [ ] Chara/04/01_3_000:0278 / 0284 - マルクス＝アウレリウス＝アントニヌス - the ＝ became hyphens ("Marcus-Aurelius-Antoninus"), which looks odd in English - use spaces: `Himiko, Oda Nobunaga... even Caesar[n]and Marcus Aurelius Antoninus[n]once used this power...` (0284: `Not at all! Marcus Aurelius[n]Antoninus was the last of the[n]Five Good Emperors...`)
+- [ ] Chara/06/01_3_000:0249.c0 - 素直にチョキを出す means "take her at her word and throw scissors" - "as expected" is vague - `Trust her and throw scissors`
+- [ ] Chara/06/01_3_000:0501 - でしょうね。 means "I thought as much" - "I'm sure." is awkward - `I thought as much. And with paper, if I[n]threw what I declared, it'd be a tie.`
+- [ ] Chara/07/01_3_000:0124 - ナニかに激しく打たれた means "hit hard by something" - "struck by something really hard" can be read as "a hard object" - `Chizuru-san...[n]I-I feel like something just[n]hit me really hard!`
+- [ ] Chara/07/01_3_000:0209 - 食べる…… - "I'll eat..." is stiff - `Nnuu...[n]Thank you, Aka-chan...[n]I'll have some...`
+- [ ] Chara/07/01_3_000:0248 / 0258 - ヒョイッ♪ - "Snatch♪" is not a natural interjection - `...Psych! Yoink♪` / `Okay, here it is again...[n]Psych! Yoink♪`
+- [ ] Chara/27/01_3_000:0471 - 紹介端折ったヤツ (someone whose intro you skipped) - "a guy" points at a man, but it turns out to be Meguru, and 0477 then switches to "them". - `...Oh, and also,[n]there's someone whose introduction[n]you skipped in the prologue, right?`
+- [ ] Chara/27/01_3_000:0414 - [c:03]美少女[c:02] - The colour highlight covers only "girl"; the JP highlights the whole 美少女. - `A special gift from a [c:03]pretty girl[c:02].[n]Accept it with gratitude.`
+- [ ] Chara/27/01_3_000:0589 - やたら絡んできたりして (she keeps getting in my face) - "clinging" reads as affection, which is not what 絡む means here. - `And yet she's always in my face...[n]Yeah, her behavior is the one thing[n]I truly can't figure out.`
+- [ ] Chara/28/01_3_000:0042 - あっ、胸っΩ - "the chest" is stiff for Ken's leer. - `Count on for what!?[n]And your face is so close![n]Ah, boobsΩ`
+- [ ] Chara/28/01_3_000:0247 - 『地獄先生ま～ぎ～』 (parody of Hell Teacher Nube) - Using the known English title makes the parody easier to spot. - `Or "Hell Teacher Ma~gi~"[n]works too.`
+- [ ] Chara/29/01_3_000:0226 - そもそも、だ。 - "Besides, I ask you." reads awkwardly. - `Hold on, now.[n]Why do you need dates of birth?`
+- [ ] Chara/31/01_3_000:0134 - 善樹に会ったのかと思ってからかってみれば、アタリか - The word order makes it sound like Ken teased himself. - `You came running in white as a sheet,[n]so I teased you, figuring you'd met[n]Zenki. Bullseye, huh?`
+- [ ] Chara/31/01_3_000:0145 - 縁起でもないこと言うんじゃねぇー！ - "jinx me" is weak for the horror here. - `Don't even joke about that!`
+- [ ] Chara/32/01_3_000:0288 - 大人になっただろ (surely she's grown up) - Ken is guessing, but the English states it as fact. - `She's probably grown up a bit by now.[n]Don't worry about me. Go, the three of you.`
+- [ ] Chara/33/01_3_000:0043 - そこも感動するとこじゃないから！！ - "That's not a part to be moved by" is clunky. - `That's nothing to get moved over either!!`
+- [ ] Chara/33/01_3_000:0206 - これ以上振り回されたくないよ - "jerked around more" drops a word. - `...I don't want to be jerked around any more...`
+- [ ] Chara/33/01_3_000:0256 - 中目黒先輩をはめるなら - The line break splits "Nakameguro-/senpai" at the hyphen. - `FufufufuΩ Senpai, to snare[n]Nakameguro-senpai, this is the[n]game you want, right...?Ω`
+- [ ] Chara/34/01_3_000:0045 - わたくしの独占スクープなんですのよ - Lilicia's ojou-sama flourish is thin here. - `My very own exclusive scoop,[n]I'll have you know.`
+- [ ] Other/Room/0402_04:0499 - じゃあな、しっかりやれ - "Do it properly." is stiff. - `See ya. Get to work.`
+- [ ] Other/Room/0402_06:0197 - ダメですかぁ？ - "That's no goood?" reads oddly as a question. - `Is that no goood?`
+- [ ] Other/Room/0402_06:0230 - 周りが黙っちゃいませんよ。少なくとも、俺が！ - "everyone else wouldn't stay quiet. Me least of all!" is hard to parse. - `Even if there were people like that,[n]the others wouldn't stand for it.[n]I sure wouldn't!`

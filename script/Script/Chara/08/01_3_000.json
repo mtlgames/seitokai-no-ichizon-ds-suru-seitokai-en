@@ -5,481 +5,561 @@
    "id": "Chara/08/01_3_000:0014",
    "speaker": "杉崎鍵",
    "jp": "知弦さんっ！",
-   "en": ""
+   "en": "Chizuru-san!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0023",
    "speaker": "紅葉知弦",
    "jp": "キー君、どうしたの？[n]真剣な顔をして。",
-   "en": ""
+   "en": "Key-kun, what's wrong?[n]You look so serious.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0027",
    "speaker": "杉崎鍵",
    "jp": "今日は、貴女に弟子入りしたいと思い、[n]こうしてやって来ました。",
-   "en": ""
+   "en": "Today, I have come here to ask[n]to become your apprentice.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0031",
    "speaker": "紅葉知弦",
    "jp": "どういうことかしら？",
-   "en": ""
+   "en": "What do you mean?",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0034",
    "speaker": "杉崎鍵",
    "jp": "貴女のその人身掌握術の極意！[n]この杉崎鍵に！[n]ぜひとも教えていただきたいっ！",
-   "en": ""
+   "en": "The secret of your art of manipulation![n]I, Ken Sugisaki, humbly beg you[n]to teach it to me!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0039",
    "speaker": "紅葉知弦",
    "jp": "あら……[n]おかしなことを言い出すのね。",
-   "en": ""
+   "en": "My...[n]What a strange thing to say.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0043",
    "speaker": "杉崎鍵",
    "jp": "俺なりに危機感を持っているんです。[n]今のままの自分では、ハーレムエンドに[n]辿り着けないんじゃないかと。",
-   "en": ""
+   "en": "I'm worried, in my own way.[n]At this rate, I don't think I'll ever[n]make it to the harem ending.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0046",
    "speaker": "杉崎鍵",
    "jp": "そこで、自分の悪い点について[n]冷静に考えてみました。[n]そしてわかったんです。",
-   "en": ""
+   "en": "So I calmly thought over[n]my own bad points.[n]And then I understood.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0049",
    "speaker": "杉崎鍵",
    "jp": "自分の欠点、それは……。",
-   "en": ""
+   "en": "My flaw is...",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0052.c0",
    "kind": "choice",
    "jp": "正直すぎるところ",
-   "en": ""
+   "en": "I'm too honest",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0052.c1",
    "kind": "choice",
    "jp": "エロすぎるところ",
-   "en": ""
+   "en": "I'm too perverted",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0052.c2",
    "kind": "choice",
    "jp": "ズバリ欠点がない",
-   "en": ""
+   "en": "I simply have no flaws",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0055",
    "speaker": "杉崎鍵",
    "jp": "俺は、正直に生き過ぎているっ！",
-   "en": ""
+   "en": "I live my life too honestly!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0058",
    "speaker": "杉崎鍵",
    "jp": "そんな俺の美点が、逆に欠点になって[n]いるのではないかと思うんです。",
-   "en": ""
+   "en": "I think that virtue of mine has[n]turned into a flaw instead.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0063",
    "speaker": "紅葉知弦",
    "jp": "謙虚なふりして、[n]図々しいことを言ったわよね？",
-   "en": ""
+   "en": "You played humble, but that was[n]a rather shameless thing to say.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0067",
    "speaker": "杉崎鍵",
    "jp": "ついつい思ったことが口をついて[n]出てしまうのです。[n]このクセはだいぶマイナスです。",
-   "en": ""
+   "en": "Whatever I think just slips[n]right out of my mouth.[n]That habit is a real minus.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0070",
    "speaker": "杉崎鍵",
    "jp": "俺はもっと、上手に美少女たちを[n]手のひらの上で転がしたいんです。",
-   "en": ""
+   "en": "I want to be better at keeping[n]beautiful girls in the palm of my hand.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0073",
    "speaker": "杉崎鍵",
    "jp": "俺のひと言で美少女が言いなりになる、[n]そんな能力が俺も欲しい！",
-   "en": ""
+   "en": "One word from me, and a beautiful girl[n]does whatever I say! I want[n]a power like that too!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0077",
    "speaker": "紅葉知弦",
    "jp": "確かに素直ね。[n]欲望がダダ漏れよ。",
-   "en": ""
+   "en": "You certainly are honest.[n]Your desires are leaking everywhere.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0080",
    "speaker": "杉崎鍵",
    "jp": "お願いです知弦さん。[n]その人心掌握術、ぜひとも俺に[n]伝授してください！",
-   "en": ""
+   "en": "Please, Chizuru-san.[n]Pass your art of manipulation[n]on to me!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0085",
    "speaker": "紅葉知弦",
    "jp": "そうねぇ……。",
-   "en": ""
+   "en": "Let me see...",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0092",
    "speaker": "杉崎鍵",
    "jp": "自分でもよくわかっているんです。",
-   "en": ""
+   "en": "I know it all too well myself.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0095",
    "speaker": "杉崎鍵",
    "jp": "この、美少女への飽くなき探究心。[n]ハーレムエンドへの執着。",
-   "en": ""
+   "en": "My insatiable curiosity about[n]beautiful girls. My obsession[n]with the harem ending.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0098",
    "speaker": "杉崎鍵",
    "jp": "それが裏目に出て、逆に美少女達を[n]ドン引きさせているのだろうと。",
-   "en": ""
+   "en": "It backfires, and the beautiful[n]girls end up recoiling in horror.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0101",
    "speaker": "杉崎鍵",
    "jp": "しかし、俺からエロを取ったら[n]なにも残らないっ！",
-   "en": ""
+   "en": "But take the perversion out of me,[n]and there's nothing left!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0104",
    "speaker": "杉崎鍵",
    "jp": "そこで、エロという欠点をカバーして[n]余りある長所を手に入れようと、[n]こうして参上した次第です。",
-   "en": ""
+   "en": "So I have come to gain a strength[n]that more than makes up for[n]my flaw of perversion.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0109",
    "speaker": "紅葉知弦",
    "jp": "自己分析がちゃんとできているのね。[n]感心したわ。",
-   "en": ""
+   "en": "You've analyzed yourself properly.[n]I'm impressed.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0113",
    "speaker": "杉崎鍵",
    "jp": "貴女の人心掌握術なくしては、[n]これ以上、杉崎鍵の成長は望めない！",
-   "en": ""
+   "en": "Without your art of manipulation,[n]Ken Sugisaki can grow no further!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0116",
    "speaker": "杉崎鍵",
    "jp": "なにとぞ、なにとぞ伝授を。",
-   "en": ""
+   "en": "I beg you, I beg you, teach me.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0120",
    "speaker": "紅葉知弦",
    "jp": "そこまで言うなら仕方ないわね。",
-   "en": ""
+   "en": "Well, if you insist that much,[n]I suppose I have no choice.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0125",
    "speaker": "杉崎鍵",
    "jp": "欠点がないところ、[n]それが欠点！",
-   "en": ""
+   "en": "Having no flaws--[n]that's my flaw!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0130",
    "speaker": "紅葉知弦",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0133",
    "speaker": "杉崎鍵",
    "jp": "完璧な男なんてつまらない。[n]だってそうでしょう。",
-   "en": ""
+   "en": "A perfect man is boring.[n]Wouldn't you agree?",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0136",
    "speaker": "杉崎鍵",
    "jp": "世の中には『ギャップ萌え』なる[n]ワードもありますが、完璧な俺には[n]ギャップをかもし出す欠点がない。",
-   "en": ""
+   "en": "There's even a term, \"gap moe,\"[n]but perfect me has no flaws[n]to create that kind of gap.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0140",
    "speaker": "紅葉知弦",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0144",
    "speaker": "杉崎鍵",
    "jp": "完璧なだけではダメなんです。[n]多くの美少女の心を手玉に取る術を[n]体得しなければ。",
-   "en": ""
+   "en": "Being perfect isn't enough.[n]I must master the art of toying[n]with many beautiful girls' hearts.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0147",
    "speaker": "杉崎鍵",
    "jp": "ときに女狐のように！[n]ときに魔女のように！[n]ときに悪魔のように！",
-   "en": ""
+   "en": "Sometimes like a vixen![n]Sometimes like a witch![n]Sometimes like a demon!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0150",
    "speaker": "杉崎鍵",
    "jp": "そう、知弦さんのように上手に[n]善悪を分けて立ち振る舞って、[n]人身を掌握する必要があるのです！",
-   "en": ""
+   "en": "Yes, like you, Chizuru-san! I must[n]deftly switch between good and evil[n]and seize control of people's hearts!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0155",
    "speaker": "紅葉知弦",
    "jp": "キー君、冗談を言っているわけでも、[n]私に喧嘩を売っているわけでも[n]ないのよね？",
-   "en": ""
+   "en": "Key-kun, you aren't joking,[n]and you aren't picking a fight[n]with me, are you?",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0159",
    "speaker": "杉崎鍵",
    "jp": "とんでもございませんっ！",
-   "en": ""
+   "en": "Perish the thought!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0164",
    "speaker": "紅葉知弦",
    "jp": "まずはその口をどうにかしたほうが[n]いいと思うけど。[n]……まぁいいわ。",
-   "en": ""
+   "en": "I think you'd better do something[n]about that mouth first.[n]...Well, never mind.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0172",
    "speaker": "紅葉知弦",
    "jp": "少し相手になってあげる。[n]ちょっと退屈していたところだから。",
-   "en": ""
+   "en": "I'll humor you for a bit.[n]I was getting a little bored anyway.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0176",
    "speaker": "杉崎鍵",
    "jp": "ありがとうございます！",
-   "en": ""
+   "en": "Thank you very much!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0180",
    "speaker": "紅葉知弦",
    "jp": "人身掌握術……。[n]そう簡単に教えられるものでも、[n]体得できるものでもないわ。",
-   "en": ""
+   "en": "The art of manipulation...[n]It isn't something easily taught,[n]or easily learned.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0184",
    "speaker": "紅葉知弦",
    "jp": "なにか例を出して話しましょうか。",
-   "en": ""
+   "en": "Let's talk it over with an example.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0187",
    "speaker": "紅葉知弦",
    "jp": "たとえば、[n]いろんな場所に貼ってある[n]標語や貼り紙。",
-   "en": ""
+   "en": "For instance, the slogans[n]and notices posted[n]all over the place.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0191",
    "speaker": "紅葉知弦",
    "jp": "あれひとつを取っても、[n]なかなか興味深いものよ。",
-   "en": ""
+   "en": "Even just one of those[n]is rather interesting.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0194",
    "speaker": "杉崎鍵",
    "jp": "ふむふむ。",
-   "en": ""
+   "en": "Uh-huh, uh-huh.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0198",
    "speaker": "紅葉知弦",
    "jp": "わかりやすいのは、[n]デパートのトイレの注意書き。",
-   "en": ""
+   "en": "The easiest to understand is the[n]notice in department store restrooms.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0201",
    "speaker": "杉崎鍵",
    "jp": "貼り紙っていうと、定番の[n]『きれいに使っていただき[n]　ありがとうございます』ですか？",
-   "en": ""
+   "en": "A notice, like the classic[n]\"Thank you for keeping[n]this restroom clean\"?",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0206",
    "speaker": "紅葉知弦",
    "jp": "ええ。あの貼り紙は、[n]実によく考えられているわ。",
-   "en": ""
+   "en": "Yes. That notice is[n]very well thought out.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0211",
    "speaker": "紅葉知弦",
    "jp": "いかに粗相を防ぐか。[n]店の重要な問題だもの。",
-   "en": ""
+   "en": "How to prevent accidents.[n]It's a serious issue for a store.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0214",
    "speaker": "杉崎鍵",
    "jp": "確かにあれは、[n]強烈な皮肉が込められている[n]気がします。",
-   "en": ""
+   "en": "True, I feel like that one[n]has some biting sarcasm[n]packed into it.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0217",
    "speaker": "杉崎鍵",
    "jp": "皮肉とわかっていながら、[n]汚さないようにとついつい[n]気をつかってしまいますね。",
-   "en": ""
+   "en": "Even knowing it's sarcasm,[n]you can't help being careful[n]not to make a mess.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0221",
    "speaker": "紅葉知弦",
    "jp": "それと、ちょっと物騒だけど、[n]『引ったくりに注意』の[n]貼り紙もかなり重要ね。",
-   "en": ""
+   "en": "And, though it's a bit unsettling,[n]the \"Beware of purse-snatchers\"[n]notice is quite important too.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0224",
    "speaker": "杉崎鍵",
    "jp": "そうですね。それが貼ってあれば、[n]まわりに注意が行きますし、[n]自然と気をつけてしまいますね。",
-   "en": ""
+   "en": "Right. When that's posted,[n]you pay attention to your surroundings[n]and naturally watch out.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0228",
    "speaker": "紅葉知弦",
    "jp": "あと、[n]『絶対にのぞくな』っていう[n]貼り紙もね。",
-   "en": ""
+   "en": "And then there's the[n]\"Do not look, no matter what\"[n]notice.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0231",
    "speaker": "杉崎鍵",
    "jp": "のぞいちゃいけない！　と思いつつも、[n]一体、どうなっているのかと、つい[n]好奇心がうずいて、のぞいてしまうっ！",
-   "en": ""
+   "en": "You know you mustn't look, but you[n]wonder what's in there, and curiosity[n]gets the better of you and you peek!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0235",
    "speaker": "紅葉知弦",
    "jp": "……みたいなね。[n]ま、こういうふうに、心理の隅を[n]上手に突ついてあげることよ。",
-   "en": ""
+   "en": "...Like that. Basically, you poke[n]skillfully at the little corners[n]of the mind.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0238",
    "speaker": "杉崎鍵",
    "jp": "なるほど……。",
-   "en": ""
+   "en": "I see...",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0242",
    "speaker": "紅葉知弦",
    "jp": "さて。[n]今日のところは、これでおしまい。",
-   "en": ""
+   "en": "Well then.[n]That's all for today.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0246",
    "speaker": "杉崎鍵",
    "jp": "ええっ！[n]そんな……もう少しだけ。",
-   "en": ""
+   "en": "Whaaat![n]No... just a little more.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0250",
    "speaker": "紅葉知弦",
    "jp": "だーめ。",
-   "en": ""
+   "en": "No~pe.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0254",
    "speaker": "紅葉知弦",
    "jp": "愛するキー君が他の女を落とすために[n]使うテクニックを、どうして私が伝授[n]しなくちゃいけないの？",
-   "en": ""
+   "en": "Why would I teach my beloved Key-kun[n]techniques for winning over[n]other women?",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0257",
    "speaker": "杉崎鍵",
    "jp": "そこをなんとか！[n]……えっ？",
-   "en": ""
+   "en": "Oh, come on, please![n]...Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0260",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、今、なんと？",
-   "en": ""
+   "en": "Chizuru-san, what did you just say?",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0265",
    "speaker": "紅葉知弦",
    "jp": "フフフ。[n]じゃあまたね、キー君Ω",
-   "en": ""
+   "en": "Ufufu.[n]See you later, Key-kun.Ω",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0272",
    "speaker": "杉崎鍵",
    "jp": "（い、いま……[n]　ものすごいひと言を聞いて[n]　しまったような……）",
-   "en": ""
+   "en": "(D-Did I just[n]hear something[n]incredible...?)",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0275",
    "speaker": "杉崎鍵",
    "jp": "（そうか、知弦さんは俺のことを……。[n]　まさかハーレム入居者第一号が[n]　最難関と思われた知弦さんとは！）",
-   "en": ""
+   "en": "(So Chizuru-san loves me...![n]Harem resident No. 1 is the one[n]I thought would be hardest to win!)",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0278",
    "speaker": "杉崎鍵",
    "jp": "俺も愛してますよ、知弦さーんっ！",
-   "en": ""
+   "en": "I love you too, Chizuru-saaan!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0281",
    "speaker": "杉崎鍵",
    "jp": "……ん？",
-   "en": ""
+   "en": "...Hm?",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0284",
    "speaker": "杉崎鍵",
    "jp": "（人の気配……）",
-   "en": ""
+   "en": "(Someone's here...)",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0293",
    "speaker": "椎名深夏",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0297",
    "speaker": "杉崎鍵",
    "jp": "深夏！[n]いつからそこにいたんだよ。",
-   "en": ""
+   "en": "Minatsu![n]How long have you been there?",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0301",
    "speaker": "椎名深夏",
    "jp": "悪いな。[n]立ち聞きするつもりはなかったんだが。",
-   "en": ""
+   "en": "Sorry.[n]Wasn't tryin' to eavesdrop or nothin'.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0304",
    "speaker": "杉崎鍵",
    "jp": "その暗い表情……。[n]まさか、俺と知弦さんの熱い愛の[n]誓いを聞いてたのか？",
-   "en": ""
+   "en": "That gloomy look...[n]Don't tell me you heard Chizuru-san[n]and me pledging our burning love?",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0307",
    "speaker": "椎名深夏",
    "jp": "……ああ。",
-   "en": ""
+   "en": "...Yeah.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0310",
    "speaker": "杉崎鍵",
    "jp": "すまない深夏。[n]おまえのことももちろん愛しているが、[n]いま俺の心は知弦さん一色っ！",
-   "en": ""
+   "en": "Sorry, Minatsu.[n]Of course I love you too, but right[n]now my heart is all Chizuru-san!",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0315",
    "speaker": "椎名深夏",
    "jp": "転がされているのは自分のほうとも[n]知らず……かわいそうなやつ。",
-   "en": ""
+   "en": "Doesn't even know he's the one bein'[n]played with... Poor guy.",
+   "status": "done"
   },
   {
    "id": "Chara/08/01_3_000:0319",
    "speaker": "杉崎鍵",
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?",
+   "status": "done"
   }
  ]
 }

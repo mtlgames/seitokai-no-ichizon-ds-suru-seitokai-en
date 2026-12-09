@@ -5,505 +5,589 @@
    "id": "Chara/20/01_3_000:0014",
    "speaker": "杉崎鍵",
    "jp": "（ん？[n]　前を歩いているのは真冬ちゃんか？）",
-   "en": ""
+   "en": "(Hm?[n]Is that Mafuyu-chan walking ahead?)",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0017",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん。",
-   "en": ""
+   "en": "Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0026",
    "speaker": "椎名真冬",
    "jp": "あ、杉崎先輩。[n]こんなところで会うなんて、[n]奇遇ですね。",
-   "en": ""
+   "en": "Oh, Sugisaki-senpai.[n]Fancy running into you here.[n]What a coincidence.",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0030",
    "speaker": "杉崎鍵",
    "jp": "奇遇って……。[n]だって生徒会室に行くんでしょ？",
-   "en": ""
+   "en": "Coincidence...?[n]You're heading to the student council[n]room, right?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0033",
    "speaker": "杉崎鍵",
    "jp": "行き先が同じなら、[n]会わないほうが珍しいと思うよ。",
-   "en": ""
+   "en": "If we're going to the same place,[n]it'd be weirder if we didn't meet.",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0037",
    "speaker": "椎名真冬",
    "jp": "そうですね。",
-   "en": ""
+   "en": "That's true.",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0041",
    "speaker": "杉崎鍵",
    "jp": "………………。",
-   "en": ""
+   "en": "..................",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0048",
    "speaker": "椎名真冬",
    "jp": "………………。",
-   "en": ""
+   "en": "..................",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0051",
    "speaker": "杉崎鍵",
    "jp": "………………。[n]………………。",
-   "en": ""
+   "en": "..................[n]..................",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0057",
    "speaker": "椎名真冬",
    "jp": "………………。[n]………………。",
-   "en": ""
+   "en": "..................[n]..................",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0060",
    "speaker": "杉崎鍵",
    "jp": "………………。[n]………………。[n]………………。",
-   "en": ""
+   "en": "..................[n]..................[n]..................",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0066",
    "speaker": "椎名真冬",
    "jp": "………………。[n]……あ、あの、[n]先輩、真冬のこと嫌いですか？",
-   "en": ""
+   "en": "..................[n]...U-Um, Senpai,[n]do you hate Mafuyu?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0070",
    "speaker": "杉崎鍵",
    "jp": "えぇ！？[n]そそ、そんなわけないよ！",
-   "en": ""
+   "en": "Huh!?[n]O-Of course not!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0074",
    "speaker": "椎名真冬",
    "jp": "だって、お姉ちゃんや会長さん、[n]紅葉先輩とは二人きりでも[n]お話するのに……。",
-   "en": ""
+   "en": "But you talk with Big Sis,[n]the President and Akaba-senpai[n]even when you're alone with them...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0077",
    "speaker": "杉崎鍵",
    "jp": "ちがっ……違うんだって真冬ちゃん！[n]ただ、真冬ちゃんと会話すると、[n]先が見えるって言うか……。",
-   "en": ""
+   "en": "N-No... You've got it wrong, Mafuyu-chan![n]It's just, when I talk with you,[n]I can kind of see where it's going...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0081",
    "speaker": "椎名真冬",
    "jp": "ヒドイです！　真冬との会話は[n]マンネリだから、声を聞くのすら[n]億劫だと言いたいんですね！",
-   "en": ""
+   "en": "That's mean! You're saying talking with[n]Mafuyu is so stale that even hearing[n]her voice is a chore!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0085",
    "speaker": "杉崎鍵",
    "jp": "えぇ！？　そんなこと思ってないよ！[n]単に、望まざる方向に話が飛ぶのを[n]防ぎたかっただけで……。",
-   "en": ""
+   "en": "Huh!? I don't think that at all![n]I just wanted to keep the talk from[n]flying off somewhere I don't want...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0088",
    "speaker": "椎名真冬",
    "jp": "ふぇーん……真冬が、いつもいつも[n]先輩の嫌がるお話しかしないって[n]思われてますぅ……！",
-   "en": ""
+   "en": "Waaah... Senpai thinks Mafuyu only[n]ever talks about things he hates[n]hearing...!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0100",
    "speaker": "杉崎鍵",
    "jp": "そんなことない！　そんなことないよ！[n]真冬ちゃんとお話するの、大好きだよ！",
-   "en": ""
+   "en": "That's not true! Not true at all![n]I love talking with you, Mafuyu-chan!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0106",
    "speaker": "椎名真冬",
    "jp": "……ホントですかぁ？",
-   "en": ""
+   "en": "...Really?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0110",
    "speaker": "杉崎鍵",
    "jp": "もちろんだよ！[n]じゃあ、なんの話しようか？",
-   "en": ""
+   "en": "Of course![n]So, what should we talk about?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0119",
    "speaker": "椎名真冬",
    "jp": "真冬はですね～、最近[n]『究極のＢＬの楽しみ方』について[n]名案を思いついたんですよ♪",
-   "en": ""
+   "en": "Well, Mafuyu recently came up with[n]a great idea for \"the ultimate way[n]to enjoy BL\"♪",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0124",
    "speaker": "杉崎鍵",
    "jp": "予定調和ですねーー！！",
-   "en": ""
+   "en": "Right on script!!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0134",
    "speaker": "椎名真冬",
    "jp": "やっぱり……[n]先輩、真冬のことなんて……。",
-   "en": ""
+   "en": "Mafuyu knew it...[n]Senpai doesn't care about Mafuyu...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0138",
    "speaker": "杉崎鍵",
    "jp": "うわぁ☆　究極の楽しみ方かぁ～☆[n]スッゴクキョウミヲソソラレルナ～～☆",
-   "en": ""
+   "en": "Wow☆ The ultimate way to enjoy it~☆[n]THAT-SOUNDS-SO-VERY-INTERESTING~~☆",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0148",
    "speaker": "椎名真冬",
    "jp": "美少年を愛する美少年を[n]た～～っくさん集めて[n]ＢＬの楽園を作ろうと思うんですΩ",
-   "en": ""
+   "en": "Mafuyu wants to gather lots and[n]looots of pretty boys who love pretty[n]boys and build a BL paradiseΩ",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0152",
    "speaker": "杉崎鍵",
    "jp": "……あ、あれ？[n]絶望的……いや、感動的過ぎて[n]目から真紅の汗が……。",
-   "en": ""
+   "en": "...Huh, what's this?[n]It's so hopeless... I mean, moving,[n]that crimson sweat's pouring from my eyes...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0157",
    "speaker": "椎名真冬",
    "jp": "特別に杉崎先輩と中目黒先輩にも[n]二人用の個室付きで[n]入園許可を差し上げますΩ",
-   "en": ""
+   "en": "As a special favor, Mafuyu will let[n]you and Nakameguro-senpai in too,[n]with a private room for twoΩ",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0162",
    "speaker": "杉崎鍵",
    "jp": "ヒィィィィィィィ！！",
-   "en": ""
+   "en": "Hiiiiiiiiiiii!!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0166",
    "speaker": "椎名真冬",
    "jp": "楽園では至るところで[n]美少年たちが愛を語らい、真冬は[n]その夢のような光景を愛でる……。",
-   "en": ""
+   "en": "In the paradise, pretty boys whisper[n]of love everywhere, and Mafuyu[n]admires that dreamlike scene...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0171",
    "speaker": "椎名真冬",
    "jp": "うふ……[n]うふふ……[n]うふふふふふふふふふふふふふふふふΩ",
-   "en": ""
+   "en": "Ufu...[n]Ufufu...[n]UfufufufufufufufufufufufufufuΩ",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0175",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん！？[n]正気に返って！？[n]こちら側の世界に帰還して！！",
-   "en": ""
+   "en": "Mafuyu-chan!?[n]Snap out of it!?[n]Come back to this side of the world!!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0179",
    "speaker": "椎名真冬",
    "jp": "真冬は正常ですよ？[n]うふふふふふふふふふふふふふふふふΩ",
-   "en": ""
+   "en": "Mafuyu is perfectly normal, you know?[n]UfufufufufufufufufufufufufufuΩ",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0183",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん！　ハーレムっていうのは、[n]そんな生易しいものじゃないんだ！[n]俺でさえ、まだ作れてないのに……。",
-   "en": ""
+   "en": "Mafuyu-chan! A harem isn't[n]something that easy![n]Even I haven't managed to build one...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0187",
    "speaker": "椎名真冬",
    "jp": "そんな、お下劣なハーレムなんかと[n]真冬の楽園を一緒にしないでください！",
-   "en": ""
+   "en": "Please don't lump Mafuyu's paradise[n]in with some vulgar harem!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0190",
    "speaker": "杉崎鍵",
    "jp": "違うの！？[n]それってハーレムとは[n]そこまで一線を画すものなの！！？",
-   "en": ""
+   "en": "It's not the same!?[n]Is it really in a whole different[n]league from a harem!!?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0194",
    "speaker": "椎名真冬",
    "jp": "当たり前です！　先輩の欲望を[n]満たすだけのお下劣空間と、数多の[n]少年愛に溢れた楽園とでは雲泥です！",
-   "en": ""
+   "en": "Of course! A vulgar space that only feeds[n]your desires, Senpai, and a paradise brimming[n]with boys' love are worlds apart!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0197",
    "speaker": "杉崎鍵",
    "jp": "（結局、真冬ちゃんの欲望だけを[n]　満たしてるだけの[n]　気がするんですけど……）",
-   "en": ""
+   "en": "(Feels like in the end, it only[n]feeds YOUR desires,[n]Mafuyu-chan...)",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0200.c0",
    "kind": "choice",
    "jp": "なんとしても阻止！",
-   "en": ""
+   "en": "Stop it at all costs!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0200.c1",
    "kind": "choice",
    "jp": "主人公の権利を主張！",
-   "en": ""
+   "en": "Claim my protagonist rights!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0200.c2",
    "kind": "choice",
    "jp": "ここは一口乗ってみる！",
-   "en": ""
+   "en": "Hop on board for now!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0202",
    "speaker": "杉崎鍵",
    "jp": "だいたい、どうやって実現する気なの？[n]真冬ちゃんに、そんな沢山の人を[n]養う財力なんて……。",
-   "en": ""
+   "en": "How are you even going to pull it off?[n]Mafuyu-chan, you don't have the money[n]to support that many people...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0206",
    "speaker": "椎名真冬",
    "jp": "楽園は自給自足です！[n]働かざるもの食うべからずなのです！",
-   "en": ""
+   "en": "Paradise is self-sufficient![n]Those who don't work don't eat!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0209",
    "speaker": "杉崎鍵",
    "jp": "独立採算！？[n]それって楽園に属する意味が……。",
-   "en": ""
+   "en": "Self-funded!?[n]Then what's the point of being in paradise...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0212",
    "speaker": "椎名真冬",
    "jp": "夢の国とは言え、生活は重要です！[n]夢見がちなだけの人に[n]愛を語る権利はないのです！",
-   "en": ""
+   "en": "Dream world or not, real life matters![n]People who only dream have no right[n]to speak of love!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0215",
    "speaker": "杉崎鍵",
    "jp": "なんでそこだけリアルに溢れてるの！？[n]夢を見るためにチケットを買う[n]テーマパークと同じ匂いがするよ！？",
-   "en": ""
+   "en": "Why is THAT part so realistic!?[n]It smells just like a theme park where[n]you buy a ticket to dream!?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0219",
    "speaker": "椎名真冬",
    "jp": "あ、それから楽園には[n]皆さん自宅から通ってもらいます。[n]交通費は出しませんΩ",
-   "en": ""
+   "en": "Oh, and everyone will commute[n]to paradise from home.[n]No travel allowance, thoughΩ",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0222",
    "speaker": "杉崎鍵",
    "jp": "もう楽園でもなんでもないね！！[n]そこは学校！？　会社！？",
-   "en": ""
+   "en": "That's not a paradise at all anymore!![n]Is it a school!? A company!?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0227",
    "speaker": "椎名真冬",
    "jp": "だって真冬が日本全国、数億人の[n]ＢＬ美少年を住まわせることなんて[n]できませんからΩ",
-   "en": ""
+   "en": "Because Mafuyu can't possibly house[n]hundreds of millions of BL pretty boys[n]from all over JapanΩ",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0231",
    "speaker": "杉崎鍵",
    "jp": "日本の人口軽く超えちゃってるよ！？[n]いつの間に『日本総ＢＬ化計画』が[n]実行されちゃったの！！？",
-   "en": ""
+   "en": "That's way more than Japan's population!?[n]When did the \"Turn All Japan BL Plan\"[n]get put into action!!?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0235",
    "speaker": "椎名真冬",
    "jp": "あ、先輩たちの個室は[n]１日につき１万５千円のところ、今なら[n]２０％ＯＦＦの大奉仕価格ですからΩ",
-   "en": ""
+   "en": "Oh, and your private rooms, senpais, are[n]15,000 yen a day, but right now they're[n]20% OFF at a special bargain priceΩ",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0238",
    "speaker": "杉崎鍵",
    "jp": "そこも金取るんだ！？[n]なんで招待されて[n]更に搾り取られてんの！？",
-   "en": ""
+   "en": "You're charging for that too!?[n]Why do I get invited and then[n]squeezed for even more!?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0243",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん、言いにくいんだけど……。",
-   "en": ""
+   "en": "Mafuyu-chan, I hate to say this, but...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0247",
    "speaker": "椎名真冬",
    "jp": "だったら言わないでくださいΩ",
-   "en": ""
+   "en": "Then please don't say itΩ",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0250",
    "speaker": "杉崎鍵",
    "jp": "はい、すいませんでした。[n]……じゃなくって！！",
-   "en": ""
+   "en": "Yes, I'm very sorry.[n]...No, wait!!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0253",
    "speaker": "杉崎鍵",
    "jp": "主人公は俺だから！！[n]そこは忘れないで、真冬ちゃん！！",
-   "en": ""
+   "en": "I'm the protagonist here!![n]Don't forget that, Mafuyu-chan!!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0257",
    "speaker": "椎名真冬",
    "jp": "うふふ……[n]確かに今はまだ、そうかもしれません。",
-   "en": ""
+   "en": "Ufufu...[n]Maybe that's true, for now.",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0261",
    "speaker": "杉崎鍵",
    "jp": "え……真冬ちゃん？",
-   "en": ""
+   "en": "Huh... Mafuyu-chan?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0265",
    "speaker": "椎名真冬",
    "jp": "でも、毎回同じように駄弁り続けても[n]ここにも変化の波は押し寄せるのです！[n]その時こそ、舞台は楽園へと移り……。",
-   "en": ""
+   "en": "But even if we keep chattering the same[n]way every time, the tides of change will[n]come here too! Then the stage moves to...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0269",
    "speaker": "椎名真冬",
    "jp": "ＢＬのＢＬによるＢＬのための物語が[n]登場するのです！[n]主人公も当然、真冬に交代ですΩ",
-   "en": ""
+   "en": "Paradise, with a story of BL, by BL,[n]for BL! And of course, the protagonist[n]switches to MafuyuΩ",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0272",
    "speaker": "杉崎鍵",
    "jp": "作品ジャック！？",
-   "en": ""
+   "en": "You're hijacking the whole series!?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0275",
    "speaker": "椎名真冬",
    "jp": "名づけて[n]『真冬の一存　ＢＬ楽園創世記』ですΩ",
-   "en": ""
+   "en": "I call it \"Mafuyu's Discretion:[n]Genesis of the BL Paradise\"Ω",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0278",
    "speaker": "杉崎鍵",
    "jp": "終わりだ……この世の終わりだ……！",
-   "en": ""
+   "en": "It's over... The world is over...!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0284",
    "speaker": "杉崎鍵",
    "jp": "（そうだ、あれこれと考えるより[n]　この場は満足してもらって[n]　さっさと忘れてもらったほうが……）",
-   "en": ""
+   "en": "(Right, instead of overthinking it,[n]I should just keep her happy for now[n]and get her to forget it fast...)",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0287",
    "speaker": "杉崎鍵",
    "jp": "わかった、その楽園への招待[n]謹んで受けることにするよ。",
-   "en": ""
+   "en": "Okay. I humbly accept[n]your invitation to paradise.",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0291",
    "speaker": "椎名真冬",
    "jp": "わかってくれたんですね！[n]先輩なら、いつかわかってくれると[n]真冬は信じていました！",
-   "en": ""
+   "en": "You understand! Mafuyu always[n]believed you'd understand[n]someday, Senpai!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0297",
    "speaker": "椎名真冬",
    "jp": "じゃあ、先輩の理解も得られたところで[n]早速、前夜祭といきましょうΩ",
-   "en": ""
+   "en": "Well then, now that you're on board,[n]Senpai, let's kick off the eve-of-launch[n]party right awayΩ",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0300",
    "speaker": "杉崎鍵",
    "jp": "は？[n]今……から？",
-   "en": ""
+   "en": "Huh?[n]Right... now?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0304",
    "speaker": "椎名真冬",
    "jp": "当たり前です！",
-   "en": ""
+   "en": "Of course!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0308",
    "speaker": "椎名真冬",
    "jp": "そして、前夜祭のメイン絡みを務める[n]栄えある第一号のカップルは……。",
-   "en": ""
+   "en": "And the honored first couple to perform[n]the party's main \"scene\" is...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0312",
    "speaker": "杉崎鍵",
    "jp": "ちょっと待って。[n]そこに俺と中目黒以外の選択肢は[n]用意してあるよね？",
-   "en": ""
+   "en": "Hold on.[n]You did prepare options other than[n]me and Nakameguro, right?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0318",
    "speaker": "椎名真冬",
    "jp": "…………………………………………[n]…………………………………………。",
-   "en": ""
+   "en": "......................................[n].......................................",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0323",
    "speaker": "椎名真冬",
    "jp": "……当たり前じゃないですかΩ",
-   "en": ""
+   "en": "...Of course I didΩ",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0326",
    "speaker": "杉崎鍵",
    "jp": "ないよね！！？[n]絶対ないよね！！？[n]今のは完全にそういう反応だよね！？",
-   "en": ""
+   "en": "You didn't!!?[n]You totally didn't!!?[n]That was SO that kind of reaction!?",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0330",
    "speaker": "椎名真冬",
    "jp": "もぉ、疑り深い先輩ですね。[n]ちゃんと百組は用意してます。",
-   "en": ""
+   "en": "Geez, you're so suspicious, Senpai.[n]Mafuyu has a full hundred couples ready.",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0333",
    "speaker": "杉崎鍵",
    "jp": "……もしかしてネット人脈？[n]念のため、どういう人たちが[n]エントリーされてるのか聞かせてよ。",
-   "en": ""
+   "en": "...Your online network, maybe?[n]Just to be safe, tell me what kind[n]of people have been entered.",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0337",
    "speaker": "椎名真冬",
    "jp": "えっと……杉崎＆中目黒、鍵＆善樹、[n]キー君＆ヨッシー、お杉＆中目っち、[n]鍵盤連合番長＆２－Ｂメガネっ子……。",
-   "en": ""
+   "en": "Um... Sugisaki & Nakameguro, Ken & Zenki,[n]Key-kun & Yosshi, O-Sugi & Nakame-cchi,[n]Keyboard Gang Boss & 2-B Four-Eyes...",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0340",
    "speaker": "杉崎鍵",
    "jp": "うわぁ、全部心当たりが……[n]じゃなくて！　死亡率１００％の[n]ロシアンルーレットだよね！！",
-   "en": ""
+   "en": "Ugh, I recognize every single one...[n]No, wait! That's Russian roulette[n]with a 100% death rate!!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0343",
    "speaker": "杉崎鍵",
    "jp": "（いかん、このままでは……！！）",
-   "en": ""
+   "en": "(Crap, at this rate...!!)",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0346",
    "speaker": "杉崎鍵",
    "jp": "おぉーーっとぉ！！[n]そろそろ会議が始まる時間だよ！！[n]急いで行かないといけないねっ！！",
-   "en": ""
+   "en": "Whoa-ho-hooo!![n]Look, the meeting's about to start!![n]We'd better hurry!!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0351",
    "speaker": "椎名真冬",
    "jp": "え？　あ、本当です。",
-   "en": ""
+   "en": "Huh? Oh, you're right.",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0355",
    "speaker": "杉崎鍵",
    "jp": "今日の会長の提案はなにかなー！[n]気になるなー！[n]気になるから、急いで行こうねー！",
-   "en": ""
+   "en": "I wonder what the President will propose[n]today! I'm dying to know![n]So let's hurry, okay!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0358",
    "speaker": "杉崎鍵",
    "jp": "というわけで、お先に！！",
-   "en": ""
+   "en": "So, I'll go on ahead!!",
+   "status": "done"
   },
   {
    "id": "Chara/20/01_3_000:0364",
    "speaker": "椎名真冬",
    "jp": "あ、待ってくださいよぉ！",
-   "en": ""
+   "en": "Ah, please wait for meee!",
+   "status": "done"
   }
  ]
 }

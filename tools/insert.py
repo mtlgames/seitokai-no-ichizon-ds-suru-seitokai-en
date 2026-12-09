@@ -50,6 +50,7 @@ def en_text(e):
 
 
 PAD = 0x60   # tools/font.py PAD: blank glyph, zero advance
+ARM9_DEFERRED = []   # arm9 English over its in-place budget, left Japanese until phase 7 relocation
 
 
 def even(b: bytes) -> bytes:
@@ -210,8 +211,9 @@ def apply(rom, text_for=en_text, qa=None, docs=None, log=None):
                 off, budget = int(e["id"].split(":")[1], 16), e["bytes"]
                 b = sc.encode(t, lf=True)
                 if len(b) > budget:
-                    raise ValueError(f"{e['id']}: {len(b)} bytes over the in-place budget {budget} "
-                                     "(relocation not written yet)")
+                    # PHASE 7: relocate instead (docs/status.md). Until then the JP stays and the id is listed.
+                    ARM9_DEFERRED.append(f"{e['id']}: {len(b)} > {budget} bytes")
+                    continue
                 _arm9_write(arm9, datafiles.ARM9_BASE + off, b + b"\0" * (budget + 1 - len(b)))
                 changed += 1
         elif source == "banner":

@@ -5,457 +5,533 @@
    "id": "Chara/21/01_3_000:0014",
    "speaker": "杉崎鍵",
    "jp": "（あれ？　あそこにいるのって……）",
-   "en": ""
+   "en": "(Huh? Isn't that...)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0017",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん。",
-   "en": ""
+   "en": "Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0026",
    "speaker": "椎名真冬",
    "jp": "あ、杉崎先輩。[n]どうしたんですか？",
-   "en": ""
+   "en": "Oh, Sugisaki-senpai.[n]What's up?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0030",
    "speaker": "杉崎鍵",
    "jp": "ただ通りかかっただけなんだけど、[n]真冬ちゃんこそ、どうしたの？[n]こんな校庭のはじっこで。",
-   "en": ""
+   "en": "I was just passing by. What about you,[n]Mafuyu-chan? What are you doing way[n]out at the edge of the schoolyard?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0034",
    "speaker": "椎名真冬",
    "jp": "あの、花壇にお水をあげようと思って。[n]お花がしおれてしまって、[n]倒れたりしていて、かわいそうなので。",
-   "en": ""
+   "en": "Um, I wanted to water the flowerbed.[n]The flowers are wilting and drooping[n]over, and I feel sorry for them.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0037",
    "speaker": "杉崎鍵",
    "jp": "そうだったんだ。[n]じゃあ、俺も手伝うよ。",
-   "en": ""
+   "en": "I see.[n]Then I'll help too.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0042",
    "speaker": "椎名真冬",
    "jp": "はい！[n]ありがとうございます。",
-   "en": ""
+   "en": "Okay![n]Thank you very much.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0054",
    "speaker": "杉崎鍵",
    "jp": "これぐらい水やれば、平気かな。",
-   "en": ""
+   "en": "That should be enough water, I think.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0059",
    "speaker": "椎名真冬",
    "jp": "はい。[n]手伝ってくれてありがとうございます。",
-   "en": ""
+   "en": "Yes.[n]Thank you for helping me.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0063",
    "speaker": "杉崎鍵",
    "jp": "いえいえ。[n]でも、真冬ちゃんは優しいね。",
-   "en": ""
+   "en": "Not at all.[n]You're really kind, Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0068",
    "speaker": "椎名真冬",
    "jp": "えぇ！？",
-   "en": ""
+   "en": "Ehh!?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0071",
    "speaker": "杉崎鍵",
    "jp": "そんなに驚かないでよ。[n]弱ってる植物を気にしたりするのは、[n]真冬ちゃんが優しい証拠だよ。",
-   "en": ""
+   "en": "Don't look so surprised.[n]Worrying about plants that are struggling[n]proves how kind you are, Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0076",
    "speaker": "椎名真冬",
    "jp": "でも以前は、真冬、男の人に触れると[n]腐っていくと思ってました。",
-   "en": ""
+   "en": "But Mafuyu used to think that if she[n]touched a man, she'd rot away.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0079",
    "speaker": "杉崎鍵",
    "jp": "ああ…。そう言ってたよね。",
-   "en": ""
+   "en": "Ah... Yeah, you did say that.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0083",
    "speaker": "椎名真冬",
    "jp": "ええ。まずは、男の人に触った手から、[n]ウィルスがするするっと真冬の手へ。[n]そして爪の隙間から体内に侵入。",
-   "en": ""
+   "en": "Yes. First, from the hand that touched[n]him, a virus slithers into Mafuyu's hand.[n]Then it gets in under the nails.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0086",
    "speaker": "杉崎鍵",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0089",
    "speaker": "椎名真冬",
    "jp": "まずは爪が紫に変色。[n]その爪がぽろぽろと欠けていき、[n]皮膚が露出……。",
-   "en": ""
+   "en": "First, the nails turn purple.[n]Then they crumble away bit by bit,[n]exposing the skin...",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0092",
    "speaker": "椎名真冬",
    "jp": "腐った爪に浸食された指は、[n]ぶつぶつと泡立ち、ただれ、[n]やがて朽ちて骨がむき出しに……。",
-   "en": ""
+   "en": "The fingers, eaten by the rotting nails,[n]bubble up and fester, until at last they[n]decay and the bones show through...",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0095",
    "speaker": "杉崎鍵",
    "jp": "そ、それは……。",
-   "en": ""
+   "en": "Th-that's...",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0098",
    "speaker": "椎名真冬",
    "jp": "しかし、すべて腐食のスピードは、[n]均一ではないので、体のあちこちで、[n]骨が見えたり、内臓が露出したり……。",
-   "en": ""
+   "en": "But the rot doesn't spread at the same[n]speed everywhere, so here and there[n]bones show, organs spill out...",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0102",
    "speaker": "椎名真冬",
    "jp": "本当に怖かったんですから！！",
-   "en": ""
+   "en": "It was really scary!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0105",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんの想像のほうが怖いよ！！[n]よくそこまで想像できるよね！！[n]自分の腐っていく姿を！！",
-   "en": ""
+   "en": "Your imagination's scarier, Mafuyu-chan!![n]How can you picture it in such detail!![n]Yourself rotting away!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0109",
    "speaker": "椎名真冬",
    "jp": "腐る！？[n]ひどい、真冬は腐っていません！！[n]腐るにしてもまだ初心者です！！",
-   "en": ""
+   "en": "Rotting!? How mean, Mafuyu isn't rotten!![n]Even as a \"rotten girl\" fujoshi,[n]I'm still only a beginner!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0112",
    "speaker": "杉崎鍵",
    "jp": "初心者！？",
-   "en": ""
+   "en": "A beginner!?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0115",
    "speaker": "椎名真冬",
    "jp": "腐るっていうのは！！",
-   "en": ""
+   "en": "Being truly rotten means...!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0119",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩と中目黒先輩の、濃厚で濃密な[n]エキサイティングナイトを……Ω",
-   "en": ""
+   "en": "Sugisaki-senpai and Nakameguro-senpai's[n]thick, steamy, exciting night...Ω",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0122",
    "speaker": "杉崎鍵",
    "jp": "そ、そっから先は想像しちゃだめ！！[n]年齢制限は厳守して！！",
-   "en": ""
+   "en": "D-don't imagine past that point!![n]Respect the age ratings!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0125",
    "speaker": "杉崎鍵",
    "jp": "というか、俺の精神衛生上、[n]すこぶるよくないから！！[n]妄想はストーーップ！！",
-   "en": ""
+   "en": "Besides, it's really bad[n]for my mental health!![n]Daydreams, STOOOP!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0129",
    "speaker": "椎名真冬",
    "jp": "えー、だったら、[n]１５禁程度なら、いいですか？",
-   "en": ""
+   "en": "Aww, then how about[n]just rated 15+?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0134",
    "speaker": "椎名真冬",
    "jp": "１５禁だったら、[n]先輩、ＢＬやってくれます……？",
-   "en": ""
+   "en": "If it's rated 15+,[n]will you do BL, Senpai...?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0138",
    "speaker": "杉崎鍵",
    "jp": "や、やる！？　それ、意味深すぎるよ！[n]しかも、そ、そんなかわいい顔で、[n]言われたら……！！",
-   "en": ""
+   "en": "D-DO it!? That's way too suggestive![n]And when you say it with su-such[n]a cute face...!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0141",
    "speaker": "杉崎鍵",
    "jp": "（だが、しかし！！[n]　いくら言われても、ＢＬ展開には[n]　絶対に付き合いたくない！！）",
-   "en": ""
+   "en": "(But no!! No matter how she asks,[n]I absolutely refuse to go along[n]with a BL storyline!!)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0144",
    "speaker": "杉崎鍵",
    "jp": "（ん？　付き合う……？）",
-   "en": ""
+   "en": "(Hm? Go along with... as in, go out...?)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0147",
    "speaker": "杉崎鍵",
    "jp": "（もしかしてここは分岐点！？[n]　ここで真冬ちゃんに付き合って、[n]　フラグ立てするのも一つの選択！）",
-   "en": ""
+   "en": "(Wait, is this a branch point!?[n]Going along with Mafuyu-chan here[n]to raise her flag is one option!)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0150",
    "speaker": "杉崎鍵",
    "jp": "（好感度をあげるためにも、[n]　ここはＢＬ展開やむなしか！？）",
-   "en": ""
+   "en": "(To raise her affection,[n]is a BL route unavoidable here!?)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0153",
    "speaker": "杉崎鍵",
    "jp": "（いやいやいや！　それは違うだろ！[n]　そんな方法で好感度をあげて、[n]　真のエンディングが見えるのか！？）",
-   "en": ""
+   "en": "(No no no! That's not right![n]If I raise affection that way,[n]will I ever see the true ending!?)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0156",
    "speaker": "杉崎鍵",
    "jp": "（どうする、俺！？）",
-   "en": ""
+   "en": "(What do I do!?)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0159.c0",
    "kind": "choice",
    "jp": "好感度は重要だ！",
-   "en": ""
+   "en": "Affection matters!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0159.c1",
    "kind": "choice",
    "jp": "遠回りでもＢＬ展開は回避！",
-   "en": ""
+   "en": "Avoid BL, even the long way!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0159.c2",
    "kind": "choice",
    "jp": "『先送り』って大事だよね！",
-   "en": ""
+   "en": "\"Putting it off\" is key!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0162",
    "speaker": "杉崎鍵",
    "jp": "（そうだ、俺はハーレムを目指す男！[n]　ここで負けちゃいけない！）",
-   "en": ""
+   "en": "(That's right, I'm the man who aims[n]for a harem! I can't lose here!)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0165",
    "speaker": "杉崎鍵",
    "jp": "わかったよ、真冬ちゃん。",
-   "en": ""
+   "en": "All right, Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0177",
    "speaker": "椎名真冬",
    "jp": "本当ですか！？[n]わーいΩ　真冬嬉しいですΩ",
-   "en": ""
+   "en": "Really!?[n]YayΩ Mafuyu is so happyΩ",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0180",
    "speaker": "杉崎鍵",
    "jp": "でも！　俺も初心者！！[n]とりあえず１禁からにしよう！",
-   "en": ""
+   "en": "But! I'm a beginner too!![n]Let's start with rated 1+ for now!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0185",
    "speaker": "椎名真冬",
    "jp": "１禁！？[n]なんですか、それ！",
-   "en": ""
+   "en": "Rated 1+!?[n]What's that!?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0189",
    "speaker": "杉崎鍵",
    "jp": "１禁とは、１歳未満お断り！[n]内容としては、ふたりが[n]挨拶を出来る程度までだね！",
-   "en": ""
+   "en": "Rated 1+ means no one under age one![n]Content-wise, it goes up to where the[n]two of them can say hello!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0192",
    "speaker": "椎名真冬",
    "jp": "そんなぁ！！[n]つまらないです！！[n]ロマンスが足りなさすぎです！！",
-   "en": ""
+   "en": "No way!![n]That's boring!![n]It's sorely lacking in romance!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0195",
    "speaker": "杉崎鍵",
    "jp": "ロマンは一日にしてならず！！",
-   "en": ""
+   "en": "Romance wasn't built in a day!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0198",
    "speaker": "杉崎鍵",
    "jp": "段階を踏むのも重要だよ！[n]さ、というわけでこの話はおしまい！",
-   "en": ""
+   "en": "Taking it step by step is important![n]So, that's the end of this talk!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0201",
    "speaker": "杉崎鍵",
    "jp": "俺、水やり用のホースを[n]片付けてくるから！！[n]じゃっ！！",
-   "en": ""
+   "en": "I'm gonna go put away[n]the watering hose!![n]Bye!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0208",
    "speaker": "椎名真冬",
    "jp": "あ、杉崎先輩……！",
-   "en": ""
+   "en": "Ah, Sugisaki-senpai...!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0212",
    "speaker": "杉崎鍵",
    "jp": "また、あとでねーー！！",
-   "en": ""
+   "en": "See you laterrr!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0224",
    "speaker": "杉崎鍵",
    "jp": "（よし、フラグ立てには、[n]　あれぐらい歩み寄れば大丈夫だろう）",
-   "en": ""
+   "en": "(Okay, meeting her that far should be[n]enough to raise the flag.)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0227",
    "speaker": "杉崎鍵",
    "jp": "（っていうか、[n]　あれ以上は無理だって！）",
-   "en": ""
+   "en": "(I mean, anything more[n]than that is impossible!)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0233",
    "speaker": "杉崎鍵",
    "jp": "（人間には、できることと、[n]　できないことがあるんだ！！）",
-   "en": ""
+   "en": "(There are things a human can do,[n]and things he just can't!!)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0236",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんのお願いでも、[n]ＢＬはダメ！　ぜったいダメ！",
-   "en": ""
+   "en": "Even if you're the one asking, Mafuyu-chan,[n]BL? Just say no! Absolutely NO!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0242",
    "speaker": "椎名真冬",
    "jp": "はぅ……。[n]まるで警察の標語のように、[n]否定されました……。",
-   "en": ""
+   "en": "Hauu...[n]I got shot down like[n]an anti-drug slogan...",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0248",
    "speaker": "椎名真冬",
    "jp": "でも、真冬はあきらめません。[n]中目黒先輩のためにも！！",
-   "en": ""
+   "en": "But Mafuyu won't give up.[n]For Nakameguro-senpai's sake, too!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0251",
    "speaker": "杉崎鍵",
    "jp": "中目黒も望んでいないと思うよ！！",
-   "en": ""
+   "en": "I don't think Nakameguro wants it either!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0254",
    "speaker": "椎名真冬",
    "jp": "いいえ、きっと中目黒先輩は……。",
-   "en": ""
+   "en": "No, I'm sure Nakameguro-senpai...",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0259",
    "speaker": "椎名真冬",
    "jp": "はわわっ！！",
-   "en": ""
+   "en": "Hawawa!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0263",
    "speaker": "杉崎鍵",
    "jp": "ど、どうしたの、真冬ちゃん！？",
-   "en": ""
+   "en": "Wh-what's wrong, Mafuyu-chan!?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0267",
    "speaker": "椎名真冬",
    "jp": "今、すごくいいお話を思いつきました！[n]これはすぐに書かなくては……！！[n]真冬、戻ります！！",
-   "en": ""
+   "en": "I just thought of a really good story![n]I have to write it down right away...!![n]Mafuyu is going back!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0270",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん！？",
-   "en": ""
+   "en": "Mafuyu-chan!?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0277",
    "speaker": "杉崎鍵",
    "jp": "行っちゃったよ……。",
-   "en": ""
+   "en": "She's gone...",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0281",
    "speaker": "杉崎鍵",
    "jp": "……この水やりのホース、[n]俺が片付けるのか……。",
-   "en": ""
+   "en": "...So I'm the one putting away[n]this watering hose...",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0286",
    "speaker": "杉崎鍵",
    "jp": "（曖昧さは日本人の美徳！！）",
-   "en": ""
+   "en": "(Vagueness is a Japanese virtue!!)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0289",
    "speaker": "杉崎鍵",
    "jp": "あ、あのさ、真冬ちゃん。[n]そろそろ戻らないと生徒会が始まるよ？",
-   "en": ""
+   "en": "Uh, hey, Mafuyu-chan.[n]If we don't head back, the student[n]council meeting's gonna start, you know?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0294",
    "speaker": "椎名真冬",
    "jp": "ふぇ？[n]わ、本当ですね。",
-   "en": ""
+   "en": "Fweh?[n]Oh, you're right.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0298",
    "speaker": "杉崎鍵",
    "jp": "俺、この水やり用のホースを[n]片付けてから行くから、[n]先に行っていてよ。",
-   "en": ""
+   "en": "I'll put away this watering hose[n]before I go, so you go[n]on ahead.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0302",
    "speaker": "椎名真冬",
    "jp": "え？　あ、はい。",
-   "en": ""
+   "en": "Huh? Oh, okay.",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0307",
    "speaker": "椎名真冬",
    "jp": "あれ？[n]真冬、たしか大事な話をしていたような[n]気がするんですけど……。",
-   "en": ""
+   "en": "Huh?[n]Mafuyu feels like we were talking[n]about something important...",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0311",
    "speaker": "杉崎鍵",
    "jp": "気のせいじゃないかな！[n]じゃ、あとでね！！",
-   "en": ""
+   "en": "Must be your imagination![n]See you later!!",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0315",
    "speaker": "椎名真冬",
    "jp": "はい……？",
-   "en": ""
+   "en": "Okay...?",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0331",
    "speaker": "杉崎鍵",
    "jp": "（困ったときは話題を変える！[n]　これにつきるよなぁ……）",
-   "en": ""
+   "en": "(When in trouble, change the subject![n]That's really all there is to it...)",
+   "status": "done"
   },
   {
    "id": "Chara/21/01_3_000:0334",
    "speaker": "杉崎鍵",
    "jp": "（さ、早く片付けをしてしまおう）",
-   "en": ""
+   "en": "(Well, let's hurry and clean up.)",
+   "status": "done"
   }
  ]
 }

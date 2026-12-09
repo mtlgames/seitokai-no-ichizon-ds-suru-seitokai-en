@@ -5,355 +5,414 @@
    "id": "Chara/31/01_3_000:0020.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0020",
    "speaker": "中目黒善樹",
    "jp": "えと、杉崎君…だよね？[n]真儀瑠先生に言われて探してたんだ。",
-   "en": ""
+   "en": "Um, you're Sugisaki-kun... right?[n]Magiru-sensei told me to find you.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0026",
    "speaker": "杉崎鍵",
    "jp": "うわっ！？　なっ、中目黒善樹！？",
-   "en": ""
+   "en": "Whoa!? Z-Zenki Nakameguro!?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0031",
    "speaker": "中目黒善樹",
    "jp": "わぁ、もうボクの名前を[n]覚えてくれたんだ。嬉しいなぁ。[n]初めまして、杉崎君。",
-   "en": ""
+   "en": "Wow, you already remember[n]my name. That makes me happy.[n]Nice to meet you, Sugisaki-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0034",
    "speaker": "杉崎鍵",
    "jp": "あ、あぁ…よろしく…。",
-   "en": ""
+   "en": "Y-yeah... nice to meet you...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0037",
    "speaker": "杉崎鍵",
    "jp": "（な、なぜ、ここに[n]　中目黒がいるんだ！？）",
-   "en": ""
+   "en": "(Wh-why is Nakameguro here!?)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0040",
    "speaker": "杉崎鍵",
    "jp": "（中目黒は真冬ちゃんの妄想の産物で、[n]　現実ではありえないはずなのに…[n]　なのに、なぜ…！！）",
-   "en": ""
+   "en": "(Nakameguro is a product of Mafuyu-chan's[n]daydreams. He can't exist in real life...[n]So then why...!!)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0045",
    "speaker": "中目黒善樹",
    "jp": "えと…杉崎君…？[n]ボクの顔になにかついてる…？",
-   "en": ""
+   "en": "Um... Sugisaki-kun...?[n]Is there something on my face...?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0049",
    "speaker": "杉崎鍵",
    "jp": "い、いや、特になにも！[n]おまえがそこにいるのが[n]信じられないとかじゃないぞ。",
-   "en": ""
+   "en": "N-no, nothing at all![n]It's not like I can't believe[n]you're standing there or anything.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0053",
    "speaker": "中目黒善樹",
    "jp": "……？[n]なにを言ってるの、杉崎君？",
-   "en": ""
+   "en": "...?[n]What are you saying, Sugisaki-kun?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0057",
    "speaker": "杉崎鍵",
    "jp": "目の前の光景が信じられなくて[n]現実逃避してるとかじゃないからな！",
-   "en": ""
+   "en": "And I'm not escaping reality because[n]I can't believe what I'm seeing, either!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0060",
    "speaker": "杉崎鍵",
    "jp": "（はっ！？　そうか、これは、夢か！[n]　夢に違いない！）",
-   "en": ""
+   "en": "(Huh!? That's it, this is a dream![n]It has to be a dream!)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0063",
    "speaker": "杉崎鍵",
    "jp": "（頼む！　夢なら早く覚めてくれ！）",
-   "en": ""
+   "en": "(Please! If this is a dream,[n]let me wake up already!)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0068",
    "speaker": "中目黒善樹",
    "jp": "杉崎君、具合が悪いの？[n]顔が真っ青だけど…。",
-   "en": ""
+   "en": "Sugisaki-kun, are you feeling sick?[n]You've gone completely pale...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0073",
    "speaker": "杉崎鍵",
    "jp": "うぉっ！？　近い！[n]中目黒、顔、近いっ！！",
-   "en": ""
+   "en": "Whoa!? Too close![n]Nakameguro, your face, too close!!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0078",
    "speaker": "中目黒善樹",
    "jp": "あっ…。ごめんね。[n]杉崎君があまりにもつらそうな顔を[n]していたから、つい…。",
-   "en": ""
+   "en": "Ah... Sorry.[n]You looked like you were in so[n]much pain, I just...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0081",
    "speaker": "杉崎鍵",
    "jp": "そうか…。",
-   "en": ""
+   "en": "I see...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0084",
    "speaker": "杉崎鍵",
    "jp": "（こ…これじゃあ、真冬ちゃんの[n]　妄想どおりじゃないか…）",
-   "en": ""
+   "en": "(Th-this is exactly like[n]Mafuyu-chan's daydreams...)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0087",
    "speaker": "杉崎鍵",
    "jp": "（俺はこのままＢＬ展開に[n]　突入しちまうのか！？）",
-   "en": ""
+   "en": "(Am I about to plunge straight[n]into a BL route!?)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0090",
    "speaker": "杉崎鍵",
    "jp": "（いや！　そんなことは断じてダメだ！[n]　なんたって、俺の夢は[n]　ハーレムだからな！！）",
-   "en": ""
+   "en": "(No! I absolutely can't let that happen![n]After all, my dream[n]is a harem!!)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0093",
    "speaker": "杉崎鍵",
    "jp": "（起きるんだ俺！[n]　早く夢から覚めなくては！　でないと[n]　フラグが成立しちまう…！！）",
-   "en": ""
+   "en": "(Wake up, me![n]I have to wake up fast! Or else[n]the flag's gonna get set...!!)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0096",
    "speaker": "杉崎鍵",
    "jp": "…中目黒、俺、やっぱり気分が[n]悪いみたいだから、[n]ちょっとトイレに行ってくる。",
-   "en": ""
+   "en": "...Nakameguro, I guess I'm[n]not feeling well after all.[n]I'm gonna go to the bathroom.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0100",
    "speaker": "中目黒善樹",
    "jp": "えっ？　あっ……。",
-   "en": ""
+   "en": "Huh? Ah......",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0113",
    "speaker": "杉崎鍵",
    "jp": "はぁはぁ…。",
-   "en": ""
+   "en": "Huff, huff...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0116",
    "speaker": "杉崎鍵",
    "jp": "（おかしいな…。[n]　夢の中なのに苦しいなんて…。[n]　落ち着け、俺。落ち着くんだ）",
-   "en": ""
+   "en": "(That's weird...[n]It's a dream, but it still hurts...[n]Calm down, me. Just calm down.)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0119",
    "speaker": "杉崎鍵",
    "jp": "（…なんだ？　…まだ心臓が[n]　ドキドキしてやがる。これは……）",
-   "en": ""
+   "en": "(...What? ...My heart's still[n]pounding. Is this......)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0122.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0122",
    "speaker": "椎名深夏",
    "jp": "恋、か…？",
-   "en": ""
+   "en": "Love, maybe...?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0125",
    "speaker": "杉崎鍵",
    "jp": "ない！　それだけは断じてない！[n]頼むから勘弁してくれ、深夏！[n]夢だとしても、タチが悪いぞ！",
-   "en": ""
+   "en": "No! Anything but that![n]Gimme a break, Minatsu, please![n]Even for a dream, that's just cruel!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0134",
    "speaker": "椎名深夏",
    "jp": "血相変えて入ってくるから、[n]善樹に会ったのかと思って[n]からかってみれば、アタリか。",
-   "en": ""
+   "en": "You came running in white as a sheet,[n]so I figured you'd met Zenki[n]and teased you. Bullseye, huh?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0138",
    "speaker": "杉崎鍵",
    "jp": "頼む、その名前は出さないでくれ！[n]俺の心臓が持たない…。",
-   "en": ""
+   "en": "Please, don't say that name![n]My heart can't take it...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0142",
    "speaker": "椎名深夏",
    "jp": "なんだ、やっぱり恋か。[n]よかったなぁ、鍵。[n]真冬、すごい喜ぶぞ。",
-   "en": ""
+   "en": "What, so it IS love.[n]Good for you, Ken.[n]Mafuyu's gonna be thrilled.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0145",
    "speaker": "杉崎鍵",
    "jp": "縁起でもないこと言うんじゃねぇー！",
-   "en": ""
+   "en": "Don't jinx me like that!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0149",
    "speaker": "椎名深夏",
    "jp": "あーうるさいうるさい。[n]おまえは過剰反応しすぎなんだよ。",
-   "en": ""
+   "en": "Ugh, shut up, shut up.[n]You're way overreacting.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0152",
    "speaker": "杉崎鍵",
    "jp": "するだろう！？　普通するよなぁ！？",
-   "en": ""
+   "en": "Of course I am!? Anyone would, right!?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0156",
    "speaker": "椎名深夏",
    "jp": "先生に聞いたよ。まさか中目黒善樹が[n]うちのクラスに転校してくるなんてな。[n]こういうことも、あるもんなんだな。",
-   "en": ""
+   "en": "Heard it from Sensei. Who'd have thought[n]Zenki Nakameguro would transfer into[n]our class? Guess stuff like this happens.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0159",
    "speaker": "杉崎鍵",
    "jp": "スルー！？[n]今、綺麗にスルーしたよな！？",
-   "en": ""
+   "en": "Ignored!?[n]You just totally ignored me, didn't you!?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0162",
    "speaker": "椎名深夏",
    "jp": "鍵、おまえ、[n]いつまで夢の中にいるつもりだ？[n]少しは、落ち着け。",
-   "en": ""
+   "en": "Ken, how long are you planning[n]to stay in dreamland?[n]Calm down a little.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0166",
    "speaker": "椎名深夏",
    "jp": "あと、善樹が転校してきたのは事実だ。[n]受け入れろよな。見苦しい…。",
-   "en": ""
+   "en": "And Zenki really did transfer here.[n]Accept it already. You're embarrassing...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0169",
    "speaker": "杉崎鍵",
    "jp": "深夏、嘘だと言ってくれ！[n]これは、夢だ、夢なんだ…！",
-   "en": ""
+   "en": "Minatsu, tell me it's not true![n]This is a dream, it's just a dream...!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0173",
    "speaker": "椎名深夏",
    "jp": "……鍵、いい加減にしろ。",
-   "en": ""
+   "en": "......Ken, knock it off.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0178",
    "speaker": "椎名深夏",
    "jp": "転校してきたばかりで、[n]右も左もわからないやつに、[n]そういう態度はねぇだろ。",
-   "en": ""
+   "en": "He just transferred in and doesn't[n]know up from down. You can't[n]treat a guy like that.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0181",
    "speaker": "椎名深夏",
    "jp": "鍵…おまえは、人をそんなふうに[n]判断するやつだったか？",
-   "en": ""
+   "en": "Ken... are you really the kind[n]of guy who judges people like that?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0185",
    "speaker": "椎名深夏",
    "jp": "あたしが知ってるおまえは[n]そんなヤツじゃなかったと思うぜ。",
-   "en": ""
+   "en": "The you I know wasn't[n]that kind of guy. I'm sure of it.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0189",
    "speaker": "杉崎鍵",
    "jp": "深夏……。",
-   "en": ""
+   "en": "Minatsu......",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0193",
    "speaker": "椎名深夏",
    "jp": "これでも、まだ夢だと[n]疑ってるなら、思いっきり[n]ブチかましてやろうか？",
-   "en": ""
+   "en": "If you still think this is a dream,[n]want me to hit you with[n]everything I've got?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0196",
    "speaker": "杉崎鍵",
    "jp": "い、いや…！　も、もう………。",
-   "en": ""
+   "en": "N-no...! I-I'm good.........",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0200.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0200",
    "speaker": "中目黒善樹",
    "jp": "あっ、杉崎君！",
-   "en": ""
+   "en": "Ah, Sugisaki-kun!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0213",
    "speaker": "杉崎鍵",
    "jp": "うぉっ！？　な、中目黒…。[n]ど、どうした…？",
-   "en": ""
+   "en": "Whoa!? N-Nakameguro...[n]Wh-what's up...?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0217",
    "speaker": "中目黒善樹",
    "jp": "う、うん。杉崎君、[n]体調はもう大丈夫？",
-   "en": ""
+   "en": "U-um. Sugisaki-kun,[n]are you feeling better now?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0220",
    "speaker": "杉崎鍵",
    "jp": "体調…？",
-   "en": ""
+   "en": "Feeling better...?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0224",
    "speaker": "椎名深夏",
    "jp": "鍵ならピンピンしてるぜ。",
-   "en": ""
+   "en": "Ken's fit as a fiddle.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0227",
    "speaker": "杉崎鍵",
    "jp": "なぜおまえが答える！",
-   "en": ""
+   "en": "Why are YOU answering!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0232",
    "speaker": "中目黒善樹",
    "jp": "たいしたことないなら良かった。[n]急に走り出すから、[n]すごく心配しちゃった。",
-   "en": ""
+   "en": "I'm glad it's nothing serious.[n]You suddenly ran off,[n]so I got really worried.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0237",
    "speaker": "中目黒善樹",
    "jp": "ねぇ、杉崎君。今、少し時間あるかな？",
-   "en": ""
+   "en": "Hey, Sugisaki-kun. Got a minute?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0240",
    "speaker": "中目黒善樹",
    "jp": "転校してきたばかりで[n]各教科の進度がわからないから、[n]杉崎君に聞こうと思って。",
-   "en": ""
+   "en": "I just transferred here, so I don't[n]know how far each class has gotten.[n]I thought I'd ask you.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0243",
    "speaker": "杉崎鍵",
    "jp": "あ、ああ、いいけど、なんで俺に…？[n]もっと他に適したやつがいそうな[n]気がするけど…。",
-   "en": ""
+   "en": "Y-yeah, sure, but why me...?[n]I feel like someone else would[n]be better suited...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0246",
    "speaker": "中目黒善樹",
    "jp": "真儀瑠先生が、杉崎君に聞くのが[n]いちばんいいって。",
-   "en": ""
+   "en": "Magiru-sensei said asking you[n]would be best.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0251",

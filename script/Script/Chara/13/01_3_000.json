@@ -5,475 +5,554 @@
    "id": "Chara/13/01_3_000:0016",
    "speaker": "杉崎鍵",
    "jp": "な、なんだっ！？",
-   "en": ""
+   "en": "Wh-What was that!?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0036",
    "speaker": "杉崎鍵",
    "jp": "深夏！",
-   "en": ""
+   "en": "Minatsu!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0039",
    "speaker": "椎名深夏",
    "jp": "鍵……。",
-   "en": ""
+   "en": "Ken...",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0042",
    "speaker": "杉崎鍵",
    "jp": "すげぇ音したぞ、今！[n]おまえの仕業か！？",
-   "en": ""
+   "en": "That was one heck of a noise just now![n]Was that you!?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0047",
    "speaker": "椎名深夏",
    "jp": "文句あっか！？",
-   "en": ""
+   "en": "Got a problem with that!?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0051",
    "speaker": "杉崎鍵",
    "jp": "普通あるだろう！[n]あーあ、壁に穴なんて[n]開けちまって……。",
-   "en": ""
+   "en": "Anyone would![n]Aw, man, you put a hole[n]in the wall...",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0055",
    "speaker": "椎名深夏",
    "jp": "こんなもんじゃあたしの腹の虫は[n]おさまらねぇ！",
-   "en": ""
+   "en": "That ain't nearly enough[n]to calm me down!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0059",
    "speaker": "杉崎鍵",
    "jp": "（事情はよくわからんが、[n]　めちゃめちゃ怒ってるな）",
-   "en": ""
+   "en": "(No idea what's going on,[n]but she is seriously mad.)",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0062",
    "speaker": "杉崎鍵",
    "jp": "（どうするべきか……）",
-   "en": ""
+   "en": "(What should I do...)",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0065.c0",
    "kind": "choice",
    "jp": "詳しく話を聞いてみる",
-   "en": ""
+   "en": "Ask her what happened",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0065.c1",
    "kind": "choice",
    "jp": "触らぬ神に祟りなし、スルー",
-   "en": ""
+   "en": "Don't poke the bear; ignore",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0065.c2",
    "kind": "choice",
    "jp": "そっと抱きしめる",
-   "en": ""
+   "en": "Gently hug her",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0068",
    "speaker": "杉崎鍵",
    "jp": "なにをそんなに怒ってるのかは[n]知らないが、モノに当たっても[n]解決しないぞ。",
-   "en": ""
+   "en": "I don't know what's got you so mad,[n]but taking it out on things[n]won't solve anything.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0071",
    "speaker": "杉崎鍵",
    "jp": "まずは落ち着け。[n]話なら聞いてやるから、な？",
-   "en": ""
+   "en": "First, calm down.[n]I'll listen if you wanna talk, okay?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0076",
    "speaker": "椎名深夏",
    "jp": "チッ……。",
-   "en": ""
+   "en": "Tch...",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0080",
    "speaker": "杉崎鍵",
    "jp": "話せば、少しは楽になるだろうし。",
-   "en": ""
+   "en": "Talking might make you feel[n]a little better.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0084",
    "speaker": "椎名深夏",
    "jp": "……ふぅ。",
-   "en": ""
+   "en": "...Phew.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0089",
    "speaker": "椎名深夏",
    "jp": "……それもそうだよな。[n]鍵にそう冷静に出られると、[n]怒ってる自分がバカみたいに思える。",
-   "en": ""
+   "en": "...Yeah, you're right.[n]When you're this calm about it, Ken,[n]gettin' mad makes me feel like an idiot.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0093",
    "speaker": "杉崎鍵",
    "jp": "で、なにがあった？",
-   "en": ""
+   "en": "So, what happened?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0098",
    "speaker": "杉崎鍵",
    "jp": "じゃ、俺はこれで。",
-   "en": ""
+   "en": "Well, I'll be going.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0103",
    "speaker": "椎名深夏",
    "jp": "待てぃ！[n]逃げようってのか？",
-   "en": ""
+   "en": "Hold it![n]You tryin' to run away?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0107",
    "speaker": "杉崎鍵",
    "jp": "ひいっ！[n]に、逃げるもなにも、[n]俺は関係ないだろ！？",
-   "en": ""
+   "en": "Eek![n]R-Run away from what?[n]This has nothing to do with me!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0111",
    "speaker": "椎名深夏",
    "jp": "ったく今日びの若者ってヤツぁ、[n]どいつもこいつも卑怯な真似を[n]しやがって！",
-   "en": ""
+   "en": "Dang kids these days![n]Every last one of 'em pullin'[n]dirty tricks!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0115",
    "speaker": "椎名深夏",
    "jp": "おれぁ情けねぇ！",
-   "en": ""
+   "en": "It's a cryin' shame, I tell ya!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0118",
    "speaker": "杉崎鍵",
    "jp": "そんな江戸っ子キャラだったか？",
-   "en": ""
+   "en": "Since when were you a crusty old[n]Edo-town tough?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0122",
    "speaker": "椎名深夏",
    "jp": "いいからあたしの話を聞け！",
-   "en": ""
+   "en": "Just shut up and listen to me!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0125",
    "speaker": "杉崎鍵",
    "jp": "わかった、聞く、聞くから落ち着け！",
-   "en": ""
+   "en": "Okay, I'll listen, I'll listen,[n]so calm down!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0130",
    "speaker": "椎名深夏",
    "jp": "ふぅ。[n]あたしの不機嫌の理由ってのはな……。",
-   "en": ""
+   "en": "Phew.[n]The reason I'm in a bad mood is...",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0137",
    "speaker": "杉崎鍵",
    "jp": "深夏、落ち着けよ。",
-   "en": ""
+   "en": "Minatsu, calm down.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0142",
    "speaker": "椎名深夏",
    "jp": "鍵……。",
-   "en": ""
+   "en": "Ken...",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0146",
    "speaker": "杉崎鍵",
    "jp": "俺のぬくもりで、凍てついたおまえの[n]心を溶かしてやるさ……。",
-   "en": ""
+   "en": "Let my warmth melt[n]your frozen heart...",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0149",
    "speaker": "杉崎鍵",
    "jp": "さあ、この胸に飛び込んでこい！",
-   "en": ""
+   "en": "Come, leap into my arms!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0160",
    "speaker": "杉崎鍵",
    "jp": "なっ……なな、なんだ今のは！[n]新しい必殺技か！？[n]いやその前にあああ！　また壁がっ！",
-   "en": ""
+   "en": "Wh... Wh-Wh-What was that!?[n]A new special move!?[n]No, wait, first-- AAAH! The wall again!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0164",
    "speaker": "椎名深夏",
    "jp": "……今のあたしに触れたら[n]火傷するぜ？",
-   "en": ""
+   "en": "...Touch me right now[n]and you'll get burned.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0167",
    "speaker": "杉崎鍵",
    "jp": "……で、ですよねー。",
-   "en": ""
+   "en": "...Y-Yeah, figured.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0171",
    "speaker": "椎名深夏",
    "jp": "わかったら、[n]おとなしく話を聞け。",
-   "en": ""
+   "en": "If you get it,[n]then shut up and listen.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0174",
    "speaker": "杉崎鍵",
    "jp": "はい……。",
-   "en": ""
+   "en": "Yes, ma'am...",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0180",
    "speaker": "椎名深夏",
    "jp": "今日、いつものように部活の助っ人に[n]入ったんだよ。女子サッカー部の。",
-   "en": ""
+   "en": "Today I was helpin' out a club like[n]usual, see. The girls' soccer team.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0183",
    "speaker": "杉崎鍵",
    "jp": "ほう。",
-   "en": ""
+   "en": "Uh-huh.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0188",
    "speaker": "椎名深夏",
    "jp": "そしたらよ……。[n]相手チームのやつらがよぉぉぉぉ！",
-   "en": ""
+   "en": "And then...[n]those guys on the other teaaam!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0192",
    "speaker": "杉崎鍵",
    "jp": "うわー、落ち着け！[n]これ以上学校を破壊するな！",
-   "en": ""
+   "en": "Whoa, calm down![n]Don't wreck the school any more!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0195",
    "speaker": "椎名深夏",
    "jp": "これが落ち着いていられるか！[n]あいつら、あたしの足を止めるために[n]真冬を人質にとったんだぞ！",
-   "en": ""
+   "en": "How can I calm down!?[n]To slow me down, those creeps[n]took Mafuyu hostage!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0198",
    "speaker": "杉崎鍵",
    "jp": "なにっ、真冬ちゃんを！？",
-   "en": ""
+   "en": "What, Mafuyu-chan!?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0202",
    "speaker": "椎名深夏",
    "jp": "正しくは、真冬のゲーム機を。",
-   "en": ""
+   "en": "Well, Mafuyu's game console.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0205",
    "speaker": "杉崎鍵",
    "jp": "ゲームかよ！",
-   "en": ""
+   "en": "A game!?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0209",
    "speaker": "椎名深夏",
    "jp": "真冬にとってのゲームは[n]もはや半身も同然！",
-   "en": ""
+   "en": "To Mafuyu, her games are[n]basically half of her!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0212",
    "speaker": "杉崎鍵",
    "jp": "ま、まぁそうだけどな。",
-   "en": ""
+   "en": "W-Well, that's true.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0216",
    "speaker": "椎名深夏",
    "jp": "そこであたしは考えた。[n]復讐の方法を。",
-   "en": ""
+   "en": "So I thought about it.[n]How to get my revenge.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0219",
    "speaker": "杉崎鍵",
    "jp": "試合はどうなった。",
-   "en": ""
+   "en": "What happened to the match?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0222",
    "speaker": "椎名深夏",
    "jp": "目には目を、歯には歯を！",
-   "en": ""
+   "en": "An eye for an eye, a tooth for a tooth!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0225",
    "speaker": "杉崎鍵",
    "jp": "目がイッてるぞ。",
-   "en": ""
+   "en": "Your eyes have gone crazy.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0228",
    "speaker": "椎名深夏",
    "jp": "まずはスタンドに目覚め。",
-   "en": ""
+   "en": "First, I awakened my Stand.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0231",
    "speaker": "杉崎鍵",
    "jp": "奇妙な冒険！？",
-   "en": ""
+   "en": "A Bizarre Adventure!?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0234",
    "speaker": "椎名深夏",
    "jp": "容赦なくオラオラのラッシュ。",
-   "en": ""
+   "en": "Then a merciless ORA ORA rush.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0237",
    "speaker": "杉崎鍵",
    "jp": "相手高校生だよねぇ！？",
-   "en": ""
+   "en": "They're high-schoolers, right!?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0242",
    "speaker": "椎名深夏",
    "jp": "あたしのスタンドが光の速度を[n]越えたとき、世界はその動きを止め、[n]時間が止まる！",
-   "en": ""
+   "en": "When my Stand surpassed the speed[n]of light, the world stopped moving,[n]and time stood still!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0246",
    "speaker": "杉崎鍵",
    "jp": "素直にすげぇ！",
-   "en": ""
+   "en": "Okay, that's honestly amazing!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0250",
    "speaker": "椎名深夏",
    "jp": "そんなこんなで、サクッと勝利。",
-   "en": ""
+   "en": "And so on, and I won, easy.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0253",
    "speaker": "杉崎鍵",
    "jp": "負けようがないな。[n]相手はただのＪＫだ。",
-   "en": ""
+   "en": "No way you could lose.[n]They're just high school girls.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0257",
    "speaker": "椎名深夏",
    "jp": "なぜか試合は判定負け。",
-   "en": ""
+   "en": "For some reason, we lost[n]on the ref's decision.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0260",
    "speaker": "杉崎鍵",
    "jp": "ですよねー。",
-   "en": ""
+   "en": "Yeah, figured.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0265",
    "speaker": "椎名深夏",
    "jp": "納得いかねぇ！",
-   "en": ""
+   "en": "I don't accept it!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0269",
    "speaker": "杉崎鍵",
    "jp": "しろよ！",
-   "en": ""
+   "en": "Accept it!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0273",
    "speaker": "椎名深夏",
    "jp": "……ふぅ。[n]やれやれだぜ。",
-   "en": ""
+   "en": "...Phew.[n]Good grief.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0277",
    "speaker": "椎名深夏",
    "jp": "下界で生きていくのも楽じゃない。",
-   "en": ""
+   "en": "Livin' in the mortal world ain't easy.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0280",
    "speaker": "杉崎鍵",
    "jp": "問うてもいいか？[n]おまえは何者なのかと。",
-   "en": ""
+   "en": "May I ask?[n]Just what are you?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0284",
    "speaker": "椎名深夏",
    "jp": "要するに、真冬に手を出すってことは[n]そういうことだ。[n]……わかってんだろうな？　鍵。",
-   "en": ""
+   "en": "Point is, layin' a hand on Mafuyu[n]means that's what happens.[n]...You got that, right? Ken.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0287",
    "speaker": "杉崎鍵",
    "jp": "な、なんでそこで俺に話を[n]ふるんだよ。",
-   "en": ""
+   "en": "Wh-Why are you[n]turning this on me?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0291",
    "speaker": "椎名深夏",
    "jp": "胸に手を当てて[n]よーく考えてみろ。",
-   "en": ""
+   "en": "Put your hand on your heart[n]and think real hard.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0294",
    "speaker": "杉崎鍵",
    "jp": "……はて？[n]心当たりがまったくないな。",
-   "en": ""
+   "en": "...Hmm?[n]I have no idea what you mean.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0299",
    "speaker": "椎名深夏",
    "jp": "てめぇ……！",
-   "en": ""
+   "en": "Why, you...!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0303",
    "speaker": "杉崎鍵",
    "jp": "うわぁ、ごめんなさい許してください[n]善処します！",
-   "en": ""
+   "en": "Aaah, I'm sorry, forgive me,[n]I'll do better!",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0307",
    "speaker": "椎名深夏",
    "jp": "ふん。",
-   "en": ""
+   "en": "Hmph.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0311",
    "speaker": "椎名深夏",
    "jp": "あーあ。[n]無駄に怒ったから喉渇いたな。[n]鍵、学食に行かねぇ？",
-   "en": ""
+   "en": "Man.[n]Gettin' mad for nothin' made me thirsty.[n]Ken, wanna hit the cafeteria?",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0314",
    "speaker": "杉崎鍵",
    "jp": "切り替え早っ！[n]いいけど、その格好で行くのか？[n]俺は大歓迎だが。",
-   "en": ""
+   "en": "That was a fast switch![n]Sure, but you're going like that?[n]Not that I'm complaining.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0319",
    "speaker": "椎名深夏",
    "jp": "チッ、そうだった。[n]ちょっと着替えてくるわ。",
-   "en": ""
+   "en": "Tch, right.[n]I'll go get changed real quick.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0324",
    "speaker": "椎名深夏",
    "jp": "また後でな、鍵。",
-   "en": ""
+   "en": "Later, Ken.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0327",
    "speaker": "杉崎鍵",
    "jp": "ああ。",
-   "en": ""
+   "en": "Yeah.",
+   "status": "done"
   },
   {
    "id": "Chara/13/01_3_000:0334",
    "speaker": "杉崎鍵",
    "jp": "（椎名姉妹……[n]　攻略は命がけだな）",
-   "en": ""
+   "en": "(The Shiina sisters...[n]Winning them over could get me killed.)",
+   "status": "done"
   }
  ]
 }

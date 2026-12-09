@@ -35,6 +35,8 @@ def budgets(path=BOXES):
             if row[0] == "group":
                 continue
             kv = dict(w.split("=", 1) for w in row[4].split() if re.fullmatch(r"[a-z]+=\w+", w)) if len(row) > 4 else {}
+            if row[1] == "stored":  # not drawn by the game's fonts: characters per stored line
+                kv["chars"] = row[2]
             out[row[0]] = kv
     return out
 
@@ -77,6 +79,10 @@ def check(rows, bud, tables):
         if not en:
             continue
         b = bud.get(grp)
+        if b is not None and "chars" in b:
+            errors += [f"{i} [{grp}]: {len(ln)} chars > {b['chars']}: {ln}"
+                       for ln in en.replace("[n]", "\n").split("\n") if len(ln) > int(b["chars"])]
+            continue
         if b is None or "px" not in b:
             unmeasured.setdefault(grp, []).append(i)
             continue

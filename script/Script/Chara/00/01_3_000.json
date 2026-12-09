@@ -5,517 +5,603 @@
    "id": "Chara/00/01_3_000:0015.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0015",
    "speaker": "桜野くりむ",
    "jp": "どいて、どいてー！！",
-   "en": ""
+   "en": "Out of the way, out of the waaay!!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0019",
    "speaker": "杉崎鍵",
    "jp": "え？[n]……どわっ！！",
-   "en": ""
+   "en": "Huh?[n]...Whoa!!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0037",
    "speaker": "桜野くりむ",
    "jp": "ちょっと杉崎！[n]ちゃんと前見て歩きなさいよっ！",
-   "en": ""
+   "en": "Hey, Sugisaki![n]Watch where you're going!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0041",
    "speaker": "杉崎鍵",
    "jp": "後ろからぶつかってきて[n]それを言いますか？[n]……って会長、何ですかソレ。",
-   "en": ""
+   "en": "You crash into me from behind[n]and then say that?[n]...Wait, President, what is that thing?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0046",
    "speaker": "桜野くりむ",
    "jp": "ふふん。[n]どう？　すごいでしょ！！",
-   "en": ""
+   "en": "Heh heh.[n]Well? Isn't it amazing!!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0071",
    "speaker": "杉崎鍵",
    "jp": "てるてる坊主？[n]しかもデカっ！！",
-   "en": ""
+   "en": "A teru teru bozu?[n]And it's HUGE!!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0075",
    "speaker": "桜野くりむ",
    "jp": "等身大てるてるよ！",
-   "en": ""
+   "en": "It's a life-size teru teru!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0078",
    "speaker": "杉崎鍵",
    "jp": "デカすぎて、会長が抱えてると[n]てるてる坊主が走ってるみたいに[n]見えますけど。",
-   "en": ""
+   "en": "It's so big that when you carry it,[n]President, it looks like the teru teru[n]bozu is running around by itself.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0082",
    "speaker": "桜野くりむ",
    "jp": "私の魂と同じ大きさってことね。",
-   "en": ""
+   "en": "That means it's as big as my soul.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0085",
    "speaker": "杉崎鍵",
    "jp": "なるほど、[n]そういう考え方もありますね！",
-   "en": ""
+   "en": "I see,[n]that's one way to look at it!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0088",
    "speaker": "杉崎鍵",
    "jp": "ところで、何に使うんですか？[n]それ。",
-   "en": ""
+   "en": "So what's it for, anyway?[n]That thing.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0092",
    "speaker": "桜野くりむ",
    "jp": "杉崎、そんなことも知らないの？[n]てるてる坊主は明日のお天気を[n]晴れにしてほしいときに使うんだよ。",
-   "en": ""
+   "en": "Sugisaki, you don't even know that?[n]You use a teru teru bozu when you[n]want tomorrow's weather to be sunny.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0095",
    "speaker": "杉崎鍵",
    "jp": "知ってますよ！[n]どうしてそんなに大きい物を作る気に[n]なったのか聞いてるんです。",
-   "en": ""
+   "en": "I know that![n]I'm asking what made you decide[n]to make one that's so huge.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0099",
    "speaker": "桜野くりむ",
    "jp": "それはね……[n]世界平和のためよ！！",
-   "en": ""
+   "en": "Well, you see...[n]it's for world peace!!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0102",
    "speaker": "杉崎鍵",
    "jp": "はぁ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0107",
    "speaker": "桜野くりむ",
    "jp": "私はとってもいい子だから、[n]このてるてるで世界中を晴れにして、[n]世界中を幸せにするの。",
-   "en": ""
+   "en": "I'm a really good girl, so I'm going[n]to make the whole world sunny with[n]this and make everybody happy.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0112",
    "speaker": "桜野くりむ",
    "jp": "だって、お天気がいいと[n]みんな幸せな気持ちになるでしょ？",
-   "en": ""
+   "en": "'Cause when the weather's nice,[n]everybody feels happy, right?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0115",
    "speaker": "杉崎鍵",
    "jp": "そうですけどね。",
-   "en": ""
+   "en": "Well, sure.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0119",
    "speaker": "桜野くりむ",
    "jp": "会長として学校に尽くすだけじゃなく、[n]全世界のために貢献するなんて！",
-   "en": ""
+   "en": "Not just serving the school as[n]President, but helping the whole world!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0123",
    "speaker": "桜野くりむ",
    "jp": "私ってなんていい子なんだろう。[n]ね、杉崎もそう思うよね？",
-   "en": ""
+   "en": "What a good girl I am.[n]Right, Sugisaki? You think so too, right?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0126",
    "speaker": "杉崎鍵",
    "jp": "まぁ、心がけは立派ですね。",
-   "en": ""
+   "en": "Well, the intention is admirable.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0129",
    "speaker": "桜野くりむ",
    "jp": "これで１２月にサンタさんからご褒美を[n]たっくさんもらうことになったとしても[n]誰も文句は言えないわよね！",
-   "en": ""
+   "en": "So even if Santa gives me a whole[n]buuunch of presents in December,[n]nobody can complain, right!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0132",
    "speaker": "杉崎鍵",
    "jp": "……なるほど。[n]そういうことですか。",
-   "en": ""
+   "en": "...I see.[n]So that's what this is about.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0135",
    "speaker": "杉崎鍵",
    "jp": "そんな下心も、サンタさんは[n]見抜いていると思いますよ？",
-   "en": ""
+   "en": "I think Santa can see right through[n]ulterior motives like that, you know.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0140",
    "speaker": "桜野くりむ",
    "jp": "う、うるさいわね！！",
-   "en": ""
+   "en": "Sh-Shut up!!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0145",
    "speaker": "桜野くりむ",
    "jp": "余計なことばっかり言ってないで、[n]これを吊るすのを手伝ってよ。",
-   "en": ""
+   "en": "Quit saying unnecessary stuff[n]and help me hang this up.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0149",
    "speaker": "桜野くりむ",
    "jp": "まずは屋上まで運んで！[n]世界平和に貢献する大切な仕事よ！[n]心してかかるように！",
-   "en": ""
+   "en": "First, carry it up to the roof![n]It's an important job for world peace![n]Put your heart into it!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0152",
    "speaker": "杉崎鍵",
    "jp": "はいはい、わかりました。[n]……！？[n]こ、これは……！",
-   "en": ""
+   "en": "Yes, yes, got it.[n]...!?[n]Th-This is...!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0156",
    "speaker": "桜野くりむ",
    "jp": "どうかした？",
-   "en": ""
+   "en": "What's wrong?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0159",
    "speaker": "杉崎鍵",
    "jp": "いえ……このてるてる坊主、[n]すごくかわいい顔が書いてありますね。",
-   "en": ""
+   "en": "Nothing... This teru teru bozu[n]has a really cute face drawn on it.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0164",
    "speaker": "桜野くりむ",
    "jp": "えへん。そうでしょー！[n]特にこのキラキラでクリクリの目！[n]我ながら傑作♪",
-   "en": ""
+   "en": "Ahem. Doesn't it?![n]Especially these sparkly, round eyes![n]A masterpiece, if I say so myself ♪",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0168",
    "speaker": "杉崎鍵",
    "jp": "（この調子だと、会長は[n]　知らないんだろうな）",
-   "en": ""
+   "en": "(Judging by how she's acting,[n]the President doesn't know)",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0171",
    "speaker": "杉崎鍵",
    "jp": "（てるてる坊主に顔を描くと[n]　意味が逆になり、雨を降らせるための[n]　おまじないになることを！）",
-   "en": ""
+   "en": "(That drawing a face on a teru teru[n]bozu flips its meaning and turns it[n]into a charm to make it rain!)",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0174",
    "speaker": "杉崎鍵",
    "jp": "（地域によって違う可能性もあるが……[n]　いや、たとえそうでも事前に顔は[n]　描かないほうが無難だろう）",
-   "en": ""
+   "en": "(It might vary by region... but[n]even so, it's safer not to draw[n]the face on in advance)",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0177",
    "speaker": "杉崎鍵",
    "jp": "（とはいえ……。[n]　このはしゃいでいる笑顔を見ると、[n]　言いにくいなぁ）",
-   "en": ""
+   "en": "(Still...[n]seeing her beaming like this,[n]it's hard to tell her)",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0180.c0",
    "kind": "choice",
    "jp": "真実を教えてあげるべきだな",
-   "en": ""
+   "en": "I should tell her the truth",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0180.c1",
    "kind": "choice",
    "jp": "知らないほうが幸せだろう",
-   "en": ""
+   "en": "She's happier not knowing",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0180.c2",
    "kind": "choice",
    "jp": "そもそもてるてる坊主は迷信だ",
-   "en": ""
+   "en": "It's all superstition anyway",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0183",
    "speaker": "杉崎鍵",
    "jp": "会長。[n]すごく言いにくいことなんですけど。",
-   "en": ""
+   "en": "President.[n]This is really hard to say, but...",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0186",
    "speaker": "杉崎鍵",
    "jp": "このてるてる坊主を吊るすと、[n]世界は雨になります。",
-   "en": ""
+   "en": "If you hang up this teru teru bozu,[n]it'll rain all over the world.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0191",
    "speaker": "桜野くりむ",
    "jp": "……ほえ？",
-   "en": ""
+   "en": "......Hweh?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0195",
    "speaker": "杉崎鍵",
    "jp": "本来てるてる坊主は、[n]お願いが叶ったら顔を描くもので……。",
-   "en": ""
+   "en": "Normally, you draw the face on a teru[n]teru bozu after your wish comes true...",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0198",
    "speaker": "杉崎鍵",
    "jp": "最初から顔を描くのは、[n]地域によっては『雨よ降れ！』という[n]意味になってしまうんですよ。",
-   "en": ""
+   "en": "In some regions, drawing the face[n]on from the start ends up meaning[n]\"Let it rain!\"",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0205",
    "speaker": "桜野くりむ",
    "jp": "がーーーーん！！",
-   "en": ""
+   "en": "Nooooooo!!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0210",
    "speaker": "桜野くりむ",
    "jp": "[c:14][c:08]そんな……。[n]う、うううぅ～。",
-   "en": ""
+   "en": "[c:14][c:08]No way...[n]Uuu, uuuuu~.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0225",
    "speaker": "杉崎鍵",
    "jp": "あああ、会長っ！[n]泣かないでください！",
-   "en": ""
+   "en": "Aaah, President![n]Please don't cry!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0229",
    "speaker": "桜野くりむ",
    "jp": "だって、一生懸命作ったのに……。[n]三日三晩寝ないで作ったのに……。",
-   "en": ""
+   "en": "But I worked so hard on it...[n]I stayed up three whole nights making it...",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0233",
    "speaker": "杉崎鍵",
    "jp": "そ、そうだ！[n]世界には『雨が降ってほしいな』と[n]思ってる人がたくさんいますよ。",
-   "en": ""
+   "en": "Th-That's it![n]There are lots of people in the world[n]thinking \"I wish it would rain.\"",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0236",
    "speaker": "杉崎鍵",
    "jp": "雨乞いの儀式っていうものも[n]あるくらいですからね。",
-   "en": ""
+   "en": "There's even such a thing[n]as a rain dance, after all.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0240",
    "speaker": "桜野くりむ",
    "jp": "あまごい……。",
-   "en": ""
+   "en": "A rain dance...",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0243",
    "speaker": "杉崎鍵",
    "jp": "このてるてる坊主で、その人たちを[n]幸せにすることはできるんじゃ[n]ないでしょうか。",
-   "en": ""
+   "en": "Couldn't you use this teru teru[n]bozu to make those people happy?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0247",
    "speaker": "桜野くりむ",
    "jp": "そ……そうよね。世の中には、[n]雨が降ってほしいと思ってる人も[n]たくさんいるわよね！",
-   "en": ""
+   "en": "R-Right. In this world, there are[n]lots of people who want it to rain,[n]too!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0250",
    "speaker": "杉崎鍵",
    "jp": "います、います。",
-   "en": ""
+   "en": "There are, there are.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0255",
    "speaker": "桜野くりむ",
    "jp": "そうよ、私はその人のために[n]このてるてるを作ったのよっ！！",
-   "en": ""
+   "en": "That's right, I made this teru teru[n]for those people!!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0259",
    "speaker": "桜野くりむ",
    "jp": "やっぱり私は間違ってなんか[n]いなかったわ！",
-   "en": ""
+   "en": "See, I wasn't wrong[n]after all!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0263",
    "speaker": "桜野くりむ",
    "jp": "さっ、はりきって[n]これを吊るしに行くわよ。[n]手伝いなさいっ、杉崎！",
-   "en": ""
+   "en": "Okay, let's go hang this up[n]with gusto![n]Help me out, Sugisaki!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0266",
    "speaker": "杉崎鍵",
    "jp": "はいはい。",
-   "en": ""
+   "en": "Yes, yes.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0269",
    "speaker": "杉崎鍵",
    "jp": "（ふぅ。ご機嫌が直ったから、[n]　まぁいいかな）",
-   "en": ""
+   "en": "(Phew. She's in a good mood again,[n]so I guess it's fine)",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0272",
    "speaker": "杉崎鍵",
    "jp": "（今日も世界は平和だ）",
-   "en": ""
+   "en": "(The world is at peace today, too)",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0278",
    "speaker": "杉崎鍵",
    "jp": "それにしても大きいですね。[n]これだけ大きかったら[n]世界中が晴れそうですねぇ。",
-   "en": ""
+   "en": "It sure is big, though.[n]With one this big, the whole world[n]will probably be sunny.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0282",
    "speaker": "桜野くりむ",
    "jp": "でしょー！[n]そのための等身大だもん♪",
-   "en": ""
+   "en": "Right?![n]That's why it's life-size ♪",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0286",
    "speaker": "杉崎鍵",
    "jp": "でも、等身大にしては小さい[n]ような気が……。[n]あ、会長の等身大だからか。",
-   "en": ""
+   "en": "Though it seems kinda small[n]for life-size... Oh, right.[n]It's the President's life-size.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0290",
    "speaker": "桜野くりむ",
    "jp": "なにか言った！？",
-   "en": ""
+   "en": "Did you say something!?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0293",
    "speaker": "杉崎鍵",
    "jp": "いえ、言ってません。本屋にあった[n]会長の等身大ＰＯＰが、高３女子に[n]しては小さすぎるとか言ってません。",
-   "en": ""
+   "en": "No, I didn't. I didn't say the life-size[n]President standee at the bookstore is[n]too small for a high school senior.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0299",
    "speaker": "桜野くりむ",
    "jp": "むきゃー！！！！",
-   "en": ""
+   "en": "Mukyaaa!!!!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0304",
    "speaker": "杉崎鍵",
    "jp": "会長の頭は[n]こんなに大きくないですよね。[n]あ、脳みその容量の差ですかね。",
-   "en": ""
+   "en": "Your head isn't this big,[n]is it, President? Oh, maybe[n]it's the difference in brain capacity.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0307",
    "speaker": "桜野くりむ",
    "jp": "私にケンカを売って[n]楽しいのかしら！？",
-   "en": ""
+   "en": "Are you having fun[n]picking a fight with me!?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0310",
    "speaker": "杉崎鍵",
    "jp": "とんでもないです。[n]晴れるといいですね。",
-   "en": ""
+   "en": "Not at all.[n]I hope it's sunny.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0314",
    "speaker": "桜野くりむ",
    "jp": "晴れるに決まってるじゃない。[n]ほら杉崎、さっさと吊るすのを[n]手伝いなさい！",
-   "en": ""
+   "en": "Of course it'll be sunny.[n]Come on, Sugisaki, hurry up and[n]help me hang it!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0317",
    "speaker": "杉崎鍵",
    "jp": "はいはい。",
-   "en": ""
+   "en": "Yes, yes.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0320",
    "speaker": "杉崎鍵",
    "jp": "（とりあえず、会長は笑ってるし）",
-   "en": ""
+   "en": "(Well, the President's smiling, anyway)",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0323",
    "speaker": "杉崎鍵",
    "jp": "（細かいことにツッコミ入れても[n]　仕方ないからな。これでいいんだ）",
-   "en": ""
+   "en": "(No point nitpicking the little[n]details. This is fine)",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0329",
    "speaker": "杉崎鍵",
    "jp": "やっぱり、やめませんか？",
-   "en": ""
+   "en": "Actually, why don't we just not?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0334",
    "speaker": "桜野くりむ",
    "jp": "どうして？",
-   "en": ""
+   "en": "Why?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0338",
    "speaker": "杉崎鍵",
    "jp": "てるてる坊主なんて、[n]単なる迷信ですよ。",
-   "en": ""
+   "en": "Teru teru bozu are[n]just superstition.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0343",
    "speaker": "桜野くりむ",
    "jp": "…………。",
-   "en": ""
+   "en": "..........",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0347",
    "speaker": "杉崎鍵",
    "jp": "世界平和に貢献するなら、[n]もっと別の方法でいきましょう。",
-   "en": ""
+   "en": "If you want to help world peace,[n]let's go about it some other way.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0350",
    "speaker": "杉崎鍵",
    "jp": "会長がコスして街角で募金を[n]呼びかけたら、きっとすごい額が[n]集まりますよ。",
-   "en": ""
+   "en": "If you cosplayed and asked for donations[n]on a street corner, President, I bet[n]you'd rake in a huge amount.",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0353",
    "speaker": "杉崎鍵",
    "jp": "そういう活動のほうが、[n]確実に世間のためになるし、[n]サンタさんだって……。",
-   "en": ""
+   "en": "That kind of thing would definitely[n]do more good for the world,[n]and Santa would...",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0357",
    "speaker": "桜野くりむ",
    "jp": "せっかく作ったのに……。[n]三日三晩徹夜したのに……。",
-   "en": ""
+   "en": "But I made it specially...[n]I pulled three all-nighters...",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0361",
    "speaker": "杉崎鍵",
    "jp": "まぁ、努力したことは[n]わかりましたが……。",
-   "en": ""
+   "en": "Well, I can see you worked hard[n]on it, but...",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0365",
    "speaker": "桜野くりむ",
    "jp": "じゃあいいもん！[n]ひとりでやれるもん！！",
-   "en": ""
+   "en": "Fine, whatever![n]I can do it all by myself!!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0368",
    "speaker": "杉崎鍵",
    "jp": "やっぱり、手伝いましょうか？",
-   "en": ""
+   "en": "Maybe I should help after all?",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0372",
    "speaker": "桜野くりむ",
    "jp": "杉崎なんてキライっ。",
-   "en": ""
+   "en": "Sugisaki, I hate you!",
+   "status": "done"
   },
   {
    "id": "Chara/00/01_3_000:0379",
    "speaker": "杉崎鍵",
    "jp": "会長～！！",
-   "en": ""
+   "en": "President~!!",
+   "status": "done"
   }
  ]
 }

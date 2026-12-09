@@ -5,733 +5,855 @@
    "id": "Chara/09/01_3_000:0014",
    "speaker": "杉崎鍵",
    "jp": "あ、知弦さんじゃないですか、[n]こんにちは。",
-   "en": ""
+   "en": "Oh, Chizuru-san,[n]hello.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0022",
    "speaker": "紅葉知弦",
    "jp": "……そこはそちらの裁量でしょう？[n]こちらとしましては、あくまで[n]情報と予測を差し上げるまでです。",
-   "en": ""
+   "en": "...That is at your discretion, is it not?[n]On our end, we merely provide[n]information and forecasts.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0025",
    "speaker": "杉崎鍵",
    "jp": "あ……電話中でしたか。[n]すいません、続けてください。",
-   "en": ""
+   "en": "Oh... you're on the phone.[n]Sorry, please go on.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0030",
    "speaker": "紅葉知弦",
    "jp": "本当によろしいんですか？[n]この情報、ソースは明かせませんが[n]私は、かなり有力と見ております。",
-   "en": ""
+   "en": "Are you quite sure? I cannot reveal[n]my source, but I consider this[n]information highly reliable.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0034",
    "speaker": "杉崎鍵",
    "jp": "（真剣な表情だな……[n]　こういうデキる女性全開の知弦さんも[n]　……いい☆）",
-   "en": ""
+   "en": "(What a serious look...[n]Chizuru-san in full capable-woman[n]mode... is nice too☆)",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0039",
    "speaker": "紅葉知弦",
    "jp": "そうですか、欲のない方ですね。[n]１００万のために、むざむざ数億を[n]棒に振るなんて……。",
-   "en": ""
+   "en": "I see. How very unambitious of you.[n]Throwing away hundreds of millions[n]for a mere one million...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0043",
    "speaker": "杉崎鍵",
    "jp": "（億！？　億って言った！？[n]　お、『奥』とか『置く』の[n]　聞き間違い……じゃないよな？）",
-   "en": ""
+   "en": "(Hundreds of millions!? Did she say that!?[n]M-Maybe I misheard \"hundreds of[n]minions\"... no, I didn't, did I?)",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0048",
    "speaker": "紅葉知弦",
    "jp": "え？　あら、独り言ですよ？[n]ですから、この件はお忘れください。[n]他にいくらでも、欲しがる方は……。",
-   "en": ""
+   "en": "Hm? Oh, I was talking to myself.[n]So please, forget about all this.[n]Plenty of others would want it...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0052",
    "speaker": "杉崎鍵",
    "jp": "（あおりですか！？[n]　独り言装って餌たらしますか！？[n]　貴女、本当に高校生ですか！？）",
-   "en": ""
+   "en": "(She's baiting him!? Dangling a lure[n]while \"talking to herself\"!?[n]Are you really in high school!?)",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0056",
    "speaker": "紅葉知弦",
    "jp": "そうですか、そこまで仰るなら……[n]ええ、振込みは、いつもの口座に……。[n]確認後、お伝えしますので……。",
-   "en": ""
+   "en": "I see. Well, if you insist...[n]Yes, to the usual account...[n]I'll let you know once it's confirmed...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0059",
    "speaker": "杉崎鍵",
    "jp": "（落ちたっぽい！？）",
-   "en": ""
+   "en": "(Sounds like he caved!?)",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0064",
    "speaker": "紅葉知弦",
    "jp": "ふふ……５００万なんて小銭ですよね。[n]またのご利用お待ちしております。[n]ええ、それでは……。",
-   "en": ""
+   "en": "Ufufu... five million is pocket change.[n]We look forward to your business.[n]Yes, goodbye then...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0068",
    "speaker": "杉崎鍵",
    "jp": "（値段もつり上がってるーー！？[n]　どんな情報売ったんですか！？[n]　合法！？　せめて合法ですよね！？）",
-   "en": ""
+   "en": "(And the price went up!?[n]What info did you sell!?[n]Legal!? It's at least legal, right!?)",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0074",
    "speaker": "紅葉知弦",
    "jp": "ごめんなさいね、キー君。[n]友人の恋愛相談を受けてたから、[n]このことは、みんなには内緒でねΩ",
-   "en": ""
+   "en": "Sorry about that, Key-kun.[n]A friend wanted love advice, so[n]keep this a secret from everyone.Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0077",
    "speaker": "杉崎鍵",
    "jp": "な～んだ、恋愛相談だったんですね☆[n]最近の恋愛はお金がかかりますから……[n]……なんてなるわけないでしょー！",
-   "en": ""
+   "en": "Oh, it was just love advice☆[n]Romance is pricey these days...[n]...Like I'd buy that!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0082",
    "speaker": "紅葉知弦",
    "jp": "あら、盗み聞きかしら、キー君？[n]乙女の会話をコソコソ聞くなんて[n]感心できる趣味ではないわね。",
-   "en": ""
+   "en": "My, eavesdropping, Key-kun?[n]Sneaking a listen to a maiden's talk[n]isn't a very admirable hobby.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0086",
    "speaker": "杉崎鍵",
    "jp": "これだけ近くで話してれば[n]イヤでも聞こえますってば！",
-   "en": ""
+   "en": "You were talking right next to me![n]I couldn't help but hear!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0090",
    "speaker": "紅葉知弦",
    "jp": "それなら、わかったでしょう？[n]道ならぬ恋に溺れる女子高生は[n]お金がかかるものなのよΩ",
-   "en": ""
+   "en": "Then you understand, don't you?[n]A schoolgirl lost in forbidden love[n]needs plenty of money.Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0093",
    "speaker": "杉崎鍵",
    "jp": "その言葉の、どの辺を[n]信じればいいっていうんですか！？",
-   "en": ""
+   "en": "And which part of that[n]am I supposed to believe!?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0097",
    "speaker": "紅葉知弦",
    "jp": "全部Ω",
-   "en": ""
+   "en": "All of it.Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0100",
    "speaker": "杉崎鍵",
    "jp": "無理ですよ！[n]女子高生の恋愛とマネーゲームに[n]微塵も関連性が見つかりません！！",
-   "en": ""
+   "en": "No way! I can't find one shred[n]of connection between schoolgirl[n]romance and money games!!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0108",
    "speaker": "紅葉知弦",
    "jp": "あら、早いわね。[n]もう振り込まれたみたいΩ",
-   "en": ""
+   "en": "My, that was fast.[n]Looks like the money's arrived.Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0112",
    "speaker": "杉崎鍵",
    "jp": "なんか商談成立！？",
-   "en": ""
+   "en": "Some deal just closed!?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0117",
    "speaker": "紅葉知弦",
    "jp": "……さて、それじゃあ早速[n]『不倫男をオトす１０８の方法』をΩ",
-   "en": ""
+   "en": "...Now then, time to start on[n]\"108 Ways to Snag a Cheating Man.\"Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0121",
    "speaker": "杉崎鍵",
    "jp": "絶対違うでしょ！？[n]それはそれで大問題っぽいですけど、[n]それに５００万とか有り得ませんよ！？",
-   "en": ""
+   "en": "No way that's it!?[n]That'd be a huge problem by itself,[n]and five million is impossible anyway!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0125",
    "speaker": "紅葉知弦",
    "jp": "誰も円とは言ってないでしょ？[n]５００万スクレに決まってるじゃないΩ",
-   "en": ""
+   "en": "Nobody said yen, did they?[n]Five million sucre, obviously.Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0128",
    "speaker": "杉崎鍵",
    "jp": "なーんだ☆[n]エクアドルの通貨だったんですねΩ[n]なら安心……できませんよ！！",
-   "en": ""
+   "en": "Oh, phew☆[n]It's Ecuador's currency!Ω[n]Then I can relax... like heck I can!!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0133",
    "speaker": "紅葉知弦",
    "jp": "チッ……。",
-   "en": ""
+   "en": "Tch...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0137",
    "speaker": "杉崎鍵",
    "jp": "舌打ち！？[n]今、舌打ちしましたよね！！？[n]煙に巻けない展開に苛々ですか！！？",
-   "en": ""
+   "en": "You clicked your tongue!?[n]You just clicked your tongue, right!?[n]Mad you can't throw me off the scent!?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0141",
    "speaker": "紅葉知弦",
    "jp": "なにを言ってるのかしら？[n]ヨーロッパで舌打ちは日本でいう[n]『ヒュー♪　ヒュー♪』って……。",
-   "en": ""
+   "en": "Whatever do you mean?[n]In Europe, a tongue click means[n]the same as our \"Hubba hubba♪\"...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0144",
    "speaker": "杉崎鍵",
    "jp": "ここは日本です！[n]欧風に言えばハポンです！[n]しかも一時代前です、その表現！",
-   "en": ""
+   "en": "This is Japan! Or \"Japon,\" if you[n]want it European! And that phrase[n]is from a whole era ago!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0150",
    "speaker": "紅葉知弦",
    "jp": "これでよし。[n]『男を離婚させて極限まで追い詰める[n]　１０２４の方法』送信完了Ω",
-   "en": ""
+   "en": "There we go. \"1024 Ways to Divorce[n]a Man and Drive Him to the Brink\"...[n]sent.Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0153",
    "speaker": "杉崎鍵",
    "jp": "いつの間にか内容変わってるし！？[n]それはそれで知弦さんっぽいですけど[n]やっぱり、さっきの電話とは違う気が！",
-   "en": ""
+   "en": "And now the content's changed!?[n]That one does sound like Chizuru-san,[n]but it still doesn't match that call!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0158",
    "speaker": "紅葉知弦",
    "jp": "意外に食い下がるわね、キー君。",
-   "en": ""
+   "en": "You're surprisingly persistent, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0162",
    "speaker": "杉崎鍵",
    "jp": "そりゃ学校で１００万単位の[n]ビジネスの話されたら[n]誰だって気になりますよ！",
-   "en": ""
+   "en": "Well, sure! If someone talks business[n]in the millions at school,[n]anyone would be curious!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0167",
    "speaker": "紅葉知弦",
    "jp": "あら、肝心なこと聞いてなかったのね。[n]クライアントの儲けに応じて[n]ロイヤリティが発生するから……。",
-   "en": ""
+   "en": "My, you missed the important part.[n]Royalties accrue in proportion[n]to the client's profits...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0172",
    "speaker": "紅葉知弦",
    "jp": "クライアントの数と規模を考えると[n]上がりは兆単位になるかもねΩ",
-   "en": ""
+   "en": "Given the number and size of clients,[n]the take could run into the trillions.Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0175",
    "speaker": "杉崎鍵",
    "jp": "どこの国家予算規模ですか！？[n]だいたい、そんなにお金稼いで[n]高校生が、なにに使う気です！？",
-   "en": ""
+   "en": "What are you, a national budget!?[n]Besides, what would a high-schooler[n]even spend that much money on!?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0180",
    "speaker": "紅葉知弦",
    "jp": "なにって……あれもこれも[n]世の中、お金はいつだって必要よΩ",
-   "en": ""
+   "en": "On what? Oh, this and that.[n]Money is always needed in this world.Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0184",
    "speaker": "杉崎鍵",
    "jp": "高校生の生活で、[n]兆の大金が必要な局面が[n]まったく見当つきませんて！",
-   "en": ""
+   "en": "I can't think of a single moment[n]in a high-schooler's life that calls[n]for trillions of yen!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0188",
    "speaker": "紅葉知弦",
    "jp": "そんなことないわよ。[n]衣食住なんていう基本的なものですら[n]値段に上限なんてないんだから。",
-   "en": ""
+   "en": "Not so. Even basics like food,[n]clothing and shelter have[n]no upper limit on price.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0192",
    "speaker": "紅葉知弦",
    "jp": "有名懐石、ン十万。有名ブランドの[n]オートクチュール、ン百万。[n]都心のビル、総工費ン十億。",
-   "en": ""
+   "en": "A famous kaiseki dinner: hundreds[n]of thousands. Haute couture: millions.[n]A downtown tower: billions.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0195",
    "speaker": "杉崎鍵",
    "jp": "プライスレスが見当たらないー！[n]もう、セレブとかいうレベルじゃなく[n]個人の限界を軽く超えてます！",
-   "en": ""
+   "en": "Not one \"priceless\" in sight![n]That's way past \"celebrity\" -- it blows[n]right through any one person's limits!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0199",
    "speaker": "紅葉知弦",
    "jp": "その上、娯楽なんかだと……[n]夢と魔法の国と海を作ろうものなら[n]最低でも数千億の資産が必要だし……。",
-   "en": ""
+   "en": "And as for entertainment... building[n]a land and sea of dreams and magic[n]takes hundreds of billions at least...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0202",
    "speaker": "杉崎鍵",
    "jp": "著作権とかが[n]世界一シビアっぽいところに[n]触れないでください！！",
-   "en": ""
+   "en": "Please don't go near the place[n]with the world's scariest[n]copyright lawyers!!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0207",
    "speaker": "紅葉知弦",
    "jp": "でも、どんなにつぎ込んでも[n]私なんかに自由にできる国なんて[n]小国か発展途上国……。",
-   "en": ""
+   "en": "But no matter how much I pour in,[n]the only countries someone like me[n]could run are small or developing...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0211",
    "speaker": "杉崎鍵",
    "jp": "国家レベルの混乱を[n]引き起こす気ですか！？",
-   "en": ""
+   "en": "Are you trying to cause[n]chaos on a national scale!?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0215",
    "speaker": "紅葉知弦",
    "jp": "ね？[n]お金なんて幾らあっても[n]足りないものでしょ？",
-   "en": ""
+   "en": "See?[n]You can never have[n]enough money, can you?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0218",
    "speaker": "杉崎鍵",
    "jp": "ご利用は計画的にっ！！[n]それだけ使って破滅しないほうが[n]よほど異常ですよ！！",
-   "en": ""
+   "en": "Please spend responsibly!![n]Spending that much and NOT going broke[n]would be way more abnormal!!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0222",
    "speaker": "紅葉知弦",
    "jp": "計画的にと言われても……。[n]あるだけ使わないと[n]税金もガッポリ持っていかれるし。",
-   "en": ""
+   "en": "\"Responsibly,\" you say...[n]If I don't spend every bit of it,[n]the taxman takes a huge bite.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0225",
    "speaker": "杉崎鍵",
    "jp": "そんな生ぐさい話はいりません！[n]だいたいお金で買えないものだって[n]世の中にはありますよ！",
-   "en": ""
+   "en": "I don't need the gritty details![n]Anyway, there are things in this world[n]that money can't buy!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0229",
    "speaker": "紅葉知弦",
    "jp": "例えば？",
-   "en": ""
+   "en": "Such as?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0232",
    "speaker": "杉崎鍵",
    "jp": "（食いついた！？）",
-   "en": ""
+   "en": "(She bit!?)",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0236",
    "speaker": "紅葉知弦",
    "jp": "キー君の言う、お金で買えない[n]素晴らしいもの……。[n]ぜひ教えてもらいたいわね。",
-   "en": ""
+   "en": "These wonderful things money[n]can't buy, as you put it, Key-kun...[n]I'd love to hear about them.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0239",
    "speaker": "杉崎鍵",
    "jp": "（ここが勝負だ！　知弦さんに正常な[n]　金銭感覚を持ってもらうためにも、[n]　プライスレスな素晴らしさを……）",
-   "en": ""
+   "en": "(This is it! To give Chizuru-san a[n]normal sense of money, I'll show her[n]the wonder of the priceless...)",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0242",
    "speaker": "杉崎鍵",
    "jp": "お金で買えないもの……[n]それはですね……。",
-   "en": ""
+   "en": "Something money can't buy...[n]that would be...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0245.c0",
    "kind": "choice",
    "jp": "中二病です！",
-   "en": ""
+   "en": "Chuunibyou!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0245.c1",
    "kind": "choice",
    "jp": "幸せです！",
-   "en": ""
+   "en": "Happiness!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0245.c2",
    "kind": "choice",
    "jp": "会長のおやつ？",
-   "en": ""
+   "en": "The President's snacks?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0248",
    "speaker": "杉崎鍵",
    "jp": "なんだよ、この選択肢！？[n]確かにお金で買えそうにもないけど！？",
-   "en": ""
+   "en": "What's with these choices!?[n]Sure, you can't exactly buy them, but!?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0253",
    "speaker": "紅葉知弦",
    "jp": "キー君、思いついたのかしら？[n]お金で買えないもの。",
-   "en": ""
+   "en": "Key-kun, have you thought of one?[n]Something money can't buy.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0257",
    "speaker": "杉崎鍵",
    "jp": "（仕方ない、確かにお金で[n]　買えそうもないことは事実だ！[n]　俺は、この選択肢に賭ける！）",
-   "en": ""
+   "en": "(No choice! It's true you can't[n]exactly buy it with money![n]I'm betting on this option!)",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0260",
    "speaker": "杉崎鍵",
    "jp": "それは……中二病です！[n]多くのクリエイターたちの[n]モチベーションの原点・活力！",
-   "en": ""
+   "en": "It's... chuunibyou![n]The origin of countless creators'[n]motivation, their driving force!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0265",
    "speaker": "紅葉知弦",
    "jp": "中二病……ねぇ。",
-   "en": ""
+   "en": "Chuunibyou... hmm.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0269",
    "speaker": "杉崎鍵",
    "jp": "一般社会では、ともすれば[n]失笑を買いかねない恥ずかしい性癖も[n]時と場合によっては強大な力に！",
-   "en": ""
+   "en": "A shameful quirk that might draw[n]snickers in polite society can, at the[n]right time, become a mighty power!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0272",
    "speaker": "杉崎鍵",
    "jp": "そんな中二病こそ[n]いくらお金を積もうと[n]絶対に買うことができないものです！",
-   "en": ""
+   "en": "And chuunibyou is something[n]you can never buy, no matter[n]how much money you pile up!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0277",
    "speaker": "紅葉知弦",
    "jp": "力説お疲れさま。[n]けど……私はいらないわ。",
-   "en": ""
+   "en": "Thank you for that passionate speech.[n]But... I don't want it.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0281",
    "speaker": "杉崎鍵",
    "jp": "……ですよね。",
-   "en": ""
+   "en": "...Figured.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0285",
    "speaker": "紅葉知弦",
    "jp": "たとえ、お金で買えなくても[n]欲しくもないものを言われてもね。",
-   "en": ""
+   "en": "Money may not buy it, but what use[n]is something I don't even want?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0288",
    "speaker": "杉崎鍵",
    "jp": "……ですよね。",
-   "en": ""
+   "en": "...Figured.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0296",
    "speaker": "紅葉知弦",
    "jp": "………………………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0300",
    "speaker": "杉崎鍵",
    "jp": "あれ？　知弦さん、どうしたんですか？",
-   "en": ""
+   "en": "Huh? Chizuru-san, what's wrong?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0304",
    "speaker": "紅葉知弦",
    "jp": "いえ…。キー君が、まさか[n]そんなまともなことを言うと[n]思っていなかったから、つい…。",
-   "en": ""
+   "en": "Nothing... I just never imagined[n]Key-kun would say something[n]so sensible, that's all...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0307",
    "speaker": "杉崎鍵",
    "jp": "あぁ！　酷いです！[n]こう見えても、俺、結構、真面目に[n]考えて出した答えなんですよ！？",
-   "en": ""
+   "en": "Ah! That's cruel![n]Believe it or not, I actually thought[n]hard to come up with that answer!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0312",
    "speaker": "紅葉知弦",
    "jp": "ええ。[n]だからこそ、びっくりしたのよ。",
-   "en": ""
+   "en": "Yes.[n]That's exactly why I was surprised.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0317",
    "speaker": "紅葉知弦",
    "jp": "キー君のことだから、[n]大したことないものばかりだと[n]思っていたから。",
-   "en": ""
+   "en": "Knowing you, Key-kun,[n]I expected nothing but[n]trivial answers.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0320",
    "speaker": "杉崎鍵",
    "jp": "俺、知弦さんの中で、[n]どんだけ酷い扱いなんですか…。",
-   "en": ""
+   "en": "Just how low am I[n]in your book, Chizuru-san...?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0325",
    "speaker": "紅葉知弦",
    "jp": "ふふっ。冗談よ。",
-   "en": ""
+   "en": "Ufufu. I'm joking.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0329",
    "speaker": "杉崎鍵",
    "jp": "それで、知弦さん、[n]この答えで納得してくれましたか？",
-   "en": ""
+   "en": "So, Chizuru-san,[n]are you satisfied with that answer?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0334",
    "speaker": "紅葉知弦",
    "jp": "そうね。[n]確かに一理あるかもしれないけれど、[n]幸せの形なんて、人それぞれよ。",
-   "en": ""
+   "en": "Well.[n]You may have a point there,[n]but happiness looks different to everyone.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0338",
    "speaker": "紅葉知弦",
    "jp": "家族や友達、恋人といるのが、[n]幸せな人もいれば、",
-   "en": ""
+   "en": "Some people are happy being with[n]family, friends, or a lover,",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0342",
    "speaker": "紅葉知弦",
    "jp": "おいしいものを食べられるだけで、[n]幸せと感じる人もいる。[n]どうかしら？",
-   "en": ""
+   "en": "and some feel happy just getting[n]to eat something tasty.[n]Don't you think?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0345",
    "speaker": "杉崎鍵",
    "jp": "うっ…。それを言われると…。",
-   "en": ""
+   "en": "Ugh... When you put it that way...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0350",
    "speaker": "紅葉知弦",
    "jp": "ふふふっ…Ω",
-   "en": ""
+   "en": "Ufufufu...Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0358",
    "speaker": "紅葉知弦",
    "jp": "買えるわね。",
-   "en": ""
+   "en": "You can buy those.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0361",
    "speaker": "杉崎鍵",
    "jp": "買えますね……。",
-   "en": ""
+   "en": "You can...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0364",
    "speaker": "杉崎鍵",
    "jp": "なんでよりにもよって、[n]こんなわけのわからない選択肢が！？[n]ってか、選んでるんじゃないよ、俺！！",
-   "en": ""
+   "en": "Why, of all things, did such a[n]nonsensical option show up!?[n]And why did I pick it, dammit!!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0369",
    "speaker": "紅葉知弦",
    "jp": "ふふふΩ",
-   "en": ""
+   "en": "Ufufu.Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0377",
    "speaker": "紅葉知弦",
    "jp": "あらあら、[n]もうおしまいかしら、キー君？",
-   "en": ""
+   "en": "My, my,[n]is that all you've got, Key-kun?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0381",
    "speaker": "杉崎鍵",
    "jp": "な……なんの！[n]これだけは、ありきたりで[n]使いたくありませんでしたが……。",
-   "en": ""
+   "en": "N-Not yet![n]I didn't want to use this one,[n]it's such a cliche, but...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0384",
    "speaker": "杉崎鍵",
    "jp": "お金で買えないもの……[n]それは……それは………！",
-   "en": ""
+   "en": "Something money can't buy...[n]it's... it's...!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0400",
    "speaker": "桜野くりむ",
    "jp": "知弦～、こんなとこでなにしてるの～？[n]あ、杉崎も。",
-   "en": ""
+   "en": "Chizuru~, what are you doing here~?[n]Oh, Sugisaki too.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0406",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、[n]ちょうどいいところに来たわね。[n]この『私が買ってきたお菓子』あげるΩ",
-   "en": ""
+   "en": "Aka-chan, you've come[n]at just the right time.[n]Here, have these \"snacks I bought.\"Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0412",
    "speaker": "桜野くりむ",
    "jp": "え！？　ホントに？[n]やったーー！[n]知弦、だ～い好き～Ω",
-   "en": ""
+   "en": "Huh!? Really?[n]Yaaaay![n]I lo~ove you, Chizuru~Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0416",
    "speaker": "杉崎鍵",
    "jp": "愛が、金で、買われた……。",
-   "en": ""
+   "en": "Love... was bought... with money...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0420",
    "speaker": "紅葉知弦",
    "jp": "まさかとは思うけど[n]『愛』なんて言おうとしてないわよね、[n]キー君？",
-   "en": ""
+   "en": "Surely you weren't about to say[n]\"love,\" were you,[n]Key-kun?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0423",
    "speaker": "杉崎鍵",
    "jp": "（見抜かれてた！[n]　……ま、マズイ！[n]　このままでは知弦さんの思うつぼ！）",
-   "en": ""
+   "en": "(She saw right through me![n]...C-Crap! At this rate I'll play[n]right into Chizuru-san's hands!)",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0426",
    "speaker": "杉崎鍵",
    "jp": "（考えろ、考えるんだ、鍵！[n]　こんなところで屍を晒すために[n]　ここに来たんじゃないだろ！）",
-   "en": ""
+   "en": "(Think! Think, Ken![n]You didn't come all this way[n]just to end up a corpse!)",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0431",
    "speaker": "桜野くりむ",
    "jp": "杉崎……周りの空気が[n]すごく『ざわざわ』してるよ？",
-   "en": ""
+   "en": "Sugisaki... the air around you[n]has gone all \"zawa zawa\"...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0436",
    "speaker": "紅葉知弦",
    "jp": "あきらめなさい。[n]世の中、ドＭの下僕だって[n]お金で買えるのよΩ",
-   "en": ""
+   "en": "Give up.[n]In this world, money can buy[n]even a hardcore masochist slave.Ω",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0439",
    "speaker": "杉崎鍵",
    "jp": "ハッ！！[n]……ふふっ、大きなヒントを[n]ありがとうございます、知弦さん。",
-   "en": ""
+   "en": "Ah!![n]...Heh, thank you for[n]the big hint, Chizuru-san.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0449",
    "speaker": "紅葉知弦",
    "jp": "キー君……？",
-   "en": ""
+   "en": "Key-kun...?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0453",
    "speaker": "杉崎鍵",
    "jp": "ひとつだけありましたよ。[n]女王たる知弦さんが、お金を積んでも[n]決して買えないもの……。",
-   "en": ""
+   "en": "There IS one thing after all.[n]Something Chizuru-san, the queen,[n]can never buy, however much she pays...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0457",
    "speaker": "紅葉知弦",
    "jp": "そ、それは……！？",
-   "en": ""
+   "en": "A-And that is...!?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0460",
    "speaker": "杉崎鍵",
    "jp": "『Ｍの喜び』です！！",
-   "en": ""
+   "en": "\"The joy of masochism\"!!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0464",
    "speaker": "紅葉知弦",
    "jp": "っ！！？",
-   "en": ""
+   "en": "...!!?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0467",
    "speaker": "杉崎鍵",
    "jp": "これだけは、待てど望めど[n]絶対に手に入れられません！[n]産まれながらの女王の知弦さんにはね！",
-   "en": ""
+   "en": "That's the one thing you can never have,[n]no matter how you wait or wish![n]Not you, Chizuru-san, a born queen!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0472",
    "speaker": "紅葉知弦",
    "jp": "くっ……！",
-   "en": ""
+   "en": "Ngh...!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0478",
    "speaker": "杉崎鍵",
    "jp": "こんどこそ、[n]俺の大逆転勝利ですね。",
-   "en": ""
+   "en": "This time, it's[n]my big comeback victory.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0483",
    "speaker": "紅葉知弦",
    "jp": "…………ふふっ。",
-   "en": ""
+   "en": "......Ufufu.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0487",
    "speaker": "杉崎鍵",
    "jp": "知弦さん……？",
-   "en": ""
+   "en": "Chizuru-san...?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0491",
    "speaker": "紅葉知弦",
    "jp": "この私に敗北感を味あわせようなんて[n]いい度胸してるわね、キー君？",
-   "en": ""
+   "en": "Trying to make ME taste defeat...[n]You've got some nerve, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0494",
    "speaker": "杉崎鍵",
    "jp": "え？[n]な、なんですか、この展開？",
-   "en": ""
+   "en": "Huh?[n]W-What's with this turn of events?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0497",
    "speaker": "紅葉知弦",
    "jp": "だれが主かわからない子には[n]タップリと、教育が必要ね。",
-   "en": ""
+   "en": "A boy who doesn't know who his[n]master is needs a thorough education.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0500",
    "speaker": "杉崎鍵",
    "jp": "知弦さんに教育されるなら喜んで！[n]あ、でも、優しくお願いします！！",
-   "en": ""
+   "en": "If Chizuru-san's educating me, gladly![n]Ah, but please be gentle!!",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0505",
    "speaker": "紅葉知弦",
    "jp": "ふふふっ…。",
-   "en": ""
+   "en": "Ufufufu...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0509",
    "speaker": "杉崎鍵",
    "jp": "！？",
-   "en": ""
+   "en": "!?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0512",
    "speaker": "杉崎鍵",
    "jp": "え、えーと…知弦さん…？[n]まさかとは思いますけど、教育って…。",
-   "en": ""
+   "en": "U-Um... Chizuru-san...?[n]I'm sure it's not the case, but[n]by \"education\"...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0515",
    "speaker": "杉崎鍵",
    "jp": "鞭とか使っちゃったりしませんよね…？",
-   "en": ""
+   "en": "You won't be using a whip[n]or anything... right?",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0520",
    "speaker": "紅葉知弦",
    "jp": "鞭？　あら、なんのことかしら？[n]フフフ…。",
-   "en": ""
+   "en": "A whip? My, whatever do you mean?[n]Ufufu...",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0527",
    "speaker": "紅葉知弦",
    "jp": "さぁ、キー君、そこに座りなさい。",
-   "en": ""
+   "en": "Now, Key-kun, sit down right there.",
+   "status": "done"
   },
   {
    "id": "Chara/09/01_3_000:0533",
    "speaker": "杉崎鍵",
    "jp": "嫌だアアァァァーーッ！！",
-   "en": ""
+   "en": "NOOOOOOOOOOOOOOOO!!",
+   "status": "done"
   }
  ]
 }

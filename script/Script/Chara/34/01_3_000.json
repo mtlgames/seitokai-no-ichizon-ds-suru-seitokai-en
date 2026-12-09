@@ -5,127 +5,148 @@
    "id": "Chara/34/01_3_000:0014",
    "speaker": "杉崎鍵",
    "jp": "（お……）",
-   "en": ""
+   "en": "(Oh...)",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0017",
    "speaker": "杉崎鍵",
    "jp": "（校内新聞、新しいのが貼られてるぞ）",
-   "en": ""
+   "en": "(There's a new school paper up.)",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0020",
    "speaker": "杉崎鍵",
    "jp": "（確か、昨日も新しい記事で、[n]　新聞を貼り出していたよな）",
-   "en": ""
+   "en": "(If I remember right, they put up[n]a paper with a new article yesterday too.)",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0023",
    "speaker": "杉崎鍵",
    "jp": "（新聞部は相変わらず熱心だな。[n]　……ん？）",
-   "en": ""
+   "en": "(The Newspaper Club's as keen as ever.[n]...Hm?)",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0026",
    "speaker": "杉崎鍵",
    "jp": "『生徒会副会長の杉崎鍵。[n]　中学時代の二股疑惑』……。",
-   "en": ""
+   "en": "\"Student Council Vice President Ken[n]Sugisaki: Two-Timing Allegations[n]from His Middle School Days\"...",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0029",
    "speaker": "杉崎鍵",
    "jp": "この記事…………。",
-   "en": ""
+   "en": "This article...",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0033.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0033",
    "speaker": "藤堂リリシア",
    "jp": "どうかしら？[n]気に入って頂けまして？",
-   "en": ""
+   "en": "Well?[n]Is it to your liking?",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0037",
    "speaker": "杉崎鍵",
    "jp": "この声は……。",
-   "en": ""
+   "en": "That voice...",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0045",
    "speaker": "藤堂リリシア",
    "jp": "わたくしの独占スクープなんですのよ。",
-   "en": ""
+   "en": "It is my exclusive scoop, you know.",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0048",
    "speaker": "杉崎鍵",
    "jp": "あなたはっ！！",
-   "en": ""
+   "en": "You're...!!",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0051.c0",
    "kind": "choice",
    "jp": "新聞部部長、藤堂リリシア",
-   "en": ""
+   "en": "Newspaper Club head Lilicia Todo",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0051.c1",
    "kind": "choice",
    "jp": "魔法少女！",
-   "en": ""
+   "en": "A magical girl!",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0051.c2",
    "kind": "choice",
    "jp": "誰でしたっけ？",
-   "en": ""
+   "en": "Um, who were you again?",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0054",
    "speaker": "杉崎鍵",
    "jp": "新聞部部長が自ら、新聞の評判を見に？",
-   "en": ""
+   "en": "The Newspaper Club head came in person[n]to see how her paper's going over?",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0057",
    "speaker": "藤堂リリシア",
    "jp": "ふふふ。違うわ。間違ってますわよ。[n]生徒会副会長、杉崎鍵。",
-   "en": ""
+   "en": "Fufufu. Wrong. You are mistaken,[n]Ken Sugisaki, student council[n]vice president.",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0060",
    "speaker": "杉崎鍵",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0065",
    "speaker": "藤堂リリシア",
    "jp": "わたくしは！　わたくしこそが！！",
-   "en": ""
+   "en": "I am! None other than I!!",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0069",
    "speaker": "藤堂リリシア",
    "jp": "全国壁新聞サミット優秀賞受賞の！[n]碧陽学園新聞部部長、[n]藤堂リリシアですわ！！",
-   "en": ""
+   "en": "Winner of the National Wall Newspaper[n]Summit Excellence Award! Hekiyou Academy[n]Newspaper Club head, Lilicia Todo!!",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0072",
    "speaker": "杉崎鍵",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0075",
    "speaker": "杉崎鍵",
    "jp": "あー、すいません。[n]よく聞こえなかったので、[n]もう一度お願いします。",
-   "en": ""
+   "en": "Ah, sorry.[n]I couldn't quite hear that,[n]so could you say it once more?",
+   "status": "done"
   },
   {
    "id": "Chara/34/01_3_000:0080",

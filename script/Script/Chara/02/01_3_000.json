@@ -5,757 +5,883 @@
    "id": "Chara/02/01_3_000:0014",
    "speaker": "杉崎鍵",
    "jp": "（うーむ。[n]　高２ともなると、ぼちぼち将来の[n]　ことも考えていかないとな）",
-   "en": ""
+   "en": "(Hmm.[n]As a second-year, I should start[n]thinking about my future)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0017.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0017",
    "speaker": "桜野くりむ",
    "jp": "……き。[n]……さき！",
-   "en": ""
+   "en": "...ki.[n]...saki!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0020",
    "speaker": "杉崎鍵",
    "jp": "（大学のこと、その先の就職のこと。[n]　早めに計画を練るに越したことは[n]　ないからな）",
-   "en": ""
+   "en": "(College, and getting a job after that.[n]It never hurts to start planning[n]early)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0023.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0023",
    "speaker": "桜野くりむ",
    "jp": "……き、ってば。",
-   "en": ""
+   "en": "...ki, I said!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0026",
    "speaker": "杉崎鍵",
    "jp": "（将来、か……）",
-   "en": ""
+   "en": "(The future, huh...)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0029.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0029",
    "speaker": "桜野くりむ",
    "jp": "杉崎っ！",
-   "en": ""
+   "en": "Sugisaki!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0040",
    "speaker": "杉崎鍵",
    "jp": "ああ、会長。",
-   "en": ""
+   "en": "Oh, President.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0045",
    "speaker": "桜野くりむ",
    "jp": "さっきからずっと呼んでるのに[n]無視するんじゃないわよっ！",
-   "en": ""
+   "en": "I've been calling you this whole time![n]Don't ignore me!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0049",
    "speaker": "杉崎鍵",
    "jp": "すいません、会長が小さすぎて[n]視界に入っていませんでした。",
-   "en": ""
+   "en": "Sorry, you're so tiny, President,[n]you weren't in my field of vision.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0053",
    "speaker": "桜野くりむ",
    "jp": "なんか言った？",
-   "en": ""
+   "en": "Did you say something?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0056",
    "speaker": "杉崎鍵",
    "jp": "いえ、なんにも。",
-   "en": ""
+   "en": "No, nothing.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0060",
    "speaker": "桜野くりむ",
    "jp": "ボーッと歩いてて、変なの。[n]ま、杉崎はいつも変だけど。",
-   "en": ""
+   "en": "Walking around in a daze, you're[n]so weird. Well, you're always weird,[n]Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0063",
    "speaker": "杉崎鍵",
    "jp": "俺だって、思い悩むことくらい[n]あるんですよ？",
-   "en": ""
+   "en": "Even I have things[n]to worry about, you know.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0067",
    "speaker": "桜野くりむ",
    "jp": "ちょうどいいわ。悩む暇があるなら、[n]私の脳トレにつきあいなさい！",
-   "en": ""
+   "en": "Perfect timing. If you've got time[n]to worry, help me train my brain!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0070",
    "speaker": "杉崎鍵",
    "jp": "要するに、[n]宿題を手伝えということですね？",
-   "en": ""
+   "en": "In other words,[n]help you with your homework, right?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0075",
    "speaker": "桜野くりむ",
    "jp": "そのとおりよっ。",
-   "en": ""
+   "en": "Exactly!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0079",
    "speaker": "杉崎鍵",
    "jp": "性的な意味でのおつきあいなら[n]大歓迎ですが……仕方ないですね。[n]宿題のおつきあいもしてあげますよ。",
-   "en": ""
+   "en": "If you meant keeping me company in[n]the bedroom, I'd be thrilled... but fine.[n]I'll keep you company with homework.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0084",
    "speaker": "桜野くりむ",
    "jp": "わーいっΩ",
-   "en": ""
+   "en": "Yaaay Ω",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0096",
    "speaker": "杉崎鍵",
    "jp": "（そういえば、会長の将来って……[n]　想像がつかないよな）",
-   "en": ""
+   "en": "(Come to think of it, the President's[n]future... I can't picture it at all)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0099",
    "speaker": "杉崎鍵",
    "jp": "宿題の前に質問です。[n]会長の将来の夢って、なんですか？",
-   "en": ""
+   "en": "A question before homework.[n]What's your dream for the future,[n]President?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0103",
    "speaker": "桜野くりむ",
    "jp": "急な質問ねぇ。",
-   "en": ""
+   "en": "That's sudden.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0107",
    "speaker": "桜野くりむ",
    "jp": "将来の可能性を限定する必要なんて[n]ないわ！　夢なんて状況に応じて[n]変わってもいいのよ！",
-   "en": ""
+   "en": "There's no need to limit my future[n]possibilities! Dreams are allowed[n]to change with the situation!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0110",
    "speaker": "杉崎鍵",
    "jp": "じゃあ、今の時点での夢は[n]なんですか？",
-   "en": ""
+   "en": "Then what's your dream[n]as of right now?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0115",
    "speaker": "桜野くりむ",
    "jp": "社長ね！",
-   "en": ""
+   "en": "CEO!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0119",
    "speaker": "杉崎鍵",
    "jp": "…………。",
-   "en": ""
+   "en": "............",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0123",
    "speaker": "桜野くりむ",
    "jp": "な、なによ、その冷めた目は！[n]社長よ、社長！",
-   "en": ""
+   "en": "Wh-What's with that cold look![n]CEO, I said! CEO!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0126",
    "speaker": "杉崎鍵",
    "jp": "いや、いいんですけどね。",
-   "en": ""
+   "en": "No, it's fine, really.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0129",
    "speaker": "杉崎鍵",
    "jp": "（この調子で生きていて、[n]　会長は大丈夫なんだろうか……）",
-   "en": ""
+   "en": "(Is the President going to be okay,[n]living like this...?)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0132",
    "speaker": "杉崎鍵",
    "jp": "（確かに８０歳になっても夢を[n]　追いかけていそうではある！[n]　しかし、時とは残酷なものだ）",
-   "en": ""
+   "en": "(Sure, she seems like she'd still be[n]chasing dreams at 80![n]But time is cruel)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0135",
    "speaker": "杉崎鍵",
    "jp": "（萌えという名のカリスマ性だけで[n]　生きていけるほど人生、[n]　甘くはないだろう）",
-   "en": ""
+   "en": "(Life isn't so easy that you can[n]get by on the charisma called[n]moe alone)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0138",
    "speaker": "杉崎鍵",
    "jp": "（そろそろ会長は萌えだけの存在から[n]　脱皮する時期なんじゃないのか？[n]　それを促すのが愛じゃないのか？）",
-   "en": ""
+   "en": "(Isn't it time the President shed[n]her skin as a pure moe creature?[n]Isn't nudging her that way true love?)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0141",
    "speaker": "杉崎鍵",
    "jp": "……会長。[n]俺は今日から、[n]貴女に対してツンになります。",
-   "en": ""
+   "en": "...President.[n]Starting today, I'm going[n]full tsun on you.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0145",
    "speaker": "桜野くりむ",
    "jp": "今の話からその結論に[n]至った過程が見えないんだけど？",
-   "en": ""
+   "en": "I don't see how you got to that[n]conclusion from what we were[n]just talking about.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0148",
    "speaker": "杉崎鍵",
    "jp": "そんなもの、自分で考えてください。",
-   "en": ""
+   "en": "Figure that out yourself.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0153",
    "speaker": "桜野くりむ",
    "jp": "うっ……。[n]す、すぎさきぃ？[n]冷たくない？",
-   "en": ""
+   "en": "Ugh...[n]S-Sugisakiii?[n]Isn't that kinda cold?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0157",
    "speaker": "杉崎鍵",
    "jp": "宿題でしたっけ？[n]自分でやってくださいね。",
-   "en": ""
+   "en": "Homework, was it?[n]Do it yourself, please.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0161",
    "speaker": "桜野くりむ",
    "jp": "なんでっ、約束が違うよっ。",
-   "en": ""
+   "en": "Why?! That's not what you promised!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0164",
    "speaker": "杉崎鍵",
    "jp": "会長のためになりません。",
-   "en": ""
+   "en": "It wouldn't be good for you, President.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0168",
    "speaker": "桜野くりむ",
    "jp": "だ、だって数学なんだよ？[n]超難しいじゃん……。",
-   "en": ""
+   "en": "B-But it's math, you know?[n]Math is super hard...",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0171",
    "speaker": "杉崎鍵",
    "jp": "上級生が下級生に[n]数学の教えを乞うている時点で[n]おかしいんです。",
-   "en": ""
+   "en": "A senior begging a junior to teach[n]her math is wrong to begin with.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0176",
    "speaker": "桜野くりむ",
    "jp": "そうだけど……。[n]くすん。[n]杉崎、どうしちゃったのぉ？",
-   "en": ""
+   "en": "I know, but...[n]*sniffle*[n]Sugisaki, what's gotten into youuu?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0180",
    "speaker": "杉崎鍵",
    "jp": "（ウッ！[n]　この涙目な上目遣いに負けるな。[n]　会長のためだ！）",
-   "en": ""
+   "en": "(Ugh![n]Don't give in to those teary puppy eyes.[n]It's for the President's own good!)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0183",
    "speaker": "杉崎鍵",
    "jp": "俺は、いち高校生として[n]当然のことを言ったまでです。",
-   "en": ""
+   "en": "As a humble high schooler, I'm only[n]saying what's plainly right.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0186",
    "speaker": "桜野くりむ",
    "jp": "杉崎なんて…杉崎なんて…[n]きりゃいだっ！",
-   "en": ""
+   "en": "Sugisaki, you're... you're...[n]I hape you!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0189",
    "speaker": "杉崎鍵",
    "jp": "噛んだ！",
-   "en": ""
+   "en": "She tripped over her tongue!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0196",
    "speaker": "杉崎鍵",
    "jp": "か、会長ーっ！",
-   "en": ""
+   "en": "P-President!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0201",
    "speaker": "桜野くりむ",
    "jp": "ふぎゅっ！",
-   "en": ""
+   "en": "Fugyuh!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0204",
    "speaker": "杉崎鍵",
    "jp": "転んだーーっ！？",
-   "en": ""
+   "en": "And now she tripped over her feet!?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0219",
    "speaker": "桜野くりむ",
    "jp": "痛いよう……。[n]すりむいたぁ……。[n]くすん、くすん。",
-   "en": ""
+   "en": "It hurts...[n]I got a scraaape...[n]*sniffle, sniffle*",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0223",
    "speaker": "杉崎鍵",
    "jp": "（ああ、今すぐ駆け寄って[n]　よしよしして、ついでに宿題も[n]　やってあげてしまいたい！）",
-   "en": ""
+   "en": "(Argh, I want to run over, pat her[n]head, and do her homework while[n]I'm at it!)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0226",
    "speaker": "杉崎鍵",
    "jp": "（いや、心を鬼にしろ、杉崎鍵！[n]　それが会長のためだと信じて！）",
-   "en": ""
+   "en": "(No! Harden your heart, Ken Sugisaki![n]Believe it's for the President's sake!)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0229",
    "speaker": "杉崎鍵",
    "jp": "（でも……）",
-   "en": ""
+   "en": "(But...)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0232.c0",
    "kind": "choice",
    "jp": "そんなの無理！　駆け寄る",
-   "en": ""
+   "en": "No way! Run to her",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0232.c1",
    "kind": "choice",
    "jp": "獅子の子落としの心境で耐える",
-   "en": ""
+   "en": "Endure like a lion parent",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0232.c2",
    "kind": "choice",
    "jp": "エロい条件を出して助ける",
-   "en": ""
+   "en": "Help her, for a naughty price",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0235",
    "speaker": "杉崎鍵",
    "jp": "会長っ！",
-   "en": ""
+   "en": "President!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0238",
    "speaker": "桜野くりむ",
    "jp": "な、なによ……。[n]しゅぎしゃきなんて[n]きりゃいなんらからねっ！",
-   "en": ""
+   "en": "Wh-What...?[n]I hape you, Shugishaki,[n]you hear me!?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0241",
    "speaker": "杉崎鍵",
    "jp": "ああもう、泣いたからますます[n]噛んじゃって……。[n]カワイイじゃねーかちくしょう！",
-   "en": ""
+   "en": "Geez, the crying's making her flub[n]even worse...[n]Dammit, that's so freaking cute!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0244",
    "speaker": "桜野くりむ",
    "jp": "しゃわんないでっ！",
-   "en": ""
+   "en": "Don't tush me!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0247",
    "speaker": "杉崎鍵",
    "jp": "擦りむいたところの手当てを[n]するんですよ。[n]痛いの痛いの飛んでけ～。",
-   "en": ""
+   "en": "I'm just going to treat your scrape.[n]Pain, pain, go away~",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0250",
    "speaker": "杉崎鍵",
    "jp": "……飛んでいきました？",
-   "en": ""
+   "en": "...Did it go away?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0253",
    "speaker": "桜野くりむ",
    "jp": "とんでくわけ、ないじゃんっ。[n]ひっく……。",
-   "en": ""
+   "en": "Of course it didn't![n]*hic*...",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0256",
    "speaker": "杉崎鍵",
    "jp": "泣かないでください、宿題やって[n]あげますから。",
-   "en": ""
+   "en": "Please don't cry. I'll do your[n]homework for you.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0260",
    "speaker": "桜野くりむ",
    "jp": "ほんとっ！？",
-   "en": ""
+   "en": "Really!?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0263",
    "speaker": "杉崎鍵",
    "jp": "本当です。[n]意地悪してすいませんでした。",
-   "en": ""
+   "en": "Really.[n]Sorry for being mean.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0266",
    "speaker": "杉崎鍵",
    "jp": "特別におんぶで保健室まで[n]連れて行ってあげますよ。",
-   "en": ""
+   "en": "As a special treat, I'll give you a[n]piggyback ride to the nurse's office.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0270",
    "speaker": "桜野くりむ",
    "jp": "おんぶは嫌。[n]絶対えっちぃこと考えてそう。",
-   "en": ""
+   "en": "No piggyback.[n]You're totally thinking something pervy.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0273",
    "speaker": "杉崎鍵",
    "jp": "俺のおんぶは、[n]視界が高くなって楽しいですよ。",
-   "en": ""
+   "en": "My piggyback rides are fun, though.[n]You get to see from way up high.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0277",
    "speaker": "桜野くりむ",
    "jp": "ん、んんん～。[n]でも……。",
-   "en": ""
+   "en": "Mm, mmmm~.[n]But...",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0280",
    "speaker": "杉崎鍵",
    "jp": "乗ってみたいんですね。[n]顔がそういう顔してます。",
-   "en": ""
+   "en": "You want to ride, don't you?[n]It's written all over your face.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0284",
    "speaker": "桜野くりむ",
    "jp": "しょうがないわね。[n]そこまで言うなら乗ってあげるわ。",
-   "en": ""
+   "en": "Oh, fine.[n]If you insist, I'll let you carry me.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0287",
    "speaker": "杉崎鍵",
    "jp": "はいはい。",
-   "en": ""
+   "en": "Yes, yes.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0290",
    "speaker": "桜野くりむ",
    "jp": "私を泣かせた罰よ。[n]ジュースもおごりね！",
-   "en": ""
+   "en": "That's your punishment for making me[n]cry. And you're buying me juice!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0293",
    "speaker": "杉崎鍵",
    "jp": "はいはい。",
-   "en": ""
+   "en": "Yes, yes.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0296",
    "speaker": "杉崎鍵",
    "jp": "（やっぱりいいんだよな、コレで）",
-   "en": ""
+   "en": "(Yeah, this is how it should be.)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0299",
    "speaker": "杉崎鍵",
    "jp": "（天然記念物級の萌えっ子は、[n]　やっぱり保護していかないとな！）",
-   "en": ""
+   "en": "(A moe girl this rare is a protected[n]species. She has to be preserved!)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0304",
    "speaker": "杉崎鍵",
    "jp": "（耐えろ、ここは耐えるんだ！）",
-   "en": ""
+   "en": "(Hold out. I have to hold out here!)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0308",
    "speaker": "桜野くりむ",
    "jp": "うっ、うっ、[n]ひっく……。",
-   "en": ""
+   "en": "Uu, uuu...[n]*hic*...",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0312",
    "speaker": "杉崎鍵",
    "jp": "（ここから自力で立ち直ってこそ、[n]　正しい大人への第一歩……）",
-   "en": ""
+   "en": "(Getting back up on her own is the[n]first step to becoming a real adult...)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0327",
    "speaker": "紅葉知弦",
    "jp": "あら、アカちゃん。[n]どうしたの？[n]そんなに泣いて……。",
-   "en": ""
+   "en": "My, Aka-chan.[n]What's the matter?[n]Crying like that...",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0331",
    "speaker": "杉崎鍵",
    "jp": "げ！[n]知弦さんっ！",
-   "en": ""
+   "en": "Ack![n]Chizuru-san!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0336",
    "speaker": "紅葉知弦",
    "jp": "人の顔を見て『げ』とは[n]ごあいさつね、キー君。",
-   "en": ""
+   "en": "Greeting me with an \"ack\"?[n]How charming, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0341",
    "speaker": "桜野くりむ",
    "jp": "知弦ぅ、杉崎がいじめるぅ～。",
-   "en": ""
+   "en": "Chizuruuu, Sugisaki's being meeean~",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0350",
    "speaker": "紅葉知弦",
    "jp": "なんですって？",
-   "en": ""
+   "en": "What did you say?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0354",
    "speaker": "杉崎鍵",
    "jp": "誤解です！",
-   "en": ""
+   "en": "It's a misunderstanding!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0357",
    "speaker": "桜野くりむ",
    "jp": "宿題やってって言っても無視するし、[n]転んで泣いてても知らんぷりで……。",
-   "en": ""
+   "en": "He ignored me when I asked him to do[n]my homework, and when I fell and cried,[n]he pretended not to see...",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0360",
    "speaker": "杉崎鍵",
    "jp": "これは俺なりの愛です！[n]会長の将来を考えて、わが子を谷から[n]突き落とす獅子の心境での放置です！",
-   "en": ""
+   "en": "This is my own kind of love! For the[n]President's future, I'm leaving her be[n]like a lion pushing its cub off a cliff!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0365",
    "speaker": "紅葉知弦",
    "jp": "なるほど、そういうことね……。",
-   "en": ""
+   "en": "I see. So that's how it is...",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0369",
    "speaker": "杉崎鍵",
    "jp": "だから知弦さんも、ここは[n]心を鬼にして……。",
-   "en": ""
+   "en": "So, Chizuru-san, you should harden[n]your heart too and...",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0373",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、宿題は私に任せて。[n]ついでにキー君への復讐も私に任せて。",
-   "en": ""
+   "en": "Aka-chan, leave the homework to me.[n]And leave revenge on Key-kun to me, too.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0377",
    "speaker": "桜野くりむ",
    "jp": "知弦ぅΩ",
-   "en": ""
+   "en": "Chizuruuu Ω",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0380",
    "speaker": "杉崎鍵",
    "jp": "復讐も込みで！？",
-   "en": ""
+   "en": "Revenge is part of the package!?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0389",
    "speaker": "紅葉知弦",
    "jp": "馬鹿ね、キー君。",
-   "en": ""
+   "en": "Silly Key-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0393",
    "speaker": "紅葉知弦",
    "jp": "あなたがしていることは、[n]トキをスズメの群れに馴染ませようと[n]しているのと同じよ？",
-   "en": ""
+   "en": "What you're doing is like trying to[n]make a crested ibis fit in with a[n]flock of sparrows, you know?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0397",
    "speaker": "紅葉知弦",
    "jp": "アカちゃんみたいな天然記念物には、[n]相応の保護が必要なの。[n]萌えの最終形態を見届けるためにもね。",
-   "en": ""
+   "en": "A protected species like Aka-chan[n]needs proper preservation. If only to[n]witness the final form of moe.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0400",
    "speaker": "杉崎鍵",
    "jp": "萌えの……最終形態……！",
-   "en": ""
+   "en": "The final form... of moe...!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0404",
    "speaker": "紅葉知弦",
    "jp": "あなたの罪は重いわよ、キー君。[n]覚悟しておいてね？",
-   "en": ""
+   "en": "Your sin is a heavy one, Key-kun.[n]Prepare yourself, won't you?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0407",
    "speaker": "杉崎鍵",
    "jp": "（お、俺は……[n]　間違っていたのか……！？）",
-   "en": ""
+   "en": "(W-Was I...[n]wrong all along...!?)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0418",
    "speaker": "桜野くりむ",
    "jp": "二人とも、なんの話をしてるの？",
-   "en": ""
+   "en": "What are you two talking about?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0422",
    "speaker": "紅葉知弦",
    "jp": "アカちゃんはわからなくていいの。[n]……そうそう、キー君。",
-   "en": ""
+   "en": "You don't need to understand, Aka-chan.[n]...Oh yes, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0425",
    "speaker": "杉崎鍵",
    "jp": "なんでしょう。",
-   "en": ""
+   "en": "Yes?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0434",
    "speaker": "紅葉知弦",
    "jp": "社会人予備軍として、キー君の考え方は[n]間違ってはいないわ。",
-   "en": ""
+   "en": "As someone about to join society,[n]your thinking isn't wrong, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0437",
    "speaker": "杉崎鍵",
    "jp": "知弦さん……。",
-   "en": ""
+   "en": "Chizuru-san...",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0442",
    "speaker": "紅葉知弦",
    "jp": "でも、それとお仕置きとは別問題。[n]アカちゃんの扱い方をたっぷり体に[n]教えてあげるから、期待してねΩ",
-   "en": ""
+   "en": "But punishment is another matter.[n]I'll teach your body all about how to[n]treat Aka-chan. Look forward to it Ω",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0446",
    "speaker": "杉崎鍵",
    "jp": "（……怖っ！）",
-   "en": ""
+   "en": "(...Scary!)",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0452",
    "speaker": "杉崎鍵",
    "jp": "ふぅ。[n]仕方ありませんね。",
-   "en": ""
+   "en": "Phew.[n]I suppose it can't be helped.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0457",
    "speaker": "桜野くりむ",
    "jp": "す、杉崎？[n]顔が恐いよ？",
-   "en": ""
+   "en": "S-Sugisaki?[n]Your face is scary...",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0461",
    "speaker": "杉崎鍵",
    "jp": "条件によっては、[n]宿題を引き受けてあげましょう。",
-   "en": ""
+   "en": "Depending on the terms,[n]I'll take on your homework.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0465",
    "speaker": "桜野くりむ",
    "jp": "ほんとっ！？",
-   "en": ""
+   "en": "Really!?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0468",
    "speaker": "杉崎鍵",
    "jp": "おっと、タダとは言わせねぇ。[n]世の中を渡っていくには金が必要だ。",
-   "en": ""
+   "en": "Whoa there, it ain't free.[n]Gettin' by in this world takes cash.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0471",
    "speaker": "杉崎鍵",
    "jp": "お嬢ちゃん、そんなことも[n]知らないんじゃあるめぇな？",
-   "en": ""
+   "en": "Don't tell me ya didn't know that,[n]little missy?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0476",
    "speaker": "桜野くりむ",
    "jp": "キャラがおかしいよ、杉崎っ！",
-   "en": ""
+   "en": "You're totally out of character,[n]Sugisaki!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0480",
    "speaker": "杉崎鍵",
    "jp": "なにぃ！？[n]金がないだぁ？",
-   "en": ""
+   "en": "Whaaat!?[n]Ya got no money?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0483",
    "speaker": "杉崎鍵",
    "jp": "世話の焼けるお嬢ちゃんだ。[n]大人の世界ってヤツを教えてやるよ。",
-   "en": ""
+   "en": "What a troublesome little missy.[n]Guess I'll teach ya how the grown-up[n]world works.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0486",
    "speaker": "桜野くりむ",
    "jp": "まだなにも言ってないけど！",
-   "en": ""
+   "en": "I haven't said anything yet!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0489",
    "speaker": "杉崎鍵",
    "jp": "金がないなら別の物で払いなぁ！[n]ぐわははははははー。",
-   "en": ""
+   "en": "No cash? Then pay me some other way![n]Gwahahahahaha!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0501",
    "speaker": "紅葉知弦",
    "jp": "おふざけはそこまでよ、キー君。",
-   "en": ""
+   "en": "That's enough fooling around, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0512",
    "speaker": "桜野くりむ",
    "jp": "知弦ぅΩ",
-   "en": ""
+   "en": "Chizuruuu Ω",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0515",
    "speaker": "杉崎鍵",
    "jp": "知弦さんっ！",
-   "en": ""
+   "en": "Chizuru-san!",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0518",
    "speaker": "杉崎鍵",
    "jp": "いや、これは世間の恐ろしさってヤツを[n]会長に教えてさしあげようと……。",
-   "en": ""
+   "en": "No, see, I was just trying to teach the[n]President how scary the world can be...",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0532",
    "speaker": "紅葉知弦",
    "jp": "たいした心がけだこと。[n]まずはその口八丁なところから[n]矯正してあげなきゃね？",
-   "en": ""
+   "en": "How very admirable.[n]Then first I'll have to correct that[n]silver tongue of yours, won't I?",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0536",
    "speaker": "紅葉知弦",
    "jp": "大人の世界ってやつを教えてあげるわ。",
-   "en": ""
+   "en": "Let me teach you how the grown-up[n]world works.",
+   "status": "done"
   },
   {
    "id": "Chara/02/01_3_000:0540",
    "speaker": "杉崎鍵",
    "jp": "ぎゃぁぁぁぁぁぁぁ！",
-   "en": ""
+   "en": "Gyaaaaaaaaah!",
+   "status": "done"
   }
  ]
 }

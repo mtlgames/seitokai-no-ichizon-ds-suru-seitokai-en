@@ -5,571 +5,666 @@
    "id": "Chara/18/01_3_000:0014.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0014",
    "speaker": "椎名真冬",
    "jp": "……ブツブツ……。",
-   "en": ""
+   "en": "...*mutter mutter*...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0017",
    "speaker": "杉崎鍵",
    "jp": "んん？",
-   "en": ""
+   "en": "Hmm?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0020.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0020",
    "speaker": "椎名真冬",
    "jp": "……ブツブツブツ……。",
-   "en": ""
+   "en": "...*mutter mutter mutter*...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0023",
    "speaker": "杉崎鍵",
    "jp": "なんだ？[n]どこからか声が……。[n]……ハッ！！",
-   "en": ""
+   "en": "What's that?[n]A voice coming from somewhere...[n]...Ah!!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0032",
    "speaker": "椎名真冬",
    "jp": "先輩……。",
-   "en": ""
+   "en": "Senpai...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0036",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん！[n]どうしたの、存在感がなさすぎて[n]向こう側が透けて見えそうだよ。",
-   "en": ""
+   "en": "Mafuyu-chan! What's wrong? Your[n]presence is so faint, I can almost[n]see right through you.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0043",
    "speaker": "椎名真冬",
    "jp": "すみません……。[n]真冬はいま、伸び悩んでいるのです。",
-   "en": ""
+   "en": "I'm sorry...[n]Mafuyu has hit a plateau right now.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0047",
    "speaker": "杉崎鍵",
    "jp": "伸び悩んでる？[n]身長が？　それとも成績が？",
-   "en": ""
+   "en": "A plateau?[n]In height? Or in grades?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0051",
    "speaker": "椎名真冬",
    "jp": "熱が。",
-   "en": ""
+   "en": "In fever.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0054",
    "speaker": "杉崎鍵",
    "jp": "熱！？[n]それ伸び悩んでるほうがよくない？[n]っていうか風邪なの？",
-   "en": ""
+   "en": "Fever!? Isn't a plateau good there?[n]Wait, do you have a cold?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0058",
    "speaker": "椎名真冬",
    "jp": "いえ、最近悩み事があって、[n]それを考えていたら知恵熱が[n]出てしまって……。",
-   "en": ""
+   "en": "No, Mafuyu has been worrying[n]about something lately, and thinking[n]so hard about it gave her a fever...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0062",
    "speaker": "椎名真冬",
    "jp": "あわよくば高熱で早退して[n]昨日買ったＲＰＧを少しでも[n]進めたいのですが、熱が上がらず……。",
-   "en": ""
+   "en": "Mafuyu hoped to go home early with[n]a high fever and play the RPG she[n]bought yesterday, but it won't go up...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0065",
    "speaker": "杉崎鍵",
    "jp": "ああ、もうなんかいろいろダメな[n]感じだね、真冬ちゃん。",
-   "en": ""
+   "en": "Ah, that's just wrong on[n]so many levels, Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0070",
    "speaker": "椎名真冬",
    "jp": "どうして真冬の人生はこうも[n]上手くいかないのだろうと、[n]自分を責めていたところです。",
-   "en": ""
+   "en": "Mafuyu was just blaming herself,[n]wondering why nothing in her life[n]ever goes right.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0075",
    "speaker": "椎名真冬",
    "jp": "そうすることでまた[n]知恵熱が上昇すると嬉しいのですが。",
-   "en": ""
+   "en": "Mafuyu would be happy if doing that[n]made her fever go up again.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0078",
    "speaker": "杉崎鍵",
    "jp": "で！　その、[n]大元の悩みってのはなんなの？",
-   "en": ""
+   "en": "So! What's the worry[n]behind all this?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0081",
    "speaker": "杉崎鍵",
    "jp": "まぁ、だいたい予想はつくけど。",
-   "en": ""
+   "en": "Well, I can pretty much guess.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0084.c0",
    "kind": "choice",
    "jp": "新しいゲームのことでしょ",
-   "en": ""
+   "en": "It's that new game, right?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0084.c1",
    "kind": "choice",
    "jp": "ＢＬ関係の悪寒",
-   "en": ""
+   "en": "I sense a BL chill",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0084.c2",
    "kind": "choice",
    "jp": "俺に恋してるからだよね？",
-   "en": ""
+   "en": "You're in love with me, right?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0086",
    "speaker": "杉崎鍵",
    "jp": "その新しいＲＰＧが悩みの種なの？",
-   "en": ""
+   "en": "Is that new RPG what's[n]bothering you?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0090",
    "speaker": "椎名真冬",
    "jp": "どうしてそう思うんですか？",
-   "en": ""
+   "en": "What makes you think so?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0093",
    "speaker": "杉崎鍵",
    "jp": "だって、さっきゲームが[n]どうこう言ってたじゃない。",
-   "en": ""
+   "en": "Well, you were just saying[n]something about a game.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0098",
    "speaker": "椎名真冬",
    "jp": "ああ、ゲームに関する悩みといえば、[n]１日が２４時間じゃ足りないこと[n]くらいです。",
-   "en": ""
+   "en": "Oh, as far as game worries go,[n]the only one is that 24 hours[n]just aren't enough in a day.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0103",
    "speaker": "椎名真冬",
    "jp": "あとは行くべき道が見えすぎて[n]自分が怖いくらいです。[n]ゲームの世界では真冬はネ申ですから。",
-   "en": ""
+   "en": "And that Mafuyu sees the path ahead[n]so clearly it scares her. In the world[n]of games, Mafuyu is a G-O-D.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0106",
    "speaker": "杉崎鍵",
    "jp": "そ、そうなんだ。[n]じゃあ、悩みっていうのは？",
-   "en": ""
+   "en": "I-I see.[n]So what's the worry, then?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0110",
    "speaker": "椎名真冬",
    "jp": "それがですね……。",
-   "en": ""
+   "en": "Well, you see...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0116",
    "speaker": "杉崎鍵",
    "jp": "まさか、ＢＬ関係とか……？",
-   "en": ""
+   "en": "Don't tell me it's BL-related...?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0121",
    "speaker": "椎名真冬",
    "jp": "どうしてわかったんですか！？[n]真冬、この会話の中では珍しく[n]その単語は口にしていないのに！",
-   "en": ""
+   "en": "How did you know!? Mafuyu hasn't[n]said that word even once in this[n]conversation, which is rare for her!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0125",
    "speaker": "杉崎鍵",
    "jp": "いや、なんとなく。",
-   "en": ""
+   "en": "Nah, just a hunch.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0130",
    "speaker": "椎名真冬",
    "jp": "さすが先輩。愛の力ですね！[n]先輩と真冬はＢＬの見えない鎖で[n]繋がっているのかもしれません。",
-   "en": ""
+   "en": "As expected of Senpai. The power of[n]love! Maybe Senpai and Mafuyu are[n]bound by an invisible chain of BL.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0134",
    "speaker": "杉崎鍵",
    "jp": "鎖じゃなくてせめて絆にしてよ。[n]俺はもっと違う鎖で[n]繋がってたかったよ真冬ちゃん！！",
-   "en": ""
+   "en": "At least call it a bond, not a chain.[n]I wanted to be bound to you by a[n]totally different chain, Mafuyu-chan!!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0138",
    "speaker": "椎名真冬",
    "jp": "それで悩みというのはですね……。",
-   "en": ""
+   "en": "So, about Mafuyu's worry...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0141",
    "speaker": "杉崎鍵",
    "jp": "ああ、モードに入っちゃったみたいだ。",
-   "en": ""
+   "en": "Ah, looks like she's gone into her mode.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0147",
    "speaker": "杉崎鍵",
    "jp": "わかってるよ。[n]真冬ちゃんが俺への恋心で[n]眠れないほどに悩んでいることは。",
-   "en": ""
+   "en": "I know, Mafuyu-chan.[n]You're so troubled by your love[n]for me that you can't sleep.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0152",
    "speaker": "椎名真冬",
    "jp": "先輩……。",
-   "en": ""
+   "en": "Senpai...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0156",
    "speaker": "杉崎鍵",
    "jp": "考えすぎだよ。[n]悩むことなんてひとつもないのに。",
-   "en": ""
+   "en": "You're overthinking it.[n]There's nothing to worry about.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0159",
    "speaker": "杉崎鍵",
    "jp": "君と俺の心はいつでもひとつ。[n]さぁ、今こそ誓いのキスを！",
-   "en": ""
+   "en": "Your heart and mine are always one.[n]Now, let us seal our vow with a kiss!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0163",
    "speaker": "椎名真冬",
    "jp": "寝言は寝てから言いなさい、と[n]教わりませんでしたか？",
-   "en": ""
+   "en": "Didn't anyone teach you to save[n]the sleep-talking for when you're asleep?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0166",
    "speaker": "杉崎鍵",
    "jp": "寝言って言われた！",
-   "en": ""
+   "en": "She called it sleep-talking!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0170",
    "speaker": "椎名真冬",
    "jp": "真面目に聞いてください。",
-   "en": ""
+   "en": "Please listen seriously.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0173",
    "speaker": "杉崎鍵",
    "jp": "真面目なのに！",
-   "en": ""
+   "en": "But I was serious!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0177",
    "speaker": "椎名真冬",
    "jp": "真冬の悩みというのは[n]ですね……。",
-   "en": ""
+   "en": "What Mafuyu is worried about[n]is...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0183",
    "speaker": "椎名真冬",
    "jp": "愛と戦争と平和について[n]考えていたのです。",
-   "en": ""
+   "en": "Mafuyu has been thinking about[n]love, war, and peace.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0186",
    "speaker": "杉崎鍵",
    "jp": "おっと……[n]いきなり重くて深いところに来たね。[n]逃げてもいいかな？",
-   "en": ""
+   "en": "Whoa... That got heavy and deep[n]all of a sudden.[n]Mind if I run away?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0191",
    "speaker": "椎名真冬",
    "jp": "教えてください、先輩。",
-   "en": ""
+   "en": "Please tell me, Senpai.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0195",
    "speaker": "椎名真冬",
    "jp": "『愛は地球を救う』というのは、[n]所詮きれいごとでしか[n]ないのではないでしょうか？",
-   "en": ""
+   "en": "Isn't \"Love saves the Earth\"[n]just a pretty lie[n]at the end of the day?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0198",
    "speaker": "椎名真冬",
    "jp": "むしろ愛こそが執着と悲劇を生み、[n]この世を混乱に陥れるのでは[n]ないでしょうか？",
-   "en": ""
+   "en": "Isn't love what creates obsession[n]and tragedy, and plunges this world[n]into chaos?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0201",
    "speaker": "椎名真冬",
    "jp": "それならなぜ、神は人間に愛を[n]与えたもうたのでしょう？",
-   "en": ""
+   "en": "Then why did God bestow love[n]upon humankind?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0204",
    "speaker": "椎名真冬",
    "jp": "愛は人間にとって[n]試練でしかないのでしょうか！",
-   "en": ""
+   "en": "Is love nothing but a trial[n]for humanity!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0207",
    "speaker": "杉崎鍵",
    "jp": "落ち着いて、真冬ちゃん！",
-   "en": ""
+   "en": "Calm down, Mafuyu-chan!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0210",
    "speaker": "椎名真冬",
    "jp": "男性がふたり存在すれば、[n]そこに愛は存在し得るのです！[n]それがどんな試練であっても！",
-   "en": ""
+   "en": "Wherever two men exist,[n]love can exist between them![n]No matter what the trials!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0213",
    "speaker": "杉崎鍵",
    "jp": "……っと、ずいぶん回り道したけど[n]やっぱりそこに繋がるんだね！[n]ある意味抜群の安定感だよ！",
-   "en": ""
+   "en": "...Well, that was quite a detour, but[n]it led right back there after all![n]Rock-solid consistency, in a way!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0217",
    "speaker": "椎名真冬",
    "jp": "ところがです……。[n]乙女ゲーの男性キャラで[n]腐妄想するのはアリかナシか？",
-   "en": ""
+   "en": "However... Is it okay or not okay[n]to have fujoshi fantasies about[n]the guys in otome games?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0221",
    "speaker": "椎名真冬",
    "jp": "いま某巨大掲示板で[n]すさまじい激論が[n]交わされているのです。",
-   "en": ""
+   "en": "There's a fierce debate raging[n]about it right now on a certain[n]giant message board.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0224",
    "speaker": "杉崎鍵",
    "jp": "乙女ゲーってアレだよね。[n]ギャルゲの女の子版。",
-   "en": ""
+   "en": "Otome games are those, right?[n]The girls' version of dating sims.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0229",
    "speaker": "椎名真冬",
    "jp": "そうです。",
-   "en": ""
+   "en": "That's right.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0233",
    "speaker": "椎名真冬",
    "jp": "例えるならば、先輩がギャルゲを[n]プレイしつつ、攻略対象どうしの百合を[n]妄想していいか、ということです。",
-   "en": ""
+   "en": "To put it another way: if you play[n]a dating sim, Senpai, is it okay to[n]daydream yuri between the heroines?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0236",
    "speaker": "杉崎鍵",
    "jp": "それはアリだろう！",
-   "en": ""
+   "en": "Of course that's okay!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0240",
    "speaker": "椎名真冬",
    "jp": "ですよね！",
-   "en": ""
+   "en": "Right!?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0244",
    "speaker": "椎名真冬",
    "jp": "だから真冬が乙女ゲーのキャラで[n]先輩×美少年の妄想をしても[n]いいと思うんです！",
-   "en": ""
+   "en": "So Mafuyu thinks it's fine for her[n]to daydream Senpai x pretty boy[n]with otome game characters!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0247",
    "speaker": "杉崎鍵",
    "jp": "待った！[n]このゲーム、乙女ゲーじゃないからね？",
-   "en": ""
+   "en": "Hold it![n]This game isn't an otome game, okay?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0251",
    "speaker": "椎名真冬",
    "jp": "そんな些細な問題は[n]どうでもいいのです！[n]一般論です！",
-   "en": ""
+   "en": "Such trivial problems[n]don't matter![n]Mafuyu is speaking in general!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0254",
    "speaker": "杉崎鍵",
    "jp": "とにかくソレはナシ！",
-   "en": ""
+   "en": "Anyway, that's a no!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0258",
    "speaker": "椎名真冬",
    "jp": "どうしてですか！[n]先輩はお姉ちゃんと真冬のあられもない[n]絡みを妄想して楽しんでいるのに！",
-   "en": ""
+   "en": "Why not! Senpai, you enjoy daydreaming[n]about Big Sis and Mafuyu getting[n]shamelessly tangled up!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0261",
    "speaker": "杉崎鍵",
    "jp": "それはアレ！？[n]『オールナイト全時空』の話！？",
-   "en": ""
+   "en": "Is this about that!?[n]The \"All Night All-Spacetime\" thing!?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0265",
    "speaker": "椎名真冬",
    "jp": "ギャルゲヒロインの[n]百合展開は認めるのに！？",
-   "en": ""
+   "en": "You approve of yuri routes[n]for dating sim heroines!?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0268",
    "speaker": "杉崎鍵",
    "jp": "けどダメ！　とにかくダメー！",
-   "en": ""
+   "en": "Still no! It's just nooo!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0272",
    "speaker": "椎名真冬",
    "jp": "……愛は自由です。尊いものです。[n]それなのに、今まさに、先輩と真冬の[n]間でも争いの火種となっています。",
-   "en": ""
+   "en": "...Love is free. Love is precious.[n]And yet, right now, it's become a spark[n]of conflict between Senpai and Mafuyu.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0277",
    "speaker": "椎名真冬",
    "jp": "もうなにを信じて生きていけばいいか[n]わかりません。",
-   "en": ""
+   "en": "Mafuyu no longer knows what[n]to believe in anymore.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0281",
    "speaker": "椎名真冬",
    "jp": "先輩と真冬は[n]出会ってはいけなかったのです。[n]先輩はギャルゲの人、真冬はＢＬの人。",
-   "en": ""
+   "en": "Senpai and Mafuyu should never[n]have met. Senpai is a dating sim[n]person; Mafuyu is a BL person.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0285",
    "speaker": "椎名真冬",
    "jp": "一生相容れることがないのです。",
-   "en": ""
+   "en": "We can never be reconciled[n]as long as we live.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0288",
    "speaker": "杉崎鍵",
    "jp": "俺も最近、[n]真冬ちゃんと相容れる自信が[n]なくなりつつあるよ……。",
-   "en": ""
+   "en": "Lately, I'm losing confidence[n]that I can reconcile with you[n]too, Mafuyu-chan...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0292",
    "speaker": "椎名真冬",
    "jp": "というわけで、真冬は[n]愛のために死にます。",
-   "en": ""
+   "en": "And so, Mafuyu shall[n]die for love.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0297",
    "speaker": "杉崎鍵",
    "jp": "待て待て待てっ！",
-   "en": ""
+   "en": "Whoa whoa whoa, hold it!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0313",
    "speaker": "椎名真冬",
    "jp": "止めてくださるのですか？",
-   "en": ""
+   "en": "Will you stop Mafuyu?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0316",
    "speaker": "杉崎鍵",
    "jp": "止めないわけにいかないだろ！？",
-   "en": ""
+   "en": "How could I not stop you!?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0320",
    "speaker": "椎名真冬",
    "jp": "じゃあ、ほんの少しだけ、[n]真冬に力を貸してください。",
-   "en": ""
+   "en": "Then please lend Mafuyu[n]just a little of your strength.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0323",
    "speaker": "杉崎鍵",
    "jp": "場合によるけど……。",
-   "en": ""
+   "en": "Depends on what it is...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0327",
    "speaker": "椎名真冬",
    "jp": "じゃあ真冬は愛のために死にます。",
-   "en": ""
+   "en": "Then Mafuyu shall die for love.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0332",
    "speaker": "杉崎鍵",
    "jp": "わかった、やるよ、やる！",
-   "en": ""
+   "en": "Okay, I'll do it, I'll do it!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0339",
    "speaker": "椎名真冬",
    "jp": "よかった♪　簡単なことです。[n]某巨大掲示板で、[n]真冬の援護をしてくださいΩ",
-   "en": ""
+   "en": "Yay♪ It's simple.[n]Please back Mafuyu up on[n]a certain giant message boardΩ",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0343",
    "speaker": "杉崎鍵",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0347",
    "speaker": "椎名真冬",
    "jp": "先ほどの激論になっているスレですが、[n]現在、真冬はいささか分が悪いのです。",
-   "en": ""
+   "en": "In that thread with the fierce debate,[n]Mafuyu is currently at a bit of[n]a disadvantage.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0351",
    "speaker": "椎名真冬",
    "jp": "真冬が書き込んだことに、[n]『そうだそうだ』とか『ごもっとも』と[n]サクラをやってくだされば十分です。",
-   "en": ""
+   "en": "Just reply to Mafuyu's posts with[n]\"Yeah, yeah!\" or \"So true!\" Being her[n]plant would be plenty.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0354",
    "speaker": "杉崎鍵",
    "jp": "それはちょっと……。",
-   "en": ""
+   "en": "That's kind of...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0358",
    "speaker": "椎名真冬",
    "jp": "じゃあ真冬は愛のために死……。",
-   "en": ""
+   "en": "Then Mafuyu shall die for lo...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0363",
    "speaker": "杉崎鍵",
    "jp": "わかった、やるよっ！",
-   "en": ""
+   "en": "Okay, I'll do it!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0369",
    "speaker": "椎名真冬",
    "jp": "できればパソコンだけじゃなく[n]携帯も駆使してくださいね。[n]自作自演臭は一切排除で。",
-   "en": ""
+   "en": "If you can, please use your phone[n]as well as your computer.[n]No whiff of sockpuppeting at all.",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0372",
    "speaker": "杉崎鍵",
    "jp": "はいはい……。",
-   "en": ""
+   "en": "Yes, yes...",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0377",
    "speaker": "椎名真冬",
    "jp": "ありがとうございます！[n]だから先輩、大好きですよΩ",
-   "en": ""
+   "en": "Thank you so much![n]That's why Mafuyu loves you, SenpaiΩ",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0382",
    "speaker": "椎名真冬",
    "jp": "一緒に闘いましょうね、[n]愛のために！",
-   "en": ""
+   "en": "Let's fight together,[n]for love!",
+   "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0385",
    "speaker": "杉崎鍵",
    "jp": "そうだね、愛のためにね……。",
-   "en": ""
+   "en": "Sure, for love...",
+   "status": "done"
   }
  ]
 }

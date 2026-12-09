@@ -5,727 +5,848 @@
    "id": "Chara/03/01_3_000:0018",
    "speaker": "杉崎鍵",
    "jp": "失礼しまーす……ん？",
-   "en": ""
+   "en": "Pardon me~... Hm?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0026",
    "speaker": "桜野くりむ",
    "jp": "[c:14][c:08]ふんふんふふふんふ～ん♪",
-   "en": ""
+   "en": "[c:14][c:08]Hmm hmm hmm-hmm hmm~♪",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0045",
    "speaker": "杉崎鍵",
    "jp": "会長、どうしたんですか？[n]鼻歌なんか歌って、ご機嫌ですね。",
-   "en": ""
+   "en": "What's up, President?[n]Humming away like that, you sound[n]like you're in a good mood.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0048",
    "speaker": "杉崎鍵",
    "jp": "（あれ？[n]　前にもこんな会話を[n]　したような気がするな……）",
-   "en": ""
+   "en": "(Huh?[n]I feel like we've had this exact[n]conversation before...)",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0053",
    "speaker": "桜野くりむ",
    "jp": "あ、杉崎。[n]ちょうどいいところに来たわね。",
-   "en": ""
+   "en": "Oh, Sugisaki.[n]You came at just the right time.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0058",
    "speaker": "桜野くりむ",
    "jp": "私のメジャーデビューＣＤにつける[n]特典のサンプルができあがってきたの。[n]見せてあげるわ。",
-   "en": ""
+   "en": "The sample bonus item for my major-[n]debut CD just came in.[n]I'll let you have a look.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0061",
    "speaker": "杉崎鍵",
    "jp": "メジャーデビュー！？[n]……あ、そんな話もありましたね。[n]まだ続いてたんですか。",
-   "en": ""
+   "en": "Major debut!?[n]...Oh, right, that was a thing.[n]You're still going with that?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0066",
    "speaker": "桜野くりむ",
    "jp": "当たり前でしょ！！",
-   "en": ""
+   "en": "Of course I am!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0070",
    "speaker": "杉崎鍵",
    "jp": "（てっきりあの場だけの話かと[n]　思ってた……）",
-   "en": ""
+   "en": "(I figured it was just talk[n]in the heat of the moment...)",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0073",
    "speaker": "杉崎鍵",
    "jp": "それで、なにをおまけにつけることに[n]したんですか？",
-   "en": ""
+   "en": "So what did you decide to include[n]as the bonus?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0077",
    "speaker": "桜野くりむ",
    "jp": "フィギュアよ。",
-   "en": ""
+   "en": "A figure.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0080",
    "speaker": "杉崎鍵",
    "jp": "フィギュア！？",
-   "en": ""
+   "en": "A figure!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0085",
    "speaker": "杉崎鍵",
    "jp": "まさか本当に[n]フィギュアにするなんて……。",
-   "en": ""
+   "en": "I can't believe you actually went[n]with a figure...",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0089",
    "speaker": "桜野くりむ",
    "jp": "私の真の姿をフィギュアにするのも[n]いいなって思ったの。",
-   "en": ""
+   "en": "I thought a figure of my true form[n]would be nice.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0093",
    "speaker": "杉崎鍵",
    "jp": "真の姿？",
-   "en": ""
+   "en": "Your true form?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0097",
    "speaker": "桜野くりむ",
    "jp": "そう。[n]本気を出した姿と言ってもいいわ！",
-   "en": ""
+   "en": "Yes.[n]You could call it me at full power!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0100",
    "speaker": "杉崎鍵",
    "jp": "本気？？",
-   "en": ""
+   "en": "Full power??",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0105",
    "speaker": "杉崎鍵",
    "jp": "な、なんでフィギュアに！？[n]あっ！　もしかして、あのとき言ってた[n]『いいこと思いついた』って……！？",
-   "en": ""
+   "en": "B-But why a figure!?[n]Oh! Don't tell me that \"I've got a great[n]idea\" you said back then was...!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0108",
    "speaker": "桜野くりむ",
    "jp": "そう、フィギュアのことよ！",
-   "en": ""
+   "en": "Yes, it was the figure!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0111",
    "speaker": "桜野くりむ",
    "jp": "私が本気を出した姿を、[n]フィギュアにしようと思って！",
-   "en": ""
+   "en": "I decided to make a figure[n]of me at full power!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0114",
    "speaker": "杉崎鍵",
    "jp": "ま、まじですか！？",
-   "en": ""
+   "en": "S-Seriously!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0117",
    "speaker": "桜野くりむ",
    "jp": "もちろんよ！！",
-   "en": ""
+   "en": "Of course!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0122",
    "speaker": "桜野くりむ",
    "jp": "さあ、これを見なさい！！",
-   "en": ""
+   "en": "Now, behold!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0146",
    "speaker": "杉崎鍵",
    "jp": "おおーーー！！[n]こ、これは！！",
-   "en": ""
+   "en": "Ooooh!![n]Th-This is...!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0151",
    "speaker": "桜野くりむ",
    "jp": "どう？[n]サンプルだけど、よくできてるでしょ？",
-   "en": ""
+   "en": "Well? It's just a sample, but[n]it's well made, isn't it?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0155",
    "speaker": "杉崎鍵",
    "jp": "確かに……！　豊満なボディライン、[n]すらりとした脚線美を描いた長い足、[n]そして顔は気品に溢れている！！",
-   "en": ""
+   "en": "It sure is...! A voluptuous figure,[n]long, slender, shapely legs, and a face[n]overflowing with elegance!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0158",
    "speaker": "杉崎鍵",
    "jp": "これはまさしく会長とはかけ離れた、[n]思いっきり他人のフィギュアですね！！",
-   "en": ""
+   "en": "This is a figure of someone nothing[n]like you, President. A total stranger!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0162",
    "speaker": "桜野くりむ",
    "jp": "かけ離れてないよ！[n]私自身じゃない！！",
-   "en": ""
+   "en": "It's not nothing like me![n]It's me, myself!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0166",
    "speaker": "杉崎鍵",
    "jp": "残念ですが、それは認められません。[n]全然違いますよ。",
-   "en": ""
+   "en": "Sorry, but I can't accept that.[n]It looks nothing like you.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0170",
    "speaker": "桜野くりむ",
    "jp": "違わない！",
-   "en": ""
+   "en": "It does so!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0173",
    "speaker": "杉崎鍵",
    "jp": "違います。",
-   "en": ""
+   "en": "It doesn't.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0177",
    "speaker": "桜野くりむ",
    "jp": "違わないもん！！",
-   "en": ""
+   "en": "It does sooo!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0180",
    "speaker": "杉崎鍵",
    "jp": "じゃあ、比べてみます？",
-   "en": ""
+   "en": "Then shall we compare?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0185",
    "speaker": "桜野くりむ",
    "jp": "ほえ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0189",
    "speaker": "杉崎鍵",
    "jp": "俺の雑務カバンに新品の水着が[n]ありますから、それを着て比べて[n]みませんか？",
-   "en": ""
+   "en": "I've got a brand-new swimsuit in my[n]odd-jobs bag. Why not put it on[n]and compare?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0194",
    "speaker": "桜野くりむ",
    "jp": "く、比べる！？　ここで！？[n]っと、その前に！！[n]どうして杉崎が水着を持っているのよ！",
-   "en": ""
+   "en": "C-Compare!? Here!?[n]Wait, before that!![n]Sugisaki, why do you have a swimsuit!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0198",
    "speaker": "杉崎鍵",
    "jp": "備品のあまりです。",
-   "en": ""
+   "en": "It's leftover council supplies.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0202",
    "speaker": "桜野くりむ",
    "jp": "備品！？",
-   "en": ""
+   "en": "Supplies!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0205",
    "speaker": "杉崎鍵",
    "jp": "ああ、そうだ。[n]着替えるならあっちの倉庫のほうが[n]いいかもしれませんね。",
-   "en": ""
+   "en": "Oh, that's right. If you're changing,[n]the storeroom over there might[n]be better.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0209",
    "speaker": "桜野くりむ",
    "jp": "き、着替える！？",
-   "en": ""
+   "en": "Ch-Changing!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0212",
    "speaker": "杉崎鍵",
    "jp": "まあ、別に俺は、[n]どっちでもいいんですけどねー。[n]会長が着替えても着替えなくてもぉ。",
-   "en": ""
+   "en": "Well, it's all the same to me.[n]Whether you change or not,[n]President~.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0215",
    "speaker": "杉崎鍵",
    "jp": "でも着替えないんだったら、[n]俺はフィギュアと会長が同一人物とは、[n]認めませんけどねーー。",
-   "en": ""
+   "en": "But if you don't change, I won't admit[n]that the figure and the President[n]are the same person~.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0219",
    "speaker": "桜野くりむ",
    "jp": "うっ……！！[n]わ、わかったわよ！　着替えるわ！[n]ぜったい認めさせてやるんだから！！",
-   "en": ""
+   "en": "Ngh...!![n]F-Fine! I'll change![n]I'll make you admit it for sure!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0223",
    "speaker": "杉崎鍵",
    "jp": "では、決まりですねーーΩ",
-   "en": ""
+   "en": "Then it's decided~ Ω",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0226",
    "speaker": "杉崎鍵",
    "jp": "（よーし、よしよしよし！！[n]　これはかなり役得な予感！！）",
-   "en": ""
+   "en": "(Yesss, yes yes yes!![n]I smell a sweet perk coming!!)",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0236",
    "speaker": "桜野くりむ",
    "jp": "さ、さあ、着たわよ！！",
-   "en": ""
+   "en": "Th-There, I put it on!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0240",
    "speaker": "杉崎鍵",
    "jp": "（やべーーーーっっ！！[n]　かわいすぎるぅぅぅぅ！！！）",
-   "en": ""
+   "en": "(Oh mannnn!![n]She's way too cuuuute!!!)",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0244",
    "speaker": "桜野くりむ",
    "jp": "これでフィギュアと一緒って[n]わかったでしょ！！！",
-   "en": ""
+   "en": "Now you see I'm the same[n]as the figure!!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0247",
    "speaker": "杉崎鍵",
    "jp": "（俺、生徒会に入ってよかった！）",
-   "en": ""
+   "en": "(I'm so glad I joined the[n]student council!)",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0252",
    "speaker": "桜野くりむ",
    "jp": "杉崎！　聞いてるの！？",
-   "en": ""
+   "en": "Sugisaki! Are you listening!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0257",
    "speaker": "杉崎鍵",
    "jp": "へ？　は、はい！[n]え、あ、えーっと、[n]フィギュアとの違いですよね？",
-   "en": ""
+   "en": "Huh? Y-Yes![n]Uh, ah, umm...[n]The difference from the figure, right?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0261",
    "speaker": "桜野くりむ",
    "jp": "そうよ！！[n]これで違いがないってわかったでしょ！",
-   "en": ""
+   "en": "Right!![n]Now you see there's no difference!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0265",
    "speaker": "杉崎鍵",
    "jp": "……会長、その理屈を納得させるのは、[n]やはり無理がありますよ。[n]特にここなんて……。",
-   "en": ""
+   "en": "...President, that argument is still[n]a hard sell.[n]This part especially...",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0279",
    "speaker": "桜野くりむ",
    "jp": "顔？　顔だってそっくりでしょ？[n]このフィギュアだって、上品で優雅な[n]まさに会長の器って感じΩ",
-   "en": ""
+   "en": "The face? The face is a perfect match![n]This figure is refined and graceful,[n]a true President's caliber Ω",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0282",
    "speaker": "杉崎鍵",
    "jp": "会長の顔はもっとかわいいですよ。",
-   "en": ""
+   "en": "Your face is much cuter, President.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0287",
    "speaker": "桜野くりむ",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0291",
    "speaker": "杉崎鍵",
    "jp": "気品がある顔立ちも[n]いいかもしれませんが、[n]会長にはかわいい顔が一番です。",
-   "en": ""
+   "en": "An elegant face might be nice,[n]but for you, President,[n]a cute face is the best.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0295",
    "speaker": "桜野くりむ",
    "jp": "そ、そうなの……？",
-   "en": ""
+   "en": "R-Really...?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0299",
    "speaker": "杉崎鍵",
    "jp": "こんなにかわいいのに、[n]フィギュアにしたら変えてしまうなんて[n]もったいないですよ。",
-   "en": ""
+   "en": "You're this cute, so changing your[n]face for the figure would be a waste.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0303",
    "speaker": "桜野くりむ",
    "jp": "だ、だって……、[n]美人系って憧れるんだもん……。",
-   "en": ""
+   "en": "B-But...[n]I've always wanted to be the[n]beautiful type...",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0307",
    "speaker": "杉崎鍵",
    "jp": "……会長、俺の質問に真面目に[n]答えてもらえますか？",
-   "en": ""
+   "en": "...President, will you answer[n]my question seriously?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0312",
    "speaker": "桜野くりむ",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0323",
    "speaker": "桜野くりむ",
    "jp": "ど、どこを凝視してるのよっ！？",
-   "en": ""
+   "en": "Wh-Where are you staring!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0328",
    "speaker": "杉崎鍵",
    "jp": "わかりました。[n]やっぱり胸が一番嘘っぽいです。",
-   "en": ""
+   "en": "Got it.[n]The chest is definitely the least[n]believable part.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0332",
    "speaker": "桜野くりむ",
    "jp": "杉崎ーーー！！[n]真面目な顔して、ことなかれ的に[n]言うんじゃなーーい！！",
-   "en": ""
+   "en": "Sugisakiii!![n]Don't say that with a straight face[n]like it's no big deal!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0335",
    "speaker": "杉崎鍵",
    "jp": "……会長、俺の質問に真面目に[n]答えてもらえますか？",
-   "en": ""
+   "en": "...President, will you answer[n]my question seriously?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0338",
    "speaker": "桜野くりむ",
    "jp": "なによ！！",
-   "en": ""
+   "en": "What!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0345",
    "speaker": "桜野くりむ",
    "jp": "ちょっと！！[n]なにそのヤラしい眼！",
-   "en": ""
+   "en": "Hey!![n]What's with those pervy eyes!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0349",
    "speaker": "杉崎鍵",
    "jp": "いや、でも、ここがけっこう[n]フィギュアと違うと思うんですよ。",
-   "en": ""
+   "en": "No, but I really think this part is[n]pretty different from the figure.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0353",
    "speaker": "桜野くりむ",
    "jp": "そこは直してもら……じゃなくて！[n]私の真の姿のままよ！！",
-   "en": ""
+   "en": "I'll have them fix tha... I mean, no![n]It's exactly my true form!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0356",
    "speaker": "杉崎鍵",
    "jp": "そうかなー……。",
-   "en": ""
+   "en": "I wonder about that...",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0360",
    "speaker": "桜野くりむ",
    "jp": "そうよ！！",
-   "en": ""
+   "en": "It is!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0363",
    "speaker": "杉崎鍵",
    "jp": "会長がそう言うならいいですが……。",
-   "en": ""
+   "en": "Well, if you say so, President...",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0366",
    "speaker": "杉崎鍵",
    "jp": "会長の意見を聞き入れる代わりに、[n]俺の質問に真面目に答えてもらえます？",
-   "en": ""
+   "en": "In exchange for accepting your opinion,[n]President, will you answer my[n]question seriously?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0370",
    "speaker": "桜野くりむ",
    "jp": "なによ。",
-   "en": ""
+   "en": "What is it?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0375",
    "speaker": "杉崎鍵",
    "jp": "会長はこのフィギュアで[n]本当にいいんですか？",
-   "en": ""
+   "en": "President, are you really okay[n]with this figure?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0379",
    "speaker": "桜野くりむ",
    "jp": "いいに決まってるでしょ。[n]これが私の真の姿なんだから。",
-   "en": ""
+   "en": "Of course I am.[n]This is my true form, after all.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0383",
    "speaker": "杉崎鍵",
    "jp": "もう一度、よく考えてください。[n]会長の歌を気に入ってＣＤを買う人に[n]このフィギュアを渡すんですか？",
-   "en": ""
+   "en": "Think it over one more time. People[n]buy the CD because they love your songs,[n]President. You'd give them this figure?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0386",
    "speaker": "杉崎鍵",
    "jp": "それはファンの信頼を裏切ることに[n]なりませんか？",
-   "en": ""
+   "en": "Wouldn't that be betraying your[n]fans' trust?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0390",
    "speaker": "桜野くりむ",
    "jp": "なんでよ！？",
-   "en": ""
+   "en": "How so!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0393",
    "speaker": "杉崎鍵",
    "jp": "仮に会長の真の姿が、[n]仮にあのフィギュアだとして……。",
-   "en": ""
+   "en": "Hypothetically, say your true form,[n]President, was, hypothetically,[n]that figure...",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0397",
    "speaker": "桜野くりむ",
    "jp": "『仮に』って言い過ぎよ……。",
-   "en": ""
+   "en": "Enough with the \"hypothetically\"...",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0401",
    "speaker": "杉崎鍵",
    "jp": "今の姿の会長を好きなファンは、[n]どうすればいいんですか！？",
-   "en": ""
+   "en": "What are the fans who love the[n]President as she is now supposed to do!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0406",
    "speaker": "桜野くりむ",
    "jp": "……！",
-   "en": ""
+   "en": "...!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0410",
    "speaker": "杉崎鍵",
    "jp": "いいですか！？[n]耳をかっぽじってよく聞いてください！[n]会長の魅力は！！",
-   "en": ""
+   "en": "Listen up![n]Clean out your ears and hear me![n]The President's charm is...!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0413.c0",
    "kind": "choice",
    "jp": "ロリなところです！",
-   "en": ""
+   "en": "How loli you are!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0413.c1",
    "kind": "choice",
    "jp": "ペッタンコなところです！",
-   "en": ""
+   "en": "Your flat chest!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0413.c2",
    "kind": "choice",
    "jp": "そのままで十分です！！",
-   "en": ""
+   "en": "You're perfect as you are!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0416",
    "speaker": "杉崎鍵",
    "jp": "ロリなところです！",
-   "en": ""
+   "en": "It's how loli you are!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0421",
    "speaker": "桜野くりむ",
    "jp": "私はロリじゃないもん！！[n]大人な女の子だもん！！",
-   "en": ""
+   "en": "I'm not loli!![n]I'm a grown-up girl!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0425",
    "speaker": "杉崎鍵",
    "jp": "女の『子』というところで既に大人では[n]ありませんよ！！[n]いい加減、現実を受け入れましょうよ！",
-   "en": ""
+   "en": "If you're a \"girl,\" you're not a[n]grown-up by definition!![n]Come on, accept reality already!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0429",
    "speaker": "桜野くりむ",
    "jp": "ち、ちがうもん！！",
-   "en": ""
+   "en": "N-Not true!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0435",
    "speaker": "杉崎鍵",
    "jp": "ペッタンコなところです！",
-   "en": ""
+   "en": "It's your flat chest!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0439",
    "speaker": "桜野くりむ",
    "jp": "ペ、ペッタンコじゃないもん！！[n]グラマラスだもん！！",
-   "en": ""
+   "en": "I-I'm not flat!![n]I'm totally curvy!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0442",
    "speaker": "杉崎鍵",
    "jp": "会長……。[n]自分の胸に手を当てて、[n]よく考えてみてください。",
-   "en": ""
+   "en": "President...[n]Put your hand on your chest[n]and think long and hard about it.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0446",
    "speaker": "桜野くりむ",
    "jp": "杉崎、うまいこと言ったとか[n]思ってないでしょうね！？",
-   "en": ""
+   "en": "Sugisaki, don't you dare think[n]that was clever!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0452",
    "speaker": "杉崎鍵",
    "jp": "そのままで十分です！！",
-   "en": ""
+   "en": "You're perfect just as you are!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0456",
    "speaker": "桜野くりむ",
    "jp": "そ、そうかなぁ……？",
-   "en": ""
+   "en": "Y-You think so...?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0459",
    "speaker": "杉崎鍵",
    "jp": "そうですよ！！",
-   "en": ""
+   "en": "I know so!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0464",
    "speaker": "桜野くりむ",
    "jp": "そ、そっかぁ……！[n]うん、そうかも！！[n]私、今のままでも十分かわいいよね！",
-   "en": ""
+   "en": "R-Really...![n]Yeah, maybe you're right!![n]I'm plenty cute just as I am, huh!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0468",
    "speaker": "杉崎鍵",
    "jp": "俺のハーレムに入れるぐらい、[n]十分のかわいさです！！",
-   "en": ""
+   "en": "Cute enough to join my harem,[n]that's for sure!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0472",
    "speaker": "桜野くりむ",
    "jp": "杉崎、うっさい！",
-   "en": ""
+   "en": "Sugisaki, shut up!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0475",
    "speaker": "杉崎鍵",
    "jp": "え、ええ！？[n]いきなりそんな扱い！？",
-   "en": ""
+   "en": "Wh-Whaaat!?[n]That's how you treat me now!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0479",
    "speaker": "桜野くりむ",
    "jp": "それによく考えてみれば、[n]私の真の姿のフィギュアじゃ、[n]よい子のみんなには刺激的すぎるわね。",
-   "en": ""
+   "en": "Besides, now that I think about it,[n]a figure of my true form would be[n]too racy for all the good kids out there.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0483",
    "speaker": "桜野くりむ",
    "jp": "さっそくレコード会社に連絡して、[n]新しいフィギュアを作ってもらお☆",
-   "en": ""
+   "en": "I'll call the record company right[n]away and have them make a new figure☆",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0487",
    "speaker": "杉崎鍵",
    "jp": "そうですね、それがいいです。",
-   "en": ""
+   "en": "Yeah, that's a good idea.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0490",
    "speaker": "杉崎鍵",
    "jp": "じゃ、このサンプルは処分ってことで、[n]俺がおいしくもらって行きますΩ[n]いやぁ、よくできてますね、これ！！",
-   "en": ""
+   "en": "Then I'll gladly take this sample[n]off your hands for disposal Ω[n]Man, this thing is really well made!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0494",
    "speaker": "桜野くりむ",
    "jp": "ちょっとーーーー！！[n]私のフィギュア返せーー！",
-   "en": ""
+   "en": "Heyyyyy!![n]Give me back my figuuure!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0505",
    "speaker": "紅葉知弦",
    "jp": "あら、誰もいないの？",
-   "en": ""
+   "en": "My, is nobody here?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0509",
    "speaker": "桜野くりむ",
    "jp": "知弦ー！！",
-   "en": ""
+   "en": "Chizuruuu!!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0520",
    "speaker": "紅葉知弦",
    "jp": "あら、アカちゃん、[n]こんなところに……え？[n]アカちゃん、その格好……。",
-   "en": ""
+   "en": "Oh, Aka-chan,[n]there you are... Hm?[n]Aka-chan, that outfit...",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0525",
    "speaker": "桜野くりむ",
    "jp": "知弦ぅ、杉崎がいじめるよぉ。",
-   "en": ""
+   "en": "Chizuruuu, Sugisaki's being meeean.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0540",
    "speaker": "杉崎鍵",
    "jp": "えぇ！？",
-   "en": ""
+   "en": "Whaaa!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0552",
    "speaker": "紅葉知弦",
    "jp": "キー君。",
-   "en": ""
+   "en": "Key-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0556",
    "speaker": "杉崎鍵",
    "jp": "ち、知弦さん！！[n]これには深いわけが……！",
-   "en": ""
+   "en": "Ch-Chizuru-san!![n]There's a deep reason for this...!",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0560",
    "speaker": "紅葉知弦",
    "jp": "キー君、わけなんて私は興味ないの。",
-   "en": ""
+   "en": "Key-kun, I have no interest in reasons.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0563",
    "speaker": "杉崎鍵",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0567",
    "speaker": "紅葉知弦",
    "jp": "私が重要視するのは、[n]アカちゃんを着せ替えて[n]楽しんでいいのは、私だけってことよ。",
-   "en": ""
+   "en": "What matters to me is that I'm the[n]only one allowed to play dress-up[n]with Aka-chan.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0574",
    "speaker": "杉崎鍵",
    "jp": "ち、知弦さん！？",
-   "en": ""
+   "en": "Ch-Chizuru-san!?",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0577",
    "speaker": "紅葉知弦",
    "jp": "問答無用。",
-   "en": ""
+   "en": "No arguments.",
+   "status": "done"
   },
   {
    "id": "Chara/03/01_3_000:0580",
    "speaker": "杉崎鍵",
    "jp": "ヒィィィィ！！",
-   "en": ""
+   "en": "Eeeeek!!",
+   "status": "done"
   }
  ]
 }

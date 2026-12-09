@@ -5,553 +5,645 @@
    "id": "Chara/12/01_3_000:0015.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0015",
    "speaker": "椎名深夏",
    "jp": "避けろ、鍵！！",
-   "en": ""
+   "en": "Dodge it, Ken!!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0019",
    "speaker": "杉崎鍵",
    "jp": "うぇっ！？",
-   "en": ""
+   "en": "Whoa!?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0026",
    "speaker": "杉崎鍵",
    "jp": "手裏剣っ！？",
-   "en": ""
+   "en": "A shuriken!?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0029.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0029",
    "speaker": "椎名深夏",
    "jp": "なかなかいい反射神経をしているな。",
-   "en": ""
+   "en": "Pretty good reflexes you got there.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0037",
    "speaker": "椎名深夏",
    "jp": "褒めてやるぞ、鍵。",
-   "en": ""
+   "en": "I'll give ya that much, Ken.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0040",
    "speaker": "杉崎鍵",
    "jp": "深夏！[n]褒めてやる、じゃねぇ。[n]危ないだろうが！",
-   "en": ""
+   "en": "Minatsu![n]Don't \"give me that much.\"[n]That's dangerous!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0043",
    "speaker": "杉崎鍵",
    "jp": "校内で手裏剣をぶっ放す[n]ヤツがいるか！！",
-   "en": ""
+   "en": "Who goes around firing shuriken[n]on school grounds!!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0047",
    "speaker": "椎名深夏",
    "jp": "いるっ！！",
-   "en": ""
+   "en": "They do!!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0050",
    "speaker": "杉崎鍵",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0054",
    "speaker": "椎名深夏",
    "jp": "この学校には、[n]確かに忍者が潜んでいる！[n]鍵、おまえ覚えてないのか？",
-   "en": ""
+   "en": "There really are ninjas[n]lurking in this school![n]Ken, don'tcha remember?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0057",
    "speaker": "杉崎鍵",
    "jp": "ん？　なにをだ？",
-   "en": ""
+   "en": "Hm? Remember what?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0061",
    "speaker": "椎名深夏",
    "jp": "以前、校内の風紀について[n]おまえが会長さんの代わりに[n]集会を開いたときのことだ。",
-   "en": ""
+   "en": "That time you held an assembly[n]about school discipline[n]in place of the Prez.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0065",
    "speaker": "椎名深夏",
    "jp": "あのとき出ただろう、忍者が！",
-   "en": ""
+   "en": "A ninja showed up back then, right!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0068",
    "speaker": "杉崎鍵",
    "jp": "そんなことあったか？",
-   "en": ""
+   "en": "Did that happen?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0073",
    "speaker": "椎名深夏",
    "jp": "ええい、説明がめんどくせぇ！[n]詳しくは、原作１巻[n]１４５ページあたりを参照！！",
-   "en": ""
+   "en": "Argh, explainin' is a pain![n]For details, see the original novel,[n]Volume 1, around page 145!!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0077",
    "speaker": "杉崎鍵",
    "jp": "また細かいトコから持ってきたな。[n]俺ですら忘れてるのに。[n]ネタの捻出に困ったか。",
-   "en": ""
+   "en": "You dug that up from a tiny detail.[n]Even I forgot about it.[n]Running out of material, huh?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0081",
    "speaker": "椎名深夏",
    "jp": "うるさいうるさい！　とにかく！[n]忍者などという美味しいキャラを[n]埋もれさせておくわけにはいかない。",
-   "en": ""
+   "en": "Shut up, shut up! Anyway![n]We can't let a juicy character like[n]a ninja stay buried.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0085",
    "speaker": "椎名深夏",
    "jp": "もしかしたら、こうしている間にも[n]忍者たちはこの学園の裏情報を[n]探っているかもしれない。",
-   "en": ""
+   "en": "For all we know, even right now[n]the ninjas could be diggin' up[n]this school's secrets.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0089",
    "speaker": "椎名深夏",
    "jp": "狙われた学園！[n]鍵盤連合の危機！！",
-   "en": ""
+   "en": "The school is under threat![n]The Keyboard Alliance is in danger!!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0092",
    "speaker": "杉崎鍵",
    "jp": "鍵盤連合は関係ないと思うなぁ！？[n]だって活動してないし！",
-   "en": ""
+   "en": "I don't think the Keyboard Alliance[n]has anything to do with it!?[n]It's not even active!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0097",
    "speaker": "椎名深夏",
    "jp": "生徒会として、そんな危ないヤツらを[n]野放しにしておくわけにはいかねぇ。",
-   "en": ""
+   "en": "As the student council, we can't let[n]dangerous types like that run loose.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0101",
    "speaker": "杉崎鍵",
    "jp": "生徒会じゃなくて、[n]警察になんとかしてもらえ。",
-   "en": ""
+   "en": "That's not a job for the student[n]council. Get the police to handle it.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0105",
    "speaker": "椎名深夏",
    "jp": "考えたんだけどな。",
-   "en": ""
+   "en": "So I was thinkin'.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0108",
    "speaker": "杉崎鍵",
    "jp": "はい、スルー入りましたー。",
-   "en": ""
+   "en": "Annnd she's ignoring me.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0111",
    "speaker": "椎名深夏",
    "jp": "ここは男らしく鍵が１対１の決闘で[n]勝負をつけ、有無を言わさず[n]手下にしてしまえばいいと思う！",
-   "en": ""
+   "en": "You should man up, Ken, settle it in[n]a one-on-one duel, and make 'em[n]your underlings, no questions asked!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0114",
    "speaker": "杉崎鍵",
    "jp": "なんで俺が忍者と[n]決闘しなきゃいけないんだよ。",
-   "en": ""
+   "en": "Why do I have to[n]duel a ninja?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0118",
    "speaker": "椎名深夏",
    "jp": "強さは理屈じゃねぇ！！",
-   "en": ""
+   "en": "Strength ain't about logic!!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0121",
    "speaker": "杉崎鍵",
    "jp": "ここは理屈を[n]通したいところなんだが！！",
-   "en": ""
+   "en": "This is exactly where[n]I'd like some logic!!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0126",
    "speaker": "椎名深夏",
    "jp": "鍵が勝ったあかつきには、特別に[n]『深夏ズ・ブート・キャンプ』の[n]バックダンサーで雇ってやろう！",
-   "en": ""
+   "en": "If you win, Ken, I'll make[n]a special exception and hire you as[n]a backup dancer for \"Minatsu's Boot Camp\"!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0130",
    "speaker": "杉崎鍵",
    "jp": "嬉しくねぇ！",
-   "en": ""
+   "en": "I don't want that!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0134",
    "speaker": "椎名深夏",
    "jp": "相手はなんといっても忍者だからな。[n]鍵も忍法のひとつくらい身につけて[n]おいたほうがいいだろう。",
-   "en": ""
+   "en": "Your opponent's a ninja, after all.[n]You'd better learn at least[n]one ninja art yourself, Ken.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0137",
    "speaker": "杉崎鍵",
    "jp": "話の進め方が強引！[n]っていうかおまえ教えられるのか！？",
-   "en": ""
+   "en": "You're railroading this conversation![n]And wait, can you even teach that!?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0141",
    "speaker": "椎名深夏",
    "jp": "任せろ。あたしは忍者喫茶で[n]バイトしていたことがある。",
-   "en": ""
+   "en": "Leave it to me. I used to work[n]part-time at a ninja cafe.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0144",
    "speaker": "杉崎鍵",
    "jp": "バイトじゃーん！[n]忍法じゃないじゃーん！",
-   "en": ""
+   "en": "That's a part-time job![n]That's not ninja arts!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0148",
    "speaker": "椎名深夏",
    "jp": "あたしのショーは本物の術だったから[n]人気があったぞ。",
-   "en": ""
+   "en": "My show was popular 'cause[n]the techniques were the real deal.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0151",
    "speaker": "杉崎鍵",
    "jp": "あれホンモノなんだ！",
-   "en": ""
+   "en": "They were real!?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0155",
    "speaker": "椎名深夏",
    "jp": "さぁ、[n]まず手始めに、なにを体得したい？",
-   "en": ""
+   "en": "Okay,[n]first off, what do ya wanna learn?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0158",
    "speaker": "杉崎鍵",
    "jp": "俺、やるって一言も言ってねぇけど！",
-   "en": ""
+   "en": "I never said I'd do this!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0161.c0",
    "kind": "choice",
    "jp": "水とんの術",
-   "en": ""
+   "en": "Water Hiding Jutsu",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0161.c1",
    "kind": "choice",
    "jp": "分身の術",
-   "en": ""
+   "en": "Clone Jutsu",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0161.c2",
    "kind": "choice",
    "jp": "あえて生身で勝負",
-   "en": ""
+   "en": "Fight as I am",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0163",
    "speaker": "杉崎鍵",
    "jp": "しょうがないな……。[n]じゃあ、水とんの術とやらで。",
-   "en": ""
+   "en": "Fine, whatever...[n]Then I'll take this \"Water Hiding Jutsu.\"",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0167",
    "speaker": "椎名深夏",
    "jp": "本当にいいのか？[n]これは水場がないと役に立たないぞ。",
-   "en": ""
+   "en": "You sure about that?[n]It's useless if there's no water around.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0170",
    "speaker": "杉崎鍵",
    "jp": "勝負の役になんて立たなくていい！[n]日常生活の役に立てばいいのだ！",
-   "en": ""
+   "en": "It doesn't need to be useful in a fight![n]As long as it's useful in daily life!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0175",
    "speaker": "椎名深夏",
    "jp": "なに！？",
-   "en": ""
+   "en": "What!?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0179",
    "speaker": "杉崎鍵",
    "jp": "スク水満載の学校のプールで！[n]ビキニがひしめく海水浴場で！[n]しっぽり温まる温泉で！",
-   "en": ""
+   "en": "At a school pool packed with swimsuits![n]At a beach crowded with bikinis![n]At a hot spring, all cozy and warm!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0182",
    "speaker": "杉崎鍵",
    "jp": "あらゆる萌えスポットでの[n]応用が可能！",
-   "en": ""
+   "en": "It can be applied at[n]every moe hotspot there is!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0185",
    "speaker": "杉崎鍵",
    "jp": "この機会にぜひとも[n]体得しておきたいっ！",
-   "en": ""
+   "en": "I've gotta take this chance[n]to master it!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0190",
    "speaker": "椎名深夏",
    "jp": "鍵、おまえにはいつも[n]感心させられる。",
-   "en": ""
+   "en": "Ken, you never fail[n]to impress me.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0194",
    "speaker": "椎名深夏",
    "jp": "そんなくだらない理由のために[n]未知の領域へ踏み込もうとする[n]姿勢にな。",
-   "en": ""
+   "en": "The way you'll step into the unknown[n]for such a dumb reason.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0197",
    "speaker": "椎名深夏",
    "jp": "そのエネルギーを正しく使えば、[n]すごく人のためになるなにかを[n]成し遂げられるんじゃないか？",
-   "en": ""
+   "en": "If you used that energy right,[n]couldn't you pull off somethin'[n]that'd really help people?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0200",
    "speaker": "杉崎鍵",
    "jp": "萌えに勝る平和なし！[n]さぁ、もっと俺を褒めたたえてくれ。",
-   "en": ""
+   "en": "There's no peace greater than moe![n]Come on, praise me some more.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0205",
    "speaker": "椎名深夏",
    "jp": "褒めてねぇよ！",
-   "en": ""
+   "en": "I ain't praisin' you!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0211",
    "speaker": "杉崎鍵",
    "jp": "どうせやるなら……分身の術に[n]決まっているだろう！",
-   "en": ""
+   "en": "If I'm gonna do it... it's gotta[n]be the Clone Jutsu, obviously!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0215",
    "speaker": "椎名深夏",
    "jp": "その熱意が逆に怪しいな。",
-   "en": ""
+   "en": "That enthusiasm's what makes it fishy.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0218",
    "speaker": "杉崎鍵",
    "jp": "『俺』が増える！[n]それをどれだけ待ち望んだことか。",
-   "en": ""
+   "en": "More of ME![n]How long I've waited for that!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0221",
    "speaker": "杉崎鍵",
    "jp": "常々悔しく思っていたんだ。[n]この世界は美少女にあふれているのに、[n]なぜ俺の身体はひとつなのかと！",
-   "en": ""
+   "en": "It's always galled me.[n]The world is full of beautiful girls,[n]so why do I have only one body!?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0224",
    "speaker": "杉崎鍵",
    "jp": "一度に抱きしめられるのはせいぜい[n]三、四人……。",
-   "en": ""
+   "en": "The most I can hug at once[n]is three, maybe four...",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0227",
    "speaker": "杉崎鍵",
    "jp": "あぶれた美少女の涙が、どれだけ[n]俺の心を締めつけてきたことか！",
-   "en": ""
+   "en": "The tears of the beautiful girls left[n]out have wrung my heart so many times!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0230",
    "speaker": "杉崎鍵",
    "jp": "俺は俺が憎かった！[n]美少女を全て抱きしめてやれない[n]己のふがいなさを嘆いていた！",
-   "en": ""
+   "en": "I hated myself![n]I lamented my own inability[n]to embrace every beautiful girl!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0233",
    "speaker": "杉崎鍵",
    "jp": "さぁ深夏！[n]俺に分身の術を教えてくれ！[n]全世界の愛のために！",
-   "en": ""
+   "en": "Now, Minatsu![n]Teach me the Clone Jutsu![n]For the sake of love worldwide!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0237",
    "speaker": "椎名深夏",
    "jp": "全世界の平和のために[n]お断りする！！",
-   "en": ""
+   "en": "For the sake of world peace,[n]I refuse!!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0243",
    "speaker": "杉崎鍵",
    "jp": "一朝一夕で学んだ忍法なんて[n]なんの役にも立たないだろう。",
-   "en": ""
+   "en": "Ninja arts learned overnight[n]won't be any use at all.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0246",
    "speaker": "杉崎鍵",
    "jp": "いまの俺で十分だ。",
-   "en": ""
+   "en": "I'm good enough as I am.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0251",
    "speaker": "椎名深夏",
    "jp": "さすが、熱いぜ鍵！[n]あたしはおまえを[n]みくびってたみたいだ。",
-   "en": ""
+   "en": "Now that's hot-blooded, Ken![n]Looks like I underestimated you.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0255",
    "speaker": "杉崎鍵",
    "jp": "どうせ速攻で逃げるからな。",
-   "en": ""
+   "en": "I'm just gonna run away right off anyway.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0260",
    "speaker": "椎名深夏",
    "jp": "さすが、セコいぜ鍵！[n]あたしはおまえを[n]買いかぶってたみたいだ。",
-   "en": ""
+   "en": "Now that's cheap, Ken![n]Looks like I overestimated you.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0264",
    "speaker": "杉崎鍵",
    "jp": "おう。[n]俺に期待するほうが愚かなのだ！",
-   "en": ""
+   "en": "Yup.[n]Anyone who expects anything of me[n]is a fool!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0269",
    "speaker": "椎名深夏",
    "jp": "自慢すんな！",
-   "en": ""
+   "en": "Don't brag about it!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0276",
    "speaker": "椎名深夏",
    "jp": "ていうか、おまえ[n]真面目にやる気ないだろ！",
-   "en": ""
+   "en": "Wait, you're not takin'[n]this seriously at all, are ya!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0279",
    "speaker": "杉崎鍵",
    "jp": "あるわけないだろう。[n]だいたい、俺になんのメリットも[n]ないことを強要されてもな。",
-   "en": ""
+   "en": "Of course not.[n]Besides, you're forcing something on me[n]that does nothing for me.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0284",
    "speaker": "椎名深夏",
    "jp": "『深夏ズ・ブート・キャンプ』の[n]バックダンサーにメリットを[n]感じないだと！？",
-   "en": ""
+   "en": "You're sayin' bein' a backup dancer[n]for \"Minatsu's Boot Camp\"[n]does nothin' for you!?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0288",
    "speaker": "杉崎鍵",
    "jp": "ないよね？[n]どう考えてもないよね？",
-   "en": ""
+   "en": "It doesn't, right?[n]Any way you look at it, it doesn't, right?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0292",
    "speaker": "椎名深夏",
    "jp": "じゃあ、どうしたらヤル気が[n]出るんだ？",
-   "en": ""
+   "en": "So what would it take[n]to get you fired up?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0295",
    "speaker": "杉崎鍵",
    "jp": "……そうだな。[n]例えば、深夏が戦国時代のお姫さま[n]みたいな格好をするとか。",
-   "en": ""
+   "en": "...Let's see.[n]Like, if Minatsu dressed up as[n]a Warring States-era princess.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0299",
    "speaker": "椎名深夏",
    "jp": "はぁ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0302",
    "speaker": "杉崎鍵",
    "jp": "その深夏の貞操を賭けての[n]男同士の決闘なら、[n]いくらでも受けて立つぞ。",
-   "en": ""
+   "en": "If it's a duel between men with[n]your chastity on the line, Minatsu,[n]I'll take on anyone you like.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0308",
    "speaker": "椎名深夏",
    "jp": "ば、バカ言うな。なんであたしが、[n]お、お、お姫さまなんか！",
-   "en": ""
+   "en": "D-Don't be stupid. Why would I[n]be some p-p-princess!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0313",
    "speaker": "杉崎鍵",
    "jp": "お姫さまポジションに興味ナシか？",
-   "en": ""
+   "en": "Not interested in the princess role?",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0318",
    "speaker": "椎名深夏",
    "jp": "あ、あ、当たり前だろ！[n]あたしは自分の身くらい、自分で守る！",
-   "en": ""
+   "en": "O-O-Of course not![n]I can protect myself just fine!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0321",
    "speaker": "杉崎鍵",
    "jp": "そうか。[n]やっぱり強いな、深夏は。",
-   "en": ""
+   "en": "I see.[n]You really are strong, Minatsu.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0327",
    "speaker": "椎名深夏",
    "jp": "でも、お姫さまの衣装は[n]ちょっとくらい着てみても……",
-   "en": ""
+   "en": "But I wouldn't mind tryin' on[n]a princess outfit just a little...",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0333",
    "speaker": "椎名深夏",
    "jp": "じゃなくてっ！",
-   "en": ""
+   "en": "I mean, no!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0338",
    "speaker": "椎名深夏",
    "jp": "向かってくる敵は、[n]あたしがこの拳でブッ飛ばす！",
-   "en": ""
+   "en": "Any enemy who comes at me,[n]I'll blast 'em away with these fists!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0342",
    "speaker": "杉崎鍵",
    "jp": "パチパチパチ。[n]深夏さえいれば、俺の出る幕は[n]ないということだな。",
-   "en": ""
+   "en": "*Clap clap clap.*[n]So as long as Minatsu's around,[n]there's no need for me.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0347",
    "speaker": "椎名深夏",
    "jp": "そういうことだ！[n]任せておけ！",
-   "en": ""
+   "en": "You got it![n]Leave it to me!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0351",
    "speaker": "杉崎鍵",
    "jp": "学園に潜む忍者対美少女くのいち、[n]決闘の結果を楽しみにしてるからな。",
-   "en": ""
+   "en": "The ninja lurking in our school vs.[n]a beautiful kunoichi. Can't wait[n]to hear how the duel turns out.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0356",
    "speaker": "椎名深夏",
    "jp": "……って、アレ？[n]あたしの望んでいた展開と違うぞ？",
-   "en": ""
+   "en": "...Huh, wait?[n]This ain't how I wanted this to go!",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0360",
    "speaker": "杉崎鍵",
    "jp": "じゃあな、[n]学園の平和は[n]おまえの双肩にかかっている。",
-   "en": ""
+   "en": "See ya.[n]The peace of the school[n]rests on your shoulders.",
+   "status": "done"
   },
   {
    "id": "Chara/12/01_3_000:0364",
    "speaker": "椎名深夏",
    "jp": "わ、わかった……？",
-   "en": ""
+   "en": "G-Got it...?",
+   "status": "done"
   }
  ]
 }

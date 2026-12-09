@@ -5,619 +5,722 @@
    "id": "Chara/23/01_3_000:0016",
    "speaker": "杉崎鍵",
    "jp": "（ん？　誰かいる……）",
-   "en": ""
+   "en": "(Hm? Someone's here...)",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0024",
    "speaker": "椎名真冬",
    "jp": "うーん、どれにしよぅ。",
-   "en": ""
+   "en": "Hmm, which one should I get?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0027",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん。",
-   "en": ""
+   "en": "Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0032",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩。[n]先輩も飲み物を買いに？",
-   "en": ""
+   "en": "Sugisaki-senpai.[n]Are you buying a drink too, Senpai?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0036",
    "speaker": "杉崎鍵",
    "jp": "うん。真冬ちゃん、なに飲むの？[n]おごるよ。",
-   "en": ""
+   "en": "Yeah. What are you having, Mafuyu-chan?[n]My treat.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0040",
    "speaker": "椎名真冬",
    "jp": "え？　いいんですか！？",
-   "en": ""
+   "en": "Huh? Are you sure!?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0043",
    "speaker": "杉崎鍵",
    "jp": "うん。",
-   "en": ""
+   "en": "Yeah.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0048",
    "speaker": "椎名真冬",
    "jp": "えーっと、じゃあ……これです！",
-   "en": ""
+   "en": "Um, then... this one!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0052",
    "speaker": "杉崎鍵",
    "jp": "イチゴミルクね、了解。",
-   "en": ""
+   "en": "Strawberry milk, got it.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0062",
    "speaker": "杉崎鍵",
    "jp": "はい、どうぞ。",
-   "en": ""
+   "en": "Here you go.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0066",
    "speaker": "椎名真冬",
    "jp": "わーい、ありがとうございますΩ",
-   "en": ""
+   "en": "Yay, thank you very muchΩ",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0069",
    "speaker": "杉崎鍵",
    "jp": "どういたしまして。[n]……春には引っ越ししちゃうから、[n]これぐらいしてあげたいし。",
-   "en": ""
+   "en": "You're welcome.[n]...You're moving in the spring, so[n]I want to do at least this much.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0072",
    "speaker": "杉崎鍵",
    "jp": "でも、真冬ちゃんがいなくなると[n]寂しくなるね。先のことを考えると[n]しんみりしちゃうよ。",
-   "en": ""
+   "en": "But it'll be lonely once you're gone,[n]Mafuyu-chan. Thinking about the future[n]makes me a little sad.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0076",
    "speaker": "椎名真冬",
    "jp": "あらら。",
-   "en": ""
+   "en": "Oh dear.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0079",
    "speaker": "杉崎鍵",
    "jp": "『あらら』！？　反応うすっ！！[n]俺ってそんな扱いなの！？",
-   "en": ""
+   "en": "\"Oh dear\"!? That's all you've got!?[n]Is that how little I matter!?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0082",
    "speaker": "椎名真冬",
    "jp": "そうですね。",
-   "en": ""
+   "en": "I suppose so.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0085",
    "speaker": "杉崎鍵",
    "jp": "肯定された！！",
-   "en": ""
+   "en": "She confirmed it!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0090",
    "speaker": "椎名真冬",
    "jp": "大丈夫ですよ、先輩。[n]引っ越ししても、先輩のことは、[n]忘れるまで忘れません。",
-   "en": ""
+   "en": "It's okay, Senpai.[n]Even after we move, I won't forget[n]you, Senpai. Not until I forget you.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0094",
    "speaker": "杉崎鍵",
    "jp": "軽っ！！　俺の存在限りなく軽いよっ！[n]そんなに軽く扱うと、[n]あとで後悔することになるよ！！",
-   "en": ""
+   "en": "So light!! My existence weighs nothing![n]Treat me that lightly and you'll[n]regret it later!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0098",
    "speaker": "椎名真冬",
    "jp": "しませんよ？",
-   "en": ""
+   "en": "No, I won't?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0101",
    "speaker": "杉崎鍵",
    "jp": "そ、そういうこと言うんだ！！[n]じゃあ、もうオンラインＲＰＧには[n]付き合わないからね！　ぷんぷん！！",
-   "en": ""
+   "en": "S-so that's how it is!![n]Then I'm not playing online RPGs[n]with you anymore! Hmph, hmph!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0105",
    "speaker": "椎名真冬",
    "jp": "先輩、キャラ変わってます。",
-   "en": ""
+   "en": "Senpai, you're out of character.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0108",
    "speaker": "杉崎鍵",
    "jp": "うん、俺もそう思った……。[n]で、でも仕方ないよ！！[n]それぐらい俺はショックだってこと！",
-   "en": ""
+   "en": "Yeah, I thought so too...[n]B-but it can't be helped!![n]That's how shocked I am!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0111",
    "speaker": "杉崎鍵",
    "jp": "それに俺がそっけなくしたら、[n]内地に引っ越した真冬ちゃんは[n]友達もいなくて、寂しいだろ！！",
-   "en": ""
+   "en": "Besides, if I give you the cold shoulder,[n]you'll be lonely on the mainland[n]with no friends, Mafuyu-chan!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0115",
    "speaker": "椎名真冬",
    "jp": "でも、真冬にはお姉ちゃんが[n]いますから。",
-   "en": ""
+   "en": "But Mafuyu has[n]her sister.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0118",
    "speaker": "杉崎鍵",
    "jp": "そうだったーー！！",
-   "en": ""
+   "en": "Oh, riiight!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0122",
    "speaker": "椎名真冬",
    "jp": "それに真冬、気付いたんですけど、[n]内地に行くってことは、[n]聖地・乙女ロードに地続きで行けます！",
-   "en": ""
+   "en": "Also, Mafuyu realized that on the[n]mainland, she can reach the holy land,[n]Otome Road, without crossing the sea!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0125",
    "speaker": "杉崎鍵",
    "jp": "乙女ロード！？[n]あ、あの伝説の！？",
-   "en": ""
+   "en": "Otome Road!?[n]Th-the legendary one!?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0128",
    "speaker": "椎名真冬",
    "jp": "そうです！！[n]あの伝説の地に真冬は一歩近づきます！",
-   "en": ""
+   "en": "That's right!![n]Mafuyu will be one step closer to that[n]legendary land!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0131",
    "speaker": "椎名真冬",
    "jp": "しかも！！[n]乙女ロードに地続きということは、[n]聖地・アキバも地続きです！！",
-   "en": ""
+   "en": "What's more!![n]If Otome Road is on the same land,[n]so is the holy land of Akiba!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0134",
    "speaker": "杉崎鍵",
    "jp": "た、たしかにっ！！",
-   "en": ""
+   "en": "Y-you're right!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0138",
    "speaker": "椎名真冬",
    "jp": "地続きってすばらしい響きです……。[n]海を渡らなくていいって、[n]すごく魅力的ですよね……。",
-   "en": ""
+   "en": "\"On the same land\" sounds wonderful...[n]Not having to cross the ocean[n]is so appealing, isn't it...",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0141",
    "speaker": "杉崎鍵",
    "jp": "うん、それはあるよね……。",
-   "en": ""
+   "en": "Yeah, there's something to that...",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0145",
    "speaker": "椎名真冬",
    "jp": "これまで通販に頼ってきたものが、[n]引っ越したあとは、現物を見てから[n]買えるんですよ……！！",
-   "en": ""
+   "en": "Things I've always had to order online,[n]after the move, I'll be able to see[n]in person before I buy them...!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0150",
    "speaker": "椎名真冬",
    "jp": "ビバ内地！！",
-   "en": ""
+   "en": "Viva the mainland!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0153",
    "speaker": "杉崎鍵",
    "jp": "ビバ内地！！",
-   "en": ""
+   "en": "Viva the mainland!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0156",
    "speaker": "杉崎鍵",
    "jp": "でも、内地賞賛はそれぐらいにね。[n]ビミョーに道民に対して失礼だから！",
-   "en": ""
+   "en": "But that's enough mainland praise.[n]It's kinda rude to the people of Hokkaido!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0160",
    "speaker": "椎名真冬",
    "jp": "むぅ……。でも、先輩には、[n]それを言う権利はありません。",
-   "en": ""
+   "en": "Mmm... But Senpai, you[n]have no right to say that.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0163",
    "speaker": "杉崎鍵",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0166",
    "speaker": "椎名真冬",
    "jp": "だって先輩は、[n]先輩の出身地というだけで道民を[n]がっかりさせている張本人ですよ。",
-   "en": ""
+   "en": "Because, Senpai, just by being from[n]Hokkaido, you're the very reason[n]Hokkaido people are disappointed.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0169",
    "speaker": "杉崎鍵",
    "jp": "俺の存在、どんだけがっかりなの！？[n]ひどくない！？",
-   "en": ""
+   "en": "How disappointing is my existence!?[n]Isn't that harsh!?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0172",
    "speaker": "杉崎鍵",
    "jp": "（はっ、ダメだダメだ！[n]　せっかく真冬ちゃんと二人きりなのに[n]　どうしてこんな会話に！？）",
-   "en": ""
+   "en": "(Gah, no, no![n]I'm finally alone with Mafuyu-chan,[n]so why are we talking about this!?)",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0175",
    "speaker": "杉崎鍵",
    "jp": "（引っ越しは三月だけど、時間が[n]　限られていることには違いない。[n]　もっと有効的に使わないと……）",
-   "en": ""
+   "en": "(The move is in March, but either way[n]our time is limited.[n]I have to use it better...)",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0178",
    "speaker": "杉崎鍵",
    "jp": "（そうだ……）",
-   "en": ""
+   "en": "(I know...)",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0181",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん、屋上に行かない？",
-   "en": ""
+   "en": "Mafuyu-chan, want to go to the roof?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0185",
    "speaker": "椎名真冬",
    "jp": "え？　屋上ですか？[n]どうして？",
-   "en": ""
+   "en": "Huh? The roof?[n]Why?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0188",
    "speaker": "杉崎鍵",
    "jp": "え？　あ、えーっと、それは……。",
-   "en": ""
+   "en": "Huh? Oh, um, well...",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0191.c0",
    "kind": "choice",
    "jp": "健康的でいいと思わない？",
-   "en": ""
+   "en": "Isn't it nice and healthy?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0191.c1",
    "kind": "choice",
    "jp": "今日はいい天気だから",
-   "en": ""
+   "en": "The weather's nice today",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0191.c2",
    "kind": "choice",
    "jp": "これぞ青春だよ！！",
-   "en": ""
+   "en": "This is what youth is!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0194",
    "speaker": "杉崎鍵",
    "jp": "健康的でいいと思わない？",
-   "en": ""
+   "en": "Don't you think it's nice and healthy?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0198",
    "speaker": "椎名真冬",
    "jp": "そうですか？",
-   "en": ""
+   "en": "Is it?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0201",
    "speaker": "杉崎鍵",
    "jp": "内地に行くなら、少し日に当たって、[n]健康的になったほうがいいよ。",
-   "en": ""
+   "en": "If you're going to the mainland, you[n]should get some sun and get healthier.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0204",
    "speaker": "杉崎鍵",
    "jp": "内地はここよりもずっと、[n]暑かったり湿気が多かったり、[n]するだろうし。",
-   "en": ""
+   "en": "The mainland's probably a lot hotter[n]and more humid than here.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0208",
    "speaker": "椎名真冬",
    "jp": "それはありえますね。[n]わかりました、屋上に行きましょう。",
-   "en": ""
+   "en": "That's possible.[n]Okay, let's go to the roof.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0213",
    "speaker": "椎名真冬",
    "jp": "乙女ロードを威風堂々と歩く体力を、[n]真冬は手に入れます！！",
-   "en": ""
+   "en": "Mafuyu will gain the stamina to march[n]down Otome Road in triumph!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0217",
    "speaker": "杉崎鍵",
    "jp": "うん、威風堂々と歩く必要は、[n]全然ないと思うけどね。",
-   "en": ""
+   "en": "Yeah, I really don't think you need[n]to march down it in triumph, though.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0222",
    "speaker": "杉崎鍵",
    "jp": "今日はいい天気だから。",
-   "en": ""
+   "en": "The weather's nice today.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0226",
    "speaker": "椎名真冬",
    "jp": "でも……真冬は日差しを浴びると、[n]くらくらします……。",
-   "en": ""
+   "en": "But... when Mafuyu is out in the sun,[n]she gets dizzy...",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0229",
    "speaker": "杉崎鍵",
    "jp": "（モグラみたいだ……）",
-   "en": ""
+   "en": "(Like a mole...)",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0232",
    "speaker": "杉崎鍵",
    "jp": "でもほら、内地に行ったら、[n]聖地巡りをしたいんだよね？[n]少しは慣れておいたほうがいいよ。",
-   "en": ""
+   "en": "But look, when you go to the mainland,[n]you want to visit all the holy lands, right?[n]You should get a little used to it.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0237",
    "speaker": "椎名真冬",
    "jp": "それは一理ありますね。[n]わかりました。行きましょう、外に！",
-   "en": ""
+   "en": "That's a fair point.[n]Okay. Let's go, outside!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0241",
    "speaker": "杉崎鍵",
    "jp": "（まるで冒険に出るかのような、[n]　張り切り方だ）",
-   "en": ""
+   "en": "(She's as fired up as if she were[n]setting out on an adventure.)",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0246",
    "speaker": "杉崎鍵",
    "jp": "これぞ青春だよ！！",
-   "en": ""
+   "en": "This is what youth is all about!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0250",
    "speaker": "椎名真冬",
    "jp": "ふにゅ？　青春ですか……？[n]真冬にはよくわかりません……。",
-   "en": ""
+   "en": "Funyu? Youth...?[n]Mafuyu doesn't really get it...",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0253",
    "speaker": "杉崎鍵",
    "jp": "え？　そう？[n]青春といえば……えーっと、[n]ほら、きらきらして楽しい感じだよ！",
-   "en": ""
+   "en": "Huh? You don't?[n]Youth is... um, you know,[n]that sparkly, fun feeling!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0256",
    "speaker": "杉崎鍵",
    "jp": "（合ってるよな、たぶん……？）",
-   "en": ""
+   "en": "(That's right, probably...?)",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0261",
    "speaker": "椎名真冬",
    "jp": "楽しさならゲームが一番だと思います！[n]あ、そういえばレベル上げの途中の[n]ゲームがあったんでした！",
-   "en": ""
+   "en": "For fun, games are the best![n]Oh, that reminds me, I was in the middle[n]of leveling up in a game!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0265",
    "speaker": "杉崎鍵",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0269",
    "speaker": "椎名真冬",
    "jp": "生徒会が始まるまでやってようって[n]思っていたのに、うっかりしてました。",
-   "en": ""
+   "en": "I meant to play it until the student[n]council meeting, but it slipped my mind.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0273",
    "speaker": "椎名真冬",
    "jp": "先輩、思い出させてくれて[n]ありがとうございます！[n]では！",
-   "en": ""
+   "en": "Thank you for reminding me,[n]Senpai![n]Bye!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0279",
    "speaker": "杉崎鍵",
    "jp": "ま、真冬ちゃん！！[n]……行っちゃった。",
-   "en": ""
+   "en": "M-Mafuyu-chan!![n]...She's gone.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0282",
    "speaker": "杉崎鍵",
    "jp": "（せっかく二人で屋上でのんびりって[n]　思ったのに、うまくいかないな……）",
-   "en": ""
+   "en": "(I wanted us to relax on the roof[n]together, but it's not working out...)",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0302",
    "speaker": "椎名真冬",
    "jp": "わぁ、誰もいませんね。",
-   "en": ""
+   "en": "Wow, there's nobody here.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0305",
    "speaker": "杉崎鍵",
    "jp": "屋上ってわりと穴場なんだ。[n]考えごととかしたいときは、[n]ここに来たりするよ。",
-   "en": ""
+   "en": "The roof is kind of a hidden gem.[n]When I want to think things over,[n]I come up here.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0309",
    "speaker": "椎名真冬",
    "jp": "そうなんですか。[n]うわぁ、景色がきれいです！",
-   "en": ""
+   "en": "Is that so?[n]Wow, the view is beautiful!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0312",
    "speaker": "杉崎鍵",
    "jp": "喜んでもらえてよかったよ。",
-   "en": ""
+   "en": "Glad you like it.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0315",
    "speaker": "杉崎鍵",
    "jp": "（時間が限られているなら、[n]　真冬ちゃんが喜ぶこと、[n]　いっぱいしてあげたいし）",
-   "en": ""
+   "en": "(If our time is limited, I want[n]to do lots of things that[n]make Mafuyu-chan happy.)",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0321",
    "speaker": "椎名真冬",
    "jp": "ひゃうっ！！",
-   "en": ""
+   "en": "Hyauh!!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0325",
    "speaker": "椎名真冬",
    "jp": "うー、風がけっこう強いですぅ。[n]髪の毛が乱れて……。",
-   "en": ""
+   "en": "Ugh, the wind is pretty strooong.[n]My hair's getting messed up...",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0328",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん、髪長いしね。[n]じっとしてて。俺が直すよ。",
-   "en": ""
+   "en": "Your hair is long, Mafuyu-chan.[n]Hold still. I'll fix it.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0341",
    "speaker": "杉崎鍵",
    "jp": "はい、これでいい？",
-   "en": ""
+   "en": "There, how's that?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0346",
    "speaker": "椎名真冬",
    "jp": "ありがとうございます、杉崎先輩！",
-   "en": ""
+   "en": "Thank you, Sugisaki-senpai!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0350",
    "speaker": "杉崎鍵",
    "jp": "どういたしまして。[n]風も出てきたし、そろそろ戻ろうか。",
-   "en": ""
+   "en": "You're welcome.[n]The wind's picking up, so let's head back.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0353",
    "speaker": "杉崎鍵",
    "jp": "日に当たることに慣れてないのに、[n]最初から長時間当たったら、[n]真冬ちゃん、疲れちゃいそうだし。",
-   "en": ""
+   "en": "You're not used to the sun, so[n]if you stay out too long right away,[n]you might get worn out, Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0357",
    "speaker": "椎名真冬",
    "jp": "そうですね。",
-   "en": ""
+   "en": "You're right.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0361",
    "speaker": "椎名真冬",
    "jp": "でも……。",
-   "en": ""
+   "en": "But...",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0364",
    "speaker": "杉崎鍵",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0376",
    "speaker": "椎名真冬",
    "jp": "ほんとうにいいお天気ですΩ",
-   "en": ""
+   "en": "The weather really is lovelyΩ",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0385",
    "speaker": "椎名真冬",
    "jp": "ひゃあっ！[n]い、いま胸を触ろうとしましたね！？[n]ひどいです先輩！",
-   "en": ""
+   "en": "Hyaah![n]Y-you just tried to touch my chest,[n]didn't you!? That's awful, Senpai!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0389",
    "speaker": "杉崎鍵",
    "jp": "ち、違うよ！！[n]木の葉がついてたから、[n]取ろうと思って……。",
-   "en": ""
+   "en": "N-no, I didn't!![n]There was a leaf on you,[n]so I was trying to get it...",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0396",
    "speaker": "椎名真冬",
    "jp": "先輩、そこは髪じゃないですよ？",
-   "en": ""
+   "en": "Senpai, that isn't my hair, you know?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0399",
    "speaker": "杉崎鍵",
    "jp": "え？[n]あ、ごめん。木の葉がついてたから、[n]取ろうと思って……。",
-   "en": ""
+   "en": "Huh?[n]Oh, sorry. There was a leaf on you,[n]so I was trying to get it...",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0405",
    "speaker": "椎名真冬",
    "jp": "木の葉？",
-   "en": ""
+   "en": "A leaf?",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0408",
    "speaker": "杉崎鍵",
    "jp": "うん、木の葉。",
-   "en": ""
+   "en": "Yeah, a leaf.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0411",
    "speaker": "杉崎鍵",
    "jp": "（……ということに、しておこう）",
-   "en": ""
+   "en": "(...Let's go with that.)",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0414",
    "speaker": "椎名真冬",
    "jp": "なんだ、そうだったんですか。[n]真冬はてっきり[n]セクハラかと思いました。",
-   "en": ""
+   "en": "Oh, so that's what it was.[n]Mafuyu was sure it was[n]sexual harassment.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0417",
    "speaker": "杉崎鍵",
    "jp": "まさか俺がセクハラなんて[n]するわけないよ！",
-   "en": ""
+   "en": "There's no way I'd ever[n]sexually harass anyone!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0421",
    "speaker": "椎名真冬",
    "jp": "そうですよね！",
-   "en": ""
+   "en": "Of course not!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0424",
    "speaker": "杉崎鍵",
    "jp": "う、うん！",
-   "en": ""
+   "en": "Y-yeah!",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0427",
    "speaker": "杉崎鍵",
    "jp": "（なんだろう……。[n]　真冬ちゃんの純粋な眼差しに、[n]　良心が……）",
-   "en": ""
+   "en": "(What is this...[n]Mafuyu-chan's innocent gaze[n]is stabbing my conscience...)",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0430",
    "speaker": "杉崎鍵",
    "jp": "ま、真冬ちゃん。[n]風の出てきたし、そろそろ戻ろうか。",
-   "en": ""
+   "en": "M-Mafuyu-chan.[n]The wind's picking up, so let's head back.",
+   "status": "done"
   },
   {
    "id": "Chara/23/01_3_000:0435",
    "speaker": "椎名真冬",
    "jp": "はいっ！",
-   "en": ""
+   "en": "Okay!",
+   "status": "done"
   }
  ]
 }

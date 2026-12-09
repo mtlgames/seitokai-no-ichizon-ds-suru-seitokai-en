@@ -5,571 +5,666 @@
    "id": "Chara/15/01_3_000:0019",
    "speaker": "杉崎鍵",
    "jp": "（ん？　あそこにいるのって……）",
-   "en": ""
+   "en": "(Hm? Isn't that...)",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0046",
    "speaker": "椎名深夏",
    "jp": "あれ、鍵？[n]どうしてここにいるんだ？",
-   "en": ""
+   "en": "Huh, Ken?[n]What're you doing here?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0049",
    "speaker": "杉崎鍵",
    "jp": "それはこっちのセリフだよ。[n]今日は運動部は休みだろ？",
-   "en": ""
+   "en": "I should be asking you that.[n]Sports clubs are off today, right?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0052",
    "speaker": "椎名深夏",
    "jp": "ああ。[n]だから少し体を動かそうと思って。",
-   "en": ""
+   "en": "Yeah.[n]So I figured I'd move around a bit.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0055",
    "speaker": "杉崎鍵",
    "jp": "なるほどな。[n]俺は放送機器のチェックに来たんだ。",
-   "en": ""
+   "en": "Makes sense.[n]I'm here to check the PA equipment.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0058",
    "speaker": "杉崎鍵",
    "jp": "全校集会の前に、確認しておいてって、[n]会長に言われてさ。",
-   "en": ""
+   "en": "The President told me to test it[n]before the all-school assembly.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0061",
    "speaker": "椎名深夏",
    "jp": "手伝おうか？",
-   "en": ""
+   "en": "Want a hand?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0064",
    "speaker": "杉崎鍵",
    "jp": "いや、いいよ。マイクに音が入るか、[n]チェックするだけだしな。[n]深夏はバスケの続きをしてくれ。",
-   "en": ""
+   "en": "Nah, I'm good. I just need to check[n]the mic picks up sound.[n]Go on with your basketball, Minatsu.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0068",
    "speaker": "椎名深夏",
    "jp": "そうか？　悪いな。",
-   "en": ""
+   "en": "Yeah? Thanks.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0081",
    "speaker": "杉崎鍵",
    "jp": "（えーっと、集会で使用するマイクは[n]　これか？　スイッチオン！）",
-   "en": ""
+   "en": "(Let's see, the mic for the assembly[n]is this one? Switch on!)",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0085",
    "speaker": "杉崎鍵",
    "jp": "あーあー、オホン……。",
-   "en": ""
+   "en": "Ah, ah, ahem...",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0089",
    "speaker": "杉崎鍵",
    "jp": "大好きだーーー！！！",
-   "en": ""
+   "en": "I love youuu!!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0092",
    "speaker": "杉崎鍵",
    "jp": "愛してるぞーー！！！",
-   "en": ""
+   "en": "You mean everything to meee!!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0095",
    "speaker": "椎名深夏",
    "jp": "こらっ、鍵ーーーーーー！！！！",
-   "en": ""
+   "en": "Hey, Keeennnn!!!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0104",
    "speaker": "杉崎鍵",
    "jp": "どうした、深夏。",
-   "en": ""
+   "en": "What's up, Minatsu?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0112",
    "speaker": "椎名深夏",
    "jp": "どうしたじゃない！！[n]なんだよ、今の！！",
-   "en": ""
+   "en": "Don't \"what's up\" me!![n]What the heck was that!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0115",
    "speaker": "杉崎鍵",
    "jp": "マイクテストだが？　なにか？",
-   "en": ""
+   "en": "A mic test. Problem?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0118",
    "speaker": "椎名深夏",
    "jp": "テストなら、なんで叫ぶ言葉が、[n]『大好きだー』なんだよ！！[n]そのチョイスはおかしいだろ！！",
-   "en": ""
+   "en": "If it's a test, why're you yelling[n]\"I love you\"!![n]That's a messed-up choice of words!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0121",
    "speaker": "杉崎鍵",
    "jp": "そうか？[n]俺はいつも言ってる言葉だぞ。",
-   "en": ""
+   "en": "Is it?[n]I say it all the time.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0124",
    "speaker": "杉崎鍵",
    "jp": "美少女に会ったときは、[n]まず最初に『好きだ！』[n]これ、我が信念！！",
-   "en": ""
+   "en": "When I meet a bishoujo, the first[n]thing I say is \"I love you!\"[n]That's my creed!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0127",
    "speaker": "椎名深夏",
    "jp": "軽薄を絵に描いたような信念だな！",
-   "en": ""
+   "en": "That's the shallowest creed ever!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0132",
    "speaker": "椎名深夏",
    "jp": "そのわりには、[n]あたしと初めて会ったときには、[n]言わなかったじゃねーか……。",
-   "en": ""
+   "en": "Funny, though...[n]When we first met,[n]you didn't say it to me...",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0136",
    "speaker": "杉崎鍵",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0140",
    "speaker": "椎名深夏",
    "jp": "い、いや、なんでもない！！",
-   "en": ""
+   "en": "N-No, never mind!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0143",
    "speaker": "杉崎鍵",
    "jp": "深夏、これは俺の個性だ。",
-   "en": ""
+   "en": "Minatsu, this is my personality.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0147",
    "speaker": "椎名深夏",
    "jp": "は？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0150",
    "speaker": "杉崎鍵",
    "jp": "俺がおまえと初めて会ったときに、[n]おまえ、言ったろ？",
-   "en": ""
+   "en": "When I first met you,[n]you said it, remember?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0164",
    "speaker": "椎名深夏",
    "jp": "『あたしみたいになりたいヤツが[n]　あたしを[n]　目指しているようじゃダメだ』",
-   "en": ""
+   "en": "\"Anybody who wants to be like me[n]is no good if all they're aiming for[n]is me.\"",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0167",
    "speaker": "椎名深夏",
    "jp": "『もっともっと上を、[n]　不可能を目指せ！』",
-   "en": ""
+   "en": "\"Aim higher and higher.[n]Aim for the impossible!\"",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0179",
    "speaker": "杉崎鍵",
    "jp": "あの一言、けっこうショックでさ。[n]それから俺は自分を磨こうと、[n]個性を身につけようと思ったんだ。",
-   "en": ""
+   "en": "That hit me pretty hard. After that,[n]I decided to polish myself up,[n]to get myself some personality.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0183",
    "speaker": "椎名深夏",
    "jp": "おまえ……。[n]そういうふうにあの言葉を、[n]受け取ったのか……。",
-   "en": ""
+   "en": "You...[n]So that's how you took[n]what I said...",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0186",
    "speaker": "杉崎鍵",
    "jp": "深夏？",
-   "en": ""
+   "en": "Minatsu?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0191",
    "speaker": "椎名深夏",
    "jp": "いや……。[n]でもさ、おまえが奮起して磨いた個性、[n]それが『好き』を連発ってどうなんだ？",
-   "en": ""
+   "en": "Nah... But the personality you worked[n]so hard on is spamming \"I love you\"?[n]What's up with that?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0195",
    "speaker": "椎名深夏",
    "jp": "それじゃ、単なる軽薄男だろ。",
-   "en": ""
+   "en": "That just makes you a sleazebag.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0198",
    "speaker": "杉崎鍵",
    "jp": "失敬な！！[n]俺は好きだから『好き』って、[n]言ってるんだ！！　真剣なんだよ！",
-   "en": ""
+   "en": "How rude!! I say \"I love you\"[n]because I love them!![n]I'm dead serious!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0202",
    "speaker": "椎名深夏",
    "jp": "どうだか。",
-   "en": ""
+   "en": "Yeah, sure.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0205",
    "speaker": "杉崎鍵",
    "jp": "好きだ、深夏。[n]初めて会ったときから。",
-   "en": ""
+   "en": "I love you, Minatsu.[n]Since the day we first met.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0210",
    "speaker": "椎名深夏",
    "jp": "っっ！！[n]なっ、なにを言い出すんだよ、おまえ！",
-   "en": ""
+   "en": "--!![n]Wh-What're you saying all of a sudden!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0214",
    "speaker": "杉崎鍵",
    "jp": "初めて会ったときは言えなかったから、[n]今言ってみることにしたんだ。[n]俺は真剣でまじめだぞ。",
-   "en": ""
+   "en": "I couldn't say it when we first met,[n]so I thought I'd try saying it now.[n]I'm being sincere and serious.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0217",
    "speaker": "椎名深夏",
    "jp": "ばっ、ばっかじゃねーの！？",
-   "en": ""
+   "en": "Y-You're such an idiot!?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0221",
    "speaker": "椎名深夏",
    "jp": "そ、それに、初めて会ったときからって[n]おまえは、あたしのなにを見て、[n]そう思ったんだよ！！",
-   "en": ""
+   "en": "A-And what about me made you think[n]that, huh!? \"Since we first met\"?[n]What'd you even see in me!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0224",
    "speaker": "杉崎鍵",
    "jp": "なにって……。",
-   "en": ""
+   "en": "What? Well...",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0239",
    "speaker": "椎名深夏",
    "jp": "髪？",
-   "en": ""
+   "en": "My hair?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0243",
    "speaker": "杉崎鍵",
    "jp": "ツインテールといえば、[n]ギャルゲではツンデレお嬢様が定番！！",
-   "en": ""
+   "en": "In dating sims, twin tails always[n]mean a tsundere rich girl!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0246",
    "speaker": "杉崎鍵",
    "jp": "しかぁし！！[n]深夏！　おまえは、それを覆している！[n]そこがいい！！",
-   "en": ""
+   "en": "Buuut!![n]Minatsu! You turn that on its head![n]That's what's great!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0250",
    "speaker": "椎名深夏",
    "jp": "そんなんで好きになるやつがいるか！",
-   "en": ""
+   "en": "Who falls for somebody over that!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0253",
    "speaker": "杉崎鍵",
    "jp": "ここにいる！！",
-   "en": ""
+   "en": "Right here!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0256",
    "speaker": "椎名深夏",
    "jp": "威張るな！！",
-   "en": ""
+   "en": "Don't brag about it!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0265",
    "speaker": "椎名深夏",
    "jp": "鍵……覚悟はいいか？",
-   "en": ""
+   "en": "Ken... You ready?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0269",
    "speaker": "杉崎鍵",
    "jp": "え？　なんの？",
-   "en": ""
+   "en": "Huh? For what?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0272",
    "speaker": "椎名深夏",
    "jp": "いや、覚悟もいらねーな。[n]意識できねえスピードで[n]あの世に送ってやるよ！！",
-   "en": ""
+   "en": "Nah, forget being ready. I'll send[n]you to the afterlife faster than[n]you can even notice!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0275",
    "speaker": "杉崎鍵",
    "jp": "ちょ、ちょちょちょ、ちょっと待て！[n]まだ何もしてないだろっ！！",
-   "en": ""
+   "en": "Wh-Wh-Whoa, whoa, wait a sec![n]I haven't done anything yet!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0278",
    "speaker": "椎名深夏",
    "jp": "どさくさまぎれにあたしの胸に[n]触ろうとしたのはわかってるんだ！",
-   "en": ""
+   "en": "I know you were gonna sneak a grope[n]while I was distracted!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0281",
    "speaker": "杉崎鍵",
    "jp": "だ、だって、おまえの制服の胸元に、[n]引きつけられない男がいると思うか！？",
-   "en": ""
+   "en": "B-But do you think any guy could resist[n]the chest of your uniform!?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0284",
    "speaker": "杉崎鍵",
    "jp": "その谷間の一本線！！[n]気にならない男子は、男を今すぐ[n]やめたほうがいいくらいだぞ！！",
-   "en": ""
+   "en": "That single line of cleavage!! Any guy[n]who isn't curious about it should quit[n]being a man right now!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0287",
    "speaker": "椎名深夏",
    "jp": "だ、だまれーーーーーっっ！！",
-   "en": ""
+   "en": "Sh-Shut uuuuup!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0290",
    "speaker": "杉崎鍵",
    "jp": "ぐはぁぁぁぁぁぁぁぁ…………。",
-   "en": ""
+   "en": "Gwahhhhhhhh.........",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0304",
    "speaker": "椎名深夏",
    "jp": "……で？",
-   "en": ""
+   "en": "...So?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0308",
    "speaker": "杉崎鍵",
    "jp": "『で？』って？",
-   "en": ""
+   "en": "\"So\" what?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0311",
    "speaker": "椎名深夏",
    "jp": "で？　なんでそこが好きなんだ？",
-   "en": ""
+   "en": "So? Why do you like that part?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0314",
    "speaker": "杉崎鍵",
    "jp": "……なんとなく？",
-   "en": ""
+   "en": "...No real reason?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0318",
    "speaker": "椎名深夏",
    "jp": "あたしに聞くな！！[n]なんとなくかよ！！",
-   "en": ""
+   "en": "Don't ask me!![n]No real reason!?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0325",
    "speaker": "椎名深夏",
    "jp": "まったく……。[n]おまえにまじめに聞いたのが[n]間違いだったよ。",
-   "en": ""
+   "en": "Geez...[n]I was dumb to expect[n]a serious answer from you.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0329",
    "speaker": "杉崎鍵",
    "jp": "俺はまじめに答えたつもりだがな……。[n]じゃあ、まじめに言うよ。",
-   "en": ""
+   "en": "I thought I answered seriously...[n]Fine, I'll say it seriously.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0333",
    "speaker": "椎名深夏",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0336",
    "speaker": "杉崎鍵",
    "jp": "深夏。俺は……。",
-   "en": ""
+   "en": "Minatsu. I...",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0339.c0",
    "kind": "choice",
    "jp": "深夏を幸せにしたい",
-   "en": ""
+   "en": "I want to make Minatsu happy",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0339.c1",
    "kind": "choice",
    "jp": "深夏に感謝してる",
-   "en": ""
+   "en": "I'm grateful to Minatsu",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0339.c2",
    "kind": "choice",
    "jp": "深夏がマイハーレムにほしい",
-   "en": ""
+   "en": "I want Minatsu in my harem",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0341",
    "speaker": "杉崎鍵",
    "jp": "深夏を幸せにしたいんだ。",
-   "en": ""
+   "en": "I want to make you happy, Minatsu.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0344",
    "speaker": "椎名深夏",
    "jp": "……まさか、ハーレムを作って、[n]幸せにするとか、言うんじゃないよな？",
-   "en": ""
+   "en": "...Don't tell me you're gonna say[n]you'll make me happy by building[n]a harem?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0347",
    "speaker": "杉崎鍵",
    "jp": "もちろん、そのつもりだ。",
-   "en": ""
+   "en": "Of course, that's the plan.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0352",
    "speaker": "椎名深夏",
    "jp": "まじめな顔して言うことか！！",
-   "en": ""
+   "en": "Is that something to say with[n]a straight face!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0359",
    "speaker": "杉崎鍵",
    "jp": "深夏に感謝しているんだ。",
-   "en": ""
+   "en": "I'm grateful to you, Minatsu.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0362",
    "speaker": "杉崎鍵",
    "jp": "深夏の一言があったから、[n]俺は変わることができた。[n]変わろうと思えた。",
-   "en": ""
+   "en": "Because of what you said, Minatsu,[n]I was able to change.[n]I actually wanted to change.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0365",
    "speaker": "杉崎鍵",
    "jp": "もっと上を目指そうと思えたから、[n]目標だった生徒会にも入れた。",
-   "en": ""
+   "en": "Because I wanted to aim higher,[n]I made it into the student council,[n]like I'd set out to.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0368",
    "speaker": "杉崎鍵",
    "jp": "深夏の一言があったから、[n]今の俺がいる。",
-   "en": ""
+   "en": "Because of what you said, Minatsu,[n]I'm who I am today.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0371",
    "speaker": "杉崎鍵",
    "jp": "ありがとな、深夏。",
-   "en": ""
+   "en": "Thanks, Minatsu.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0374",
    "speaker": "椎名深夏",
    "jp": "そうか……。",
-   "en": ""
+   "en": "I see...",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0378",
    "speaker": "椎名深夏",
    "jp": "あたしも、ありがとう。",
-   "en": ""
+   "en": "Thank you too.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0381",
    "speaker": "椎名深夏",
    "jp": "あのときの言葉が、[n]おまえの役にたてたなら、[n]あたしも嬉しいよ。",
-   "en": ""
+   "en": "If what I said back then[n]actually helped you out,[n]that makes me happy too.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0384",
    "speaker": "杉崎鍵",
    "jp": "……っと、そうだ。[n]深夏はバスケの途中だったよな。[n]俺は先に生徒会室に行ってるから。",
-   "en": ""
+   "en": "...Oh, right. You were in the middle[n]of basketball, Minatsu. I'll head[n]to the student council room first.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0389",
    "speaker": "椎名深夏",
    "jp": "うん。またあとでな。",
-   "en": ""
+   "en": "Yeah. See you later.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0407",
    "speaker": "杉崎鍵",
    "jp": "深夏がマイハーレムにほしいんだ。",
-   "en": ""
+   "en": "I want you in my harem, Minatsu.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0411",
    "speaker": "椎名深夏",
    "jp": "まじめなことを言うって、それか！？",
-   "en": ""
+   "en": "That's your serious answer!?",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0416",
    "speaker": "杉崎鍵",
    "jp": "俺は大まじめだ！！",
-   "en": ""
+   "en": "I'm dead serious!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0420",
    "speaker": "椎名深夏",
    "jp": "ああ、もう！！[n]タイムマシンがあるなら、おまえと[n]会ったときに戻って、矯正してぇ！！",
-   "en": ""
+   "en": "Argh, geez!! If I had a time machine,[n]I'd go back to when we met[n]and straighten you out!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0423",
    "speaker": "杉崎鍵",
    "jp": "それいいな！！[n]俺も戻って、深夏にコクる！！",
-   "en": ""
+   "en": "Ooh, nice one!![n]I'll go back too and confess[n]to Minatsu!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0427",
    "speaker": "椎名深夏",
    "jp": "いらねーよ！！",
-   "en": ""
+   "en": "Nobody wants that!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0430",
    "speaker": "杉崎鍵",
    "jp": "えーー！！",
-   "en": ""
+   "en": "Awww!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0433",
    "speaker": "椎名深夏",
    "jp": "『えーー！！』じゃない！！[n]てか、おまえはもう戻れ！！[n]あたしは身体を動かしたいんだ！",
-   "en": ""
+   "en": "Don't \"awww\" me!![n]Actually, just go back already!![n]I wanna move around!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0436",
    "speaker": "杉崎鍵",
    "jp": "じゃあ、俺が付き合ってやるよ！",
-   "en": ""
+   "en": "Then I'll keep you company!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0439",
    "speaker": "椎名深夏",
    "jp": "いらん！！[n]さっさと行けっ！！",
-   "en": ""
+   "en": "Don't need it!![n]Get outta here!!",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0442",
    "speaker": "杉崎鍵",
    "jp": "仕方ないなぁ。[n]じゃあ、またあとで。",
-   "en": ""
+   "en": "Oh, fine.[n]See you later, then.",
+   "status": "done"
   },
   {
    "id": "Chara/15/01_3_000:0447",
    "speaker": "椎名深夏",
    "jp": "ああ。",
-   "en": ""
+   "en": "Yeah.",
+   "status": "done"
   }
  ]
 }

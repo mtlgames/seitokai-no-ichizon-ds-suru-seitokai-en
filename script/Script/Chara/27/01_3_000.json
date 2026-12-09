@@ -5,805 +5,939 @@
    "id": "Chara/27/01_3_000:0020",
    "speaker": "真儀瑠紗鳥",
    "jp": "杉崎！",
-   "en": ""
+   "en": "Sugisaki!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0024",
    "speaker": "杉崎鍵",
    "jp": "あっ、真儀瑠先生……。",
-   "en": ""
+   "en": "Ah, Magiru-sensei...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0028",
    "speaker": "真儀瑠紗鳥",
    "jp": "ちょっと話が……ん？[n]どうした、厄介なのに[n]つかまったって顔だな。",
-   "en": ""
+   "en": "I need a word... Hm?[n]What's wrong? You look like you got[n]stuck with some pain in the neck.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0032",
    "speaker": "杉崎鍵",
    "jp": "そこまで思ってはいませんが、[n]美少女攻略に乗り出そうとして[n]ＰＣがフリーズした気分です。",
-   "en": ""
+   "en": "Not quite, but I feel like I set out[n]to win over the pretty girls[n]and my PC froze.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0037",
    "speaker": "真儀瑠紗鳥",
    "jp": "フン……ま、おまえの気持ちは[n]わからんでもないが……。",
-   "en": ""
+   "en": "Hmph... Well, I can't say[n]I don't get how you feel...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0042",
    "speaker": "真儀瑠紗鳥",
    "jp": "気ばかり焦っていては、[n]上手くいくものもいかないぞ？[n]少し私が手ほどきしてやろう。",
-   "en": ""
+   "en": "Rush it, and even things that'd work[n]won't. I'll give you a little[n]private instruction.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0045",
    "speaker": "杉崎鍵",
    "jp": "いいんですか？",
-   "en": ""
+   "en": "Really?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0049",
    "speaker": "真儀瑠紗鳥",
    "jp": "なにを遠慮することがある？",
-   "en": ""
+   "en": "What's there to hold back about?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0052",
    "speaker": "杉崎鍵",
    "jp": "いえ、あまりの幸運に驚いてるんです。[n]年上の経験豊富な女性の手ほどきなんて[n]男子たるもの、一度は夢に見るはず！",
-   "en": ""
+   "en": "No, I'm just stunned by my luck.[n]Lessons from an older, experienced woman:[n]every guy dreams of that at least once!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0055",
    "speaker": "杉崎鍵",
    "jp": "女教師イベントがこんなに早く…。[n]すげぇ、これがゲーム化ってやつか！",
-   "en": ""
+   "en": "The hot-teacher event, this early...[n]Wow, so this is what being a game means!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0060",
    "speaker": "真儀瑠紗鳥",
    "jp": "……杉崎、なにか勘違いしてないか？",
-   "en": ""
+   "en": "...Sugisaki, aren't you[n]misunderstanding something?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0064",
    "speaker": "杉崎鍵",
    "jp": "勘違いだなんてとんでもない！[n]ですが……あの、実は初めてなので、[n]やさしく……してねΩ",
-   "en": ""
+   "en": "Misunderstanding? Perish the thought![n]But... um, it's my first time, so...[n]be gentle with meΩ",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0068",
    "speaker": "真儀瑠紗鳥",
    "jp": "よし、ならば優しく[n]あの世に送ってやろう。",
-   "en": ""
+   "en": "Fine. Then I'll gently send you[n]to the next world.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0071",
    "speaker": "杉崎鍵",
    "jp": "そ、そんな……昇天だなんて、[n]先生、意外と古風な言い回しを[n]するんですねΩ",
-   "en": ""
+   "en": "S-sending me to heaven...?[n]Sensei, that's a surprisingly[n]old-fashioned way to put itΩ",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0075",
    "speaker": "真儀瑠紗鳥",
    "jp": "……一応、念のために言っておくが。",
-   "en": ""
+   "en": "...Just so we're clear, let me say this.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0078",
    "speaker": "杉崎鍵",
    "jp": "はい、なんでしょう？",
-   "en": ""
+   "en": "Yes, what is it?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0083",
    "speaker": "真儀瑠紗鳥",
    "jp": "私は攻略対象キャラじゃないからな。",
-   "en": ""
+   "en": "I'm not a romanceable character.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0087",
    "speaker": "杉崎鍵",
    "jp": "ええっ！？",
-   "en": ""
+   "en": "Whaaat!?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0090",
    "speaker": "真儀瑠紗鳥",
    "jp": "脇役にありがちな、[n]ちょっとエッチなイベントもナシだ。",
-   "en": ""
+   "en": "And none of those slightly naughty[n]events side characters usually get.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0093",
    "speaker": "杉崎鍵",
    "jp": "ええええっ！？",
-   "en": ""
+   "en": "Whaaaaaat!?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0098",
    "speaker": "真儀瑠紗鳥",
    "jp": "どうだ、残念だろう？",
-   "en": ""
+   "en": "Well? Disappointed, aren't you?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0102",
    "speaker": "杉崎鍵",
    "jp": "めちゃくちゃ残念です！",
-   "en": ""
+   "en": "Incredibly disappointed!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0107",
    "speaker": "真儀瑠紗鳥",
    "jp": "……ほう、そこまで残念がられると[n]少し嬉しいじゃないか。",
-   "en": ""
+   "en": "...Hoh. Seeing you that disappointed[n]makes me a little happy.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0111",
    "speaker": "真儀瑠紗鳥",
    "jp": "よし、気分がいいので、[n]放課後の時間の過ごし方を[n]レクチャーしてやろう。",
-   "en": ""
+   "en": "Right, I'm in a good mood, so I'll[n]give you a lecture on how to spend[n]your after-school time.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0114",
    "speaker": "杉崎鍵",
    "jp": "最初からそのつもりだったのでは…？",
-   "en": ""
+   "en": "Wasn't that your plan from the start...?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0119",
    "speaker": "真儀瑠紗鳥",
    "jp": "なんだ、聞きたくないのか？",
-   "en": ""
+   "en": "What, you don't want to hear it?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0123.c0",
    "kind": "choice",
    "jp": "聞きたいです",
-   "en": ""
+   "en": "I want to hear it",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0123.c1",
    "kind": "choice",
    "jp": "結構です",
-   "en": ""
+   "en": "No thanks",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0126",
    "speaker": "杉崎鍵",
    "jp": "聞きたいです。",
-   "en": ""
+   "en": "I want to hear it.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0130",
    "speaker": "真儀瑠紗鳥",
    "jp": "よーしよし、素直なヤツは[n]キライじゃないぞ。",
-   "en": ""
+   "en": "Good, good. I don't mind[n]a guy who does as he's told.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0133",
    "speaker": "杉崎鍵",
    "jp": "ああ、そのセリフ……[n]攻略対象ならきっとここで[n]好感度が上がるはずなのにっ！",
-   "en": ""
+   "en": "Ah, that line...[n]If you were romanceable, this is right[n]where your affection would go up!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0136",
    "speaker": "真儀瑠紗鳥",
    "jp": "そのとおりだ杉崎。[n]カンのいいヤツも先生は好きだぞ。",
-   "en": ""
+   "en": "Exactly, Sugisaki.[n]Sensei likes a sharp one too.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0139",
    "speaker": "杉崎鍵",
    "jp": "でも攻略対象じゃないんでしょう？",
-   "en": ""
+   "en": "But you're not romanceable, right?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0143",
    "speaker": "真儀瑠紗鳥",
    "jp": "ああ、だから私の好感度を[n]いくら上げようとしたところで[n]すべて無駄な努力だ。",
-   "en": ""
+   "en": "Right. So no matter how hard you[n]try to raise my affection,[n]it's all wasted effort.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0146",
    "speaker": "杉崎鍵",
    "jp": "うわぁ、言い切っちゃった。",
-   "en": ""
+   "en": "Wow, she said it flat out.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0150",
    "speaker": "真儀瑠紗鳥",
    "jp": "さておき……[n]さて、最初から話すぞ。",
-   "en": ""
+   "en": "Anyway...[n]let's start from the beginning.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0153",
    "speaker": "真儀瑠紗鳥",
    "jp": "まず、このゲームだが、[n]基本１週間を１単位として[n]時間が進行する。",
-   "en": ""
+   "en": "First, in this game,[n]time moves forward with one week[n]as the basic unit.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0156",
    "speaker": "真儀瑠紗鳥",
    "jp": "現在４月の第２週だが、[n]次は第３週といった具合だ。",
-   "en": ""
+   "en": "It's now the 2nd week of April,[n]next comes the 3rd week, and so on.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0159",
    "speaker": "杉崎鍵",
    "jp": "アニメのオンエアみたいですね。",
-   "en": ""
+   "en": "Like an anime's broadcast schedule.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0163",
    "speaker": "真儀瑠紗鳥",
    "jp": "そのとおり。[n]そしてその内容だが……。",
-   "en": ""
+   "en": "Exactly.[n]And as for what's in each week...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0167",
    "speaker": "真儀瑠紗鳥",
    "jp": "『放課後パート』と[n]『駄弁りパート』、そして[n]『議事録作成パート』に三分される。",
-   "en": ""
+   "en": "It splits into three:[n]the \"After-School Part,\" the[n]\"Chatter Part,\" and the \"Minutes Part.\"",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0170",
    "speaker": "真儀瑠紗鳥",
    "jp": "今、おまえがいるのは最初の[n]『放課後パート』というわけだ。[n]ここまではいいな？",
-   "en": ""
+   "en": "Right now you're in the first one,[n]the \"After-School Part.\"[n]With me so far?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0173",
    "speaker": "杉崎鍵",
    "jp": "はい。それで、その[n]『放課後パート』とは……？",
-   "en": ""
+   "en": "Yes. So, this[n]\"After-School Part\" is...?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0178",
    "speaker": "真儀瑠紗鳥",
    "jp": "慌てるな。今から解説する。",
-   "en": ""
+   "en": "Don't rush me. I'm explaining now.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0182",
    "speaker": "杉崎鍵",
    "jp": "すいません……。",
-   "en": ""
+   "en": "Sorry...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0186",
    "speaker": "真儀瑠紗鳥",
    "jp": "このパートは、[n]各キャラクターと交流を深めるものと[n]捉えていいだろう。",
-   "en": ""
+   "en": "Think of this part as the one[n]where you deepen your bonds[n]with each character.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0189",
    "speaker": "杉崎鍵",
    "jp": "ギャルゲによくあるシステムですね。",
-   "en": ""
+   "en": "The usual dating sim system, then.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0192",
    "speaker": "真儀瑠紗鳥",
    "jp": "その認識でほぼ間違いない。[n]お目当てのヒロインを追い掛け回し[n]好感度を上げるもよし……。",
-   "en": ""
+   "en": "That's about right.[n]Chase down the heroine you're after[n]and raise her affection...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0196",
    "speaker": "真儀瑠紗鳥",
    "jp": "私のような攻略対象外キャラとの[n]会話を楽しむもよし……。",
-   "en": ""
+   "en": "Or enjoy chatting with[n]non-romanceable characters like me...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0200",
    "speaker": "真儀瑠紗鳥",
    "jp": "場合によっては、新しい『二つ名』や[n]『杉崎提案』の議題を[n]入手できることもある。",
-   "en": ""
+   "en": "Sometimes you can even pick up[n]new \"epithets\" or topics[n]for \"Sugisaki Proposals.\"",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0204",
    "speaker": "杉崎鍵",
    "jp": "『二つ名』？[n]…もしかして上画面の『自称』って[n]ところにあるやつですか？",
-   "en": ""
+   "en": "\"Epithets\"?[n]...You mean the thing under[n]\"Self-styled\" on the top screen?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0207",
    "speaker": "真儀瑠紗鳥",
    "jp": "そうだ。[n]いわゆる「通り名」だな。",
-   "en": ""
+   "en": "Right.[n]The name you're known by.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0210",
    "speaker": "杉崎鍵",
    "jp": "えぇ～…[n]通り名なのに自称って…。",
-   "en": ""
+   "en": "Ehh...[n]A name I'm known by, but self-styled...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0214",
    "speaker": "真儀瑠紗鳥",
    "jp": "いいから聞け。[n]現在の『二つ名』一覧は放課後パートの[n]メニュー画面から確認できる。",
-   "en": ""
+   "en": "Just listen. You can check your current[n]list of \"epithets\" from the[n]After-School Part's menu screen.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0218",
    "speaker": "真儀瑠紗鳥",
    "jp": "おまえの行動次第で増えていくから、[n]コンプリートを目指して[n]色々試してみるんだな。",
-   "en": ""
+   "en": "They grow depending on what you do,[n]so try all sorts of things[n]and aim for a full set.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0223",
    "speaker": "杉崎鍵",
    "jp": "『二つ名』？[n]…もしかして上に表示されてる[n]「名無権兵」ってやつですか？",
-   "en": ""
+   "en": "\"Epithets\"?[n]...You mean that \"John Doe\"[n]shown up at the top?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0226",
    "speaker": "真儀瑠紗鳥",
    "jp": "そうだ。[n]いわゆる「通り名」だな。",
-   "en": ""
+   "en": "Right.[n]The name you're known by.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0229",
    "speaker": "杉崎鍵",
    "jp": "えぇ～…[n]通り名が名無権兵って…。",
-   "en": ""
+   "en": "Ehh...[n]The name I'm known by is John Doe...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0233",
    "speaker": "真儀瑠紗鳥",
    "jp": "いいから聞け。[n]現在の『二つ名』一覧は放課後パートの[n]メニュー画面から確認できる。",
-   "en": ""
+   "en": "Just listen. You can check your current[n]list of \"epithets\" from the[n]After-School Part's menu screen.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0237",
    "speaker": "真儀瑠紗鳥",
    "jp": "おまえの行動次第で増えていくから、[n]名無しさんを卒業したかったら[n]色々試してみるんだな。",
-   "en": ""
+   "en": "They grow depending on what you do,[n]so if you want to stop being John Doe,[n]try all sorts of things.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0242",
    "speaker": "杉崎鍵",
    "jp": "…分かりました。[n]そうだ、もうひとつの[n]『杉崎提案』とは…？",
-   "en": ""
+   "en": "...Understood.[n]Oh right, and the other thing,[n]the \"Sugisaki Proposal\"...?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0245",
    "speaker": "真儀瑠紗鳥",
    "jp": "それはおいおい説明してやる。[n]『駄弁りパート』と[n]『議事録作成パート』についてもな。",
-   "en": ""
+   "en": "I'll explain that in due time.[n]The \"Chatter Part\" and the[n]\"Minutes Part\" too.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0249",
    "speaker": "真儀瑠紗鳥",
    "jp": "ともあれ……。",
-   "en": ""
+   "en": "In any case...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0253",
    "speaker": "真儀瑠紗鳥",
    "jp": "この『放課後パート』での行動も[n]おまえが将来迎えるエンディングに[n]大きく関わっているのは間違いない。",
-   "en": ""
+   "en": "What you do in this \"After-School Part\"[n]will have a big say in the ending[n]you eventually reach. No doubt about it.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0257",
    "speaker": "真儀瑠紗鳥",
    "jp": "そういうわけだ。[n]せいぜい目当てのヒロインの[n]好感度アップに精進するんだな。",
-   "en": ""
+   "en": "That's the gist.[n]Work hard on raising the affection[n]of the heroine you're after.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0260",
    "speaker": "杉崎鍵",
    "jp": "待ってください！[n]その……好感度というのは[n]どうすればわかるんです？",
-   "en": ""
+   "en": "Wait![n]Um... how do I tell how much[n]affection someone has?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0265",
    "speaker": "真儀瑠紗鳥",
    "jp": "そんなの、相手をひと目見れば[n]わかるだろう？",
-   "en": ""
+   "en": "Can't you tell with[n]one look at her?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0269",
    "speaker": "杉崎鍵",
    "jp": "わかりません！",
-   "en": ""
+   "en": "No, I can't!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0273",
    "speaker": "真儀瑠紗鳥",
    "jp": "そうか……そうだったな。[n]『眼』を持たぬものには[n]わかるまい……。",
-   "en": ""
+   "en": "I see... Of course.[n]Those without \"the Eye\"[n]could never understand...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0276",
    "speaker": "杉崎鍵",
    "jp": "おっと、ここにきてなんですか[n]その中二設定は？",
-   "en": ""
+   "en": "Whoa, what's with the edgelord[n]backstory all of a sudden?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0280",
    "speaker": "真儀瑠紗鳥",
    "jp": "冗談だ。[n]実は、既におまえの懐に[n]しのばせてある。",
-   "en": ""
+   "en": "Kidding.[n]Actually, I've already slipped it[n]into your pocket.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0283",
    "speaker": "杉崎鍵",
    "jp": "ふところ…？[n]……あっ！　もしかして！？",
-   "en": ""
+   "en": "My pocket...?[n]...Ah! Don't tell me!?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0307",
    "speaker": "杉崎鍵",
    "jp": "コレ、真儀瑠先生の[n]仕業だったんですか！",
-   "en": ""
+   "en": "So this was your doing,[n]Magiru-sensei!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0310",
    "speaker": "杉崎鍵",
    "jp": "てっきり謎の美[c:03]少女[c:02]からの[n]贈り物かと思って、[n]大事に取っておいたのに…。",
-   "en": ""
+   "en": "I was sure it was a gift from[n]a mysterious pretty [c:03]girl[c:02],[n]so I'd been treasuring it...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0314",
    "speaker": "真儀瑠紗鳥",
    "jp": "……いい度胸じゃないか杉崎。[n]返せ。[n]今すぐ返せ。",
-   "en": ""
+   "en": "...You've got some nerve, Sugisaki.[n]Give it back.[n]Give it back right now.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0318",
    "speaker": "杉崎鍵",
    "jp": "と、ところで！[n]コレはもしかして、[n]対象の強さが測れる『アレ』ですか？",
-   "en": ""
+   "en": "B-by the way![n]Is this, by any chance, \"that thing\"[n]that reads your opponent's power level?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0321",
    "speaker": "真儀瑠紗鳥",
    "jp": "…いや、測れるのは強さじゃない。[n]これは好感度測定機、[n]通称『ハーレムビジョン』だ。",
-   "en": ""
+   "en": "...No, it doesn't read power levels.[n]It's an affection meter, better[n]known as the \"Harem Vision.\"",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0324",
    "speaker": "真儀瑠紗鳥",
    "jp": "いつ、どこでも、[n]攻略対象の好感度を確認できる[n]スグレモノだ。",
-   "en": ""
+   "en": "A nifty gadget that shows you[n]a romanceable girl's affection[n]anytime, anywhere.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0327",
    "speaker": "杉崎鍵",
    "jp": "なんと！",
-   "en": ""
+   "en": "No way!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0330",
    "speaker": "真儀瑠紗鳥",
    "jp": "ちょっと使ってみろ。",
-   "en": ""
+   "en": "Go on, try it.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0370",
    "speaker": "杉崎鍵",
    "jp": "おお！[n]見事に誰もデレていないっ！",
-   "en": ""
+   "en": "Whoa![n]Not a single one of them is[n]warming up to me!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0373",
    "speaker": "真儀瑠紗鳥",
    "jp": "それが現実だ、受け入れろ。",
-   "en": ""
+   "en": "That's reality. Accept it.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0376",
    "speaker": "杉崎鍵",
    "jp": "あれ？[n]生徒会メンバー以外の女の子たちが[n]見当たりませんが……ということは？",
-   "en": ""
+   "en": "Huh?[n]I don't see any girls other than[n]the council members... Does that mean?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0380",
    "speaker": "真儀瑠紗鳥",
    "jp": "それが現実だ、受け入れろ。",
-   "en": ""
+   "en": "That's reality. Accept it.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0383",
    "speaker": "杉崎鍵",
    "jp": "攻略対象外なんですね……[n]け、けど、こんなスゴイものを、[n]なぜ俺に？",
-   "en": ""
+   "en": "So they're not romanceable...[n]B-but why give something[n]this amazing to me?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0387",
    "speaker": "真儀瑠紗鳥",
    "jp": "ゲームの仕様だ。",
-   "en": ""
+   "en": "It's a game feature.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0390",
    "speaker": "杉崎鍵",
    "jp": "ああ、仕様ですか……。[n]とはいえ、これは便利ですね！",
-   "en": ""
+   "en": "Ah, a feature, huh...[n]Still, this is really handy!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0395",
    "speaker": "真儀瑠紗鳥",
    "jp": "……ほう…。[n]ならば更に便利にしてやろうか？",
-   "en": ""
+   "en": "...Hoh...[n]Then shall I make it even handier?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0399",
    "speaker": "杉崎鍵",
    "jp": "ホントですか！？",
-   "en": ""
+   "en": "Really!?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0402",
    "speaker": "真儀瑠紗鳥",
    "jp": "ああ。",
-   "en": ""
+   "en": "Yeah.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0407",
    "speaker": "真儀瑠紗鳥",
    "jp": "特別に、放課後パートの[n]メニュー画面からしか[n]使えなくしてやる。",
-   "en": ""
+   "en": "As a special favor, I'll make it[n]usable only from the[n]After-School Part's menu screen.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0411",
    "speaker": "杉崎鍵",
    "jp": "……え、えええええええええっ！？",
-   "en": ""
+   "en": "...Wh-whaaaaaaaaaaat!?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0414",
    "speaker": "真儀瑠紗鳥",
    "jp": "[c:03]美少女[c:02]からの特別な贈り物だ。[n]ありがたく受け取ってくれ。",
-   "en": ""
+   "en": "A special gift from a pretty [c:03]girl[c:02].[n]Accept it with gratitude.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0417",
    "speaker": "杉崎鍵",
    "jp": "そ、そんなぁ…。",
-   "en": ""
+   "en": "N-no way...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0420",
    "speaker": "杉崎鍵",
    "jp": "…でもまぁ、[n]何も無いよりはマシ、か…。",
-   "en": ""
+   "en": "...Well, I guess it beats[n]having nothing...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0424",
    "speaker": "真儀瑠紗鳥",
    "jp": "そうだぞ。[n]おまえはゲーム化ならではの[n]恩恵に与ってるんだ。",
-   "en": ""
+   "en": "That's right.[n]You're enjoying perks you only get[n]because this became a game.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0427",
    "speaker": "真儀瑠紗鳥",
    "jp": "ここまでしてやって、[n]狙いのあの娘が落とせない、なんて[n]苦情は一切受け付けないからな。",
-   "en": ""
+   "en": "After all I've done, I won't take[n]a single complaint about how you[n]couldn't win over the girl you wanted.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0430",
    "speaker": "真儀瑠紗鳥",
    "jp": "ひとまず以上だ。",
-   "en": ""
+   "en": "That's all for now.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0433",
    "speaker": "杉崎鍵",
    "jp": "…はい！[n]ありがとうございました！",
-   "en": ""
+   "en": "...Yes, ma'am![n]Thank you very much!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0438",
    "speaker": "杉崎鍵",
    "jp": "結構です。",
-   "en": ""
+   "en": "No thanks.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0442",
    "speaker": "真儀瑠紗鳥",
    "jp": "……なんだ、[n]もう要領はわかってるのか？",
-   "en": ""
+   "en": "......What,[n]you already know the drill?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0445",
    "speaker": "真儀瑠紗鳥",
    "jp": "それともアレか、[n]攻略対象外の私なんぞ[n]相手にしてられんと言うのか。",
-   "en": ""
+   "en": "Or is it that you can't be bothered[n]with an unromanceable[n]woman like me?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0448",
    "speaker": "真儀瑠紗鳥",
    "jp": "いやむしろ、このあたりも[n]どうせスキップして[n]飛ばされてるんだろうな……。",
-   "en": ""
+   "en": "No, more likely this whole bit[n]is getting skipped anyway,[n]isn't it...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0451",
    "speaker": "杉崎鍵",
    "jp": "多分その通りですが、[n]気を落とさないでください。",
-   "en": ""
+   "en": "That's probably true,[n]but please don't feel down.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0456",
    "speaker": "真儀瑠紗鳥",
    "jp": "そうだな……とりあえず腹いせに、[n]『アレ』の使用可能箇所を[n]放課後パートに限定しておいてやる。",
-   "en": ""
+   "en": "Right... For now, out of spite,[n]I'll make \"that thing\" usable[n]only in the After-School Part.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0460",
    "speaker": "杉崎鍵",
    "jp": "ええええええええええっ！？",
-   "en": ""
+   "en": "Whaaaaaaaaaaaat!?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0463",
    "speaker": "真儀瑠紗鳥",
    "jp": "無いよりはマシだろう？[n]贅沢を言うんじゃない。",
-   "en": ""
+   "en": "Beats having nothing, doesn't it?[n]Don't get greedy.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0466",
    "speaker": "杉崎鍵",
    "jp": "ま、まぁ、そうですね…。[n]ありがとうございます……。",
-   "en": ""
+   "en": "W-well, I suppose so...[n]Thank you very much...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0471",
    "speaker": "真儀瑠紗鳥",
    "jp": "……ああそれから、[n]おまえ、プロローグで[n]紹介端折ったヤツがいるだろう？",
-   "en": ""
+   "en": "...Oh, and also,[n]there's a guy whose introduction[n]you skipped in the prologue, right?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0474",
    "speaker": "杉崎鍵",
    "jp": "……あー、あいつですか。[n]必要でしたか？",
-   "en": ""
+   "en": "...Ahh, that one.[n]Was it really necessary?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0477",
    "speaker": "真儀瑠紗鳥",
    "jp": "一応このゲームの登場人物だからな。[n]今さっき教室にいたから、[n]いい機会だ、紹介しとけよ。",
-   "en": ""
+   "en": "They're in this game's cast, after all.[n]I just saw them in the classroom.[n]Good chance. Go introduce them.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0480",
    "speaker": "杉崎鍵",
    "jp": "わかりました。",
-   "en": ""
+   "en": "Understood.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0484",
    "speaker": "真儀瑠紗鳥",
    "jp": "では、また会おう。",
-   "en": ""
+   "en": "Well then, see you around.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0501",
    "speaker": "杉崎鍵",
    "jp": "よう。[n]なにしてんだ、こんな時間まで。",
-   "en": ""
+   "en": "Hey.[n]What're you doing here this late?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0510",
    "speaker": "宇宙巡",
    "jp": "見てのとおり、ただの掃除当番よ。[n]ちょうど終わったところだけど。",
-   "en": ""
+   "en": "Cleaning duty, obviously.[n]I just finished, actually.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0514",
    "speaker": "",
    "jp": "……っと、普通に会話を始めてたけど[n]原作を知らない諸君には[n]彼女は初めてだったな。",
-   "en": ""
+   "en": "...Whoops, I started chatting like normal,[n]but those of you who don't know the[n]original are meeting her for the first time.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0517",
    "speaker": "",
    "jp": "コイツはクラスメイトの[n]宇宙巡。[n]冗談のようだが本名だ。",
-   "en": ""
+   "en": "This is my classmate,[n]Meguru Uchu.[n]Sounds like a joke, but it's her real name.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0520",
    "speaker": "",
    "jp": "『星野巡』という芸名で活動している[n]現役アイドルでもある。",
-   "en": ""
+   "en": "She's also a working idol,[n]active under the stage name[n]\"Meguru Hoshino.\"",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0523",
    "speaker": "",
    "jp": "容姿は認めざるをえないのだが……[n]性格があまりにアレなので、[n]生徒会に当選したことはない。",
-   "en": ""
+   "en": "I have to admit her looks are great...[n]but her personality is so out there[n]she's never been voted onto the council.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0528",
    "speaker": "宇宙巡",
    "jp": "（もしかして私の帰りを待って……）",
-   "en": ""
+   "en": "(Could he have been waiting[n]for me to finish...?)",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0532",
    "speaker": "杉崎鍵",
    "jp": "おう、そのとおりだ。",
-   "en": ""
+   "en": "Yep, that's right.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0535",
    "speaker": "宇宙巡",
    "jp": "ホントに！？",
-   "en": ""
+   "en": "Really!?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0538",
    "speaker": "杉崎鍵",
    "jp": "なぜそこで喜ぶ？",
-   "en": ""
+   "en": "Why does that make you happy?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0542",
    "speaker": "宇宙巡",
    "jp": "だってそれって……。[n]そういう意味でしょ？",
-   "en": ""
+   "en": "Well, because that means...[n]You know what it means, right?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0546",
    "speaker": "杉崎鍵",
    "jp": "……よくわからんが。[n]忘れ物とおまえとは[n]まったく関係ないぞ？",
-   "en": ""
+   "en": "...Not really.[n]The thing I forgot has nothing[n]to do with you, you know?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0551",
    "speaker": "宇宙巡",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0555",
    "speaker": "杉崎鍵",
    "jp": "すまん、[n]なんだかわからんが一応謝っておく。",
-   "en": ""
+   "en": "Sorry.[n]No idea what for, but I'll apologize anyway.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0560",
    "speaker": "宇宙巡",
    "jp": "……もうっ！[n]杉崎のバカ！",
-   "en": ""
+   "en": "...Ugh, geez![n]Sugisaki, you idiot!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0573",
    "speaker": "杉崎鍵",
    "jp": "ぐはっ！",
-   "en": ""
+   "en": "Gwah!",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0583",
    "speaker": "杉崎鍵",
    "jp": "素直に謝ったのに……[n]相変わらずワケのわからんヤツだ……。",
-   "en": ""
+   "en": "I apologized like a good boy...[n]She makes no sense, as usual...",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0586",
    "speaker": "",
    "jp": "と、こんな調子で、[n]巡にはいつも理不尽に[n]殴られたりしている。",
-   "en": ""
+   "en": "And that's how it goes:[n]Meguru's always hitting me[n]for no good reason.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0589",
    "speaker": "",
    "jp": "そのくせ、やたら絡んできたりして……[n]うん、ヤツの行動だけは[n]本気で理解できん。",
-   "en": ""
+   "en": "And yet she keeps clinging to me...[n]Yeah, her behavior is the one thing[n]I truly can't figure out.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0596",
    "speaker": "",
    "jp": "……っと、そうそう、[n]同じクラスに巡の弟の守もいるんだが、[n]今回は登場しないようだ。",
-   "en": ""
+   "en": "...Oh, right. Meguru's little brother[n]Mamoru is in our class too,[n]but he doesn't seem to show up this time.",
+   "status": "done"
   },
   {
    "id": "Chara/27/01_3_000:0599",
    "speaker": "",
    "jp": "普段からなにかと残念なヤツだが、[n]出番すらないとは……。[n]守らしいといえばらしいけどな。",
-   "en": ""
+   "en": "He's always kind of a letdown,[n]but not even getting a scene...[n]Then again, that's so very Mamoru.",
+   "status": "done"
   }
  ]
 }

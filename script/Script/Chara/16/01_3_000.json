@@ -5,427 +5,498 @@
    "id": "Chara/16/01_3_000:0014",
    "speaker": "杉崎鍵",
    "jp": "（確か、こっちに来たと……）",
-   "en": ""
+   "en": "(I'm pretty sure she came this way...)",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0032",
    "speaker": "杉崎鍵",
    "jp": "（……いた）",
-   "en": ""
+   "en": "(...There she is.)",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0035",
    "speaker": "杉崎鍵",
    "jp": "深夏。",
-   "en": ""
+   "en": "Minatsu.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0040",
    "speaker": "椎名深夏",
    "jp": "ん？　なんだ、鍵か。[n]どうかしたのか？",
-   "en": ""
+   "en": "Hm? Oh, it's you, Ken.[n]Something up?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0043",
    "speaker": "杉崎鍵",
    "jp": "どうかしてるのは、そっちだろ？",
-   "en": ""
+   "en": "Something's up with you, isn't it?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0047",
    "speaker": "椎名深夏",
    "jp": "え？　あたし？",
-   "en": ""
+   "en": "Huh? Me?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0050",
    "speaker": "杉崎鍵",
    "jp": "今日一日、どこか上の空だったぞ。[n]なにかあったのか？",
-   "en": ""
+   "en": "You've been off in the clouds[n]all day. Did something happen?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0054",
    "speaker": "椎名深夏",
    "jp": "別に。なんもねーよ。",
-   "en": ""
+   "en": "Not really. It's nothin'.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0057",
    "speaker": "杉崎鍵",
    "jp": "なんにもなくないだろ。[n]今日のおまえはどこか変だ。[n]俺が気付かないとでも思ったのか？",
-   "en": ""
+   "en": "It's not nothing.[n]You've been off all day today.[n]You think I wouldn't notice?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0062",
    "speaker": "椎名深夏",
    "jp": "…………。",
-   "en": ""
+   "en": ".........",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0066",
    "speaker": "杉崎鍵",
    "jp": "深夏？",
-   "en": ""
+   "en": "Minatsu?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0070",
    "speaker": "椎名深夏",
    "jp": "あたしと真冬が転校するって話は[n]前にしたよな？",
-   "en": ""
+   "en": "I told you before that Mafuyu[n]and I are transferring, right?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0073",
    "speaker": "杉崎鍵",
    "jp": "……ああ。[n]来年の春、だったな？",
-   "en": ""
+   "en": "...Yeah.[n]Next spring, wasn't it?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0076",
    "speaker": "杉崎鍵",
    "jp": "春からは内地の人、か…。",
-   "en": ""
+   "en": "Off to the mainland come spring, huh...",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0080",
    "speaker": "椎名深夏",
    "jp": "まぁな。[n]母さんの再婚相手が内地の人だからな。",
-   "en": ""
+   "en": "Pretty much.[n]Mom's new husband lives on the mainland.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0083",
    "speaker": "杉崎鍵",
    "jp": "決めたんだよな？",
-   "en": ""
+   "en": "You've made up your mind, right?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0086",
    "speaker": "椎名深夏",
    "jp": "ああ。[n]みんなの前で言ったとおりだ。",
-   "en": ""
+   "en": "Yeah.[n]Just like I said in front of everyone.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0089",
    "speaker": "杉崎鍵",
    "jp": "おまえのことだから、[n]一度決めたことは変えないんだよな。",
-   "en": ""
+   "en": "Knowing you, once you decide[n]something, you don't change it.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0093",
    "speaker": "椎名深夏",
    "jp": "まぁ、な……。",
-   "en": ""
+   "en": "Well... yeah...",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0096",
    "speaker": "杉崎鍵",
    "jp": "でもさ、おまえたち二人だけで、[n]残るっていう選択肢はなかったのか？[n]高校生ならそれくらい……。",
-   "en": ""
+   "en": "But couldn't you two have just[n]stayed here by yourselves? You're[n]high schoolers, that's not too much...",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0101",
    "speaker": "椎名深夏",
    "jp": "それでもっ！[n]……あたしが一緒に行きたいんだ。",
-   "en": ""
+   "en": "Even so![n]...I'm the one who wants to go with her.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0104",
    "speaker": "杉崎鍵",
    "jp": "そう言ってたよな……。",
-   "en": ""
+   "en": "That's what you said...",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0108",
    "speaker": "椎名深夏",
    "jp": "そう、あたしが。",
-   "en": ""
+   "en": "Right. Me.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0111",
    "speaker": "杉崎鍵",
    "jp": "本当に行っちまうんだな…。",
-   "en": ""
+   "en": "So you're really leaving...",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0114",
    "speaker": "椎名深夏",
    "jp": "ああ…。",
-   "en": ""
+   "en": "Yeah...",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0117",
    "speaker": "杉崎鍵",
    "jp": "………深夏、引越しのときは、[n]俺を呼べよ？",
-   "en": ""
+   "en": ".........Minatsu, when you move,[n]call me, okay?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0122",
    "speaker": "椎名深夏",
    "jp": "な、なんだよ、急に…。",
-   "en": ""
+   "en": "Wh-What's this all of a sudden...",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0126",
    "speaker": "杉崎鍵",
    "jp": "男手がないと[n]引越しのときはなにかと大変だろ？",
-   "en": ""
+   "en": "Moving's a real pain without[n]a guy around to help, right?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0129",
    "speaker": "杉崎鍵",
    "jp": "それに、これからは遠距離恋愛だし、[n]改めて、香澄さんに[n]挨拶をしとかないと……。",
-   "en": ""
+   "en": "Plus, it'll be a long-distance[n]relationship from here on, so I'll have[n]to properly greet Kasumi-san again...",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0146",
    "speaker": "椎名深夏",
    "jp": "全力でお断りだ！",
-   "en": ""
+   "en": "I refuse with all my might!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0149",
    "speaker": "杉崎鍵",
    "jp": "痛ぇっ！　なんだよ、照れるなよ。[n]あ、挨拶なら大丈夫だぞ？[n]もう、ちゃんと考えてある。",
-   "en": ""
+   "en": "Ow! What, don't be shy.[n]Oh, don't worry about the greeting.[n]I've already got it all planned out.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0152",
    "speaker": "杉崎鍵",
    "jp": "お嬢さんは僕が責任を持って[n]幸せにしてみせます！",
-   "en": ""
+   "en": "I promise to take responsibility[n]and make your daughter happy!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0167",
    "speaker": "椎名深夏",
    "jp": "なんで、おまえはそうなんだ！",
-   "en": ""
+   "en": "Why are you always like this!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0170",
    "speaker": "杉崎鍵",
    "jp": "ぐぇっ！[n]…て、照れなくてもいいんだぞ、深夏！",
-   "en": ""
+   "en": "Gweh![n]...Y-You don't have to be shy, Minatsu!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0173",
    "speaker": "杉崎鍵",
    "jp": "もしかしてアレか？　深夏がいない間に[n]俺が、他のみんなと仲良くなるのが[n]嫌なんだな？　わかるぞ！",
-   "en": ""
+   "en": "Or is it that? You don't want me getting[n]close to the others while you're gone,[n]right, Minatsu? I totally get it!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0176",
    "speaker": "杉崎鍵",
    "jp": "嫉妬かぁ。[n]深夏も案外かわいいところあるな。",
-   "en": ""
+   "en": "Jealousy, huh. Turns out[n]Minatsu's got a cute side after all.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0192",
    "speaker": "椎名深夏",
    "jp": "だから違うって言ってるだろー！",
-   "en": ""
+   "en": "I keep tellin' you that's not it!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0196",
    "speaker": "杉崎鍵",
    "jp": "ぐはっ…！！",
-   "en": ""
+   "en": "Gwah...!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0208",
    "speaker": "椎名深夏",
    "jp": "………はぁはぁ。[n]ちくしょう……。こんなくだらない[n]やりとりからオサラバできて万々歳だ。",
-   "en": ""
+   "en": ".........*pant, pant*. Dammit... I'll be[n]glad to say goodbye to this kinda[n]stupid back-and-forth. Hooray.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0219",
    "speaker": "杉崎鍵",
    "jp": "深夏、おまえ本当は……。",
-   "en": ""
+   "en": "Minatsu, you actually...",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0223",
    "speaker": "椎名深夏",
    "jp": "うるさいっ！[n]あたしはもう決めたんだ！",
-   "en": ""
+   "en": "Shut up![n]I've already made up my mind!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0226",
    "speaker": "杉崎鍵",
    "jp": "そう……だよな……。",
-   "en": ""
+   "en": "Yeah... I guess you have...",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0229",
    "speaker": "杉崎鍵",
    "jp": "（内地で家族と新しい暮らしを……。[n]　それで深夏の悩みが減るのなら……）",
-   "en": ""
+   "en": "(A new life with her family on the[n]mainland... If that means fewer[n]worries for Minatsu...)",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0232",
    "speaker": "杉崎鍵",
    "jp": "（いや違う！！[n]　そんなのただの建前だっ！[n]　俺自身の本当の願いは！！）",
-   "en": ""
+   "en": "(No, that's wrong!![n]That's just a front![n]What I really want is...!!)",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0235",
    "speaker": "杉崎鍵",
    "jp": "深夏！！",
-   "en": ""
+   "en": "Minatsu!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0239",
    "speaker": "椎名深夏",
    "jp": "なんだよ？",
-   "en": ""
+   "en": "What?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0242",
    "speaker": "杉崎鍵",
    "jp": "深夏、俺は！！",
-   "en": ""
+   "en": "Minatsu, I...!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0245.c0",
    "kind": "choice",
    "jp": "おまえと離れたくない！！",
-   "en": ""
+   "en": "I don't want to be apart!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0245.c1",
    "kind": "choice",
    "jp": "おまえと離れたくない！！",
-   "en": ""
+   "en": "I don't want to be apart!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0245.c2",
    "kind": "choice",
    "jp": "おまえと離れたくない！！",
-   "en": ""
+   "en": "I don't want to be apart!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0256",
    "speaker": "椎名深夏",
    "jp": "なんだ、その選択肢！？",
-   "en": ""
+   "en": "What's with those choices!?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0259",
    "speaker": "杉崎鍵",
    "jp": "うおっ、そこに突っ込むなよ！！[n]一応、選択肢は俺の脳内の話に[n]なっているんだから！！",
-   "en": ""
+   "en": "Whoa, don't call that out!![n]The choices are supposed to be[n]happening inside my head!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0263",
    "speaker": "椎名深夏",
    "jp": "それでも突っ込まずにはいられねーよ！",
-   "en": ""
+   "en": "I still can't help callin' it out!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0266",
    "speaker": "杉崎鍵",
    "jp": "仕方ないだろ！！[n]俺の正直な気持ちはこれしか[n]なかったんだから！！",
-   "en": ""
+   "en": "I couldn't help it!![n]That was the only honest feeling[n]I had!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0269",
    "speaker": "椎名深夏",
    "jp": "だったら、選択肢の必要ねえだろ！？",
-   "en": ""
+   "en": "Then you didn't need choices, did you!?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0272",
    "speaker": "杉崎鍵",
    "jp": "だがあえて、ここで選択肢を用いれば、[n]俺の思いのたけが伝わるというもの！！",
-   "en": ""
+   "en": "But by deliberately using choices here,[n]I convey the full depth of my feelings!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0275",
    "speaker": "杉崎鍵",
    "jp": "しかもこの種の選択肢は、[n]ギャルゲ界に伝わる、[n]伝説的選択肢なんだぞ！！",
-   "en": ""
+   "en": "Plus, this kind of choice is[n]a legendary choice passed down[n]through the dating sim world!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0280",
    "speaker": "椎名深夏",
    "jp": "知るかっ！！[n]おまえといると、余計な知識ばっかり[n]身につくっ！！",
-   "en": ""
+   "en": "Like I care!![n]Hangin' around you, all I learn[n]is useless junk!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0284",
    "speaker": "杉崎鍵",
    "jp": "お得じゃないか！！[n]ますます俺と離れられなくなっただろ？",
-   "en": ""
+   "en": "What a bargain!![n]Now you can't bear to be apart[n]from me even more, right?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0288",
    "speaker": "椎名深夏",
    "jp": "ならんわ！！",
-   "en": ""
+   "en": "Like hell!!",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0293",
    "speaker": "椎名深夏",
    "jp": "……たく、おまえってやつは……。[n]ほんと、鍵と話してると、[n]全然シリアスにならねーな。",
-   "en": ""
+   "en": "...Geez, you... Seriously, talking[n]with you, Ken, nothing ever[n]gets serious, huh.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0297",
    "speaker": "椎名深夏",
    "jp": "引っ越しのこと、[n]まだちょっと引っかかってたけど、[n]なんか吹っ切れたよ。",
-   "en": ""
+   "en": "The move was still kinda[n]bugging me, but I feel like[n]I got past it now.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0300",
    "speaker": "杉崎鍵",
    "jp": "そ、そうか……。",
-   "en": ""
+   "en": "O-Oh, yeah...?",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0303",
    "speaker": "椎名深夏",
    "jp": "じゃ、あたしは先に生徒会室に[n]行ってるから。",
-   "en": ""
+   "en": "Well, I'm heading on ahead to the[n]student council room.",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0306",
    "speaker": "杉崎鍵",
    "jp": "ああ……。",
-   "en": ""
+   "en": "Yeah...",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0314",
    "speaker": "杉崎鍵",
    "jp": "（深夏が引っ越し……。[n]　来年の春…だったな……）",
-   "en": ""
+   "en": "(Minatsu's moving...[n]Next spring... right...)",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0317",
    "speaker": "杉崎鍵",
    "jp": "（俺たちが三年生になると、[n]　もう深夏はこの学園にいない…）",
-   "en": ""
+   "en": "(When we become third-years,[n]Minatsu won't be at this school[n]anymore...)",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0320",
    "speaker": "杉崎鍵",
    "jp": "（深夏がいなくなったら……）",
-   "en": ""
+   "en": "(If Minatsu's gone...)",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0323",
    "speaker": "杉崎鍵",
    "jp": "（だめだ！！[n]　全然想像できないし、[n]　想像したくもない！！）",
-   "en": ""
+   "en": "(No!![n]I can't even imagine it,[n]and I don't want to!!)",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0326",
    "speaker": "杉崎鍵",
    "jp": "（とりあえず、今はこのことは[n]　自分の中にしまっておこう）",
-   "en": ""
+   "en": "(For now, I'll keep this[n]to myself.)",
+   "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0329",
    "speaker": "杉崎鍵",
    "jp": "（さ、俺も生徒会室に行くか。[n]　春までは、今までと同じ、[n]　生徒会なんだからな……）",
-   "en": ""
+   "en": "(Well, I'd better head to the student[n]council room too. Until spring, it's[n]the same student council as always...)",
+   "status": "done"
   }
  ]
 }

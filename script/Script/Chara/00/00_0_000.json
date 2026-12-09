@@ -5,115 +5,134 @@
    "id": "Chara/00/00_0_000:0002",
    "speaker": "",
    "jp": "えんとりぽいんと前[n]これはキャラスクリプト０番です",
-   "en": ""
+   "en": "Before the entry point[n]This is chara script No. 0",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0006.c0",
    "kind": "choice",
    "jp": "１こめ：週開始画面呼び出し",
-   "en": ""
+   "en": "1: Call week start screen",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0006.c1",
    "kind": "choice",
    "jp": "２こめ：週開始ｄ２ｍ呼び出し",
-   "en": ""
+   "en": "2: Call week start d2m",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0006.c2",
    "kind": "choice",
    "jp": "３こめ（ぶんき）",
-   "en": ""
+   "en": "3 (branch)",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0008",
    "speaker": "",
    "jp": "１こめのメッセージです",
-   "en": ""
+   "en": "This is message 1",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0015",
    "speaker": "",
    "jp": "２こめのメッセージです",
-   "en": ""
+   "en": "This is message 2",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0022",
    "speaker": "",
    "jp": "３こめのメッセージです[n]つまりぶんきです",
-   "en": ""
+   "en": "This is message 3[n]In other words, a branch",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0025.c0",
    "kind": "choice",
    "jp": "４こめ：生徒会室呼出",
-   "en": ""
+   "en": "4: Student council room",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0025.c1",
    "kind": "choice",
    "jp": "５こめ（ぶんき）",
-   "en": ""
+   "en": "5 (branch)",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0025.c2",
    "kind": "choice",
    "jp": "６こめ：生徒会室ｄ２ｍ呼出",
-   "en": ""
+   "en": "6: Student council room d2m",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0027",
    "speaker": "",
    "jp": "４こめのメッセージです",
-   "en": ""
+   "en": "This is message 4",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0030",
    "speaker": "",
    "jp": "４こめのメッセージです[n]４こめのメッセージです[n]４こめのメッセージです",
-   "en": ""
+   "en": "This is message 4[n]This is message 4[n]This is message 4",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0037",
    "speaker": "",
    "jp": "５こめのメッセージです[n]つまりぶんきです",
-   "en": ""
+   "en": "This is message 5[n]In other words, a branch",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0040",
    "speaker": "",
    "jp": "まじでぶんきです",
-   "en": ""
+   "en": "Seriously, it's a branch",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0043.c0",
    "kind": "choice",
    "jp": "７こめ：議題ｄ２ｍ呼出",
-   "en": ""
+   "en": "7: Call topic d2m",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0043.c1",
    "kind": "choice",
    "jp": "もどる",
-   "en": ""
+   "en": "Back",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0043.c2",
    "kind": "choice",
    "jp": "おわる",
-   "en": ""
+   "en": "Quit",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0045",
    "speaker": "",
    "jp": "６こめのメッセージです",
-   "en": ""
+   "en": "This is message 6",
+   "status": "done"
   },
   {
    "id": "Chara/00/00_0_000:0052",
    "speaker": "",
    "jp": "７こめのメッセージです",
-   "en": ""
+   "en": "This is message 7",
+   "status": "done"
   }
  ]
 }

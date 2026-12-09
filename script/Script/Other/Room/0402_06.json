@@ -5,367 +5,428 @@
    "id": "Other/Room/0402_06:0017",
    "speaker": "桜野くりむ",
    "jp": "ほら、みんな遠慮せずに[n]バンバン意見を出してよ。",
-   "en": ""
+   "en": "Come on, everyone, don't hold back![n]Throw out ideas left and right!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0021",
    "speaker": "杉崎鍵",
    "jp": "会長はないんですか？",
-   "en": ""
+   "en": "Don't you have any, President?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0026",
    "speaker": "桜野くりむ",
    "jp": "……う～。",
-   "en": ""
+   "en": "......Nnngh.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0030",
    "speaker": "杉崎鍵",
    "jp": "いえ、なんでもないです！[n]一般生徒の統制の件ですよね！",
-   "en": ""
+   "en": "No, never mind![n]It's about keeping the regular[n]students in line, right!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0041",
    "speaker": "椎名深夏",
    "jp": "なぁ会長さん。それって要するに、[n]あたしたちのやることに、[n]誰も文句が言えなきゃいいんだよな？",
-   "en": ""
+   "en": "Hey, Prez. Basically, you just want[n]nobody to be able to complain[n]about what we do, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0046",
    "speaker": "桜野くりむ",
    "jp": "……ま、まぁ、[n]そういうことになるかしら？",
-   "en": ""
+   "en": "...W-well, I guess[n]that's what it comes to?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0051",
    "speaker": "椎名深夏",
    "jp": "だったら話は簡単だよ。[n]こう、文句のあるヤツはかかって来い！[n]的な。",
-   "en": ""
+   "en": "Then it's easy![n]Like, \"Anybody got a problem?[n]Come at me!\" Y'know?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0056",
    "speaker": "桜野くりむ",
    "jp": "却下。",
-   "en": ""
+   "en": "Rejected.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0061",
    "speaker": "椎名深夏",
    "jp": "ええーっ？",
-   "en": ""
+   "en": "Whaaat?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0066",
    "speaker": "桜野くりむ",
    "jp": "コブシで解決なんてのは、[n]漫画の中だけにしとこうよ。[n]暴力反対。",
-   "en": ""
+   "en": "Settling things with fists is only[n]for manga, okay?[n]Violence is bad.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0070",
    "speaker": "椎名深夏",
    "jp": "ちぇーっ。",
-   "en": ""
+   "en": "Tch.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0073",
    "speaker": "杉崎鍵",
    "jp": "いや、当然だろ。",
-   "en": ""
+   "en": "Well, obviously.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0078",
    "speaker": "紅葉知弦",
    "jp": "そう、暴力は暴力を産むだけよ。[n]私もアカちゃんに同意だわ。",
-   "en": ""
+   "en": "Exactly. Violence only breeds[n]violence. I agree with Aka-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0083",
    "speaker": "桜野くりむ",
    "jp": "知弦はなんかないの？[n]知弦が会長だったら、どうやって[n]この学園を取り仕切る？",
-   "en": ""
+   "en": "Chizuru, don't you have anything?[n]If you were president, how would[n]you run this academy?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0088",
    "speaker": "紅葉知弦",
    "jp": "私？[n]会長の器じゃないわよ。",
-   "en": ""
+   "en": "Me?[n]I'm not president material.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0093",
    "speaker": "桜野くりむ",
    "jp": "じゃなくて。",
-   "en": ""
+   "en": "That's not the point.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0098",
    "speaker": "紅葉知弦",
    "jp": "そうねぇ……[n]まず、罰則強化かしら？",
-   "en": ""
+   "en": "Let me see...[n]Tougher punishments first, I suppose?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0102",
    "speaker": "杉崎鍵",
    "jp": "いきなりですか？",
-   "en": ""
+   "en": "Right off the bat?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0106",
    "speaker": "紅葉知弦",
    "jp": "そのうえで成立する[n]規律というものもあるわ。[n]言ってしまえば……恐怖政治？",
-   "en": ""
+   "en": "Some discipline can only exist[n]on that footing. You could call it...[n]a reign of terror?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0110",
    "speaker": "桜野くりむ",
    "jp": "却下。",
-   "en": ""
+   "en": "Rejected.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0115",
    "speaker": "紅葉知弦",
    "jp": "ええ～っ？",
-   "en": ""
+   "en": "Awww~?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0120",
    "speaker": "桜野くりむ",
    "jp": "そんなの楽しくない！",
-   "en": ""
+   "en": "That's no fun at all!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0125",
    "speaker": "紅葉知弦",
    "jp": "そうね、ウン。[n]アカちゃんの言うとおりよ。",
-   "en": ""
+   "en": "You're right, mm-hm.[n]Aka-chan is absolutely right.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0129",
    "speaker": "杉崎鍵",
    "jp": "（知弦さん、[n]　マトモに考える気ないだろ……）",
-   "en": ""
+   "en": "(Chizuru-san, you're not even[n]trying to take this seriously...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0134",
    "speaker": "紅葉知弦",
    "jp": "…………。",
-   "en": ""
+   "en": "..........",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0138",
    "speaker": "杉崎鍵",
    "jp": "……ッ！",
-   "en": ""
+   "en": "...!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0144",
    "speaker": "杉崎鍵",
    "jp": "（な、なんだ……思考を読まれた？[n]　……そ、そうか、[n]　これが恐怖政治の本質かっ！）",
-   "en": ""
+   "en": "(Wh-what...? Did she read my mind?[n]...I-I get it now, so this is[n]the true face of a reign of terror!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0149",
    "speaker": "桜野くりむ",
    "jp": "……じゃあ、真冬ちゃんは？",
-   "en": ""
+   "en": "......Then what about you, Mafuyu-chan?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0159",
    "speaker": "椎名真冬",
    "jp": "そうですね……[n]真冬は、ネット上にコミュニティを[n]作ったらいいと思います。",
-   "en": ""
+   "en": "Let me see... Mafuyu thinks[n]we should make an online[n]community.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0165",
    "speaker": "桜野くりむ",
    "jp": "あっ、それいいんじゃない？",
-   "en": ""
+   "en": "Ooh, isn't that a good one?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0170",
    "speaker": "桜野くりむ",
    "jp": "ネットなら、一般生徒と[n]直に意見交換できるし……。",
-   "en": ""
+   "en": "Online, we could swap opinions[n]with the regular students directly...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0174",
    "speaker": "桜野くりむ",
    "jp": "文句がある生徒には、[n]直接相手してあげられるもの！",
-   "en": ""
+   "en": "And I could take on any student[n]who complains, one on one!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0177",
    "speaker": "杉崎鍵",
    "jp": "それって、ネットバトル？",
-   "en": ""
+   "en": "So, like, an internet flame war?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0182",
    "speaker": "椎名真冬",
    "jp": "真冬、それ得意ですよ！",
-   "en": ""
+   "en": "Mafuyu's really good at those!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0186",
    "speaker": "杉崎鍵",
    "jp": "ええっ、自慢できること？",
-   "en": ""
+   "en": "Whoa, is that something to brag about?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0189",
    "speaker": "椎名真冬",
    "jp": "それに、こちらは相手の[n]個人情報を握ってますから、[n]負ける要素なんてありませんよ！",
-   "en": ""
+   "en": "Besides, we'd have their personal[n]information, so there's no way[n]we could lose!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0192",
    "speaker": "杉崎鍵",
    "jp": "いや、それ犯罪だから！[n]っていうか、相手もこちらのこと[n]ある程度把握してるだろうし！",
-   "en": ""
+   "en": "No, that's a crime![n]Besides, they'd know a fair bit[n]about us too!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0197",
    "speaker": "椎名真冬",
    "jp": "ダメですかぁ？",
-   "en": ""
+   "en": "That's no goood?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0202",
    "speaker": "杉崎鍵",
    "jp": "ダメダメ！[n]ほら、会長も残念そうな顔しない！",
-   "en": ""
+   "en": "No good, no good![n]Come on, President, don't look[n]so disappointed either!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0212",
    "speaker": "桜野くりむ",
    "jp": "だってぇ……[n]じゃあもういいよ、なにもしなーい！",
-   "en": ""
+   "en": "But...[n]Fine, forget it! I'm not doing[n]anything at aaall!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0215",
    "speaker": "杉崎鍵",
    "jp": "おっと、それこそまさに[n]俺の意見ですよ、会長。",
-   "en": ""
+   "en": "Oh ho, that's exactly[n]my opinion, President.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0220",
    "speaker": "桜野くりむ",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0224",
    "speaker": "杉崎鍵",
    "jp": "会長は、もうすでに[n]選挙でみんなに選ばれてるんですよ。",
-   "en": ""
+   "en": "President, you've already been[n]chosen by everyone in the election.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0227",
    "speaker": "杉崎鍵",
    "jp": "つまり、信用されてるわけです。[n]言うこと聞かないヤツの方が[n]この学園では異端なんです。",
-   "en": ""
+   "en": "That means they trust you. Anyone[n]who won't listen to you is the odd[n]one out at this academy.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0230",
    "speaker": "杉崎鍵",
    "jp": "そんな連中がいたとして、[n]周りが黙っちゃいませんよ。[n]少なくとも、俺が！",
-   "en": ""
+   "en": "Even if there were people like that,[n]everyone else wouldn't stay quiet.[n]Me least of all!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0235",
    "speaker": "桜野くりむ",
    "jp": "杉崎……。",
-   "en": ""
+   "en": "Sugisaki......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0239",
    "speaker": "杉崎鍵",
    "jp": "だから、会長は特に[n]なにもしなくていいんです。[n]みんな言うこと聞いてくれますから。",
-   "en": ""
+   "en": "So you don't really have to[n]do anything, President.[n]Everyone will listen to you.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0243",
    "speaker": "桜野くりむ",
    "jp": "じゃあ……ジュース買ってきて、[n]オレンジね。",
-   "en": ""
+   "en": "Then... go buy me a juice.[n]Orange.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0246",
    "speaker": "杉崎鍵",
    "jp": "……はい？",
-   "en": ""
+   "en": "......Come again?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0251",
    "speaker": "桜野くりむ",
    "jp": "だめぇ～？",
-   "en": ""
+   "en": "Pleeease~?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0255",
    "speaker": "杉崎鍵",
    "jp": "うはっ、なんたる萌え！[n]行ってきます！[n]すぐ行ってきます！",
-   "en": ""
+   "en": "Gwah, the sheer moe of it![n]I'm going![n]I'm going right now!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0260",
    "speaker": "紅葉知弦",
    "jp": "あ、私ストレートティー。",
-   "en": ""
+   "en": "Oh, straight tea for me.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0266",
    "speaker": "椎名深夏",
    "jp": "あたしはサイダー頼む。",
-   "en": ""
+   "en": "Get me a cider.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0272",
    "speaker": "椎名真冬",
    "jp": "まっ、真冬は……りんごで！",
-   "en": ""
+   "en": "M-Mafuyu wants... apple, please!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0276",
    "speaker": "杉崎鍵",
    "jp": "かしこまりましたー！[n]少々お待ちをっ！",
-   "en": ""
+   "en": "Coming right up![n]Just a moment, please!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0291",
    "speaker": "杉崎鍵",
    "jp": "……あれっ？[n]こんなオチ？",
-   "en": ""
+   "en": "......Huh?[n]That's the punchline?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0302",
    "speaker": "真儀瑠紗鳥",
    "jp": "ああ、そんなオチだ。",
-   "en": ""
+   "en": "Yep, that's the punchline.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0306",
    "speaker": "杉崎鍵",
    "jp": "……先生、今日は[n]出番多いですね。",
-   "en": ""
+   "en": "......Sensei, you're getting[n]a lot of screen time today.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0310",
    "speaker": "真儀瑠紗鳥",
    "jp": "失礼な。[n]このあとの『議事録作成』パートを[n]教えてやろうと思って来たのに。",
-   "en": ""
+   "en": "How rude. I came to teach you about[n]the \"Minutes\" Part coming up next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0313.c0",
    "kind": "choice",
    "jp": "教えて下さい",
-   "en": ""
+   "en": "Please teach me",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0313.c1",
    "kind": "choice",
    "jp": "もう知ってます",
-   "en": ""
+   "en": "I know already",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0315",

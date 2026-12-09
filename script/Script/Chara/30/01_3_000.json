@@ -5,85 +5,99 @@
    "id": "Chara/30/01_3_000:0020",
    "speaker": "真儀瑠紗鳥",
    "jp": "杉崎！　緊急事態だ！",
-   "en": ""
+   "en": "Sugisaki! It's an emergency!",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0024",
    "speaker": "杉崎鍵",
    "jp": "……はい？",
-   "en": ""
+   "en": "......Yes?",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0028",
    "speaker": "真儀瑠紗鳥",
    "jp": "……なんだその腑抜けた返事は？[n]緊急事態だと言ってるだろう！",
-   "en": ""
+   "en": "...What's with that limp answer?[n]I said it's an emergency!",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0032",
    "speaker": "杉崎鍵",
    "jp": "いえ、またいつものパターンかと。",
-   "en": ""
+   "en": "No, I just figured it was[n]the usual routine again.",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0037",
    "speaker": "真儀瑠紗鳥",
    "jp": "ずいぶん生意気な口を[n]叩くようになったじゃないか。[n]私もナメられたものだ。",
-   "en": ""
+   "en": "You've gotten pretty mouthy, haven't you?[n]Looks like I'm being taken lightly.",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0041",
    "speaker": "杉崎鍵",
    "jp": "自業自得という四字熟語を[n]プレゼントしましょう。",
-   "en": ""
+   "en": "Allow me to present you[n]with a little phrase:[n]\"You brought it on yourself.\"",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0045",
    "speaker": "真儀瑠紗鳥",
    "jp": "ほほう、その言葉、[n]そっくり返してやろうか？",
-   "en": ""
+   "en": "Hoho, shall I hand that phrase[n]right back to you?",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0048",
    "speaker": "杉崎鍵",
    "jp": "……なんです？",
-   "en": ""
+   "en": "......Meaning?",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0052",
    "speaker": "真儀瑠紗鳥",
    "jp": "というわけで、今日から１ヶ月ばかり[n]例の好感度計測機器は[n]一切稼動しなくなります。",
-   "en": ""
+   "en": "And so, for about a month from today,[n]the affection meter in question[n]will not be working at all.",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0055",
    "speaker": "杉崎鍵",
    "jp": "……えええっ！",
-   "en": ""
+   "en": "......Whaaat!",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0060",
    "speaker": "真儀瑠紗鳥",
    "jp": "自業自得だ、ハハハハハ！[n]今ごろプレイヤーのみなさんは[n]さぞおまえにブチ切れてるだろうな！",
-   "en": ""
+   "en": "You brought it on yourself, hahahaha![n]I bet the players are all[n]furious with you right now!",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0064",
    "speaker": "真儀瑠紗鳥",
    "jp": "ではまた会おう！",
-   "en": ""
+   "en": "Until next time!",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0100",
    "speaker": "杉崎鍵",
    "jp": "うわー、マジだ！",
-   "en": ""
+   "en": "Whoa, it's for real!",
+   "status": "done"
   },
   {
    "id": "Chara/30/01_3_000:0103",
    "speaker": "杉崎鍵",
    "jp": "っていうか……その前に先生は、[n]なにがしたくて出てきたんだ？",
-   "en": ""
+   "en": "Actually... before that, what did[n]Sensei even show up here to do?",
+   "status": "done"
   }
  ]
 }

@@ -4,20 +4,22 @@
   {
    "id": "arm9:0B1CF8",
    "jp": "データを書けませんでした。[n]電源を切って、カードを差込み直してください",
-   "en": "",
+   "en": "Could not write the data.[n]Turn off the power and reinsert the card.",
    "bytes": 69,
    "ptrs": [
     "02F2CC"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0B1D40",
    "jp": "バックアップメモリの初期化中です",
-   "en": "",
+   "en": "Initializing backup memory...",
    "bytes": 32,
    "ptrs": [
     "02F2D0"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0B1D64",
@@ -31,56 +33,62 @@
   {
    "id": "arm9:0B1DE0",
    "jp": "データを読めませんでした。[n]電源を切って、カードを差込み直してください",
-   "en": "",
+   "en": "Could not read the data.[n]Turn off the power and reinsert the card.",
    "bytes": 69,
    "ptrs": [
     "02F900"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0B20EC",
    "jp": "設定が反映されませんでした。[n]電源をお切りになり、[n]カードを差込み直してください。",
-   "en": "",
+   "en": "Settings could not be applied.[n]Please turn off the power[n]and reinsert the card.",
    "bytes": 80,
    "ptrs": [
     "0B2004"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0B2458",
    "jp": "杉崎チャプターが追加されました",
-   "en": "",
+   "en": "Sugisaki Chapter added!",
    "bytes": 30,
    "ptrs": [
     "0339AC"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0B2478",
    "jp": "碧陽美少女ファイルが追加されました",
-   "en": "",
+   "en": "Hekiyou Beauty File added!",
    "bytes": 34,
    "ptrs": [
     "033A1C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0B249C",
    "jp": "データを書けませんでした。[n]電源を切って、カードを差込み直してください",
-   "en": "",
+   "en": "Could not write the data.[n]Turn off the power and reinsert the card.",
    "bytes": 69,
    "ptrs": [
     "033FA0"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0B24E4",
    "jp": "データを読めませんでした。[n]電源を切って、カードを差込み直してください",
-   "en": "",
+   "en": "Could not read the data.[n]Turn off the power and reinsert the card.",
    "bytes": 69,
    "ptrs": [
     "033FA4"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0B9E1C",
@@ -175,704 +183,782 @@
   {
    "id": "arm9:0BABA4",
    "jp": "選択肢",
-   "en": "",
+   "en": "Choices",
    "bytes": 6,
    "ptrs": [
     "076688"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BD440",
    "jp": "データを書けませんでした。[n]電源を切って、カードを差込み直してください",
-   "en": "",
+   "en": "Could not write the data.[n]Turn off the power and reinsert the card.",
    "bytes": 69,
    "ptrs": [
     "089B20"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDCF0",
    "jp": "一方通行",
-   "en": "",
+   "en": "One-Way Street",
    "bytes": 8,
    "ptrs": [
     "0BE80C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDCFC",
    "jp": "春夏秋冬",
-   "en": "",
+   "en": "Four Seasons",
    "bytes": 8,
    "ptrs": [
     "0BE84C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD08",
    "jp": "花顔雪膚",
-   "en": "",
+   "en": "Snow-White Beauty",
    "bytes": 8,
    "ptrs": [
     "0BE848"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD14",
    "jp": "自画自賛",
-   "en": "",
+   "en": "Self-Admirer",
    "bytes": 8,
    "ptrs": [
     "0BE830"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD20",
    "jp": "女男女王",
-   "en": "",
+   "en": "Tomboy Queen",
    "bytes": 8,
    "ptrs": [
     "0BE854"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD2C",
    "jp": "名無権兵",
-   "en": "",
+   "en": "John Doe",
    "bytes": 8,
    "ptrs": [
     "0BE808"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD38",
    "jp": "遊戯名人",
-   "en": "",
+   "en": "Game Master",
    "bytes": 8,
    "ptrs": [
     "0BE818"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD44",
    "jp": "八方美人",
-   "en": "",
+   "en": "People-Pleaser",
    "bytes": 8,
    "ptrs": [
     "0BE820"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD50",
    "jp": "楚囚南冠",
-   "en": "",
+   "en": "Homesick Captive",
    "bytes": 8,
    "ptrs": [
     "0BE810"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD5C",
    "jp": "一触即発",
-   "en": "",
+   "en": "Hair Trigger",
    "bytes": 8,
    "ptrs": [
     "0BE814"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD68",
    "jp": "誇大妄想",
-   "en": "",
+   "en": "Megalomaniac",
    "bytes": 8,
    "ptrs": [
     "0BE824"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD74",
    "jp": "空空寂寂",
-   "en": "",
+   "en": "Utter Emptiness",
    "bytes": 8,
    "ptrs": [
     "0BE834"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD80",
    "jp": "純情可憐",
-   "en": "",
+   "en": "Pure and Lovely",
    "bytes": 8,
    "ptrs": [
     "0BE838"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD8C",
    "jp": "光彩陸離",
-   "en": "",
+   "en": "Dazzling Radiance",
    "bytes": 8,
    "ptrs": [
     "0BE840"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDD98",
    "jp": "天真爛漫",
-   "en": "",
+   "en": "Carefree Innocent",
    "bytes": 8,
    "ptrs": [
     "0BE83C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDDA4",
    "jp": "永久不変",
-   "en": "",
+   "en": "Forever Unchanged",
    "bytes": 8,
    "ptrs": [
     "0BE850"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDDB0",
    "jp": "行雲流水",
-   "en": "",
+   "en": "Go With the Flow",
    "bytes": 8,
    "ptrs": [
     "0BE828"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDDBC",
    "jp": "落筆点蠅",
-   "en": "",
+   "en": "Happy Accident",
    "bytes": 8,
    "ptrs": [
     "0BE82C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDDC8",
    "jp": "実事求是",
-   "en": "",
+   "en": "Facts First",
    "bytes": 8,
    "ptrs": [
     "0BE81C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDDD4",
    "jp": "鏡花風月",
-   "en": "",
+   "en": "Moon in a Mirror",
    "bytes": 8,
    "ptrs": [
     "0BE844"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDDFC",
    "jp": "復讐するは、我にあり",
-   "en": "",
+   "en": "Vengeance is mine!",
    "bytes": 20,
    "ptrs": [
     "0BE914"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDE14",
    "jp": "継続こそ力なりぃっ！",
-   "en": "",
+   "en": "Persistence is powerrr!",
    "bytes": 20,
    "ptrs": [
     "0BE8EC"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDE2C",
    "jp": "物語は永遠に続くのよ！",
-   "en": "",
+   "en": "Stories go on forever!",
    "bytes": 22,
    "ptrs": [
     "0BE96C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDE44",
    "jp": "生活の基盤は食！　食なのよ！",
-   "en": "",
+   "en": "Life is built on food! FOOD, I tell you!",
    "bytes": 28,
    "ptrs": [
     "0BE8F8"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDE64",
    "jp": "お金は天下の回りものなのよ！",
-   "en": "",
+   "en": "Money comes and goes, you know!",
    "bytes": 28,
    "ptrs": [
     "0BE92C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDE84",
    "jp": "真実は、いつだって一つなのよ！",
-   "en": "",
+   "en": "One truth always prevails!",
    "bytes": 30,
    "ptrs": [
     "0BE950"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDEA4",
    "jp": "優しさは、時に残酷なものなのよ！",
-   "en": "",
+   "en": "Kindness can sometimes be cruel!",
    "bytes": 32,
    "ptrs": [
     "0BE930"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDEC8",
    "jp": "（時には沈黙の美学を追究せよ！）",
-   "en": "",
+   "en": "(Sometimes, pursue the beauty of silence!)",
    "bytes": 32,
    "ptrs": [
     "0BE948"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDEEC",
    "jp": "事件に大きいも小さいもないのよ！",
-   "en": "",
+   "en": "No incident is too big or too small!",
    "bytes": 32,
    "ptrs": [
     "0BE900"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BDFE8",
    "jp": "人は常に前を向いて歩くべきなのよ！",
-   "en": "",
+   "en": "People should always walk facing forward!",
    "bytes": 34,
    "ptrs": [
     "0BE908"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE030",
    "jp": "頭で書くんじゃないの！　心で描くのよ！",
-   "en": "",
+   "en": "Don't write with your head! Draw with your heart!",
    "bytes": 38,
    "ptrs": [
     "0BE8CC"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE058",
    "jp": "私達人間には、無限の可能性があるのよ！",
-   "en": "",
+   "en": "We humans have infinite potential!",
    "bytes": 38,
    "ptrs": [
     "0BE910"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE080",
    "jp": "何事も、見かけで判断してはいけないのよ！",
-   "en": "",
+   "en": "Never judge anything by its appearance!",
    "bytes": 40,
    "ptrs": [
     "0BE8FC"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE0AC",
    "jp": "個性を磨くことこそが、成功への近道なのよ！",
-   "en": "",
+   "en": "Polishing your individuality is the shortcut to success!",
    "bytes": 42,
    "ptrs": [
     "0BE928"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE0D8",
    "jp": "一生懸命働いてこそ、得られるものもあるのよ！",
-   "en": "",
+   "en": "Some things you only get by working your hardest!",
    "bytes": 44,
    "ptrs": [
     "0BE938"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE108",
    "jp": "未来の楽しみを見つけてこそ、人生は輝くのよ！",
-   "en": "",
+   "en": "Life only shines once you find something to look forward to!",
    "bytes": 44,
    "ptrs": [
     "0BE93C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE138",
    "jp": "常に進化していくことこそが、人間の力なのよ！",
-   "en": "",
+   "en": "Always evolving: that is the power of humankind!",
    "bytes": 44,
    "ptrs": [
     "0BE95C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE168",
    "jp": "子を想う親の愛情こそ、真に美しいものなのよ！",
-   "en": "",
+   "en": "A parent's love for their child is what's truly beautiful!",
    "bytes": 44,
    "ptrs": [
     "0BE904"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE198",
    "jp": "祭りの後こそ、気を引き締めなきゃいけないのよ！",
-   "en": "",
+   "en": "It's right after the festival that you have to stay sharp!",
    "bytes": 46,
    "ptrs": [
     "0BE940"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE1C8",
    "jp": "想いを伝えたいなら、言葉にしなきゃ駄目なのよ！",
-   "en": "",
+   "en": "If you want to share your feelings, you have to put them into words!",
    "bytes": 46,
    "ptrs": [
     "0BE958"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE1F8",
    "jp": "友情という絆ほど、硬く、美しいものはないのよ！",
-   "en": "",
+   "en": "Nothing is as strong or as beautiful as the bonds of friendship!",
    "bytes": 46,
    "ptrs": [
     "0BE8E4"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE228",
    "jp": "力を伴わない正義は、真の正義とは呼べないのよ！",
-   "en": "",
+   "en": "Justice without power can't be called true justice!",
    "bytes": 46,
    "ptrs": [
     "0BE8D8"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE258",
    "jp": "自分自身を信じなさい！　さすれば道は開かれん！",
-   "en": "",
+   "en": "Believe in yourself! And lo, the way shall open!",
    "bytes": 46,
    "ptrs": [
     "0BE8E8"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE288",
    "jp": "人生やり直すのに、遅すぎることなんてないのよ！",
-   "en": "",
+   "en": "It's never too late to start your life over!",
    "bytes": 46,
    "ptrs": [
     "0BE8BC"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE2B8",
    "jp": "過去の失敗を糧にしてこそ、我々は前に進めるのよ！",
-   "en": "",
+   "en": "Only by learning from past failures can we move forward!",
    "bytes": 48,
    "ptrs": [
     "0BE8D4"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE2EC",
    "jp": "団結力というものは、時に全ての悪を打破するのよ！",
-   "en": "",
+   "en": "The power of unity can sometimes defeat all evil!",
    "bytes": 48,
    "ptrs": [
     "0BE8F0"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE320",
    "jp": "勇気というものは、誰の心にも必ずあるものなのよ！",
-   "en": "",
+   "en": "Everyone has courage in their heart, no matter who!",
    "bytes": 48,
    "ptrs": [
     "0BE8F4"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE354",
    "jp": "思い出は、漫然と生きているだけじゃ生まれないのよ！",
-   "en": "",
+   "en": "Memories don't come from just drifting through life!",
    "bytes": 50,
    "ptrs": [
     "0BE91C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE388",
    "jp": "出会いと別れを繰り返して、人は成長していくのよっ！",
-   "en": "",
+   "en": "People grow by meeting and parting again and again!",
    "bytes": 50,
    "ptrs": [
     "0BE920"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE3BC",
    "jp": "時代の流れを読む者こそが、人生の勝ち組となるのよ！",
-   "en": "",
+   "en": "Those who read the flow of the times are life's winners!",
    "bytes": 50,
    "ptrs": [
     "0BE924"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE3F0",
    "jp": "胸を打つ物語に触れてこそ、子供は成長していくのよ！",
-   "en": "",
+   "en": "Children grow by experiencing stories that move the heart!",
    "bytes": 50,
    "ptrs": [
     "0BE934"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE424",
    "jp": "大切なモノを守るためには、時には闘争も必要なのよ！",
-   "en": "",
+   "en": "Sometimes you have to fight to protect what matters!",
    "bytes": 50,
    "ptrs": [
     "0BE94C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE458",
    "jp": "人と人との繋がりこそが、何よりも強い力となるのよ！",
-   "en": "",
+   "en": "The bonds between people are the strongest power of all!",
    "bytes": 50,
    "ptrs": [
     "0BE964"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE48C",
    "jp": "心にはいつだって、情熱の炎を燃やしているべきなのよ！",
-   "en": "",
+   "en": "You should always keep the flame of passion burning in your heart!",
    "bytes": 52,
    "ptrs": [
     "0BE944"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE4C4",
    "jp": "先人の知恵を受け継いでこそ、明るい未来が拓けるのよ！",
-   "en": "",
+   "en": "A bright future opens up when we inherit our elders' wisdom!",
    "bytes": 52,
    "ptrs": [
     "0BE90C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE4FC",
    "jp": "誰かと喜びを共有することは、とても大切なことなんだよ！",
-   "en": "",
+   "en": "Sharing joy with someone is a really important thing!",
    "bytes": 54,
    "ptrs": [
     "0BE960"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE534",
    "jp": "本当に怖いのは幽霊や化物じゃないの！　人間自身なのよ！",
-   "en": "",
+   "en": "What's really scary isn't ghosts or monsters! It's people themselves!",
    "bytes": 54,
    "ptrs": [
     "0BE8B4"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE56C",
    "jp": "人が空想出来ることは、全部、実際に起こりえることなのよ！",
-   "en": "",
+   "en": "Anything people can imagine can actually happen!",
    "bytes": 56,
    "ptrs": [
     "0BE954"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE5A8",
    "jp": "大事なのは勝ち負けじゃないの！　努力したか否かなのよっ！",
-   "en": "",
+   "en": "It's not about winning or losing! It's about whether you tried!",
    "bytes": 56,
    "ptrs": [
     "0BE8C4"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE5E4",
    "jp": "過去に囚われてばかりじゃ駄目！　未来を見据えて歩くべきよ！",
-   "en": "",
+   "en": "Don't stay trapped in the past! Keep your eyes on the future!",
    "bytes": 58,
    "ptrs": [
     "0BE8C8"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE620",
    "jp": "教育とは、常に生徒に対し平等に、誠実に成されるべきことなのよ！",
-   "en": "",
+   "en": "Education must always treat students fairly and sincerely!",
    "bytes": 62,
    "ptrs": [
     "0BE918"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE660",
    "jp": "我々は多くの人に支えられていることを、忘れてはいけないんだよ！",
-   "en": "",
+   "en": "We must never forget that so many people support us!",
    "bytes": 62,
    "ptrs": [
     "0BE968"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE6A0",
    "jp": "他人との触れ合いやぶつかり合いがあってこそ、人は成長していくのよ！",
-   "en": "",
+   "en": "People grow through touching and clashing with others!",
    "bytes": 66,
    "ptrs": [
     "0BE8B8"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE6E4",
    "jp": "恋、だけじゃ駄目なのよ！　愛に昇華してこそ、ホンモノの《恋愛》なの！",
-   "en": "",
+   "en": "Romance alone won't do! Only once it's refined into love is it true \"romantic love\"!",
    "bytes": 68,
    "ptrs": [
     "0BE8C0"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE72C",
    "jp": "怖くても、一歩踏み出してみる勇気！　それこそが人類を繁栄させたのよ！",
-   "en": "",
+   "en": "The courage to step forward even when scared! That's what made humanity thrive!",
    "bytes": 68,
    "ptrs": [
     "0BE8D0"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE774",
    "jp": "大事なのはメリハリなのよっ！　山があって谷があってこその人生なのよっ！",
-   "en": "",
+   "en": "Contrast is what matters! A life needs both peaks and valleys!",
    "bytes": 70,
    "ptrs": [
     "0BE8DC"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BE7BC",
    "jp": "どんなに無駄と思えることでも、それは経験として着実に人を成長させるのよ！",
-   "en": "",
+   "en": "Even things that seem pointless help people grow as experience!",
    "bytes": 72,
    "ptrs": [
     "0BE8E0"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BED70",
    "jp": "データを読めませんでした。[n]電源を切って、カードを差込み直してください",
-   "en": "",
+   "en": "Could not read the data.[n]Turn off the power and reinsert the card.",
    "bytes": 69,
    "ptrs": [
     "091B90"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BEDB8",
    "jp": "データを読めませんでした。[n]電源を切って、カードを差込み直してください",
-   "en": "",
+   "en": "Could not read the data.[n]Turn off the power and reinsert the card.",
    "bytes": 69,
    "ptrs": [
     "091B94"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BEE00",
    "jp": "データを書けませんでした。[n]電源を切って、カードを差込み直してください",
-   "en": "",
+   "en": "Could not write the data.[n]Turn off the power and reinsert the card.",
    "bytes": 69,
    "ptrs": [
     "091B98"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BEE48",
    "jp": "データを読めませんでした。[n]電源を切って、カードを差込み直してください",
-   "en": "",
+   "en": "Could not read the data.[n]Turn off the power and reinsert the card.",
    "bytes": 69,
    "ptrs": [
     "091B9C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BEE90",
    "jp": "New ☆ Game",
-   "en": "",
+   "en": "New ☆ Game",
    "bytes": 11,
    "ptrs": [
     "09288C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BEE9C",
    "jp": "New ☆ Game",
-   "en": "",
+   "en": "New ☆ Game",
    "bytes": 11,
    "ptrs": [
     "092894"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BEEA8",
    "jp": "0%d月",
-   "en": "",
+   "en": "Mo.0%d",
    "bytes": 5,
    "ptrs": [
     "092898"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BEEB0",
    "jp": "%d月",
-   "en": "",
+   "en": "Mo.%d",
    "bytes": 4,
    "ptrs": [
     "09289C"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BEEB8",
    "jp": "%d週",
-   "en": "",
+   "en": "Wk.%d",
    "bytes": 4,
    "ptrs": [
     "0928A0"
-   ]
+   ],
+   "status": "done"
   },
   {
    "id": "arm9:0BEEC0",

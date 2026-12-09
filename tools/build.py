@@ -59,6 +59,9 @@ def apply_edits(rom: ndspy.rom.NintendoDSRom, marker: bool = False, qa=None, rul
         insert.write_marker_ids(ROOT / "work" / "marker_ids.tsv")
         text_for = insert.marker_text()
     insert.apply(rom, text_for, qa=qa, log=print)
+    if insert.ARM9_DEFERRED:
+        print(f"WARNING: {len(insert.ARM9_DEFERRED)} arm9 strings over their in-place budget left Japanese "
+              f"(relocation is phase 7): {', '.join(insert.ARM9_DEFERRED[:5])}")
 
 
 def build(orig: bytes, identity: bool = False, marker: bool = False, qa=None, ruler: bool = False) -> bytes:

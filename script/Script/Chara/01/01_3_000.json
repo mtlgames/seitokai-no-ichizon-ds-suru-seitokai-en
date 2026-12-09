@@ -5,649 +5,757 @@
    "id": "Chara/01/01_3_000:0014",
    "speaker": "杉崎鍵",
    "jp": "（ん？　あそこにいるのって……）",
-   "en": ""
+   "en": "(Hm? Isn't that...)",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0017",
    "speaker": "桜野くりむ",
    "jp": "[c:14][c:08]ふんふんふふふんふ～ん♪",
-   "en": ""
+   "en": "[c:14][c:08]Hmm hmm hm hmm hm hmmm ♪",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0044",
    "speaker": "杉崎鍵",
    "jp": "会長、どうしたんですか？[n]鼻歌なんか歌って、ご機嫌ですね。",
-   "en": ""
+   "en": "President, what's up? Humming[n]to yourself, you're in a good mood.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0048",
    "speaker": "桜野くりむ",
    "jp": "杉崎、聞いたわね？",
-   "en": ""
+   "en": "Sugisaki, you heard it, didn't you?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0052",
    "speaker": "杉崎鍵",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0056",
    "speaker": "桜野くりむ",
    "jp": "だから、今の曲を聞いていたのね？",
-   "en": ""
+   "en": "I mean, you were listening to[n]that song just now, right?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0059",
    "speaker": "杉崎鍵",
    "jp": "曲？　鼻歌のことですか？[n]まあ、聞こえましたけど。",
-   "en": ""
+   "en": "Song? You mean the humming?[n]Well, I heard it.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0063",
    "speaker": "桜野くりむ",
    "jp": "そう。[n]仕方ないわね、ここは１万円で[n]許してあげるわ。",
-   "en": ""
+   "en": "I see.[n]Oh well, I'll let you off[n]for 10,000 yen.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0066",
    "speaker": "杉崎鍵",
    "jp": "はい！？[n]なんで俺が許されるんですか！？",
-   "en": ""
+   "en": "Excuse me!?[n]Let ME off!? For what!?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0071",
    "speaker": "桜野くりむ",
    "jp": "私の曲を聞いたでしょう？[n]拝聴料よ。",
-   "en": ""
+   "en": "You heard my song, didn't you?[n]That's the listening fee.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0075",
    "speaker": "杉崎鍵",
    "jp": "拝聴料！？　なんですか、それ！！[n]ただの鼻歌になんでお金を払わないと[n]いけないんですか！！",
-   "en": ""
+   "en": "Listening fee!? What is that!![n]Why do I have to pay money[n]for some humming!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0079",
    "speaker": "桜野くりむ",
    "jp": "ただの鼻歌じゃないわ！！[n]私のメジャーデビュー曲よ！！[n]１万円じゃ安いぐらいの価値があるの！",
-   "en": ""
+   "en": "It's not just humming!![n]It's my major-label debut song!![n]10,000 yen is a bargain for it!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0082",
    "speaker": "杉崎鍵",
    "jp": "メジャーデビュー曲？[n]なんですか、それ。",
-   "en": ""
+   "en": "Major-label debut song?[n]What are you talking about?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0085",
    "speaker": "桜野くりむ",
    "jp": "私、某大手レコード会社から、[n]歌手としてメジャーデビューが[n]決まったの。",
-   "en": ""
+   "en": "A certain big record company[n]decided I'm making my major-label[n]debut as a singer.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0088",
    "speaker": "杉崎鍵",
    "jp": "……会長、嘘をつくなら、[n]そこそこの事実を踏まえてつかないと[n]面白くないし、騙せもしないですよ。",
-   "en": ""
+   "en": "...President, if you're gonna lie,[n]base it on a bit of truth, or it's not[n]funny and it won't fool anyone.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0091",
    "speaker": "杉崎鍵",
    "jp": "メジャーデビューだなんて……。[n]そもそも会長とレコード会社にまったく[n]接点がなくて、現実味がなさすぎです。",
-   "en": ""
+   "en": "A major debut... President, you and[n]record companies have zero connection.[n]It's way too unrealistic.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0095",
    "speaker": "桜野くりむ",
    "jp": "杉崎、私を誰だと思ってるの？[n]碧陽学園の生徒会長、桜野くりむよ！！[n]接点ぐらい、自分で作れるわ！",
-   "en": ""
+   "en": "Sugisaki, who do you think I am!? I'm[n]Kurimu Sakurano, student council president[n]of Hekiyou Academy! I make my own links!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0099",
    "speaker": "杉崎鍵",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0104",
    "speaker": "桜野くりむ",
    "jp": "『桜野くりむの！[n]　オールナイト全時空！』[n]覚えてるでしょ？",
-   "en": ""
+   "en": "\"Kurimu Sakurano's[n]All Night Omniverse!\"[n]You remember, right?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0108",
    "speaker": "杉崎鍵",
    "jp": "忘れようとしても、[n]忘れられない内容ですからね。",
-   "en": ""
+   "en": "Even if I tried to forget it,[n]I couldn't.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0111",
    "speaker": "桜野くりむ",
    "jp": "その録音データをレコード会社に[n]送ったのよ。",
-   "en": ""
+   "en": "I sent the recording[n]to a record company.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0114",
    "speaker": "杉崎鍵",
    "jp": "なぜ！？[n]なんの目的があって、[n]あんなもの送ったんですか！？",
-   "en": ""
+   "en": "Why!?[n]What on earth did you send[n]that thing for!?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0118",
    "speaker": "桜野くりむ",
    "jp": "だって、せっかく作ったんだよ？[n]儲けを出さないともったいないよ！",
-   "en": ""
+   "en": "Well, we went to all the trouble of[n]making it, right? It'd be a waste[n]not to make money off it!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0121",
    "speaker": "杉崎鍵",
    "jp": "あれで儲けを出せると思うところが[n]会長ですね……。",
-   "en": ""
+   "en": "Thinking that could make money[n]is so very you, President...",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0124",
    "speaker": "桜野くりむ",
    "jp": "それでね、送った先のレコード会社の[n]プロデューサーさんが、私の曲を聞いて[n]会ってみたいって連絡してきたのよ！",
-   "en": ""
+   "en": "And then the producer at the record[n]company heard my song and called[n]saying he wanted to meet me!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0127",
    "speaker": "杉崎鍵",
    "jp": "まさか、会ったんですか！？",
-   "en": ""
+   "en": "Don't tell me you met him!?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0131",
    "speaker": "桜野くりむ",
    "jp": "うん！[n]そしたら、デビューの話が出たの！！",
-   "en": ""
+   "en": "Yup![n]And then he brought up a debut!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0134",
    "speaker": "杉崎鍵",
    "jp": "会長、その話は断るべきです！",
-   "en": ""
+   "en": "President, you have to turn him down!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0138",
    "speaker": "桜野くりむ",
    "jp": "なんでよぅ。[n]メジャーデビューなんてすごい話だよ？",
-   "en": ""
+   "en": "Whyyy?[n]A major debut is a huge deal, you know?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0141",
    "speaker": "杉崎鍵",
    "jp": "話がうますぎます！！[n]おそらくそのプロデューサーは、[n]単なるロリです！　危険です！！",
-   "en": ""
+   "en": "It's too good to be true!![n]That producer is probably just[n]a lolicon! It's dangerous!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0145",
    "speaker": "桜野くりむ",
    "jp": "違うわよ！　ちゃんとした人だよ！！",
-   "en": ""
+   "en": "He is not! He's a respectable person!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0148",
    "speaker": "杉崎鍵",
    "jp": "ちゃんとした人がそんな簡単に[n]デビューさせてくれるはずがないです！",
-   "en": ""
+   "en": "A respectable person wouldn't let[n]you debut that easily!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0151",
    "speaker": "桜野くりむ",
    "jp": "こういうのは、[n]決まるときは決まるものなの！",
-   "en": ""
+   "en": "This kind of thing just[n]happens when it happens!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0155",
    "speaker": "桜野くりむ",
    "jp": "ちょっと目薬さして、[n]上目遣いで『おねがいΩ』って言ったら[n]すぐに決めてくれたもん！",
-   "en": ""
+   "en": "I just put in some eye drops, looked[n]up at him and said \"Pretty pleaseΩ\",[n]and he decided right away!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0158",
    "speaker": "杉崎鍵",
    "jp": "やっぱりロリじゃないですかーー！！",
-   "en": ""
+   "en": "So he IS a lolicon!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0162",
    "speaker": "桜野くりむ",
    "jp": "違うもん、私の実力だもん！[n]私の歌唱力とかわいさなら、[n]絶対ＣＤが売れるって判断したのよ！",
-   "en": ""
+   "en": "He is not, it's my talent![n]He decided that with my singing and[n]cuteness, the CD would totally sell!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0166",
    "speaker": "桜野くりむ",
    "jp": "メジャーデビュー曲のＣＤで[n]いきなりのミリオンセラー！！[n]超大型新人・桜野くりむ現る！！",
-   "en": ""
+   "en": "My major debut CD goes straight[n]to million-seller!! Megastar rookie[n]Kurimu Sakurano is here!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0169",
    "speaker": "杉崎鍵",
    "jp": "ミリオンを軽く見過ぎです！！[n]ミリオンですよ！？[n]１００万枚なんですよ！？",
-   "en": ""
+   "en": "You're taking a million way too lightly!![n]That's a MILLION, okay!?[n]One million copies!?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0172",
    "speaker": "杉崎鍵",
    "jp": "それに最近はただでさえ、[n]ＣＤの売れ行きが悪いですし、[n]難しいと思いますよ。",
-   "en": ""
+   "en": "Besides, CDs barely sell these[n]days as it is, so I think[n]it'd be tough.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0176",
    "speaker": "桜野くりむ",
    "jp": "そうなの？",
-   "en": ""
+   "en": "Really?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0179",
    "speaker": "杉崎鍵",
    "jp": "ええ。[n]それにＣＤの売れ行きが悪い上に、[n]最近はダウンロードが主体ですからね。",
-   "en": ""
+   "en": "Yeah. On top of CDs selling[n]badly, these days it's mostly[n]downloads.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0183",
    "speaker": "桜野くりむ",
    "jp": "えー、じゃあ、[n]ミリオンダウンロード？[n]なんかしっくりこなーい。",
-   "en": ""
+   "en": "Ehh, then...[n]a million downloads?[n]That just doesn't sound riiight.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0187",
    "speaker": "桜野くりむ",
    "jp": "やっぱり響きとしては、[n]ミリオンセラーが一番よね！",
-   "en": ""
+   "en": "For the way it sounds,[n]\"million-seller\" is the best!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0190",
    "speaker": "杉崎鍵",
    "jp": "響き優先！？",
-   "en": ""
+   "en": "It's all about the sound!?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0194",
    "speaker": "桜野くりむ",
    "jp": "デビューしたあとのことも決めてるの！[n]まずは全国ツアーね！！",
-   "en": ""
+   "en": "I've even decided what happens after[n]my debut! First, a national tour!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0197",
    "speaker": "杉崎鍵",
    "jp": "デビュー曲だけで！？",
-   "en": ""
+   "en": "With just one debut song!?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0201",
    "speaker": "桜野くりむ",
    "jp": "全国を回って、ファンとふれあい、[n]そして、各地でおいしいものを[n]食べまくり☆",
-   "en": ""
+   "en": "I'll go all over the country, meet my[n]fans, and eat all the yummy food[n]everywhere I go ☆",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0204",
    "speaker": "杉崎鍵",
    "jp": "そっちが目的かーーー！！",
-   "en": ""
+   "en": "THAT'S the real goal!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0208",
    "speaker": "桜野くりむ",
    "jp": "全国が終われば、次は世界！[n]ワールドツアーに出発！！[n]そしておいしいものを満喫！",
-   "en": ""
+   "en": "After the country, it's the world![n]Off on a world tour!![n]And I'll feast on yummy food!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0211",
    "speaker": "杉崎鍵",
    "jp": "食い倒れツアーですか！？",
-   "en": ""
+   "en": "Is this an eating tour!?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0214",
    "speaker": "桜野くりむ",
    "jp": "そして最後の舞台は銀河！！[n]私は歌で銀河を救う！！",
-   "en": ""
+   "en": "And the final stage is the galaxy!![n]I'll save the galaxy with my songs!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0218",
    "speaker": "桜野くりむ",
    "jp": "こんなサービス、[n]めったにないんだからねっ！",
-   "en": ""
+   "en": "You don't get service like[n]this every day, you know!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0221",
    "speaker": "杉崎鍵",
    "jp": "銀河を救うサービス！？[n]どんなサービスですか！！",
-   "en": ""
+   "en": "Saving the galaxy is a service!?[n]What kind of service is that!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0225",
    "speaker": "桜野くりむ",
    "jp": "どう？[n]完璧なプランでしょ？",
-   "en": ""
+   "en": "Well?[n]Isn't it a perfect plan?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0228",
    "speaker": "杉崎鍵",
    "jp": "完璧にツッコミどころ満載ですね！",
-   "en": ""
+   "en": "It's perfectly full of holes!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0232",
    "speaker": "桜野くりむ",
    "jp": "練りに練ったプランよ。[n]最初の最初でいきなり変更するわけには[n]いかないの。",
-   "en": ""
+   "en": "It's a plan I've thought through and[n]through. I can't go changing it[n]at the very first step.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0236",
    "speaker": "桜野くりむ",
    "jp": "杉崎、ＣＤがミリオンセラーになる[n]秘策を考えてよ。",
-   "en": ""
+   "en": "Sugisaki, think of a secret plan[n]to make my CD a million-seller.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0240",
    "speaker": "杉崎鍵",
    "jp": "秘策って……。[n]会長の歌唱力があれば、[n]ＣＤは売れるんじゃなかったんですか？",
-   "en": ""
+   "en": "A secret plan...?[n]Didn't you say your singing alone[n]would sell the CD, President?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0244",
    "speaker": "桜野くりむ",
    "jp": "売れるわよ。[n]でもダウンロードばかりは嫌なの。[n]ＣＤで売りたいの！！",
-   "en": ""
+   "en": "It will sell.[n]But I don't want it to be all downloads.[n]I want to sell CDs!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0247",
    "speaker": "杉崎鍵",
    "jp": "はぁ、そうですか……。",
-   "en": ""
+   "en": "Uh, I see...",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0251",
    "speaker": "桜野くりむ",
    "jp": "ほらほら、考えて！　あと３秒！",
-   "en": ""
+   "en": "Come on, think! Three seconds left!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0254",
    "speaker": "杉崎鍵",
    "jp": "３秒！？[n]そんなこと言われても！！[n]えーっと……あ、おまけでも付けます？",
-   "en": ""
+   "en": "Three seconds!?[n]Give me a break!![n]Uhh... Oh, how about adding a bonus?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0258",
    "speaker": "桜野くりむ",
    "jp": "たとえば？",
-   "en": ""
+   "en": "Like what?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0261",
    "speaker": "杉崎鍵",
    "jp": "そうですね……。",
-   "en": ""
+   "en": "Let's see...",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0264.c0",
    "kind": "choice",
    "jp": "ギリギリブロマイド",
-   "en": ""
+   "en": "Borderline racy pin-up",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0264.c1",
    "kind": "choice",
    "jp": "本人そっくりフィギュア",
-   "en": ""
+   "en": "A figure that looks just like you",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0264.c2",
    "kind": "choice",
    "jp": "桜野くりむの肩たたき券",
-   "en": ""
+   "en": "Kurimu Sakurano back-rub coupon",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0268",
    "speaker": "桜野くりむ",
    "jp": "ギリギリ！？　なによ、それ！！",
-   "en": ""
+   "en": "Borderline!? What's that supposed to mean!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0271",
    "speaker": "杉崎鍵",
    "jp": "おそらくこれくらいサービスしないと[n]厳しいと思いますよ。",
-   "en": ""
+   "en": "I think you'd need at least this[n]much fan service to have a chance.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0274",
    "speaker": "杉崎鍵",
    "jp": "大丈夫です。何度も言いますが、[n]会長のようなボディでも、[n]それなりに需要はあります。",
-   "en": ""
+   "en": "It's fine. As I keep saying, even[n]a body like yours, President,[n]has its own market.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0277",
    "speaker": "桜野くりむ",
    "jp": "なんの需要よ！！",
-   "en": ""
+   "en": "What kind of market!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0280",
    "speaker": "杉崎鍵",
    "jp": "詳しく言ったほうがいいですか？",
-   "en": ""
+   "en": "Should I explain in detail?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0283",
    "speaker": "桜野くりむ",
    "jp": "聞きたくない！！",
-   "en": ""
+   "en": "I don't wanna hear it!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0292",
    "speaker": "桜野くりむ",
    "jp": "フィギュアって…[n]もう何個か作ってなかったっけ？",
-   "en": ""
+   "en": "A figure...[n]Haven't a few already been made?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0296",
    "speaker": "桜野くりむ",
    "jp": "同じの作ったって[n]おもしろくないんじゃない？",
-   "en": ""
+   "en": "Making the same thing again[n]isn't very interesting, is it?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0300",
    "speaker": "杉崎鍵",
    "jp": "なにを言っているんですか、会長！！",
-   "en": ""
+   "en": "What are you saying, President!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0305",
    "speaker": "桜野くりむ",
    "jp": "ひゃう…！",
-   "en": ""
+   "en": "Eep...!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0308",
    "speaker": "杉崎鍵",
    "jp": "俺がいう、フィギュアとは[n]『よく動き、すごくかわいい』[n]フィギュアのことです！",
-   "en": ""
+   "en": "When I say figure, I mean[n]a figure that's \"super poseable[n]and super cute\"!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0311",
    "speaker": "杉崎鍵",
    "jp": "いいですか、会長？",
-   "en": ""
+   "en": "Now listen, President.",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0314",
    "speaker": "杉崎鍵",
    "jp": "会長そっくりな緻密フィギュアを[n]ＣＤのおまけに付けたら、[n]購買意欲は刺激されるんです！",
-   "en": ""
+   "en": "Put a detailed figure that looks just[n]like you in with the CD, President, and[n]people's urge to buy goes way up!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0317",
    "speaker": "杉崎鍵",
    "jp": "表情パーツや手足のパーツも数種用意！[n]これでどんなポージングも思いのまま！[n]これはいい！　俺も欲しい！！",
-   "en": ""
+   "en": "Several swappable faces and limbs![n]Strike any pose you like![n]This is great! I want one too!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0320",
    "speaker": "杉崎鍵",
    "jp": "俺の部屋で俺のために、[n]俺だけの会長がポーズを決める！",
-   "en": ""
+   "en": "In my room, just for me,[n]my very own President strikes a pose!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0323",
    "speaker": "杉崎鍵",
    "jp": "どうです、会長！[n]……会長？",
-   "en": ""
+   "en": "How's that, President![n]...President?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0327",
    "speaker": "桜野くりむ",
    "jp": "うん、これはいいアイデアだわ！！",
-   "en": ""
+   "en": "Yeah, that's a great idea!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0330",
    "speaker": "杉崎鍵",
    "jp": "へ？[n]あ、あの、俺に対するツッコミは？",
-   "en": ""
+   "en": "Huh?[n]Uh, um, no comeback for me?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0334",
    "speaker": "桜野くりむ",
    "jp": "さっそく連絡してくるわ！[n]じゃあ、またあとで！！",
-   "en": ""
+   "en": "I'll go call them right away![n]See you later!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0340",
    "speaker": "杉崎鍵",
    "jp": "（行ってしまった……。[n]　いいアイデアって……本気か？）",
-   "en": ""
+   "en": "(She left...[n]A great idea... Is she serious?)",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0343",
    "speaker": "杉崎鍵",
    "jp": "……………………。",
-   "en": ""
+   "en": "........................",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0346",
    "speaker": "杉崎鍵",
    "jp": "（ツッコミがないボケって[n]　さびしい……）",
-   "en": ""
+   "en": "(A joke with no comeback[n]is a lonely thing...)",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0353",
    "speaker": "桜野くりむ",
    "jp": "なにその庶民派！？",
-   "en": ""
+   "en": "How bargain-bin is that!?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0356",
    "speaker": "杉崎鍵",
    "jp": "ですが、会長にできるサービスといえば[n]これぐらいしか……。",
-   "en": ""
+   "en": "But that's about the only service[n]you could offer, President...",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0368",
    "speaker": "桜野くりむ",
    "jp": "そこでどうして、私の全身を見るの！？[n]その上下する視線はなに！？",
-   "en": ""
+   "en": "Why are you looking at my whole body[n]when you say that!? And what's with[n]your eyes going up and down!?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0371",
    "speaker": "杉崎鍵",
    "jp": "不憫だ……。[n]これで知弦さんと同い年だなんて……。",
-   "en": ""
+   "en": "How sad...[n]And she's the same age as Chizuru-san...",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0377",
    "speaker": "桜野くりむ",
    "jp": "むきーーーっっ！！",
-   "en": ""
+   "en": "Mukiiiiii!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0384",
    "speaker": "桜野くりむ",
    "jp": "もぉぉぉぉ！！[n]杉崎は失礼だよ！！[n]私のこと、見誤ってる！！",
-   "en": ""
+   "en": "Geeeeez!![n]Sugisaki, you're so rude!![n]You've got me all wrong!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0389",
    "speaker": "桜野くりむ",
    "jp": "私だって、[n]本気を出せばすごいんだから！",
-   "en": ""
+   "en": "When I get serious,[n]I'm amazing, you know!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0392",
    "speaker": "杉崎鍵",
    "jp": "本気って……。[n]どうすごいんですか？",
-   "en": ""
+   "en": "Serious...?[n]Amazing how?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0396",
    "speaker": "桜野くりむ",
    "jp": "い、いろいろすごいの！！[n]本当だよ？　本当なんだから！！[n]私の本気を見たら……あっ！！",
-   "en": ""
+   "en": "A-Amazing in lots of ways!![n]It's true, okay? It really is!![n]If you saw me serious... Ah!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0399",
    "speaker": "杉崎鍵",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0403",
    "speaker": "桜野くりむ",
    "jp": "いいこと思いついたわ！",
-   "en": ""
+   "en": "I just thought of something good!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0407",
    "speaker": "桜野くりむ",
    "jp": "杉崎！！　首を洗って待ってなさい！[n]私の本気を見せてあげるから！！",
-   "en": ""
+   "en": "Sugisaki!! You'd better be ready![n]I'll show you the real me!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0412",
    "speaker": "桜野くりむ",
    "jp": "じゃっ！！",
-   "en": ""
+   "en": "Later!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0418",
    "speaker": "杉崎鍵",
    "jp": "じゃって……どこ行くんですか！？",
-   "en": ""
+   "en": "\"Later\"...? Where are you going!?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0421",
    "speaker": "桜野くりむ",
    "jp": "ちょっと電話してくる！！[n]先に生徒会室行ってて！！",
-   "en": ""
+   "en": "I'm gonna go make a call!![n]Go on to the student council room[n]without me!!",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0424",
    "speaker": "杉崎鍵",
    "jp": "……電話？",
-   "en": ""
+   "en": "...A call?",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0427",
    "speaker": "杉崎鍵",
    "jp": "（一体なにを思いついたんだ？）",
-   "en": ""
+   "en": "(What on earth did she think of?)",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0430",
    "speaker": "杉崎鍵",
    "jp": "……………………。",
-   "en": ""
+   "en": "........................",
+   "status": "done"
   },
   {
    "id": "Chara/01/01_3_000:0433",
    "speaker": "杉崎鍵",
    "jp": "（会長の思いつくことが、[n]　俺に予想がつくわけないか）",
-   "en": ""
+   "en": "(Like I could ever predict[n]what the President comes up with)",
+   "status": "done"
   }
  ]
 }

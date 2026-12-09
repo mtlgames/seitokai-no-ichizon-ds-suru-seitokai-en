@@ -5,307 +5,358 @@
    "id": "Other/Room/0402_05:0012",
    "speaker": "桜野くりむ",
    "jp": "じゃ、じゃあ改めて……[n]ええと、なんの話をしてたんだっけ？",
-   "en": ""
+   "en": "S-so, starting over...[n]Um, what were we talking about?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0017",
    "speaker": "紅葉知弦",
    "jp": "アカちゃんが、いかに背を伸ばそうと[n]努力してるか、って話。",
-   "en": ""
+   "en": "About how hard Aka-chan is[n]trying to get taller.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0023",
    "speaker": "桜野くりむ",
    "jp": "えー？[n]そんなんだったっけ？",
-   "en": ""
+   "en": "Huh?[n]Was that what it was?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0029",
    "speaker": "椎名深夏",
    "jp": "元はといえば、いかに威厳を[n]獲得するかって話だろ？",
-   "en": ""
+   "en": "It started as how to get[n]some dignity, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0034",
    "speaker": "桜野くりむ",
    "jp": "ああ、そっかそっか。[n]うん、そう、それ！",
-   "en": ""
+   "en": "Oh, right, right.[n]Yeah, that! That's it!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0038",
    "speaker": "桜野くりむ",
    "jp": "つまりね、一般生徒をいかに[n]統制するか、って話よ。",
-   "en": ""
+   "en": "In other words, it's about how[n]to keep the regular students in line!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0041",
    "speaker": "杉崎鍵",
    "jp": "（うわぁ、なんか話が一気に[n]　最初に戻ったぞ……）",
-   "en": ""
+   "en": "(Whoa, we just jumped straight[n]back to the start...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0045",
    "speaker": "杉崎鍵",
    "jp": "（このまま話したところで[n]　大して実のある話は……[n]　みんなどう思ってるんだろ……？）",
-   "en": ""
+   "en": "(Keep talking like this and[n]we won't get anywhere much...[n]I wonder what everyone thinks...?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0053",
    "speaker": "杉崎鍵",
    "jp": "（知弦さん、このまま話しても[n]　あんまり意味なくないですか？）",
-   "en": ""
+   "en": "(Chizuru-san, isn't it kinda[n]pointless to keep going like this?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0057",
    "speaker": "紅葉知弦",
    "jp": "（あら、そう思うなら[n]　キー君が議題をふってみたら？）",
-   "en": ""
+   "en": "(Oh my, if you think so, why don't[n]you bring up a topic, Key-kun?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0061",
    "speaker": "杉崎鍵",
    "jp": "（俺ですか？）",
-   "en": ""
+   "en": "(Me?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0065",
    "speaker": "紅葉知弦",
    "jp": "（こういうのは、言いだしっぺが[n]　責任持つものよ）",
-   "en": ""
+   "en": "(Whoever brings it up takes[n]responsibility. That's the rule.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0068",
    "speaker": "杉崎鍵",
    "jp": "（いや、まだ言ってないし……って、[n]　わかりましたよ）",
-   "en": ""
+   "en": "(Wait, I haven't brought anything[n]up yet... Ugh, fine, fine.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0072",
    "speaker": "紅葉知弦",
    "jp": "（さすがキー君、頼れるぅ～Ω）",
-   "en": ""
+   "en": "(That's my Key-kun,[n]so dependable~Ω)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0075",
    "speaker": "杉崎鍵",
    "jp": "（もう、こういう時だけ……[n]　わかりました、考えてみます。[n]　万事、おまかせ下さいっ！）",
-   "en": ""
+   "en": "(Geez, only at times like this...[n]Fine, I'll think of something.[n]Leave it all to me!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0079",
    "speaker": "紅葉知弦",
    "jp": "（フフッ……）",
-   "en": ""
+   "en": "(Ufufu...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0092",
    "speaker": "杉崎鍵",
    "jp": "（深夏、おい、深夏！）",
-   "en": ""
+   "en": "(Minatsu. Hey, Minatsu!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0096",
    "speaker": "椎名深夏",
    "jp": "（ん？　なんだ？）",
-   "en": ""
+   "en": "(Hm? What?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0100",
    "speaker": "杉崎鍵",
    "jp": "（話がループしてるぞ）",
-   "en": ""
+   "en": "(We're going around in circles.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0104",
    "speaker": "椎名深夏",
    "jp": "（そうだな。けど仕方ないだろ）",
-   "en": ""
+   "en": "(Yeah. Can't be helped, though.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0108",
    "speaker": "杉崎鍵",
    "jp": "（そうか？）",
-   "en": ""
+   "en": "(You think?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0112",
    "speaker": "椎名深夏",
    "jp": "（どうも会長さん自身が[n]　答えを求めて考えあぐねてる感じだ。[n]　そんなときは様子見るしかねーよ）",
-   "en": ""
+   "en": "(Looks like Prez herself is stuck[n]trying to find an answer.[n]Times like that, ya just wait it out.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0115",
    "speaker": "杉崎鍵",
    "jp": "（おまえはどう思うんだよ？）",
-   "en": ""
+   "en": "(So what do you think?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0119",
    "speaker": "椎名深夏",
    "jp": "（意見がないこともねーけどな……[n]　背を伸ばすってのじゃなくて。[n]　鍵は？）",
-   "en": ""
+   "en": "(I got some ideas, I guess...[n]Not about getting taller, though.[n]What about you, Ken?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0122",
    "speaker": "杉崎鍵",
    "jp": "（正直、あまり……）",
-   "en": ""
+   "en": "(Honestly, not really...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0125",
    "speaker": "椎名深夏",
    "jp": "（じゃあ、別の話題振ってみれば？）",
-   "en": ""
+   "en": "(Then why not bring up[n]something else?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0128",
    "speaker": "杉崎鍵",
    "jp": "（いいのかな？[n]　会長、気を悪くしないか？）",
-   "en": ""
+   "en": "(Is that okay?[n]Won't the President get upset?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0132",
    "speaker": "椎名深夏",
    "jp": "（……ま、好きにすれば[n]　いいんじゃねーか？）",
-   "en": ""
+   "en": "(...Eh, do whatever[n]you want, y'know?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0136",
    "speaker": "杉崎鍵",
    "jp": "（そうだな……ちょっと考えてみる）",
-   "en": ""
+   "en": "(Right... I'll think about it.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0148",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃん、今日の議題、[n]　どうにかならないかなぁ？）",
-   "en": ""
+   "en": "(Mafuyu-chan, can't we do something[n]about today's topic?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0152",
    "speaker": "椎名真冬",
    "jp": "（どうにか、とは？）",
-   "en": ""
+   "en": "(Do something, meaning?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0156",
    "speaker": "杉崎鍵",
    "jp": "（このまま話してても[n]　ずっと不毛なままだと思うよ？）",
-   "en": ""
+   "en": "(If we keep going like this,[n]it'll stay pointless forever, no?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0160",
    "speaker": "椎名真冬",
    "jp": "（真冬はそうは思いませんよ）",
-   "en": ""
+   "en": "(Mafuyu doesn't think so.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0164",
    "speaker": "杉崎鍵",
    "jp": "（そうなの？）",
-   "en": ""
+   "en": "(You don't?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0168",
    "speaker": "椎名真冬",
    "jp": "（はい。[n]　ほかに議題があれば別ですが）",
-   "en": ""
+   "en": "(No. Unless there's[n]some other topic, that is.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0172",
    "speaker": "杉崎鍵",
    "jp": "（別の議題、か……）",
-   "en": ""
+   "en": "(Another topic, huh...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0176",
    "speaker": "椎名真冬",
    "jp": "（とりあえず今日の夕方の[n]　ギルド対抗戦まで時間が潰せれば[n]　真冬はそれでＯＫって感じです）",
-   "en": ""
+   "en": "(As long as Mafuyu can kill time[n]until this evening's guild battle,[n]Mafuyu's totally fine with it.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0179",
    "speaker": "杉崎鍵",
    "jp": "（ギルド……って、それ、[n]　オンラインゲームの話？）",
-   "en": ""
+   "en": "(Guild...? Wait, are you talking[n]about an online game?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0182",
    "speaker": "椎名真冬",
    "jp": "（そうですよ。[n]　先輩もご一緒してみます？）",
-   "en": ""
+   "en": "(That's right.[n]Would you like to join, Senpai?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0185",
    "speaker": "杉崎鍵",
    "jp": "（……またにしとくよ）",
-   "en": ""
+   "en": "(...Maybe some other time.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0189",
    "speaker": "椎名真冬",
    "jp": "（ハイ、じゃあいつでも[n]　声をかけて下さいね）",
-   "en": ""
+   "en": "(Okay! Then just call Mafuyu[n]whenever you like.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0193",
    "speaker": "杉崎鍵",
    "jp": "（ああ、うん、ありがとね……ハハ）",
-   "en": ""
+   "en": "(Ah, yeah, sure, thanks... Haha.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0203",
    "speaker": "杉崎鍵",
    "jp": "（うーん、考えていたって[n]　仕方ないよな）",
-   "en": ""
+   "en": "(Hmm, no point just[n]thinking about it.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0208",
    "speaker": "杉崎鍵",
    "jp": "（さて……議題を提案するなら[n]　このあたりのタイミングか……）",
-   "en": ""
+   "en": "(Now then... if I'm going to propose[n]a topic, around now would be[n]the time...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0211.c0",
    "kind": "choice",
    "jp": "議題を提案してみる",
-   "en": ""
+   "en": "Propose a topic",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0211.c1",
    "kind": "choice",
    "jp": "流れに身を任せる",
-   "en": ""
+   "en": "Go with the flow",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0217",
    "speaker": "杉崎鍵",
    "jp": "（なるほど、これが『杉崎提案』か……[n]　よし、やってみよう）",
-   "en": ""
+   "en": "(I see, so this is the[n]\"Sugisaki Proposal\"...[n]Okay, let's give it a shot.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0220",
    "speaker": "杉崎鍵",
    "jp": "会長、実はより緊急の案件が[n]あるんです。",
-   "en": ""
+   "en": "President, actually there's a more[n]urgent matter.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0229",
    "speaker": "桜野くりむ",
    "jp": "えっ、そうなの？[n]……仕方ないわね、話して。",
-   "en": ""
+   "en": "Huh, really?[n]...Fine, go ahead.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0242",
    "speaker": "杉崎鍵",
    "jp": "（やっぱり、今日のところは[n]　会長の話を聞いておこう）",
-   "en": ""
+   "en": "(On second thought, I'll just[n]listen to the President today.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_05:0254",
    "speaker": "杉崎鍵",
    "jp": "（いや、やっぱり今日のところは[n]　会長の話を聞いておこう）",
-   "en": ""
+   "en": "(No, on second thought, I'll just[n]listen to the President today.)",
+   "status": "done"
   }
  ]
 }

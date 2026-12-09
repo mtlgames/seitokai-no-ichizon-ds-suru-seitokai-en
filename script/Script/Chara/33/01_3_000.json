@@ -5,601 +5,701 @@
    "id": "Chara/33/01_3_000:0014",
    "speaker": "杉崎鍵",
    "jp": "あ、中目黒！",
-   "en": ""
+   "en": "Ah, Nakameguro!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0023",
    "speaker": "中目黒善樹",
    "jp": "杉崎君？[n]どうしたの？",
-   "en": ""
+   "en": "Sugisaki-kun?[n]What's up?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0027",
    "speaker": "杉崎鍵",
    "jp": "おまえを探していたんだよ。",
-   "en": ""
+   "en": "I was looking for you.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0032",
    "speaker": "中目黒善樹",
    "jp": "えぇ！？　ボクを！？　杉崎君が！？",
-   "en": ""
+   "en": "Whaa!? For me!? You were, Sugisaki-kun!?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0036",
    "speaker": "杉崎鍵",
    "jp": "ああ。[n]……て、そんなに驚くことか？",
-   "en": ""
+   "en": "Yeah.[n]...Wait, is that so surprising?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0040",
    "speaker": "中目黒善樹",
    "jp": "ううん……感動しているんだ……。[n]杉崎君がボクのことを……。",
-   "en": ""
+   "en": "No... I'm just moved...[n]That you, Sugisaki-kun, were looking for me...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0043",
    "speaker": "杉崎鍵",
    "jp": "そこも感動するとこじゃないから！！",
-   "en": ""
+   "en": "That's not a part to be moved by either!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0046",
    "speaker": "杉崎鍵",
    "jp": "おまえに貸したいものがあって、[n]探してたんだよ。",
-   "en": ""
+   "en": "There's something I want to lend you,[n]so I was looking for you.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0050",
    "speaker": "中目黒善樹",
    "jp": "貸したいもの？",
-   "en": ""
+   "en": "Something to lend me?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0053",
    "speaker": "杉崎鍵",
    "jp": "ああ。ほら、このまえの修学旅行で、[n]聖地・秋葉原に行っただろ？",
-   "en": ""
+   "en": "Yeah. You know how on our school trip[n]we went to the holy land of Akihabara?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0057",
    "speaker": "中目黒善樹",
    "jp": "うん……。[n]杉崎君、大興奮だったよね……。",
-   "en": ""
+   "en": "Yeah...[n]You were really worked up, Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0060",
    "speaker": "杉崎鍵",
    "jp": "おう！！　やっぱ電脳魔都はすごいな！[n]昨日も戦利品を見直していたら、[n]うっかり徹夜する勢いだったよ！！",
-   "en": ""
+   "en": "Yep!! The Electric Demon City rocks![n]Yesterday I was going through my loot[n]and nearly pulled an all-nighter!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0063",
    "speaker": "杉崎鍵",
    "jp": "で、その見直しのおかげで、[n]俺はすごい名案を思いつ……いや、[n]すごい名作を思い出したんだ！！",
-   "en": ""
+   "en": "And going through it all again,[n]I hit on a brilliant pla... I mean,[n]I remembered a brilliant game!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0066",
    "speaker": "杉崎鍵",
    "jp": "中目黒、このゲームをやってみてくれ！[n]俺のお薦めゲームだ！！",
-   "en": ""
+   "en": "Nakameguro, try playing this game![n]It's my personal recommendation!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0091",
    "speaker": "中目黒善樹",
    "jp": "これ……もしかして、ギャルゲ！？",
-   "en": ""
+   "en": "This is... don't tell me, a dating sim!?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0094",
    "speaker": "杉崎鍵",
    "jp": "そうだ！！　よくわかったな。",
-   "en": ""
+   "en": "That's right!! Good eye.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0098",
    "speaker": "中目黒善樹",
    "jp": "わかるよ！[n]こんなにキラキラした目のキャラが[n]ババンッと大きく描かれていたら！",
-   "en": ""
+   "en": "Of course I can tell![n]With a big sparkly-eyed character[n]plastered across it like BAM!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0101",
    "speaker": "杉崎鍵",
    "jp": "中目黒、こういうゲームってやったこと[n]ないだろ？　だから貸そうと思ってさ。",
-   "en": ""
+   "en": "You've never played a game like this,[n]have you, Nakameguro? So I figured[n]I'd lend it to you.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0105",
    "speaker": "中目黒善樹",
    "jp": "確かにないけど……。[n]でもぼくはゲームにあまり興味もないし[n]遠慮しておこうかな……。",
-   "en": ""
+   "en": "Well, no, I haven't...[n]But I'm not really into games,[n]so I think I'll pass...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0109",
    "speaker": "杉崎鍵",
    "jp": "ＭＯＴＴＡＩＮＡＩ！！",
-   "en": ""
+   "en": "MOTTAINAI!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0114",
    "speaker": "中目黒善樹",
    "jp": "えぇ！？[n]杉崎君、今一瞬、すごく目つきの悪い、[n]家事が得意な人になってたよ！",
-   "en": ""
+   "en": "Whaa!?[n]Sugisaki-kun, for a second there you[n]were a mean-eyed guy great at chores!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0118",
    "speaker": "杉崎鍵",
    "jp": "中目黒、今おまえは人生の中でも、[n]何回あるかわからないほど[n]重要な選択を、ミスした！！",
-   "en": ""
+   "en": "Nakameguro, you just blew one of[n]the most important choices you'll[n]ever get to make in your life!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0122",
    "speaker": "中目黒善樹",
    "jp": "今ので！？",
-   "en": ""
+   "en": "Just now!?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0125",
    "speaker": "杉崎鍵",
    "jp": "いいか、よく聞け！！[n]ギャルゲに興味を持たない、[n]プレイしない、そんなやつらは……！！",
-   "en": ""
+   "en": "Now listen well!![n]Those who show no interest in dating[n]sims, who never play them... they...!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0128",
    "speaker": "杉崎鍵",
    "jp": "人間の愛を語る資格はない！！",
-   "en": ""
+   "en": "...have no right to speak of human love!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0131",
    "speaker": "中目黒善樹",
    "jp": "人間の愛がギャルゲによって[n]規定されるの！？",
-   "en": ""
+   "en": "Human love is defined[n]by dating sims!?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0134",
    "speaker": "杉崎鍵",
    "jp": "一言にギャルゲと言うが、それは、[n]女の子と仲良くなるためだけの[n]ゲームではない！！",
-   "en": ""
+   "en": "People just say \"dating sim,\" but[n]they're not games that are only about[n]getting close to girls!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0137",
    "speaker": "杉崎鍵",
    "jp": "仲良くなる過程で、人間の心の[n]機微を知り、労りを知り、忍耐を知り、[n]人生のすばらしさを知るのだ！！",
-   "en": ""
+   "en": "Getting close, you learn the subtleties[n]of the heart, learn compassion, learn[n]patience, learn how great life is!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0140",
    "speaker": "杉崎鍵",
    "jp": "ゲームには人生の全てがつまっている！[n]かのゲーテだってこう言っているぞ！！",
-   "en": ""
+   "en": "Games hold everything there is in life![n]Even the great Goethe said so!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0143",
    "speaker": "杉崎鍵",
    "jp": "『涙とともにギャルゲをプレイしたもの[n]　でなければ人生の味はわからない』",
-   "en": ""
+   "en": "\"He who has not played dating sims[n]in tears knows not the taste of life.\"",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0146",
    "speaker": "中目黒善樹",
    "jp": "言ってないと思うけど……。",
-   "en": ""
+   "en": "I don't think he said that...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0150",
    "speaker": "中目黒善樹",
    "jp": "でも……[n]杉崎君がそんなにお薦めなら、[n]ちょっと興味わくかも……。",
-   "en": ""
+   "en": "But... if you recommend it that much,[n]Sugisaki-kun, I'm kind of curious...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0153",
    "speaker": "杉崎鍵",
    "jp": "（よしっ！！）",
-   "en": ""
+   "en": "(Yesss!!)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0156",
    "speaker": "杉崎鍵",
    "jp": "（中目黒がくいついたぞ！[n]　あとはこのゲームをやらせて、[n]　一気にこちら側に引きずり込む！）",
-   "en": ""
+   "en": "(Nakameguro took the bait![n]Now I get him playing this and drag[n]him over to our side in one go!)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0159",
    "speaker": "杉崎鍵",
    "jp": "（中目黒の興味がゲームに移れば、[n]　自動的に俺への興味も……！！[n]　我ながらすばらしい作戦だ！！）",
-   "en": ""
+   "en": "(Once Nakameguro's into games, his[n]interest in me will automatically fade...!![n]What a brilliant plan, if I say so!!)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0162",
    "speaker": "杉崎鍵",
    "jp": "（最初はソフトなギャルゲでも、[n]　一歩踏み出せばもはやそれまで、[n]　あとは蟻地獄のごとく……フフフ）",
-   "en": ""
+   "en": "(Even if it starts with a tame dating sim,[n]one step in and it's all over. Then,[n]like an antlion's pit... Heh heh heh.)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0166",
    "speaker": "中目黒善樹",
    "jp": "杉崎君？",
-   "en": ""
+   "en": "Sugisaki-kun?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0169",
    "speaker": "杉崎鍵",
    "jp": "あ？　え、あ、なんだ？",
-   "en": ""
+   "en": "Huh? Eh, ah, what is it?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0172",
    "speaker": "中目黒善樹",
    "jp": "なんだか顔がニヤけていたけど、[n]どうかした？",
-   "en": ""
+   "en": "You were kind of grinning.[n]Is something wrong?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0175",
    "speaker": "杉崎鍵",
    "jp": "そ、そうか！？　別になんともないぞ！",
-   "en": ""
+   "en": "I-I was!? N-Nothing's going on!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0179",
    "speaker": "中目黒善樹",
    "jp": "そう？　それならいいけど……。[n]ところで、このゲームは、[n]一体どういう内容なの？",
-   "en": ""
+   "en": "Really? If you say so...[n]By the way, what is this game[n]actually about?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0182",
    "speaker": "杉崎鍵",
    "jp": "（ますます興味を持ってる！！）",
-   "en": ""
+   "en": "(He's getting more and more interested!!)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0185",
    "speaker": "杉崎鍵",
    "jp": "そのゲームの内容はだな……。",
-   "en": ""
+   "en": "What that game is about is...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0188.c0",
    "kind": "choice",
    "jp": "３人の女子高生との話だ",
-   "en": ""
+   "en": "3 high school girls",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0188.c1",
    "kind": "choice",
    "jp": "６人の守護者との話だ",
-   "en": ""
+   "en": "6 guardians",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0188.c2",
    "kind": "choice",
    "jp": "１２人の妹との話だ",
-   "en": ""
+   "en": "12 little sisters",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0191",
    "speaker": "杉崎鍵",
    "jp": "３人の女子高生から、[n]好きな相手を選んで付き合い、[n]そしてラブな毎日を楽しむんだ。",
-   "en": ""
+   "en": "You pick the one you like out of[n]three high school girls, go out with her,[n]and enjoy lovey-dovey days together.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0194",
    "speaker": "杉崎鍵",
    "jp": "いいぞぉ！[n]女子高生とのうきうきライフはΩ",
-   "en": ""
+   "en": "It's great![n]A thrilling life with high school girlsΩ",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0198",
    "speaker": "中目黒善樹",
    "jp": "でも、女子高生なら毎日会ってるし、[n]わざわざゲームで体験する必要は[n]ないと思うな。",
-   "en": ""
+   "en": "But I see high school girls every day,[n]so I don't think I need to experience[n]that in a game.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0201",
    "speaker": "杉崎鍵",
    "jp": "そ、それは、至極正論だ……！",
-   "en": ""
+   "en": "Th-That's... an extremely sound point...!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0206",
    "speaker": "中目黒善樹",
    "jp": "それに女子高生は、[n]もうお腹いっぱいというか……、[n]これ以上振り回されたくないよ……。",
-   "en": ""
+   "en": "And besides, I've kind of had[n]my fill of high school girls...[n]I don't want to be jerked around more...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0210",
    "speaker": "杉崎鍵",
    "jp": "ま、まあ、[n]うちのクラスの女子生徒はすごく、[n]バラエティに富んでるしな……。",
-   "en": ""
+   "en": "W-Well,[n]the girls in our class are[n]a pretty colorful bunch...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0217",
    "speaker": "中目黒善樹",
    "jp": "守護者？",
-   "en": ""
+   "en": "Guardians?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0220",
    "speaker": "杉崎鍵",
    "jp": "そう。その守護者と一緒に戦いながら、[n]仲間としての意識、そして愛に[n]目覚めるんだ。",
-   "en": ""
+   "en": "Right. You fight alongside those[n]guardians, and awaken to camaraderie,[n]and then to love.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0223",
    "speaker": "中目黒善樹",
    "jp": "へー……。[n]でも、パッケージには、[n]『守護聖』って書いてあるよ？",
-   "en": ""
+   "en": "Huh...[n]But the package says[n]\"Holy Guardians,\" you know?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0226",
    "speaker": "杉崎鍵",
    "jp": "へ？",
-   "en": ""
+   "en": "Eh?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0229",
    "speaker": "中目黒善樹",
    "jp": "『６人の守護聖と共に星を育てて[n]　王となるか、それとも守護聖と禁断の[n]　ロマンスを選ぶか、それは貴方次第』",
-   "en": ""
+   "en": "\"Nurture a star with six Holy Guardians[n]and become its ruler, or choose forbidden[n]romance with a Guardian: it's up to you.\"",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0232",
    "speaker": "杉崎鍵",
    "jp": "禁断！？[n]ちょ、ちょっと見せてくれ！！",
-   "en": ""
+   "en": "Forbidden!?[n]H-Hang on, let me see that!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0235",
    "speaker": "中目黒善樹",
    "jp": "うん。はい。",
-   "en": ""
+   "en": "Sure. Here.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0238",
    "speaker": "杉崎鍵",
    "jp": "こ、これ！！",
-   "en": ""
+   "en": "Th-This is...!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0241",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃんお薦めのＢＬゲーム！！[n]　なんで俺が持ってるんだ！？）",
-   "en": ""
+   "en": "(The BL game Mafuyu-chan recommended!![n]Why do I have this!?)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0244",
    "speaker": "杉崎鍵",
    "jp": "（ま、まさか、[n]　どこかですり替えられた！？[n]　でも、どこで！？）",
-   "en": ""
+   "en": "(D-Don't tell me it got[n]switched somewhere!?[n]But where!?)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0256",
    "speaker": "椎名真冬",
    "jp": "うふふふΩ[n]先輩、中目黒先輩をはめるなら、[n]こっちのゲームですよね……Ω",
-   "en": ""
+   "en": "FufufufuΩ[n]Senpai, if you want to snare Nakameguro-[n]senpai, this is the game for it, right...?Ω",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0265",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん！？",
-   "en": ""
+   "en": "Mafuyu-chan!?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0269",
    "speaker": "中目黒善樹",
    "jp": "杉崎君、どうしたの？",
-   "en": ""
+   "en": "Sugisaki-kun, what's wrong?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0273",
    "speaker": "杉崎鍵",
    "jp": "どうしたのって、[n]今ここに真冬ちゃんが……あれ？",
-   "en": ""
+   "en": "What's wrong? Mafuyu-chan[n]was right here just now... Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0276",
    "speaker": "中目黒善樹",
    "jp": "誰もいないけど……？",
-   "en": ""
+   "en": "There's no one here, though...?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0279",
    "speaker": "杉崎鍵",
    "jp": "（幻！？　いや、そんなわけが……。[n]　だが待てよ？　ＢＬのためだったら、[n]　真冬ちゃんはそれぐらいやるかも…）",
-   "en": ""
+   "en": "(An illusion!? No, that can't be...[n]But wait. If it's for BL, Mafuyu-chan[n]might actually go that far...)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0282",
    "speaker": "杉崎鍵",
    "jp": "（どういう手段を使ったかは[n]　わからないが、いつの間にか俺に[n]　ＢＬゲームを持たせるとは……）",
-   "en": ""
+   "en": "(I don't know how she pulled it[n]off, but slipping me a BL game[n]without my even noticing...)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0285",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃん！[n]　ある意味、君が一番俺の敵か！？）",
-   "en": ""
+   "en": "(Mafuyu-chan![n]In a way, are you my worst enemy!?)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0289",
    "speaker": "中目黒善樹",
    "jp": "ふーん、[n]星を育てるのっておもしろそうだね。[n]やってみようかな。",
-   "en": ""
+   "en": "Hmm,[n]raising a star sounds fun.[n]Maybe I'll try it.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0293",
    "speaker": "中目黒善樹",
    "jp": "それに、パッケージの中央に描いてある[n]キャラクターってなんだか……[n]杉崎君に似てるね！",
-   "en": ""
+   "en": "And the character drawn in the middle[n]of the package kind of...[n]looks like you, Sugisaki-kun!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0297",
    "speaker": "杉崎鍵",
    "jp": "（まさかのＢＬフラグがーーー！！）",
-   "en": ""
+   "en": "(An unexpected BL flaaag!!)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0301",
    "speaker": "中目黒善樹",
    "jp": "あっ！　でも大事なことを忘れてた。[n]ボク、ゲーム機を持ってないんだ……。",
-   "en": ""
+   "en": "Ah! But I forgot something important.[n]I don't have a game console...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0304",
    "speaker": "杉崎鍵",
    "jp": "な、なに！？",
-   "en": ""
+   "en": "Wh-What!?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0308",
    "speaker": "中目黒善樹",
    "jp": "残念だけど、このゲームは[n]ボクにはできないみたい……。",
-   "en": ""
+   "en": "It's a shame, but it looks like[n]I can't play this game...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0311",
    "speaker": "杉崎鍵",
    "jp": "そ、そうか。[n]それは残念だったな！",
-   "en": ""
+   "en": "I-I see.[n]That's too bad!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0314",
    "speaker": "杉崎鍵",
    "jp": "（助かったーーー！！）",
-   "en": ""
+   "en": "(Saaaved!!)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0318",
    "speaker": "中目黒善樹",
    "jp": "ごめんね、杉崎君。[n]せっかく持ってきてくれたのに。",
-   "en": ""
+   "en": "Sorry, Sugisaki-kun.[n]After you went and brought it for me.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0322",
    "speaker": "杉崎鍵",
    "jp": "い、いや！　いいんだ！[n]俺の勝手な思いつきだったんだから！",
-   "en": ""
+   "en": "N-No! It's fine![n]It was just a random idea of mine!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0330",
    "speaker": "中目黒善樹",
    "jp": "１２人！？[n]なんでそんなに妹がいるの！？",
-   "en": ""
+   "en": "Twelve!?[n]Why are there so many little sisters!?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0334",
    "speaker": "杉崎鍵",
    "jp": "そこは気にしてはいけない！[n]どんなことも受け入れる広い心を[n]鍛えるゲーム、それがこれだ！！",
-   "en": ""
+   "en": "Don't worry about that part![n]It's a game that trains a heart big[n]enough to accept anything!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0338",
    "speaker": "中目黒善樹",
    "jp": "ギャルゲって本当に恋愛だけじゃ、[n]すまないんだね……。",
-   "en": ""
+   "en": "So dating sims really aren't[n]just about romance...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0341",
    "speaker": "杉崎鍵",
    "jp": "そうだろう？[n]奥が深いんだよ、ギャルゲは。",
-   "en": ""
+   "en": "Right?[n]Dating sims run deep.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0347",
    "speaker": "中目黒善樹",
    "jp": "あっ！！　でも大事なことを忘れてた。[n]ボク、ゲーム機を持ってないんだ……。",
-   "en": ""
+   "en": "Ah!! But I forgot something important.[n]I don't have a game console...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0350",
    "speaker": "杉崎鍵",
    "jp": "なに！？",
-   "en": ""
+   "en": "What!?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0353",
    "speaker": "中目黒善樹",
    "jp": "残念だけど、このゲームは[n]ボクにはできないみたい……。",
-   "en": ""
+   "en": "It's a shame, but it looks like[n]I can't play this game...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0356",
    "speaker": "杉崎鍵",
    "jp": "そうか……。",
-   "en": ""
+   "en": "I see...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0359",
    "speaker": "杉崎鍵",
    "jp": "（しまった……。[n]　ゲーム機を持ってないという可能性は[n]　全然考えてなかった……）",
-   "en": ""
+   "en": "(Dammit...[n]I never even considered the chance[n]that he doesn't own a console...)",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0363",
    "speaker": "中目黒善樹",
    "jp": "ごめんね、せっかくお薦めのゲームを[n]持ってきてくれたのに……。",
-   "en": ""
+   "en": "Sorry, after you went and brought[n]me a game you recommend...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0367",
    "speaker": "杉崎鍵",
    "jp": "いや、いいよ。[n]突然貸そうとしたのは、俺なんだし。",
-   "en": ""
+   "en": "Nah, it's fine.[n]I'm the one who sprang it on you.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0374",
    "speaker": "中目黒善樹",
    "jp": "……でも、ありがとう。",
-   "en": ""
+   "en": "...But thank you.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0378",
    "speaker": "杉崎鍵",
    "jp": "へ？",
-   "en": ""
+   "en": "Eh?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0382",
    "speaker": "中目黒善樹",
    "jp": "誰かとなにかを貸し借りできるって、[n]友達として信頼されてるんだなって[n]実感できるから……嬉しかった。",
-   "en": ""
+   "en": "Lending and borrowing things with[n]someone makes me feel trusted as[n]a friend... so I was happy.",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0385",
    "speaker": "杉崎鍵",
    "jp": "中目黒……。",
-   "en": ""
+   "en": "Nakameguro...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0389",
    "speaker": "中目黒善樹",
    "jp": "杉崎君はこれから生徒会だよね？",
-   "en": ""
+   "en": "You've got student council now,[n]right, Sugisaki-kun?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0392",
    "speaker": "杉崎鍵",
    "jp": "あ、ああ……。",
-   "en": ""
+   "en": "Y-Yeah...",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0396",
    "speaker": "中目黒善樹",
    "jp": "生徒会、がんばってね！[n]じゃ、また明日！！",
-   "en": ""
+   "en": "Good luck with student council![n]See you tomorrow!!",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0402",
    "speaker": "杉崎鍵",
    "jp": "……なんだか、[n]また好感度を上げたっぽい……？",
-   "en": ""
+   "en": "...Somehow it feels like I[n]raised his affection again...?",
+   "status": "done"
   },
   {
    "id": "Chara/33/01_3_000:0405",
    "speaker": "杉崎鍵",
    "jp": "（まあ、喜んでたみたいだからいいか）",
-   "en": ""
+   "en": "(Well, he seemed happy, so I guess it's fine.)",
+   "status": "done"
   }
  ]
 }

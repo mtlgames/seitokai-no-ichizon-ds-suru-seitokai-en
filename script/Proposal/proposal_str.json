@@ -4,142 +4,170 @@
   {
    "id": "proposal_str:00",
    "jp": "権力を振りかざせ！",
-   "en": ""
+   "en": "Wield Your Power!",
+   "status": "done"
   },
   {
    "id": "proposal_str:01",
    "jp": "（権力…なんとなくいい響きだな！）",
-   "en": ""
+   "en": "(Power... Has a nice ring to it!)",
+   "status": "done"
   },
   {
    "id": "proposal_str:02",
    "jp": "パーソナリティ杉崎鍵！",
-   "en": ""
+   "en": "DJ Ken Sugisaki!",
+   "status": "done"
   },
   {
    "id": "proposal_str:03",
    "jp": "（生徒会放送の杉崎鍵版、",
-   "en": ""
+   "en": "(The Ken Sugisaki edition of the council",
+   "status": "done"
   },
   {
    "id": "proposal_str:04",
    "jp": "　オールナイト超時空！）",
-   "en": ""
+   "en": "broadcast: All Night Hyperspace!)",
+   "status": "done"
   },
   {
    "id": "proposal_str:05",
    "jp": "誰かの意見を聴こう！",
-   "en": ""
+   "en": "Hear Someone Else Out!",
+   "status": "done"
   },
   {
    "id": "proposal_str:06",
    "jp": "（外の意見を取り入れることも大事！",
-   "en": ""
+   "en": "(Outside opinions matter too!",
+   "status": "done"
   },
   {
    "id": "proposal_str:07",
    "jp": "　某有名アイドル登場の予感！）",
-   "en": ""
+   "en": "I sense a certain famous idol coming!)",
+   "status": "done"
   },
   {
    "id": "proposal_str:08",
    "jp": "誰かを呼んでみよう！",
-   "en": ""
+   "en": "Let's Invite Someone!",
+   "status": "done"
   },
   {
    "id": "proposal_str:09",
    "jp": "（外の意見を取り入れることも大事！",
-   "en": ""
+   "en": "(Outside opinions matter too!",
+   "status": "done"
   },
   {
    "id": "proposal_str:10",
    "jp": "　最近話題のあの二人が登場の予感！）",
-   "en": ""
+   "en": "I sense that buzzworthy duo coming!)",
+   "status": "done"
   },
   {
    "id": "proposal_str:11",
    "jp": "助けて！マギえもーん！",
-   "en": ""
+   "en": "Help Me, Magi-emooon!",
+   "status": "done"
   },
   {
    "id": "proposal_str:12",
    "jp": "（たまには真儀瑠先生に",
-   "en": ""
+   "en": "(Maybe I'll have Magiru-sensei",
+   "status": "done"
   },
   {
    "id": "proposal_str:13",
    "jp": "　登場してもらうか。",
-   "en": ""
+   "en": "show up for once.",
+   "status": "done"
   },
   {
    "id": "proposal_str:14",
    "jp": "　しかし…波乱の予感…）",
-   "en": ""
+   "en": "But... I sense trouble brewing...)",
+   "status": "done"
   },
   {
    "id": "proposal_str:15",
    "jp": "新制服提案！",
-   "en": ""
+   "en": "New Uniform Proposal!",
+   "status": "done"
   },
   {
    "id": "proposal_str:16",
    "jp": "（そういえばこの間、パンツが…）",
-   "en": ""
+   "en": "(Come to think of it, the other day, panties...)",
+   "status": "done"
   },
   {
    "id": "proposal_str:17",
    "jp": "奉仕活動提案！",
-   "en": ""
+   "en": "Service Work Proposal!",
+   "status": "done"
   },
   {
    "id": "proposal_str:18",
    "jp": "（奉仕活動…奉仕、か…。",
-   "en": ""
+   "en": "(Service work... Service, huh...",
+   "status": "done"
   },
   {
    "id": "proposal_str:19",
    "jp": "　あの人になら是非ご奉仕したい！）",
-   "en": ""
+   "en": "There's someone I'd love to serve!)",
+   "status": "done"
   },
   {
    "id": "proposal_str:20",
    "jp": "ウサギを飼おう！",
-   "en": ""
+   "en": "Let's Keep a Rabbit!",
+   "status": "done"
   },
   {
    "id": "proposal_str:21",
    "jp": "（ウサギ…？）",
-   "en": ""
+   "en": "(A rabbit...?)",
+   "status": "done"
   },
   {
    "id": "proposal_str:22",
    "jp": "健康第一！",
-   "en": ""
+   "en": "Health Comes First!",
+   "status": "done"
   },
   {
    "id": "proposal_str:23",
    "jp": "（健康といえば、あの子しかいないな）",
-   "en": ""
+   "en": "(Speaking of health, she's the only one)",
+   "status": "done"
   },
   {
    "id": "proposal_str:24",
    "jp": "校則廃止！",
-   "en": ""
+   "en": "Abolish the School Rules!",
+   "status": "done"
   },
   {
    "id": "proposal_str:25",
    "jp": "（校則を廃止し、もっと自由を！）",
-   "en": ""
+   "en": "(Scrap the rules, and more freedom!)",
+   "status": "done"
   },
   {
    "id": "proposal_str:26",
    "jp": "やっぱりやめる",
-   "en": ""
+   "en": "Never Mind",
+   "status": "done"
   },
   {
    "id": "proposal_str:27",
    "jp": "提案することをやめます。",
-   "en": ""
+   "en": "Don't make a proposal.",
+   "status": "done"
   }
  ]
 }

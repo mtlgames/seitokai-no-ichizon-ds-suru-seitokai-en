@@ -4,42 +4,50 @@
   {
    "id": "book01_chara:0",
    "jp": "桜野くりむ",
-   "en": ""
+   "en": "Kurimu Sakurano",
+   "status": "done"
   },
   {
    "id": "book01_chara:1",
    "jp": "紅葉知弦",
-   "en": ""
+   "en": "Chizuru Akaba",
+   "status": "done"
   },
   {
    "id": "book01_chara:2",
    "jp": "椎名深夏",
-   "en": ""
+   "en": "Minatsu Shiina",
+   "status": "done"
   },
   {
    "id": "book01_chara:3",
    "jp": "椎名真冬",
-   "en": ""
+   "en": "Mafuyu Shiina",
+   "status": "done"
   },
   {
    "id": "book01_chara:4",
    "jp": "真儀瑠紗鳥",
-   "en": ""
+   "en": "Satori Magiru",
+   "status": "done"
   },
   {
    "id": "book01_chara:5",
    "jp": "藤堂リリシア",
-   "en": ""
+   "en": "Lilicia Todo",
+   "status": "done"
   },
   {
    "id": "book01_chara:6",
    "jp": "宇宙巡",
-   "en": ""
+   "en": "Meguru Uchu",
+   "status": "done"
   },
   {
    "id": "book01_chara:7",
    "jp": "中目黒善樹",
-   "en": ""
+   "en": "Zenki Nakameguro",
+   "status": "done"
   }
  ]
 }
