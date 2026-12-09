@@ -27,11 +27,11 @@ def scenes():
     return [ln.split("\t") for ln in lines if ln.strip()]
 
 
-def run(rom, out, name, states, sav="blank"):
+def run(rom, out, name, states, sav="blank", frames=3000):
     d = out / name
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(rom), "--out", str(d),
            "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{name}'", "--var", "EXIT_AFTER=1",
-           "--frames", "3000", "--timeout", "300"]
+           "--frames", str(frames), "--timeout", "600"]
     if sav != "none":    # none: no save file at all (the run gets its own empty battery dir)
         cmd += ["--sav", str(ROOT / f"work/saves/{sav}.dsv")]
     if states:
@@ -65,10 +65,11 @@ def main():
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-    todo = [(s[0], (re.search(r"\bsav=(\w+)", s[2]) or [None, "blank"])[1]) for s in scenes()
-            if re.search(a.only, s[0])]
+    # select=N scenes page through a room script to its theme selector first: give them more frames
+    todo = [(s[0], (re.search(r"\bsav=(\w+)", s[2]) or [None, "blank"])[1], 9000 if "select=" in s[2] else 3000)
+            for s in scenes() if re.search(a.only, s[0])]
     with ThreadPoolExecutor(a.j) as ex:
-        rows = list(ex.map(lambda t: run(a.rom, out, t[0], a.states, t[1]), todo))
+        rows = list(ex.map(lambda t: run(a.rom, out, t[0], a.states, t[1], t[2]), todo))
     (out / "summary.tsv").write_text("scene\tresult\tlanded\tscript_id\n" +
                                      "".join("\t".join(r) + "\n" for r in rows), encoding="utf-8")
     sheet(out, [r[0] for r in rows])

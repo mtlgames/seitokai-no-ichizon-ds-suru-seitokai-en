@@ -2,9 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build in progress (insertion, marker build, font + VWF, text groups, ruler
-  build and pixel lint done; 19 of 21 groups measured: width gate fails only on proposal_slogan / proposal_aside). Last builds 2026-12-09, both with font + VWF, both smoke ok:
-  `build/seitokai_en.nds` (no English yet, sha1 1ef4beb3...), `build/seitokai_marker.nds` (sha1 0974020f...).
+- **Phase:** 6. Translate: not started (phase 5 done 2026-12-09: width gate `boxes.py work/text.tsv docs/boxes.tsv`
+  exits 0, all 21 groups measured; marker build toured). Last builds 2026-12-09 20:37, both with font + VWF, both
+  smoke ok: `build/seitokai_en.nds` (no English yet, sha1 1ef4beb3...), `build/seitokai_marker.nds` (sha1 0974020f...).
 - **Done:**
   - Step 0: DeSmuME QA fork `qa-3` in `tools/desmume/desmume-qa/`, guard hook, pre-commit runs `tools/check.py`,
     `rom.sha1`, AGENTS.md. Smoke and scripted input work.
@@ -64,17 +64,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
     nameplate budget; the log viewer was not found). Every row's note says where and how it was measured.
     New tools: warp scene `secret_open` (proc 12 with state 6 forced: the unlock notices), `tools/lua/dialogruler.lua`
     (points the first-boot dialog at a ruler string). RE notes for both: `docs/re/state.md`.
-- **Next (phase 5):**
-  1. **proposal_slogan / proposal_aside** (the last 2 gate rows): op 7B CScriptSetThemeSelect (21 Room scripts, e.g.
-     Room/0402_05 cmd 213 after choice 211 "議題を提案してみる"). Warped there (room_0402_05, f1613) the selector closes
-     at once: the bottom screen is faded black (0x0400006C = 0x8010; `--script` a brightness reset shows the next
-     message, やっぱり、今日のところは…). Likely no proposal counts as open for the warp's state: read the selector
-     (ctor 0x0208A43C, setup 0x0208B418, load 0x0208A510 and its week/flag checks) to find what it needs, set that in
-     warp.lua (a `theme_select` scene), then measure with the ruler build. Notes: `docs/re/state.md` §Theme select.
-  2. Check the two msg strings with a 4th line (see the msg note in `docs/boxes.tsv`).
-  3. English-width marker build (`#n` + English filler at each group's measured width) and a boot/tour of it;
-     arm9 relocation for strings over their `bytes` budget (mottos/dialogs will be longer in English; free RAM: the
-     VWF autoload block can grow); banner title; then `boxes.py work/text.tsv docs/boxes.tsv` exits 0 = phase done.
+  - Phase 5 close (2026-12-09, third session): theme selector reached and measured. `proposal_slogan` px=174 (list,
+    4 rows, scrolls), `proposal_aside` px=228 (one line per string; a record holds 1-2 lines and
+    `datafiles.proposal_rebuild` keeps each record's line count). Warp scenes `theme_select` (4/2) and
+    `theme_select_all` (Room/0603_00, proposals 1-10); warp.lua `props=` / `select=`; probe `tools/lua/themelog.lua`;
+    RE in `docs/re/state.md` §Theme select (proposal states at play +0x450). Codec fix: `1B 14 1B xx` is one code, so
+    the two "4-line" msg strings were 3 lines with `[c:14][c:01]` (`docs/re/script.md`). Marker tour of 29 screen
+    scenes (`warp_all.py --rom build/seitokai_marker.nds`): markers show in every text box; the Japanese left on
+    screen is graphics already in `docs/re/graphics_survey.tsv`.
+- **Next (phase 6):** translate in batches per `references/translation.md` (glossary.md, decisions D1-D8), with the
+  limits from `docs/boxes.tsv` (`tools/lint.py` checks px/lines/bytes per group). Tell translators: proposal asides
+  keep the JP line count per record (1 or 2 strings); `[c:14][c:xx]` codes stay with their text.
+  Carried to phase 7 (insertion): arm9 relocation for strings over their `bytes` budget (mottos/dialogs will be
+  longer in English; free RAM: the VWF autoload block can grow), `insert.even()` for arm9 strings, banner title,
+  an English-width marker build (`#n` + filler at each group's width) toured before the full insert.
   Speaker 0 lines in Trial packs are probably the heroine (guess; check in the marker build).
   Phase 8 rechecks from the gate: the Book value and slot-card centring with real English, choice_label's real box
   (find the message log viewer), the unlock windows' widths (code immediates), newgame on a cleared save.
