@@ -23,6 +23,22 @@ def main():
         rc = subprocess.call([sys.executable, "-X", "utf8", str(lint)], cwd=ROOT)
     if rc:
         return rc
+    # the width gate: every text group has a measured box with a shot, no self-wrapping box unmarked
+    # ($SKILL/scripts/boxes.py over tools/groups.py's work/text.tsv; skipped when the ROM or the skill is absent)
+    rom = ROOT / "rom" / "Seitokai no Ichizon - DS Suru Seitokai (Japan).nds"
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        from skill import SKILL
+        boxes = Path(SKILL) / "scripts" / "boxes.py"
+    except Exception:
+        boxes = None
+    if rom.exists() and boxes and boxes.exists():
+        rc = subprocess.call([sys.executable, "-X", "utf8", str(ROOT / "tools" / "groups.py")], cwd=ROOT,
+                             stdout=subprocess.DEVNULL)
+        rc = rc or subprocess.call([sys.executable, "-X", "utf8", str(boxes), str(ROOT / "work" / "text.tsv"),
+                                    str(ROOT / "docs" / "boxes.tsv")], cwd=ROOT)
+        if rc:
+            return rc
     # merged English: control codes, glossary, honorifics, encodable characters (tools/batches.py)
     return subprocess.call([sys.executable, "-X", "utf8", str(ROOT / "tools" / "batches.py"), "check"], cwd=ROOT)
 

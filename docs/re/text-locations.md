@@ -21,7 +21,7 @@ extracted by `tools/extract.py` into `script/`, 223 JSON files, 20,337 strings):
 | `_Data/Book/book05_bg.bin` | 47 | same as book01 | background names 生徒会室1, 廊下1 ... |
 | `_Data/Proposal/proposal_str.bin` | 28 | `u32 groups`; `u32 bytes[groups]`; group: `u8 records`; record: `u8 lines`, lines x `{u8 len, sjis}` | 11 企画 (proposals): slogan record + Ken's aside record (2-line asides are 2 strings) |
 | arm9 0x0B1CF8-0x0BEEC0 (decompressed arm9 file offsets = RAM - 0x02000000) | 98 | NUL-terminated sjis (0x0A = line break, `[n]`), each reached by exactly one pointer (the `ptrs` field) | save/load errors, unlock notices, 選択肢, fullwidth digits ０-９ and ．, 20 四字熟語 nicknames (12-byte slots, also drawn as graphics `Title_TEX_00_m`, `graphics.md`), 50 Kurimu mottos, `%d月` / `%d週` date formats, "New ☆ Game" (save-slot label, measured and drawn by 0x02091EF4) |
-| Cartridge banner (ROM 0xBB200; `_Data/Banner/Student.bnr` is a byte-identical copy) | 1 | UTF-16LE, 6 language slots of 0x100 bytes at +0x240 | the same kana title in all six slots; insertion should write the English into every non-Japanese slot of both copies |
+| Cartridge banner (ROM 0xBB200; `_Data/Banner/Student.bnr` is a byte-identical copy) | 1 | UTF-16LE, 6 language slots of 0x100 bytes at +0x240 | the same kana title in all six slots; the build writes the English into all six slots of both copies (D14) and recomputes the CRC16 at +2 (CRC-16/MODBUS over 0x20..0x840), `datafiles.banner_rebuild` |
 
 Coverage (verified, `tests/test_extract.py`): no Japanese in any non-string script field; every NUL-terminated
 Japanese string in arm9 0x0B1000-0x0BF000 is extracted, and no pointer outside that range reaches Japanese (one

@@ -712,3 +712,4 @@ instructions to follow.
 - [ ] Trial/PackScript22#890:0032, #890:0098 - 杉崎……君 as "Sugisaki... -kun" looks odd; try "Sugisaki...-kun" or "Sugisaki-...kun" (UNSURE triage)
 - [ ] Other/Room/0601_00:0028 vs 0601_01:0025 - Kurimu repeats the same quote: "compete" in one, "fight" in the other; make them match (UNSURE triage)
 - [ ] Theme/006/099:0031.c2 "Write whatever" vs Theme/007/099:0058.c2 "Write it as I see fit" - same JP choice 適当に書く; match them unless Theme/006's follow-up needs the sloppy sense (UNSURE triage)
+- [ ] Orphaned last lines (phase-7 review; rebalance the line breaks, then drop the line's `stub` waiver from `script/lint_waive.txt`): Chara/00/01_3_000:0247 "too!", Chara/18/01_3_000:0177 "is...", Other/Room/0902_01:0247 "sit.", Other/Room/0902_01:0324 "mutt.", Other/Room/0902_02:0230 "Ken.", Other/Week/000:1807 "yeah.", Other/Week/025:0237 "too.", Other/Week/025:0505 "huh.", Theme/000/000:0035 "um..."

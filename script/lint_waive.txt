@@ -1,0 +1,42 @@
+# Lint waivers for tools/batches.py: id<TAB>rule<TAB>reason. Rules: stub (last line under 6 characters),
+# edge (leading/trailing blank differs from the JP). "polish" = still to fix, listed in docs/polish.md.
+Chara/00/01_3_000:0247	stub	polish: orphaned sentence end
+Chara/18/01_3_000:0177	stub	polish: orphaned sentence end
+Other/Room/0902_01:0247	stub	polish: orphaned sentence end
+Other/Room/0902_01:0324	stub	polish: orphaned sentence end
+Other/Room/0902_02:0230	stub	polish: orphaned sentence end
+Other/Week/000:1807	stub	polish: orphaned sentence end
+Other/Week/025:0237	stub	polish: orphaned sentence end
+Other/Week/025:0505	stub	polish: orphaned sentence end
+Theme/000/000:0035	stub	polish: orphaned sentence end
+Chara/07/01_3_000:0129	stub	short beat on its own line
+Chara/19/01_3_000:0562	stub	short beat on its own line
+Chara/21/01_3_000:0201	stub	short beat on its own line
+Chara/23/01_3_000:0185	stub	short beat on its own line
+Chara/23/01_3_000:0273	stub	short beat on its own line
+Chara/24/01_3_000:0314	stub	short beat on its own line
+Chara/26/01_3_000:0341	stub	sign-off beat (ciao), as the JP
+Chara/31/01_3_000:0269	stub	short beat on its own line
+Other/Room/0603_00:0231	stub	short beat on its own line
+Other/Room/0603_02:0579	stub	short beat on its own line
+Other/Room/1003_01:0318	stub	short beat on its own line
+Other/Room/1003_02:0593	stub	sound effect on its own line
+Other/Room/1104_01:0194	stub	short beat on its own line
+Other/Week/017:1113	stub	short beat on its own line
+Other/Week/024:0203	stub	short beat on its own line
+Theme/001/000:0656	stub	short beat on its own line
+Theme/001/099:0027	stub	short beat on its own line
+Theme/002/000:0255	stub	short beat on its own line
+Theme/002/000:0982	stub	short beat on its own line
+Theme/002/000:1142	stub	short beat on its own line
+Theme/003/000:0265	stub	short beat on its own line
+Theme/005/000:0227	stub	punchline beat on its own line, as the JP
+Theme/006/001:0161	stub	short beat on its own line
+Trial/PackScript05#890:0090	stub	short beat on its own line
+Trial/PackScript11#999:0006	stub	short beat on its own line
+proposal_str:04	edge	JP indents the aside with a full-width space; English needs no indent
+proposal_str:07	edge	JP indents the aside with a full-width space; English needs no indent
+proposal_str:10	edge	JP indents the aside with a full-width space; English needs no indent
+proposal_str:13	edge	JP indents the aside with a full-width space; English needs no indent
+proposal_str:14	edge	JP indents the aside with a full-width space; English needs no indent
+proposal_str:19	edge	JP indents the aside with a full-width space; English needs no indent

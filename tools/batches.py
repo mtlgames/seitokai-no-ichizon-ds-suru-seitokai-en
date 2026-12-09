@@ -27,6 +27,24 @@ MAX_ENTRIES = 150
 TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
 FREE = {"[n]"}  # layout codes the English may place freely
 VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th" (none in this game)
+PRINTF = re.compile(r"%[0-9]*[ds]")  # arm9 format strings (save-slot dates): counted with the control codes
+STUB = 6   # a last line under this many characters reads as an orphan (pipeline.md §Checks)
+BLANKS = " 　"
+WAIVE_FILE = Path(__file__).resolve().parents[1] / "script" / "lint_waive.txt"   # id<TAB>rule<TAB>reason
+_WAIVERS = None
+
+
+def waivers():
+    """{id: {rule}} from script/lint_waive.txt (rules: stub, edge)"""
+    global _WAIVERS
+    if _WAIVERS is None:
+        _WAIVERS = {}
+        if WAIVE_FILE.exists():
+            for ln in WAIVE_FILE.read_text(encoding="utf-8").splitlines():
+                if ln.strip() and not ln.startswith("#"):
+                    i, rule = ln.split("\t")[:2]
+                    _WAIVERS.setdefault(i, set()).add(rule)
+    return _WAIVERS
 HONORIFICS = {"先輩": "senpai", "先生": "sensei"}  # glossary ruling D1: honorifics kept
 EXTRA_GLYPHS = set("Ω♪☆")  # Ω is drawn as a heart in this game's font; keep it where the JP has it
 TEXT_TSV = ROOT / "work/text.tsv"
@@ -199,10 +217,17 @@ def problems(entry, en, terms):
         out.append(f"unencodable characters {bad}")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
-    want = Counter(t for t in TOKEN.findall(jp) if t not in FREE)
-    have = Counter(t for t in TOKEN.findall(en) if t not in FREE)
+    want = Counter(t for t in TOKEN.findall(jp) + PRINTF.findall(jp) if t not in FREE)
+    have = Counter(t for t in TOKEN.findall(en) + PRINTF.findall(en) if t not in FREE)
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
+    waived = waivers().get(entry.get("id"), set())
+    lines = TOKEN.sub(lambda m: "\n" if m[0] == "[n]" else "", en).split("\n")
+    if len(lines) > 1 and len(lines[-1].strip()) < STUB and "stub" not in waived:
+        out.append(f"stub last line {lines[-1]!r} (rebalance the lines, or waive in {WAIVE_FILE.name})")
+    for side, jc, ec in (("leading", jp[:1], en[:1]), ("trailing", jp[-1:], en[-1:])):
+        if (jc in BLANKS) != (ec in BLANKS) and "edge" not in waived:
+            out.append(f"{side} blank differs from the JP (waive in {WAIVE_FILE.name} if meant)")
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)

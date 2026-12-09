@@ -36,13 +36,26 @@ def english(orig):
     return build.build(orig)
 
 
-@pytest.mark.slow
 def test_english_build_rom_check(orig, english):
-    """pipeline.md §Checks: arm9 changes only where logged (romdiff), appended blocks reserved, NitroFS as meant."""
+    """pipeline.md §Checks: arm9 changes only where logged (romdiff), appended blocks reserved, NitroFS as meant,
+    header and banner only in their allowed fields. Not marked slow: the pre-commit check must run it (~10 s)."""
     assert build.rom_check(orig, english) == []
 
 
-@pytest.mark.slow
+def test_banner_title_is_english(english):
+    """script/banner.json's English in all 6 title slots of both banner copies, CRC16 valid"""
+    import json
+    import struct
+    import datafiles
+    import insert
+    en = json.loads((ROOT / "script/banner.json").read_text(encoding="utf-8"))["entries"][0]["en"]
+    rom = build.unpack(english)
+    for ban in (rom.iconBanner, rom.getFileByName(insert.BANNER_FILE)):
+        assert datafiles.banner_titles(ban) == [en.replace("[n]", "\n")] * 6
+        pos, lo, hi = datafiles.BANNER_CRC
+        assert struct.unpack_from("<H", ban, pos)[0] == datafiles.crc16(ban[lo:hi])
+
+
 def test_relocated_arm9_strings_are_reached(english):
     """Every arm9 string over its in-place budget: each extracted pointer now leads to its English, NUL-ended,
     inside an appended block below the raised arena-lo."""
@@ -55,7 +68,7 @@ def test_relocated_arm9_strings_are_reached(english):
     lo = arm9log.word(code, vwf.ARENA_LO_LIT)
     moved = 0
     for e in next(es for s, es in insert.load_docs() if s == "arm9"):
-        b = sc.encode(e["en"], lf=True) if e.get("en") else b""
+        b = insert.even(sc.encode(e["en"], lf=True)) if e.get("en") else b""
         if len(b) <= e["bytes"]:
             continue
         moved += 1

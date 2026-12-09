@@ -71,7 +71,8 @@ def allowed_files():
     import datafiles
     import font
     import insert
-    return set(font.FONTS) | set(datafiles.FILES) | {s for s, _ in insert.load_docs() if s.startswith("_Data/")}
+    return (set(font.FONTS) | set(datafiles.FILES) | {insert.BANNER_FILE}
+            | {s for s, _ in insert.load_docs() if s.startswith("_Data/")})
 
 
 def rom_check(orig: bytes, built: bytes, english: bool = True) -> list:

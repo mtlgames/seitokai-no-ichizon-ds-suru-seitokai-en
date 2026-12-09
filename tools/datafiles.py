@@ -203,3 +203,32 @@ BANNER_TITLES = 0x240   # 6 x 0x100 bytes: Japanese, English, French, German, It
 def banner_titles(banner: bytes):
     return [bytes(banner[BANNER_TITLES + 0x100 * k:BANNER_TITLES + 0x100 * (k + 1)]).decode("utf-16-le").rstrip("\0")
             for k in range(6)]
+
+
+BANNER_CRC = (0x02, 0x20, 0x840)   # version-1 banner: CRC16 at +2 over 0x20..0x840 (icon, palette, 6 titles)
+
+
+def crc16(data: bytes) -> int:
+    """CRC-16/MODBUS (poly 0xA001 reflected, init 0xFFFF): the DS banner checksum"""
+    crc = 0xFFFF
+    for b in data:
+        crc ^= b
+        for _ in range(8):
+            crc = (crc >> 1) ^ 0xA001 if crc & 1 else crc >> 1
+    return crc
+
+
+def banner_rebuild(banner: bytes, title: str) -> bytes:
+    """banner with title (codec [n] = newline) in all 6 language slots (D14) and its CRC16 recomputed"""
+    raw = title.replace("[n]", "\n").encode("utf-16-le")
+    if len(raw) > 0xFE:
+        raise ValueError(f"banner title is {len(raw)} bytes, slot holds 0xFE + terminator")
+    out = bytearray(banner)
+    if out[0] != 1:
+        raise ValueError(f"banner version {out[0]}: only version 1 (one CRC) is handled")
+    for k in range(6):
+        at = BANNER_TITLES + 0x100 * k
+        out[at:at + 0x100] = raw + bytes(0x100 - len(raw))
+    pos, lo, hi = BANNER_CRC
+    struct.pack_into("<H", out, pos, crc16(out[lo:hi]))
+    return bytes(out)

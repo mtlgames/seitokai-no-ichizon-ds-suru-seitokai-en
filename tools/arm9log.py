@@ -7,7 +7,9 @@ RAM - 0x02000000). check() then compares the built ROM with the clean original (
     write expected, or two writes overlap;
   - appended autoload blocks (VWF hook, relocated strings) sit end to end from the original main arena start, and
     the arena-lo literal reserves all of them;
-  - NitroFS: every changed file is one the build is meant to change (scripts, text data files, fonts).
+  - NitroFS: every changed file is one the build is meant to change (scripts, text data files, fonts, banner copy);
+  - arm9 overlays, both overlay tables and arm7 unchanged; header unchanged outside the layout fields ndspy rewrites
+    (HEADER_FREE); banner unchanged outside its CRC and title slots (BANNER_FREE).
 """
 import struct
 import subprocess
@@ -17,6 +19,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 0x02000000
 WRITES = []   # (ram address, new bytes, writer)
+# header fields ndspy's save() recomputes from the new layout: arm9 ROM offset/size, arm7 ROM offset/size, FNT/FAT/
+# overlay-table offsets and sizes, icon/banner offset, total ROM size, header CRC16. Everything else must match.
+HEADER_FREE = [(0x20, 0x24), (0x2C, 0x34), (0x3C, 0x60), (0x68, 0x6C), (0x80, 0x84), (0x15E, 0x160)]
+BANNER_FREE = [(0x02, 0x04), (0x240, 0x840)]   # CRC16, the 6 title slots (datafiles.banner_rebuild)
 
 
 def section_at(code, addr, n=1):
@@ -32,8 +38,10 @@ def put(code, addr, data, by):
     s.data = bytearray(s.data)
     s.data[o:o + len(data)] = data
     if s.ramAddress == BASE:
-        # a value set twice by the same writer (the arena-lo literal: VWF block, then relocated strings) logs once
-        WRITES[:] = [w for w in WRITES if not (w[0] == addr and len(w[1]) == len(data) and w[2] == by)]
+        # the arena-lo literal is set twice (VWF block, then relocated strings) and logs once; any other double
+        # write stays in the log, where romdiff fails it as an overwrite
+        if by == "arena-lo":
+            WRITES[:] = [w for w in WRITES if not (w[0] == addr and len(w[1]) == len(data) and w[2] == by)]
         WRITES.append((addr, bytes(data), by))
 
 
@@ -92,6 +100,15 @@ def check(orig: bytes, built: bytes, allowed_files, english=True) -> list:
             out.append(f"NitroFS file changed that the build should not touch: {n}")
     if a.arm7 != b.arm7 or len(a.files) != len(b.files):
         out.append("arm7 or file count changed")
+    if a.arm7OverlayTable != b.arm7OverlayTable or a.arm9OverlayTable != b.arm9OverlayTable:
+        out.append("an overlay table changed")
+    hdr = [i for i in range(0x200) if orig[i] != built[i] and not any(lo <= i < hi for lo, hi in HEADER_FREE)]
+    if hdr:
+        out.append(f"header bytes changed outside the layout fields: {[hex(i) for i in hdr]}")
+    ban = [i for i in range(max(len(a.iconBanner), len(b.iconBanner)))
+           if a.iconBanner[i:i + 1] != b.iconBanner[i:i + 1] and not any(lo <= i < hi for lo, hi in BANNER_FREE)]
+    if ban:
+        out.append(f"banner bytes changed outside the title slots and CRC: {[hex(i) for i in ban[:16]]}")
     for i, (oa, ob) in enumerate(zip(a.loadArm9Overlays().values(), b.loadArm9Overlays().values())):
         if oa.data != ob.data:
             out.append(f"arm9 overlay {i} changed")

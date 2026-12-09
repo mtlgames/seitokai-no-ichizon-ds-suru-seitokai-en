@@ -16,6 +16,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   strings if phase 8 widens the field). The full-width digit and "．" glyph tables stay (keep_jp.txt): check that
   numbers drawn from them don't look too wide.
   Any line changed now costs its chapter its story verdict (re-run `chapters.py`, `qa_gate init`, re-review that chapter).
+- **Phase-7 review follow-up (2026-12-10, harness review `phase7.md`):** banner title inserted (all 6 slots of the
+  cartridge banner and `_Data/Banner/Student.bnr`, CRC16 recomputed, D14); `insert.apply` now fails when a source
+  writes fewer entries than have text (20325 written). `even()` now pads arm9 strings too (58 relocated);
+  "Initializing backup memory..." checked in game (not drawn by DrawText; docs/re/fonts.md). ROM check also compares
+  the header (outside ndspy's layout fields), banner (outside title slots + CRC), both overlay tables, and scans
+  overlays for pointers at or into moved strings; arena-lo is the only deduped write. The pre-commit `check.py` now
+  runs the ROM check (fast test) and the box gate. Lint: stub last lines, blank edges and `%d` counted as codes,
+  waivers in `script/lint_waive.txt` (9 orphaned last lines are in docs/polish.md). Build sha1 6f1036ef...
 - **Phase-6 review follow-up (2026-12-10, harness review `phase6.md`):** the 196 translator NEW TERM reports are
   merged: 36 recurring terms are new lint-enforced glossary rows, the rest are under "Decisions from earlier batches".
   The translator brief has reviewer lessons, and both reviewer briefs now say a voice finding is never Minor. D13 sets

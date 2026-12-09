@@ -53,7 +53,12 @@ built from the shipped font), icons add 12, and the `*12` / `*10` multipliers at
 (rotated) and `0x02072FB8` (wait cursor) become `*1`. Hook + tables (640 bytes) sit in a new arm9 autoload block
 at `0x0217BDC0` (main arena start = overlay 0 end); the arena-lo literal `0x0200634C` is raised past it.
 Font (`tools/font.py`): ASCII CWDH = (0, ink width, ink width + 1), space advance 3, "`" = blank zero-width pad.
-Encoder (`insert.even`): control codes and 2-byte characters start on even offsets, strings end on one.
+Encoder (`insert.even`): control codes and 2-byte characters start on even offsets, strings end on one. Applied to
+every string the build writes, arm9 strings included (2026-12-10): the "`" pad is a zero-width blank in all three
+fonts, so it costs nothing where a string is drawn whole. The arm9 dialog strings (backup init, save/load errors) are
+**not** drawn by NNS DrawText (`drawlog.lua` logs no call while "Initializing backup memory..." is on screen, warp
+`backup_init`); the padded English draws cleanly there (`work/qa/p7r/bi_zoom.png`). The error dialogs share that
+box; no scene forces them yet.
 
 Result: proportional English with correct punctuation; "The quick brown fox, jumps over the lazy dog." (45 chars)
 fits one line. Limits: per-line buffer 0x38 bytes (keep lines <= 54 bytes, **guess** for the terminator), the

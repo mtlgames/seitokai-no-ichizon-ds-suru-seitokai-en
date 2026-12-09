@@ -9,9 +9,12 @@ plus qa overrides {id: text} on top of either (build.py --qa ID=TEXT).
 What goes where (docs/re/text-locations.md):
   script files   _Data/Script/**.dat: rebuilt with script.build_file (strings may grow; u8 length = 255 bytes max)
   data files     datafiles.FILES rebuild functions (counts and sizes recomputed)
-  arm9 strings   in place, up to the entry's "bytes" budget; longer ones move to a new autoload block and every
-                 pointer the extractor found is repointed (_relocate); all arm9 writes go through tools/arm9log.py
-  banner         not touched yet
+  arm9 strings   even()-padded, in place up to the entry's "bytes" budget; longer ones move to a new autoload block
+                 and every pointer the extractor found is repointed (_relocate); all arm9 writes go through
+                 tools/arm9log.py
+  banner         the cartridge banner (rom.iconBanner) and its copy _Data/Banner/Student.bnr: the title in all 6
+                 language slots, CRC16 recomputed (datafiles.banner_rebuild)
+Every source writes all of its entries that have text, or the build fails.
 """
 import json
 import struct
@@ -26,6 +29,7 @@ import datafiles  # noqa: E402
 import script as sc  # noqa: E402
 
 SCRIPT_DIR = ROOT / "script"
+BANNER_FILE = "_Data/Banner/Student.bnr"   # a copy of the cartridge banner (docs/re/text-locations.md)
 
 
 def load_docs():
@@ -159,16 +163,17 @@ def _script_strs(path, units):
     return out
 
 
-def _relocate(code, moves):
+def _relocate(code, moves, rom=None):
     """Put the strings of moves [(entry, bytes)] in a new autoload block at the main arena start (after the VWF block)
     and repoint every pointer the extractor found; raise the arena-lo literal over the block. The old Japanese stays
-    in place, unreferenced: any other word that still points at it fails the build (pipeline.md §Checks)."""
+    in place, unreferenced: any other aligned word in arm9 or an arm9 overlay that still points at or into it fails
+    the build (pipeline.md §Checks)."""
     import ndspy.code
     import vwf
     at = arm9log.word(code, vwf.ARENA_LO_LIT)
     if any(s.ramAddress <= at < s.ramAddress + len(s.data) for s in code.sections):
         raise ValueError(f"arm9 relocation: arena start {at:#x} is already used")
-    blob = bytearray()
+    blob, spans = bytearray(), []
     for e, b in moves:
         old, new = datafiles.ARM9_BASE + int(e["id"].split(":")[1], 16), at + len(blob)
         blob += b + b"\0" * (4 - len(b) % 4)   # NUL-terminated, word-aligned
@@ -177,11 +182,19 @@ def _relocate(code, moves):
             if arm9log.word(code, slot) != old:
                 raise ValueError(f"{e['id']}: pointer slot {slot:#x} does not hold {old:#x}")
             arm9log.put(code, slot, struct.pack("<I", new), f"repoint {e['id']}")
-        stale = [s.ramAddress + o for s in code.sections for o in range(0, len(s.data) - 3, 4)
-                 if struct.unpack_from("<I", s.data, o)[0] == old]
-        if stale:
-            raise ValueError(f"{e['id']}: words still point at the old string: {[hex(x) for x in stale]}")
+        spans.append((old, old + len(sc.encode(e["jp"], lf=True)) + 1, e["id"]))
         ARM9_RELOCATED.append(f"{e['id']} -> {new:#x}")
+    areas = [(s.ramAddress, bytes(s.data)) for s in code.sections]
+    if rom is not None:
+        areas += [(ov.ramAddress, bytes(ov.data)) for ov in rom.loadArm9Overlays().values()]
+    lo_all, hi_all = min(s[0] for s in spans), max(s[1] for s in spans)
+    for base, data in areas:
+        for k, (w,) in enumerate(struct.iter_unpack("<I", data[:len(data) // 4 * 4])):
+            if not lo_all <= w < hi_all:
+                continue
+            for lo, hi, eid in spans:
+                if lo <= w < hi:
+                    raise ValueError(f"{eid}: word at {base + 4 * k:#x} still points at or into the old string")
     blob += bytes(-len(blob) % 32)
     code.sections.append(ndspy.code.MainCodeFile.Section(bytes(blob), at, 0, implicit=False))
     arm9log.put(code, vwf.ARENA_LO_LIT, struct.pack("<I", at + len(blob)), "arena-lo")
@@ -201,15 +214,17 @@ def apply(rom, text_for=en_text, qa=None, docs=None, log=None):
     arm9 = None
     for source, ents in docs:
         picks = [(e, pick(e)) for e in ents]
-        if all(t is None for _, t in picks):
+        want = sum(t is not None for _, t in picks)
+        if not want:
             continue
+        written = 0
         if source.startswith("_Data/Script/"):
             units = sc.parse_file(source, rom.getFileByName(source))
             strs = _script_strs(source, units)
             for e, t in picks:
                 if t is not None:
                     strs[e["id"]].raw = even(sc.encode(t))
-                    changed += 1
+                    written += 1
             rom.setFileByName(source, sc.build_file(source, units))
         elif source in datafiles.FILES:
             get, rebuild = datafiles.FILES[source]
@@ -220,7 +235,7 @@ def apply(rom, text_for=en_text, qa=None, docs=None, log=None):
             for k, (e, t) in enumerate(picks):
                 if t is not None:
                     strings[k] = even(sc.encode(t))
-                    changed += 1
+                    written += 1
             rom.setFileByName(source, rebuild(data, strings))
         elif source == "arm9":
             if arm9 is None:
@@ -230,18 +245,27 @@ def apply(rom, text_for=en_text, qa=None, docs=None, log=None):
                 if t is None:
                     continue
                 off, budget = int(e["id"].split(":")[1], 16), e["bytes"]
-                b = sc.encode(t, lf=True)
+                # even(): a dialog string goes through the Msg layout's 2-byte units; in a whole-string DrawText
+                # the pad byte is a zero-width blank in every font (tools/font.py), so it costs nothing there
+                b = even(sc.encode(t, lf=True))
                 if len(b) > budget:
                     moves.append((e, b))
                 else:
                     arm9log.put(arm9, datafiles.ARM9_BASE + off, b + b"\0" * (budget + 1 - len(b)), e["id"])
-                changed += 1
+                written += 1
             if moves:
-                _relocate(arm9, moves)
+                _relocate(arm9, moves, rom)
         elif source == "banner":
-            continue
+            (e, t), = picks
+            if t is not None:
+                rom.iconBanner = datafiles.banner_rebuild(rom.iconBanner, t)
+                rom.setFileByName(BANNER_FILE, datafiles.banner_rebuild(rom.getFileByName(BANNER_FILE), t))
+                written += 1
         else:
             raise ValueError(f"no inserter for {source}")
+        if written != want:   # every table the build writes, writes all its entries (pipeline.md §Checks)
+            raise ValueError(f"{source}: wrote {written} of {want} entries with text")
+        changed += written
     if arm9 is not None:
         rom.arm9 = arm9.save(compress=True)
     if qa:
