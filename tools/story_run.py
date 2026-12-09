@@ -144,8 +144,11 @@ def main():
             else:
                 touched |= set(bs)
     if touched:
-        r = py("tools/batches.py", "merge", *sorted(touched))
+        # The fixer edits English that is already merged, so replacing it is the point.
+        r = py("tools/batches.py", "merge", *sorted(touched), "--overwrite")
         print(f"merge {len(touched)} batches: rc={r.returncode}", flush=True)
+        if r.returncode:
+            sys.exit(f"merge failed, re-checks would read the old English:\n{r.stdout}{r.stderr}")
         py("tools/chapters.py")
         py(QA_GATE, "init", MANIFEST, CH, "--glob", "*.txt")
 
