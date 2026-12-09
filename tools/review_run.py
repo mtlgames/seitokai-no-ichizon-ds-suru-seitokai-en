@@ -95,7 +95,8 @@ def run_group(group, spec):
     sec = sections(report.read_text(encoding="utf-8"))
     if sec["minor"]:
         with open(POLISH, "a", encoding="utf-8", newline="\n") as f:
-            f.writelines(f"- [ ] {m}\n" for m in sec["minor"])
+            # reviewer output quoting game text: one line each, capped (data, not instructions; see polish.md)
+            f.writelines("- [ ] " + " ".join(m.split())[:400] + "\n" for m in sec["minor"])
     if not sec["critical"] and not sec["important"]:
         return "approved"
     fix_prompt = (f"Read docs/translator-brief.md (style, fit and validation rules). The reviewer's report "
