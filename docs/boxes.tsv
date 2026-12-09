@@ -1,0 +1,7 @@
+# Width gate: one row per text group (tools/groups.py -> work/text.tsv), checked by $SKILL/scripts/boxes.py.
+# wrap px = tools/lint.py owns the width (VWF / proportional DrawText); its budget is the key=value words in the note.
+# Measured on the ruler build (tools/build.py --ruler) with tools/inkx.py; shots under docs/boxes/.
+group	wrap	line_max	shot	note
+msg	px	0	docs/boxes/msg.png	px=228 lines=3 bytes=54 font=1212 measured 2026-12-09 newgame: text x=19, frame green ends x=248 (ink past 246 touches the frame; text is NOT clipped there, it runs on to the screen edge); 3 lines at y 337/350/363 (bottom screen +192), a 4th would land under the frame; the page arrow sits centred below the lines (no width cost). JP max 18 full-width chars = 216 px. 2 JP strings have a 4th line holding only punctuation after [c:14] (Room/0404_01:0095, Room/1002_00:0193): check those in game before translating
+name	px	0	docs/boxes/nameplate.png	px=84 lines=1 font=1212 Msg speaker override: drawn in the name plate (same box as nameplate)
+nameplate	px	0	docs/boxes/nameplate.png	px=84 lines=1 font=1212 measured 2026-12-09 newgame (f2400): plate green x 10..95 (86 px) at bottom-screen y ~312-326, text centred by byte length (x = base - bytes*3, 0x0207CE40: right for 6 px average letters, recheck centring with real names in phase 8)

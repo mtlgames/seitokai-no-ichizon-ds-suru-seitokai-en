@@ -98,6 +98,31 @@ def marker_text(docs=None):
     return text_for
 
 
+# Ruler build (build.py --ruler): every string becomes a ruler, to measure where each box clips. Segments are a
+# letter A.. then the digits 2-9 (1 is narrower): 6 px per character in Font1212, 5 in Font1010 (A, B.. and 2-9 are
+# all the same width in each font), so the last character still drawn reads as a pixel width:
+# "C5" = 2 segments + 5 characters = 21 characters.
+RULER = "".join(c + "23456789" for c in "ABCDEFGHJKLMNOP")
+RULER_LINES = {"msg": 4, "trial_msg": 4, "msgex": 4, "dialog": 4, "motto": 2, "proposal_slogan": 2,
+               "proposal_aside": 2}
+RULER_KEEP = {"date"}   # format strings (%d): keep the original
+RULER_LINE_BYTES = 54   # Msg line buffer 0x38 bytes (docs/re/fonts.md)
+
+
+def ruler_text(group_of):
+    """Text function of the ruler build. group_of: {entry id: text group} (tools/groups.py)."""
+    def text_for(e):
+        g = group_of.get(e["id"])
+        if g is None or g in RULER_KEEP:
+            return None
+        n = RULER_LINES.get(g, 1)
+        per = RULER_LINE_BYTES
+        if "bytes" in e:   # arm9 in place: lines + separators within the budget, even lengths
+            per = min(per, (e["bytes"] - (n - 1)) // n // 2 * 2)
+        return "[n]".join(RULER[:per] for _ in range(n))
+    return text_for
+
+
 def write_marker_ids(path, docs=None):
     docs = docs if docs is not None else load_docs()
     ids = marker_ids(docs)

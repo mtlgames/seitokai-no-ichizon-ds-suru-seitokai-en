@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build in progress (insertion, marker build, font + VWF done; text groups and
-  box measurement (width gate) left). Last builds 2026-12-09, both with font + VWF, both smoke ok:
+- **Phase:** 5. Engine spike and marker build in progress (insertion, marker build, font + VWF, text groups, ruler
+  build and pixel lint done; box measurement of 18 groups left: width gate). Last builds 2026-12-09, both with font + VWF, both smoke ok:
   `build/seitokai_en.nds` (no English yet, sha1 1ef4beb3...), `build/seitokai_marker.nds` (sha1 0974020f...).
 - **Done:**
   - Step 0: DeSmuME QA fork `qa-3` in `tools/desmume/desmume-qa/`, guard hook, pre-commit runs `tools/check.py`,
@@ -49,20 +49,27 @@ Updated at the end of every session. Keep it to what the next session needs; his
     at 0x0217BDC0, arena-lo raised), `insert.even()` (pads text to the engine's 2-byte units; applied to script and
     data-file strings, **not yet to arm9 strings**). Both run on every non-identity build. 45-char pangram fits one
     line. Probe `tools/lua/drawlog.lua` logs every NNS DrawText call (x, y, string).
+  - Phase 5 width gate so far (2026-12-09): `tools/groups.py` -> `work/text.tsv` (20,325 strings in 21 groups; arm9
+    digits ０-９, ．, ☆ excluded as not text: `groups.NOT_TEXT`); `build.py --ruler` -> `build/seitokai_ruler.nds`
+    (every string = `insert.RULER` "A23456789B2345..": 6 px a char in Font1212, 5 in Font1010; msg-type groups get
+    4 lines, arm9 strings cut to their byte budget, `date` format strings kept); `tools/inkx.py SHOT x,y,w,h` (ink
+    extent + text lines of a rect: read the clip x off a ruler shot); `tools/lint.py` (px/lines/bytes per group from
+    the note of `docs/boxes.tsv`, run by check.py; "no English yet" until phase 6); `tests/test_groups.py`.
+    **Measured** (`docs/boxes.tsv`, shots `docs/boxes/`): `msg` px=228 lines=3 (text x=19, the text is NOT clipped at
+    the frame: it runs on to the screen edge), `name` + `nameplate` px=84 (plate green x 10..95, centred by bytes).
 - **Next (phase 5):**
-  1. `tools/groups.py` -> `work/text.tsv` (id, group, jp, en) for `boxes.py`. Groups: `msg` (op 03 Msg; px, VWF),
-     `msgex` (op A9 MsgEx, 187 lines: find a scene that shows one, may share the msg window), `choice` (op 2F),
-     `name` (Msg speaker override) + `nameplate` (AdvTalk/CharaName), `trial_*` if the trial window differs (check
-     `trial_00`), book01 chara list, book02 face / book03 voice / book04 bgm / book05 bg list fields, proposal
-     slogan + aside, arm9: `dialog` (save/load errors, 69-80 bytes, [n] = 0x0A), `unlock` (2 notices), `nickname`
-     (20 x 8-byte 四字熟語, 12-byte slots, also graphics), `motto` (50 Kurimu mottos, up to 72 bytes), `date`
-     (`%d月`/`%d週`), `newgame` label, digits/．/☆ (probably keep), `選択肢` (6 bytes), banner.
-  2. Measure every group in game with a shot (`--qa ID=ruler` builds, warp scenes in `tools/debug/scenes.tsv`):
-     Msg window right clip x (text starts x=19 bottom screen; lines 3?, line buffer 0x38 bytes), name plate (centred
-     by 0x0207CE40: x = base - len*12/4, uses byte length: may need a fix for proportional names), choice box, book
-     lists, proposal, dialogs. Write `docs/boxes.tsv` (VWF groups = `px` with the pixel budget in the note) and a
-     pixel lint `tools/lint.py` (check.py already runs it if present): px width with the shipped font's CWDH, bytes
-     per line <= 54, line count per box.
+  1. Measure the other 18 groups with the ruler build (`python -X utf8 $SKILL/scripts/boxes.py work/text.tsv
+     docs/boxes.tsv` lists them): warp each scene with `--var MASH_TEXT=100 --shot-every 100`, read the clip with
+     `tools/inkx.py`, save a zoomed crop (`sheet.py --crop --zoom`) to `docs/boxes/<group>.png`, add the row.
+     Runs already done (not yet read): `work/qa/ruler/room_0601_02` (msgex at cmd 16), `work/qa/ruler/trial_00`
+     (trial window). `week_016` (first real choice, cmd 14) only shows a dark faded screen through f3600: find
+     another choice scene (`awk -F'\t' '$2=="choice"' work/text.tsv`), or AFTER= a route that stops on the choice.
+     Groups left: msgex, trial_msg, choice, book_chara/face/voice/bgm/bg (warp book_*), proposal_slogan/aside (find
+     the proposal screen: no scene yet), dialog (backup_init shows 0B1D40; save errors need a forced failure: keep
+     their measured box = the backup_init dialog if it is the same window), unlock, nickname (menu_nickname),
+     motto (status / title?), newgame (title), date (week card / status), choice_label, banner (fixed by the DS
+     menu: 3 lines of 32 chars, no shot needed beyond a note: give it a doc shot of the banner text).
+  2. Check the two msg strings with a 4th line (see the msg note in `docs/boxes.tsv`).
   3. English-width marker build (`#n` + English filler at each group's measured width) and a boot/tour of it;
      arm9 relocation for strings over their `bytes` budget (mottos/dialogs will be longer in English; free RAM: the
      VWF autoload block can grow); banner title; then `boxes.py work/text.tsv docs/boxes.tsv` exits 0 = phase done.
