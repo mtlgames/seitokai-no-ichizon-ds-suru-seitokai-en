@@ -55,6 +55,10 @@ or shrink freely as long as the command count and order stay the same. No pointe
 Everything else in a string is 2-byte Shift-JIS or ASCII (fonts map 0x20-0x7E). No other control bytes found in the
 17,118 strings (`tools/sjis_survey.py`, the op-03 scan in this file's history).
 
+## Opcode names (verified: RTTI, `tools/opnames.py`; table in state.md)
+
+All 204 factory cases map to a `CScriptXxx` class (21 share unnamed stubs). Field layouts are still phase 4.
+
 ## Other opcodes with strings (seen in Week/000; full list in phase 4)
 
 - `op 2F` (choice): `u8 u8 u8 u8? len text ... len text` (Week/000 @0x87: "飛ばす", "飛ばさない" after the question

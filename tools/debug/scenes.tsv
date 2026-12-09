@@ -1,0 +1,263 @@
+name	kind	params	note
+title	title		title menu (はじめから / オプション with no save)
+title_full	title	unlock=1 sav=slot1_0402	title menu with a save and both extras unlocked
+load_slot	proc	id=10 sav=slot1_0402	load screen with slot 1 filled (4/2)
+backup_init	boot	at=400 sav=none	first boot with no save file: the game formats it (message box)
+newgame	newgame		New Game as the game starts it: status screen, 4/1 card, Week/000
+option	proc	id=14	CProcOption (options screen)
+gallery	proc	id=19	CProcGallery
+book	proc	id=20	CProcBook (character/voice/BGM/background book)
+staffroll	proc	id=13 ending=0	CProcStaffRoll (credits), ending 0
+load	proc	id=10	CProcTitleDataLoad (load screen from the title)
+menu	date	month=4 week=2 menu=-1	in-game menu (X on the map)
+menu_save	date	month=4 week=2 menu=0	menu > セーブ
+menu_load	date	month=4 week=2 menu=1	menu > ロード
+menu_harem	date	month=4 week=2 menu=2	menu > ハーレムビジョン
+menu_nickname	date	month=4 week=2 menu=3	menu > 二つ名 (nickname cards)
+menu_option	date	month=4 week=2 menu=4	menu > オプション
+status	proc	id=18 ng=1	CProcStatus (status screen / Harem Vision, in game)
+book_character	proc	id=20 keys=120:-,8:a,200:-,8:a,200:-	Book > tab 0 (character) with its entry list
+book_face	proc	id=20 keys=120:-,8:down,30:-,8:a,200:-,8:a,200:-	Book > tab 1 (face) with its entry list
+book_voice	proc	id=20 keys=120:-,8:down,30:-,8:down,30:-,8:a,200:-,8:a,200:-	Book > tab 2 (voice) with its entry list
+book_sound	proc	id=20 keys=120:-,8:down,30:-,8:down,30:-,8:down,30:-,8:a,200:-,8:a,200:-	Book > tab 3 (sound) with its entry list
+book_scene	proc	id=20 keys=120:-,8:down,30:-,8:down,30:-,8:down,30:-,8:down,30:-,8:a,200:-,8:a,200:-	Book > tab 4 (scene) with its entry list
+gallery_entry	proc	id=19 keys=120:-,8:a,200:-,8:a,200:-	Gallery (杉崎チャプター) after A: empty on a fresh save; needs unlock flags (not mapped yet)
+nickname_entry	date	month=4 week=2 keys=200:-,8:x,90:-,8:down,40:-,8:down,40:-,8:down,40:-,8:a,200:-,8:a,200:-	menu > 二つ名, first card opened
+map_0402	date	month=4 week=2	map screen, 4/2
+map_0403	date	month=4 week=3	map screen, 4/3
+map_0404	date	month=4 week=4	map screen, 4/4
+map_0501	date	month=5 week=1	map screen, 5/1
+map_0502	date	month=5 week=2	map screen, 5/2
+map_0503	date	month=5 week=3	map screen, 5/3
+map_0504	date	month=5 week=4	map screen, 5/4
+map_0601	date	month=6 week=1	map screen, 6/1
+map_0603	date	month=6 week=3	map screen, 6/3
+map_0604	date	month=6 week=4	map screen, 6/4
+map_0701	date	month=7 week=1	map screen, 7/1
+map_0702	date	month=7 week=2	map screen, 7/2
+map_0703	date	month=7 week=3	map screen, 7/3
+map_0901	date	month=9 week=1	map screen, 9/1
+map_0902	date	month=9 week=2	map screen, 9/2
+map_0903	date	month=9 week=3	map screen, 9/3
+map_0904	date	month=9 week=4	map screen, 9/4
+map_1002	date	month=10 week=2	map screen, 10/2
+map_1003	date	month=10 week=3	map screen, 10/3
+map_1004	date	month=10 week=4	map screen, 10/4
+map_1101	date	month=11 week=1	map screen, 11/1
+map_1104	date	month=11 week=4	map screen, 11/4
+map_1201	date	month=12 week=1	map screen, 12/1
+map_1202	date	month=12 week=2	map screen, 12/2
+chara_00_01_3_000	script	type=chara chara=0 ca=1 cb=3 idx=0 id=0x0	_Data/Script/Chara/00/01_3_000.dat
+chara_01_01_3_000	script	type=chara chara=1 ca=1 cb=3 idx=0 id=0x5	_Data/Script/Chara/01/01_3_000.dat
+chara_02_01_3_000	script	type=chara chara=2 ca=1 cb=3 idx=0 id=0xb	_Data/Script/Chara/02/01_3_000.dat
+chara_03_01_3_000	script	type=chara chara=3 ca=1 cb=3 idx=0 id=0x10	_Data/Script/Chara/03/01_3_000.dat
+chara_04_01_3_000	script	type=chara chara=4 ca=1 cb=3 idx=0 id=0x22	_Data/Script/Chara/04/01_3_000.dat
+chara_05_01_3_000	script	type=chara chara=5 ca=1 cb=3 idx=0 id=0x27	_Data/Script/Chara/05/01_3_000.dat
+chara_06_01_3_000	script	type=chara chara=6 ca=1 cb=3 idx=0 id=0x36	_Data/Script/Chara/06/01_3_000.dat
+chara_07_01_3_000	script	type=chara chara=7 ca=1 cb=3 idx=0 id=0x3b	_Data/Script/Chara/07/01_3_000.dat
+chara_08_01_3_000	script	type=chara chara=8 ca=1 cb=3 idx=0 id=0x49	_Data/Script/Chara/08/01_3_000.dat
+chara_09_01_3_000	script	type=chara chara=9 ca=1 cb=3 idx=0 id=0x4e	_Data/Script/Chara/09/01_3_000.dat
+chara_10_01_3_000	script	type=chara chara=10 ca=1 cb=3 idx=0 id=0x53	_Data/Script/Chara/10/01_3_000.dat
+chara_11_01_3_000	script	type=chara chara=11 ca=1 cb=3 idx=0 id=0x58	_Data/Script/Chara/11/01_3_000.dat
+chara_12_01_3_000	script	type=chara chara=12 ca=1 cb=3 idx=0 id=0x66	_Data/Script/Chara/12/01_3_000.dat
+chara_13_01_3_000	script	type=chara chara=13 ca=1 cb=3 idx=0 id=0x6b	_Data/Script/Chara/13/01_3_000.dat
+chara_14_01_3_000	script	type=chara chara=14 ca=1 cb=3 idx=0 id=0x70	_Data/Script/Chara/14/01_3_000.dat
+chara_15_01_3_000	script	type=chara chara=15 ca=1 cb=3 idx=0 id=0x7e	_Data/Script/Chara/15/01_3_000.dat
+chara_16_01_3_000	script	type=chara chara=16 ca=1 cb=3 idx=0 id=0x8e	_Data/Script/Chara/16/01_3_000.dat
+chara_17_01_3_000	script	type=chara chara=17 ca=1 cb=3 idx=0 id=0x93	_Data/Script/Chara/17/01_3_000.dat
+chara_18_01_3_000	script	type=chara chara=18 ca=1 cb=3 idx=0 id=0x98	_Data/Script/Chara/18/01_3_000.dat
+chara_19_01_3_000	script	type=chara chara=19 ca=1 cb=3 idx=0 id=0x9d	_Data/Script/Chara/19/01_3_000.dat
+chara_20_01_3_000	script	type=chara chara=20 ca=1 cb=3 idx=0 id=0xa2	_Data/Script/Chara/20/01_3_000.dat
+chara_21_01_3_000	script	type=chara chara=21 ca=1 cb=3 idx=0 id=0xa7	_Data/Script/Chara/21/01_3_000.dat
+chara_22_01_3_000	script	type=chara chara=22 ca=1 cb=3 idx=0 id=0xac	_Data/Script/Chara/22/01_3_000.dat
+chara_23_01_3_000	script	type=chara chara=23 ca=1 cb=3 idx=0 id=0xbb	_Data/Script/Chara/23/01_3_000.dat
+chara_24_01_3_000	script	type=chara chara=24 ca=1 cb=3 idx=0 id=0xca	_Data/Script/Chara/24/01_3_000.dat
+chara_25_01_3_000	script	type=chara chara=25 ca=1 cb=3 idx=0 id=0xcf	_Data/Script/Chara/25/01_3_000.dat
+chara_26_01_3_000	script	type=chara chara=26 ca=1 cb=3 idx=0 id=0xd5	_Data/Script/Chara/26/01_3_000.dat
+chara_27_01_3_000	script	type=chara chara=27 ca=1 cb=3 idx=0 id=0xdb	_Data/Script/Chara/27/01_3_000.dat
+chara_28_01_3_000	script	type=chara chara=28 ca=1 cb=3 idx=0 id=0xe3	_Data/Script/Chara/28/01_3_000.dat
+chara_29_01_3_000	script	type=chara chara=29 ca=1 cb=3 idx=0 id=0xe8	_Data/Script/Chara/29/01_3_000.dat
+chara_30_01_3_000	script	type=chara chara=30 ca=1 cb=3 idx=0 id=0xed	_Data/Script/Chara/30/01_3_000.dat
+chara_31_01_3_000	script	type=chara chara=31 ca=1 cb=3 idx=0 id=0xee	_Data/Script/Chara/31/01_3_000.dat
+chara_32_01_3_000	script	type=chara chara=32 ca=1 cb=3 idx=0 id=0xf3	_Data/Script/Chara/32/01_3_000.dat
+chara_33_01_3_000	script	type=chara chara=33 ca=1 cb=3 idx=0 id=0xf8	_Data/Script/Chara/33/01_3_000.dat
+chara_34_01_3_000	script	type=chara chara=34 ca=1 cb=3 idx=0 id=0xfe	_Data/Script/Chara/34/01_3_000.dat
+chara_35_01_3_000	script	type=chara chara=35 ca=1 cb=3 idx=0 id=0x103	_Data/Script/Chara/35/01_3_000.dat
+chara_36_01_3_000	script	type=chara chara=36 ca=1 cb=3 idx=0 id=0x108	_Data/Script/Chara/36/01_3_000.dat
+chara_98_00_3_000	script	type=chara chara=98 ca=0 cb=3 idx=0 id=0x4f2	_Data/Script/Chara/98/00_3_000.dat (dispatcher: lands on Week/028)
+chara_99_01_3_000	script	type=chara chara=99 ca=1 cb=3 idx=0 id=0x116	_Data/Script/Chara/99/01_3_000.dat
+room_0402_00	script	type=room idx=0 month=4 week=2 id=0x117	_Data/Script/Other/Room/0402_00.dat
+room_0402_01	script	type=room idx=1 month=4 week=2 id=0x11b	_Data/Script/Other/Room/0402_01.dat
+room_0402_02	script	type=room idx=2 month=4 week=2 id=0x11f	_Data/Script/Other/Room/0402_02.dat
+room_0402_03	script	type=room idx=3 month=4 week=2 id=0x123	_Data/Script/Other/Room/0402_03.dat
+room_0402_04	script	type=room idx=4 month=4 week=2 id=0x125	_Data/Script/Other/Room/0402_04.dat
+room_0402_05	script	type=room idx=5 month=4 week=2 id=0x134	_Data/Script/Other/Room/0402_05.dat
+room_0402_06	script	type=room idx=6 month=4 week=2 id=0x13f	_Data/Script/Other/Room/0402_06.dat
+room_0402_99	script	type=room idx=99 month=4 week=2 id=0x143	_Data/Script/Other/Room/0402_99.dat
+room_0403_00	script	type=room idx=0 month=4 week=3 id=0x150	_Data/Script/Other/Room/0403_00.dat
+room_0403_01	script	type=room idx=1 month=4 week=3 id=0x162	_Data/Script/Other/Room/0403_01.dat
+room_0403_99	script	type=room idx=99 month=4 week=3 id=0x163	_Data/Script/Other/Room/0403_99.dat
+room_0404_00	script	type=room idx=0 month=4 week=4 id=0x170	_Data/Script/Other/Room/0404_00.dat
+room_0404_01	script	type=room idx=1 month=4 week=4 id=0x180	_Data/Script/Other/Room/0404_01.dat
+room_0404_02	script	type=room idx=2 month=4 week=4 id=0x182	_Data/Script/Other/Room/0404_02.dat
+room_0404_99	script	type=room idx=99 month=4 week=4 id=0x185	_Data/Script/Other/Room/0404_99.dat
+room_0501_00	script	type=room idx=0 month=5 week=1 id=0x18e	_Data/Script/Other/Room/0501_00.dat
+room_0501_01	script	type=room idx=1 month=5 week=1 id=0x197	_Data/Script/Other/Room/0501_01.dat
+room_0501_02	script	type=room idx=2 month=5 week=1 id=0x1ab	_Data/Script/Other/Room/0501_02.dat
+room_0501_99	script	type=room idx=99 month=5 week=1 id=0x1ac	_Data/Script/Other/Room/0501_99.dat
+room_0502_00	script	type=room idx=0 month=5 week=2 id=0x1c2	_Data/Script/Other/Room/0502_00.dat
+room_0502_01	script	type=room idx=1 month=5 week=2 id=0x1d4	_Data/Script/Other/Room/0502_01.dat
+room_0502_02	script	type=room idx=2 month=5 week=2 id=0x1dd	_Data/Script/Other/Room/0502_02.dat
+room_0502_03	script	type=room idx=3 month=5 week=2 id=0x1de	_Data/Script/Other/Room/0502_03.dat
+room_0502_04	script	type=room idx=4 month=5 week=2 id=0x1e1	_Data/Script/Other/Room/0502_04.dat
+room_0502_99	script	type=room idx=99 month=5 week=2 id=0x1e2	_Data/Script/Other/Room/0502_99.dat
+room_0503_00	script	type=room idx=0 month=5 week=3 id=0x1f8	_Data/Script/Other/Room/0503_00.dat
+room_0503_01	script	type=room idx=1 month=5 week=3 id=0x20b	_Data/Script/Other/Room/0503_01.dat
+room_0503_99	script	type=room idx=99 month=5 week=3 id=0x211	_Data/Script/Other/Room/0503_99.dat
+room_0504_00	script	type=room idx=0 month=5 week=4 id=0x223	_Data/Script/Other/Room/0504_00.dat
+room_0504_01	script	type=room idx=1 month=5 week=4 id=0x224	_Data/Script/Other/Room/0504_01.dat
+room_0504_02	script	type=room idx=2 month=5 week=4 id=0x233	_Data/Script/Other/Room/0504_02.dat
+room_0504_99	script	type=room idx=99 month=5 week=4 id=0x234	_Data/Script/Other/Room/0504_99.dat
+room_0601_00	script	type=room idx=0 month=6 week=1 id=0x242	_Data/Script/Other/Room/0601_00.dat
+room_0601_01	script	type=room idx=1 month=6 week=1 id=0x24a	_Data/Script/Other/Room/0601_01.dat
+room_0601_02	script	type=room idx=2 month=6 week=1 id=0x24b	_Data/Script/Other/Room/0601_02.dat
+room_0601_03	script	type=room idx=3 month=6 week=1 id=0x24c	_Data/Script/Other/Room/0601_03.dat
+room_0601_99	script	type=room idx=99 month=6 week=1 id=0x24d	_Data/Script/Other/Room/0601_99.dat
+room_0603_00	script	type=room idx=0 month=6 week=3 id=0x25d	_Data/Script/Other/Room/0603_00.dat
+room_0603_01	script	type=room idx=1 month=6 week=3 id=0x26f	_Data/Script/Other/Room/0603_01.dat
+room_0603_02	script	type=room idx=2 month=6 week=3 id=0x272	_Data/Script/Other/Room/0603_02.dat
+room_0603_99	script	type=room idx=99 month=6 week=3 id=0x273	_Data/Script/Other/Room/0603_99.dat
+room_0604_00	script	type=room idx=0 month=6 week=4 id=0x280	_Data/Script/Other/Room/0604_00.dat
+room_0604_01	script	type=room idx=1 month=6 week=4 id=0x291	_Data/Script/Other/Room/0604_01.dat
+room_0604_99	script	type=room idx=99 month=6 week=4 id=0x292	_Data/Script/Other/Room/0604_99.dat
+room_0701_00	script	type=room idx=0 month=7 week=1 id=0x29b	_Data/Script/Other/Room/0701_00.dat
+room_0701_01	script	type=room idx=1 month=7 week=1 id=0x2a9	_Data/Script/Other/Room/0701_01.dat
+room_0701_02	script	type=room idx=2 month=7 week=1 id=0x2aa	_Data/Script/Other/Room/0701_02.dat
+room_0701_99	script	type=room idx=99 month=7 week=1 id=0x2ad	_Data/Script/Other/Room/0701_99.dat
+room_0702_00	script	type=room idx=0 month=7 week=2 id=0x2c3	_Data/Script/Other/Room/0702_00.dat
+room_0702_01	script	type=room idx=1 month=7 week=2 id=0x2d4	_Data/Script/Other/Room/0702_01.dat
+room_0702_02	script	type=room idx=2 month=7 week=2 id=0x2d5	_Data/Script/Other/Room/0702_02.dat
+room_0702_99	script	type=room idx=99 month=7 week=2 id=0x2d8	_Data/Script/Other/Room/0702_99.dat
+room_0703_00	script	type=room idx=0 month=7 week=3 id=0x2e6	_Data/Script/Other/Room/0703_00.dat
+room_0703_01	script	type=room idx=1 month=7 week=3 id=0x2e7	_Data/Script/Other/Room/0703_01.dat
+room_0703_02	script	type=room idx=2 month=7 week=3 id=0x2f8	_Data/Script/Other/Room/0703_02.dat
+room_0703_99	script	type=room idx=99 month=7 week=3 id=0x2f9	_Data/Script/Other/Room/0703_99.dat
+room_0901_00	script	type=room idx=0 month=9 week=1 id=0x305	_Data/Script/Other/Room/0901_00.dat
+room_0901_01	script	type=room idx=1 month=9 week=1 id=0x316	_Data/Script/Other/Room/0901_01.dat
+room_0901_02	script	type=room idx=2 month=9 week=1 id=0x318	_Data/Script/Other/Room/0901_02.dat
+room_0901_99	script	type=room idx=99 month=9 week=1 id=0x31b	_Data/Script/Other/Room/0901_99.dat
+room_0902_00	script	type=room idx=0 month=9 week=2 id=0x334	_Data/Script/Other/Room/0902_00.dat
+room_0902_01	script	type=room idx=1 month=9 week=2 id=0x345	_Data/Script/Other/Room/0902_01.dat
+room_0902_02	script	type=room idx=2 month=9 week=2 id=0x347	_Data/Script/Other/Room/0902_02.dat
+room_0902_99	script	type=room idx=99 month=9 week=2 id=0x34a	_Data/Script/Other/Room/0902_99.dat
+room_0903_00	script	type=room idx=0 month=9 week=3 id=0x35f	_Data/Script/Other/Room/0903_00.dat
+room_0903_01	script	type=room idx=1 month=9 week=3 id=0x36f	_Data/Script/Other/Room/0903_01.dat
+room_0903_02	script	type=room idx=2 month=9 week=3 id=0x371	_Data/Script/Other/Room/0903_02.dat
+room_0903_99	script	type=room idx=99 month=9 week=3 id=0x374	_Data/Script/Other/Room/0903_99.dat
+room_0904_00	script	type=room idx=0 month=9 week=4 id=0x389	_Data/Script/Other/Room/0904_00.dat
+room_0904_99	script	type=room idx=99 month=9 week=4 id=0x39c	_Data/Script/Other/Room/0904_99.dat
+room_1002_00	script	type=room idx=0 month=10 week=2 id=0x3a8	_Data/Script/Other/Room/1002_00.dat
+room_1002_01	script	type=room idx=1 month=10 week=2 id=0x3b9	_Data/Script/Other/Room/1002_01.dat
+room_1002_02	script	type=room idx=2 month=10 week=2 id=0x3bb	_Data/Script/Other/Room/1002_02.dat
+room_1002_99	script	type=room idx=99 month=10 week=2 id=0x3be	_Data/Script/Other/Room/1002_99.dat
+room_1003_00	script	type=room idx=0 month=10 week=3 id=0x3cc	_Data/Script/Other/Room/1003_00.dat
+room_1003_01	script	type=room idx=1 month=10 week=3 id=0x3cd	_Data/Script/Other/Room/1003_01.dat
+room_1003_02	script	type=room idx=2 month=10 week=3 id=0x3e3	_Data/Script/Other/Room/1003_02.dat
+room_1003_99	script	type=room idx=99 month=10 week=3 id=0x3e4	_Data/Script/Other/Room/1003_99.dat
+room_1004_00	script	type=room idx=0 month=10 week=4 id=0x3f6	_Data/Script/Other/Room/1004_00.dat
+room_1004_01	script	type=room idx=1 month=10 week=4 id=0x410	_Data/Script/Other/Room/1004_01.dat
+room_1004_99	script	type=room idx=99 month=10 week=4 id=0x411	_Data/Script/Other/Room/1004_99.dat
+room_1101_00	script	type=room idx=0 month=11 week=1 id=0x41f	_Data/Script/Other/Room/1101_00.dat
+room_1101_01	script	type=room idx=1 month=11 week=1 id=0x430	_Data/Script/Other/Room/1101_01.dat
+room_1101_02	script	type=room idx=2 month=11 week=1 id=0x432	_Data/Script/Other/Room/1101_02.dat
+room_1101_99	script	type=room idx=99 month=11 week=1 id=0x435	_Data/Script/Other/Room/1101_99.dat
+room_1104_00	script	type=room idx=0 month=11 week=4 id=0x445	_Data/Script/Other/Room/1104_00.dat
+room_1104_01	script	type=room idx=1 month=11 week=4 id=0x454	_Data/Script/Other/Room/1104_01.dat
+room_1104_02	script	type=room idx=2 month=11 week=4 id=0x456	_Data/Script/Other/Room/1104_02.dat
+room_1104_99	script	type=room idx=99 month=11 week=4 id=0x459	_Data/Script/Other/Room/1104_99.dat
+room_1201_00	script	type=room idx=0 month=12 week=1 id=0x46a	_Data/Script/Other/Room/1201_00.dat
+room_1201_01	script	type=room idx=1 month=12 week=1 id=0x478	_Data/Script/Other/Room/1201_01.dat
+room_1201_02	script	type=room idx=2 month=12 week=1 id=0x479	_Data/Script/Other/Room/1201_02.dat
+room_1201_99	script	type=room idx=99 month=12 week=1 id=0x47c	_Data/Script/Other/Room/1201_99.dat
+room_1202_00	script	type=room idx=0 month=12 week=2 id=0x48a	_Data/Script/Other/Room/1202_00.dat
+room_1202_99	script	type=room idx=99 month=12 week=2 id=0x490	_Data/Script/Other/Room/1202_99.dat
+week_000	script	type=week idx=0 month=4 week=1 id=0x4a4	_Data/Script/Other/Week/000.dat
+week_001	script	type=week idx=1 month=6 week=2 id=0x4ab	_Data/Script/Other/Week/001.dat
+week_002	script	type=week idx=2 month=6 week=2 id=0x4af	_Data/Script/Other/Week/002.dat
+week_003	script	type=week idx=3 month=6 week=2 id=0x4b0	_Data/Script/Other/Week/003.dat
+week_004	script	type=week idx=4 month=6 week=2 id=0x4b1	_Data/Script/Other/Week/004.dat
+week_005	script	type=week idx=5 month=7 week=4 id=0x4b2	_Data/Script/Other/Week/005.dat
+week_006	script	type=week idx=6 month=7 week=4 id=0x4bd	_Data/Script/Other/Week/006.dat
+week_007	script	type=week idx=7 month=7 week=4 id=0x4be	_Data/Script/Other/Week/007.dat
+week_008	script	type=week idx=8 month=7 week=4 id=0x4bf	_Data/Script/Other/Week/008.dat
+week_009	script	type=week idx=9 month=7 week=4 id=0x4c0	_Data/Script/Other/Week/009.dat
+week_010	script	type=week idx=10 month=7 week=4 id=0x4c1	_Data/Script/Other/Week/010.dat
+week_011	script	type=week idx=11 month=10 week=1 id=0x4c2	_Data/Script/Other/Week/011.dat
+week_012	script	type=week idx=12 month=10 week=1 id=0x4c8	_Data/Script/Other/Week/012.dat
+week_013	script	type=week idx=13 month=10 week=1 id=0x4c9	_Data/Script/Other/Week/013.dat
+week_014	script	type=week idx=14 month=10 week=1 id=0x4ca	_Data/Script/Other/Week/014.dat
+week_015	script	type=week idx=15 month=10 week=1 id=0x4cb	_Data/Script/Other/Week/015.dat
+week_016	script	type=week idx=16 month=10 week=1 id=0x4cc	_Data/Script/Other/Week/016.dat
+week_017	script	type=week idx=17 month=11 week=2 id=0x4d4	_Data/Script/Other/Week/017.dat
+week_018	script	type=week idx=18 month=11 week=2 id=0x4da	_Data/Script/Other/Week/018.dat
+week_019	script	type=week idx=19 month=11 week=2 id=0x4db	_Data/Script/Other/Week/019.dat
+week_020	script	type=week idx=20 month=12 week=3 id=0x4dc	_Data/Script/Other/Week/020.dat
+week_021	script	type=week idx=21 month=12 week=3 id=0x4eb	_Data/Script/Other/Week/021.dat
+week_022	script	type=week idx=22 month=12 week=3 id=0x4ec	_Data/Script/Other/Week/022.dat
+week_023	script	type=week idx=23 month=12 week=3 id=0x4ed	_Data/Script/Other/Week/023.dat
+week_024	script	type=week idx=24 month=12 week=3 id=0x4ee	_Data/Script/Other/Week/024.dat
+week_025	script	type=week idx=25 month=12 week=3 id=0x4ef	_Data/Script/Other/Week/025.dat
+week_026	script	type=week idx=26 month=12 week=3 id=0x4f0	_Data/Script/Other/Week/026.dat
+week_027	script	type=week idx=27 month=12 week=3 id=0x4f1	_Data/Script/Other/Week/027.dat
+week_028	script	type=week idx=28 month=12 week=3 id=0x4f2	_Data/Script/Other/Week/028.dat
+week_029	script	type=week idx=29 month=12 week=3 id=0x4fc	_Data/Script/Other/Week/029.dat
+week_030	script	type=week idx=30 month=12 week=3 id=0x516	_Data/Script/Other/Week/030.dat
+week_031	script	type=week idx=31 month=12 week=3 id=0x4f2	_Data/Script/Other/Week/031.dat (dispatcher: lands on Week/028)
+theme_000_000	script	type=theme theme=0 idx=0 id=0x528	_Data/Script/Theme/000/000.dat
+theme_000_099	script	type=theme theme=0 idx=99 id=0x53b	_Data/Script/Theme/000/099.dat
+theme_001_000	script	type=theme theme=1 idx=0 id=0x556	_Data/Script/Theme/001/000.dat
+theme_001_099	script	type=theme theme=1 idx=99 id=0x560	_Data/Script/Theme/001/099.dat
+theme_002_000	script	type=theme theme=2 idx=0 id=0x57d	_Data/Script/Theme/002/000.dat
+theme_002_099	script	type=theme theme=2 idx=99 id=0x589	_Data/Script/Theme/002/099.dat
+theme_003_000	script	type=theme theme=3 idx=0 id=0x59b	_Data/Script/Theme/003/000.dat
+theme_003_099	script	type=theme theme=3 idx=99 id=0x5aa	_Data/Script/Theme/003/099.dat
+theme_004_000	script	type=theme theme=4 idx=0 id=0x5bb	_Data/Script/Theme/004/000.dat
+theme_004_099	script	type=theme theme=4 idx=99 id=0x5c7	_Data/Script/Theme/004/099.dat
+theme_005_000	script	type=theme theme=5 idx=0 id=0x5e0	_Data/Script/Theme/005/000.dat
+theme_005_001	script	type=theme theme=5 idx=1 id=0x5e9	_Data/Script/Theme/005/001.dat
+theme_005_099	script	type=theme theme=5 idx=99 id=0x5f2	_Data/Script/Theme/005/099.dat
+theme_006_000	script	type=theme theme=6 idx=0 id=0x615	_Data/Script/Theme/006/000.dat
+theme_006_001	script	type=theme theme=6 idx=1 id=0x61e	_Data/Script/Theme/006/001.dat
+theme_006_099	script	type=theme theme=6 idx=99 id=0x621	_Data/Script/Theme/006/099.dat
+theme_007_000	script	type=theme theme=7 idx=0 id=0x63a	_Data/Script/Theme/007/000.dat
+theme_007_001	script	type=theme theme=7 idx=1 id=0x64b	_Data/Script/Theme/007/001.dat
+theme_007_099	script	type=theme theme=7 idx=99 id=0x64e	_Data/Script/Theme/007/099.dat
+theme_008_000	script	type=theme theme=8 idx=0 id=0x65f	_Data/Script/Theme/008/000.dat
+theme_008_001	script	type=theme theme=8 idx=1 id=0x666	_Data/Script/Theme/008/001.dat
+theme_008_099	script	type=theme theme=8 idx=99 id=0x669	_Data/Script/Theme/008/099.dat
+theme_009_000	script	type=theme theme=9 idx=0 id=0x682	_Data/Script/Theme/009/000.dat
+theme_009_001	script	type=theme theme=9 idx=1 id=0x68b	_Data/Script/Theme/009/001.dat
+theme_009_099	script	type=theme theme=9 idx=99 id=0x68e	_Data/Script/Theme/009/099.dat
+trial_00	proc	id=6 trial=0	_Data/Script/Trial/PackScript00.dat
+trial_01	proc	id=6 trial=1	_Data/Script/Trial/PackScript01.dat
+trial_02	proc	id=6 trial=2	_Data/Script/Trial/PackScript02.dat
+trial_03	proc	id=6 trial=3	_Data/Script/Trial/PackScript03.dat
+trial_04	proc	id=6 trial=4	_Data/Script/Trial/PackScript04.dat
+trial_05	proc	id=6 trial=5	_Data/Script/Trial/PackScript05.dat
+trial_06	proc	id=6 trial=6	_Data/Script/Trial/PackScript06.dat
+trial_07	proc	id=6 trial=7	_Data/Script/Trial/PackScript07.dat
+trial_08	proc	id=6 trial=8	_Data/Script/Trial/PackScript08.dat
+trial_09	proc	id=6 trial=9	_Data/Script/Trial/PackScript09.dat
+trial_10	proc	id=6 trial=10	_Data/Script/Trial/PackScript10.dat
+trial_11	proc	id=6 trial=11	_Data/Script/Trial/PackScript11.dat
+trial_12	proc	id=6 trial=12	_Data/Script/Trial/PackScript12.dat
+trial_13	proc	id=6 trial=13	_Data/Script/Trial/PackScript13.dat
+trial_14	proc	id=6 trial=14	_Data/Script/Trial/PackScript14.dat
+trial_15	proc	id=6 trial=15	_Data/Script/Trial/PackScript15.dat
+trial_16	proc	id=6 trial=16	_Data/Script/Trial/PackScript16.dat
+trial_17	proc	id=6 trial=17	_Data/Script/Trial/PackScript17.dat
+trial_18	proc	id=6 trial=18	_Data/Script/Trial/PackScript18.dat
+trial_19	proc	id=6 trial=19	_Data/Script/Trial/PackScript19.dat
+trial_20	proc	id=6 trial=20	_Data/Script/Trial/PackScript20.dat
+trial_21	proc	id=6 trial=21	_Data/Script/Trial/PackScript21.dat
+trial_22	proc	id=6 trial=22	_Data/Script/Trial/PackScript22.dat
