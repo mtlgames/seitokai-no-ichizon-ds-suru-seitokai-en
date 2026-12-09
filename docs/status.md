@@ -11,7 +11,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Translators: `tools/tl_run.py [-j 6 --per 4]` (headless `claude -p` sessions, D10; logs `work/tl/logs/`; re-run it
   to redo anything not passing). Review: `tools/review_run.py [-j 4 --per 4]` (review agent per D8, report
   `work/qa/review/<b>.md`, then a fixer session for Critical/Important, Minors to `docs/polish.md`; state
-  `work/qa/review/state.tsv`). Then `batches.py merge <b..>` into `script/` and commit. Then the story pass. Last builds 2026-12-09 20:37, both with font + VWF, both
+  `work/qa/review/state.tsv`). Then `batches.py merge <b..>` into `script/` and commit. Then the story pass:
+  `tools/chapters.py` -> `work/qa/story/chapters/`, `qa_gate.py init work/qa/story/manifest.tsv ...`, one review per
+  chapter (`docs/` has no story brief yet: use `$SKILL/assets/story-reviewer-brief.md`).
+  Run 1 (2026-12-09): b001 translated + reviewed + fixed; `tl_run.py` started on b002-b137 (6 parallel),
+  `review_run.py` on whatever passes. Next session: re-run `tl_run.py` (redoes only non-passing batches), then
+  `review_run.py` (skips reviewed groups), then merge every approved/fixed batch.
+  Phase-7 item from review: save-slot date labels `arm9:0BEEA8/B0/B8` are "Mo.0%d"/"Mo.%d"/"Wk.%d" to fit 34 px;
+  full "Month %d"/"Week %d" needs the slot card's date fields moved or the strings repointed (D4). Last builds 2026-12-09 20:37, both with font + VWF, both
   smoke ok: `build/seitokai_en.nds` (no English yet, sha1 1ef4beb3...), `build/seitokai_marker.nds` (sha1 0974020f...).
 - **Done:**
   - Step 0: DeSmuME QA fork `qa-3` in `tools/desmume/desmume-qa/`, guard hook, pre-commit runs `tools/check.py`,
