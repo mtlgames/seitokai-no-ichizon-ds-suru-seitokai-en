@@ -22,12 +22,26 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (qa_gate todo chunks -> review_agent.py per chunk -> verdict TSVs; tested on chara_00: works, found a one-word last
   line "too!"). Expect many "one-word last line" issues: line breaks are the stored `[n]`, so fix them in script/
   (a rewrap pass over flagged ids, then rebuild).
-  The full English tour (`tools/tour.py -j 3`, log `work/qa/tour.log`) was started 09:45 on build 6f1036ef; it is
-  slower than estimated (~2.5 min a scene at -j 3 for chara scenes: hours); it was still running in the previous
-  worker's terminal at hand-back (19 of ~195 scenes): before starting anything that rebuilds `build/seitokai_en.nds`,
-  check it has finished (`work/qa/tour/summary.tsv` written, no `desmume` processes). tour.py has no resume: if
-  `work/qa/tour/summary.tsv` is missing scenes, re-run with `--only` for them.
-  **Next:** (1) when the tour is complete: `qa_gate.py init work/qa/tour/manifest.tsv work/qa/tour --glob
+  **Session 2026-12-10 (c):** the old tour (build 6f1036ef, 21 scenes) was dead; moved to `work/qa/tour_6f10`.
+  `build/seitokai_en.nds` rebuilt (sha1 94566945, chapter cards, before the centring hooks below) and the tour
+  restarted with new `--resume` (per-scene `_done.txt` stamp = ROM size+mtime; a killed run loses only running
+  scenes). **Claude Code killed it for low system memory at 79/193** (tour -j 5 + 2 graphics agents on 16 GB): resume
+  with `python -X utf8 tools/tour.py -j 3 --resume` and do NOT rebuild `build/seitokai_en.nds` until it ends (the
+  stamp needs the same file; test builds go to `--out work/...`). Run graphics agents only while the tour is not.
+  Choice branches: `tour.py --pick N --out work/qa/tour_pickN` (only files with choices; warp.lua CHOICE_PICK presses
+  down N times at each new choice; tested on room_0404_99: pick 1 shows 4 strings pick 0 never reached).
+  Centring fixed in code (tools/vwf.py hooks): name plate and the save-slot card epithet/new-game label were centred
+  by byte count; now by VWF pixel width. All 20 epithets pass inkbox on the card (`tools/lua/epithet.lua --var EPI=n`
+  forces one on `load_slot` with `--sav work/saves/slot1_0402.dsv`); "Ken" sits on the base the JP names used.
+  Choice boxes are left-aligned in the original (no centring check; lint px=168 covers fit). The tour sheets since
+  79 scenes ago show the pre-hook plates (3 px left): when gating, waive the build change with that reason or re-tour.
+  Graphics: `tools/gfx_run.py GROUPS.. -j N` (headless agents, D15: read each module before building/committing it;
+  `GFX_ONLY=a,b` env limits build/tests to reviewed groups). Done and committed: menu, options, week_card, sideways,
+  event_sub, status, locations, emblems, nicknames (`docs/gfx_groups.md`). Killed mid-way (no output): backup,trial
+  and talk_ui,harem. Still todo: those + title, book_gallery,stamps, credits, signs.
+  **Next:** (0) resume the tour (`--resume`, -j 3, nothing else heavy alongside), then the graphics runner for the
+  remaining groups: `tools/gfx_run.py backup,trial talk_ui,harem title book_gallery,stamps credits signs -j 2`;
+  (1) when the tour is complete: `qa_gate.py init work/qa/tour/manifest.tsv work/qa/tour --glob
   "*sheet*.png" --build build/seitokai_en.nds`, then `tools/vqa_run.py work/qa/tour/manifest.tsv
   work/qa/verdicts -j 4` in the background; fix issues (rewrap), rebuild, re-tour those scenes, re-init, re-review;
   (2) `textcover.py work/qa/tour build/strings.tsv`: add choice-branch runs (A takes the default option) and
