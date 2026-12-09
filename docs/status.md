@@ -13,13 +13,27 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `build/strings.tsv` (`tools/strings.py`: 19187 script strings keyed by a hash of the built bytes; `textlog.lua`
   logs the same hash from Msg/MsgEx/Choice execute, RE in the lua header). A press while a line types skips it
   unseen, so warp.lua's MASH_TEXT now waits ~2.2 frames per byte of the current message (TL_MSG_AT from textlog).
-  **Next:** (1) run the tour on the English build in the background; (2) `qa_gate.py init work/qa/tour/manifest.tsv
-  work/qa/tour --build build/seitokai_en.nds`, copy `$SKILL/assets/visual-qa-brief.md` to `docs/` with this game's
-  standing non-bugs (メモ button and other graphics-text rows of docs/re/graphics_survey.tsv until redrawn; the
-  first tile of a scene may be a fade), `qa_gate.py todo` chunks, review agents per D8 (`review_agent.py`, up to 4);
-  (3) `textcover.py work/qa/tour build/strings.tsv`: add choice-branch runs (A takes the default option) and
-  waivers for the rest; (4) graphics redraws (pilot group first, `references/graphics.md`); (5) inkbox on choice and
-  centred menu boxes; stress saves; menus/screens sheets from warp_all into the gate. Graphics text is still
+  **Session 2026-12-10 (b):** graphics pipeline + pilot done: `tools/gfx.py` (draws English in palette-index space,
+  nearest colour among the rect's original indices; `render`/`check`; build applies every `gfx/<group>.tsv`; group
+  modules `tools/gfx_<group>.py` for agents), `tests/test_gfx.py`, font Nunito (OFL, `fonts/`, docs/fonts.md).
+  Pilot `gfx/chapter_cards.tsv`: all 25 chapter title cards English, seen in game (week_000 shows the 610 card,
+  `work/qa/cc_week000/sheet_2.png`). Group plan for the rest: `docs/gfx_groups.md`; agent brief
+  `docs/graphics-brief.md`. Visual QA: `docs/visual-qa-brief.md`, runner `tools/vqa_run.py MANIFEST VERDICTS [-j 4]`
+  (qa_gate todo chunks -> review_agent.py per chunk -> verdict TSVs; tested on chara_00: works, found a one-word last
+  line "too!"). Expect many "one-word last line" issues: line breaks are the stored `[n]`, so fix them in script/
+  (a rewrap pass over flagged ids, then rebuild).
+  The full English tour (`tools/tour.py -j 3`, log `work/qa/tour.log`) was started 09:45 on build 6f1036ef; it is
+  slower than estimated (~2.5 min a scene at -j 3 for chara scenes: hours). tour.py has no resume: if
+  `work/qa/tour/summary.tsv` is missing scenes, re-run with `--only` for them.
+  **Next:** (1) when the tour is complete: `qa_gate.py init work/qa/tour/manifest.tsv work/qa/tour --glob
+  "*sheet*.png" --build build/seitokai_en.nds`, then `tools/vqa_run.py work/qa/tour/manifest.tsv
+  work/qa/verdicts -j 4` in the background; fix issues (rewrap), rebuild, re-tour those scenes, re-init, re-review;
+  (2) `textcover.py work/qa/tour build/strings.tsv`: add choice-branch runs (A takes the default option) and
+  waivers for the rest; (3) graphics redraws by group (`docs/gfx_groups.md`; no nested workers: headless
+  `claude -p` agents as in D10 with `docs/graphics-brief.md`, or one group at a time in the main thread; the menu
+  group needs the label-centring check in game first); (4) inkbox on choice and centred menu boxes; stress saves;
+  menus/screens sheets from warp_all into the gate. Note: the gfx build changes build/seitokai_en.nds, so the gate's
+  recorded build hash changes after any graphics rebuild (re-tour or `qa_gate waive` with the reason). Graphics text is still
   Japanese: status screen (PocketBook_*), the 20 nickname cards and emblems (Title_*), menu labels, Book tabs
   (docs/re/graphics.md, phase 8 redraws). The arm9 epithets (One-Way Street...) were not seen on screen yet: find where
   they draw. Mottos draw in the load-screen ticker (seen, relocated, ok).
