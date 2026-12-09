@@ -39,5 +39,11 @@ instruction immediates; the marker build (phase 5) and the phase-8 `textcover.py
 
 - NitroFS files can grow: ndspy rebuilds the FAT. The cartridge is 128 MiB (capacity code 10); the last file ends at
   ROM 0x06CCD040, leaving **19.2 MiB of 0xFF** at the end (verified: all bytes after the last FAT end are 0xFF).
-- arm9 string slots are fixed: longer English needs relocation (a new string in free RAM/an appended autoload block,
-  `platform-nds.md`) or a pointer repoint. Decide in phase 5.
+- arm9 string slots are fixed. English that fits its slot is written in place; longer English (56 strings in
+  2026-12: epithets, mottos, save-slot dates) goes into a second appended autoload block right after the VWF block
+  at the main arena start, and the arena-lo literal (0x0200634C) is raised over both (`insert._relocate`). Every
+  pointer the extractor found is repointed; the build fails if any other aligned word still points at the old
+  string. The old Japanese stays, unreferenced. All arm9 writes go through `tools/arm9log.py`, and the build's ROM
+  check runs `romdiff.py` on the decompressed main section with that write log (only the module params at
+  `codeSettingsOffs`, 0xB88-0xB9F, may change unlogged: ndspy rewrites them), then `jp_left.py` over what the
+  pointer slots reach (`script/keep_jp.txt` lists the glyph tables kept on purpose).

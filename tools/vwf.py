@@ -20,6 +20,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from nftr import NFTR  # noqa: E402
+import arm9log  # noqa: E402
 
 HOOK_AT = 0x0217BDC0          # main arena start in the original (= overlay 0 end, incl. its bss)
 ARENA_LO_LIT = 0x0200634C     # literal returned by OS_GetInitArenaLo(OS_ARENA_MAIN)
@@ -120,19 +121,16 @@ def apply(rom, log=None):
         have = f"{ins.mnemonic} {ins.op_str}"
         if have.replace(" ", "") != orig.replace(" ", ""):
             raise ValueError(f"vwf: {addr:#x} is '{have}', expected '{orig}'")
-        b = _bl(addr, HOOK_AT) if new is None else _asm(new, addr)
-        s.data = bytearray(s.data)
-        s.data[o:o + 4] = b
+        arm9log.put(arm9, addr, _bl(addr, HOOK_AT) if new is None else _asm(new, addr), "vwf patch")
     data = blob(font, font_rot)
     size = (len(data) + 31) & ~31
     data += bytes(size - len(data))
     if any(s.ramAddress == HOOK_AT for s in arm9.sections):
         raise ValueError("vwf: hook section already present")
     arm9.sections.append(ndspy.code.MainCodeFile.Section(data, HOOK_AT, 0, implicit=False))
-    s, o = _word(arm9, ARENA_LO_LIT)
-    if struct.unpack_from("<I", s.data, o)[0] != HOOK_AT:
+    if arm9log.word(arm9, ARENA_LO_LIT) != HOOK_AT:
         raise ValueError("vwf: arena-lo literal not found")
-    s.data[o:o + 4] = struct.pack("<I", HOOK_AT + size)
+    arm9log.put(arm9, ARENA_LO_LIT, struct.pack("<I", HOOK_AT + size), "arena-lo")
     rom.arm9 = arm9.save(compress=True)
     if log:
         log(f"vwf: hook {len(data)} bytes at {HOOK_AT:#x}, {len(PATCHES)} patches")

@@ -329,6 +329,11 @@ def main(argv):
     entries, terms = index(), glossary()
     if cmd == "check" and not names:
         bad = [f"{i}: {p}: {e['en']!r}" for i, e in entries.items() if e.get("en") for p in problems(e, e["en"], terms)]
+        keep_file = SCRIPT / "keep_jp.txt"   # Japanese kept on purpose: one id and reason per line
+        keep = {ln.split("\t")[0] for ln in keep_file.read_text(encoding="utf-8").splitlines()
+                if ln.strip() and not ln.startswith("#")} if keep_file.exists() else set()
+        bad += [f"{e['id']}: Japanese with no English and not in script/keep_jp.txt" for e in entries.values()
+                if e.get("jp") and not e.get("en") and e["id"] not in keep]
         print(f"{len(entries)} entries, {len(bad)} problems")
         print("\n".join(bad[:200]))
         return 1 if bad else 0

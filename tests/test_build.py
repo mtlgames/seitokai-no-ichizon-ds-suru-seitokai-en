@@ -31,6 +31,43 @@ def test_identity_after_touching_every_file(orig):
     assert build.repack(rom, orig) == orig
 
 
+@pytest.fixture(scope="module")
+def english(orig):
+    return build.build(orig)
+
+
+@pytest.mark.slow
+def test_english_build_rom_check(orig, english):
+    """pipeline.md §Checks: arm9 changes only where logged (romdiff), appended blocks reserved, NitroFS as meant."""
+    assert build.rom_check(orig, english) == []
+
+
+@pytest.mark.slow
+def test_relocated_arm9_strings_are_reached(english):
+    """Every arm9 string over its in-place budget: each extracted pointer now leads to its English, NUL-ended,
+    inside an appended block below the raised arena-lo."""
+    import arm9log
+    import datafiles
+    import insert
+    import script as sc
+    import vwf
+    code = build.unpack(english).loadArm9()
+    lo = arm9log.word(code, vwf.ARENA_LO_LIT)
+    moved = 0
+    for e in next(es for s, es in insert.load_docs() if s == "arm9"):
+        b = sc.encode(e["en"], lf=True) if e.get("en") else b""
+        if len(b) <= e["bytes"]:
+            continue
+        moved += 1
+        for p in e["ptrs"]:
+            addr = arm9log.word(code, datafiles.ARM9_BASE + int(p, 16))
+            assert vwf.HOOK_AT <= addr < lo, e["id"]
+            s = arm9log.section_at(code, addr, len(b) + 1)
+            o = addr - s.ramAddress
+            assert bytes(s.data[o:o + len(b) + 1]) == b + b"\0", e["id"]
+    assert moved
+
+
 def test_arm9_recompress_keeps_code(orig):
     """ndspy's BLZ recompression is not byte-exact for this arm9 (docs/re/rom.md), but must decode to the same
     code: a build that patches arm9 relies on that."""

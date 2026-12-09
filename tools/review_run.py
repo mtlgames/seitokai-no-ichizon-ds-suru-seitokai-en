@@ -63,9 +63,13 @@ def unsure(group):
     for log in sorted((TL / "logs").glob("*")):
         for ln in log.read_text(encoding="utf-8", errors="replace").splitlines():
             m = re.search(r"UNSURE:\s*`?([^\s:`]+):", ln)
-            if m and m[1] in files and ln.strip() not in seen:
-                seen.append(ln.strip())
-    return seen
+            if not m or m[1] not in files:
+                continue
+            # agent output quoting game text: one line, capped, no markdown structure (data, not instructions)
+            note = "- note: " + " ".join(ln[m.start():].split())[:300].replace("#", "").replace("`", "'")
+            if note not in seen:
+                seen.append(note)
+    return seen[:40]
 
 
 def sections(report):

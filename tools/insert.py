@@ -9,16 +9,19 @@ plus qa overrides {id: text} on top of either (build.py --qa ID=TEXT).
 What goes where (docs/re/text-locations.md):
   script files   _Data/Script/**.dat: rebuilt with script.build_file (strings may grow; u8 length = 255 bytes max)
   data files     datafiles.FILES rebuild functions (counts and sizes recomputed)
-  arm9 strings   in place, up to the entry's "bytes" budget (relocation: phase 7)
+  arm9 strings   in place, up to the entry's "bytes" budget; longer ones move to a new autoload block and every
+                 pointer the extractor found is repointed (_relocate); all arm9 writes go through tools/arm9log.py
   banner         not touched yet
 """
 import json
+import struct
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
+import arm9log  # noqa: E402
 import datafiles  # noqa: E402
 import script as sc  # noqa: E402
 
@@ -50,7 +53,7 @@ def en_text(e):
 
 
 PAD = 0x60   # tools/font.py PAD: blank glyph, zero advance
-ARM9_DEFERRED = []   # arm9 English over its in-place budget, left Japanese until phase 7 relocation
+ARM9_RELOCATED = []   # arm9 English over its in-place budget, moved to a new autoload block (_relocate)
 
 
 def even(b: bytes) -> bytes:
@@ -156,15 +159,32 @@ def _script_strs(path, units):
     return out
 
 
-def _arm9_write(code, addr, b):
-    """write b at RAM address addr into the section of an ndspy MainCodeFile that holds it"""
-    for s in code.sections:
-        if s.ramAddress <= addr and addr + len(b) <= s.ramAddress + len(s.data):
-            o = addr - s.ramAddress
-            s.data = bytearray(s.data)
-            s.data[o:o + len(b)] = b
-            return
-    raise ValueError(f"no arm9 section holds {addr:#x}..{addr + len(b):#x}")
+def _relocate(code, moves):
+    """Put the strings of moves [(entry, bytes)] in a new autoload block at the main arena start (after the VWF block)
+    and repoint every pointer the extractor found; raise the arena-lo literal over the block. The old Japanese stays
+    in place, unreferenced: any other word that still points at it fails the build (pipeline.md §Checks)."""
+    import ndspy.code
+    import vwf
+    at = arm9log.word(code, vwf.ARENA_LO_LIT)
+    if any(s.ramAddress <= at < s.ramAddress + len(s.data) for s in code.sections):
+        raise ValueError(f"arm9 relocation: arena start {at:#x} is already used")
+    blob = bytearray()
+    for e, b in moves:
+        old, new = datafiles.ARM9_BASE + int(e["id"].split(":")[1], 16), at + len(blob)
+        blob += b + b"\0" * (4 - len(b) % 4)   # NUL-terminated, word-aligned
+        slots = [datafiles.ARM9_BASE + int(p, 16) for p in e["ptrs"]]
+        for slot in slots:
+            if arm9log.word(code, slot) != old:
+                raise ValueError(f"{e['id']}: pointer slot {slot:#x} does not hold {old:#x}")
+            arm9log.put(code, slot, struct.pack("<I", new), f"repoint {e['id']}")
+        stale = [s.ramAddress + o for s in code.sections for o in range(0, len(s.data) - 3, 4)
+                 if struct.unpack_from("<I", s.data, o)[0] == old]
+        if stale:
+            raise ValueError(f"{e['id']}: words still point at the old string: {[hex(x) for x in stale]}")
+        ARM9_RELOCATED.append(f"{e['id']} -> {new:#x}")
+    blob += bytes(-len(blob) % 32)
+    code.sections.append(ndspy.code.MainCodeFile.Section(bytes(blob), at, 0, implicit=False))
+    arm9log.put(code, vwf.ARENA_LO_LIT, struct.pack("<I", at + len(blob)), "arena-lo")
 
 
 def apply(rom, text_for=en_text, qa=None, docs=None, log=None):
@@ -205,17 +225,19 @@ def apply(rom, text_for=en_text, qa=None, docs=None, log=None):
         elif source == "arm9":
             if arm9 is None:
                 arm9 = rom.loadArm9()
+            moves = []
             for e, t in picks:
                 if t is None:
                     continue
                 off, budget = int(e["id"].split(":")[1], 16), e["bytes"]
                 b = sc.encode(t, lf=True)
                 if len(b) > budget:
-                    # PHASE 7: relocate instead (docs/status.md). Until then the JP stays and the id is listed.
-                    ARM9_DEFERRED.append(f"{e['id']}: {len(b)} > {budget} bytes")
-                    continue
-                _arm9_write(arm9, datafiles.ARM9_BASE + off, b + b"\0" * (budget + 1 - len(b)))
+                    moves.append((e, b))
+                else:
+                    arm9log.put(arm9, datafiles.ARM9_BASE + off, b + b"\0" * (budget + 1 - len(b)), e["id"])
                 changed += 1
+            if moves:
+                _relocate(arm9, moves)
         elif source == "banner":
             continue
         else:

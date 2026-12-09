@@ -2,11 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: next (phase 6 done 2026-12-10: `check.py` 0 problems over 20337 entries, all
-  137 batches reviewed and merged, story gate `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts`
-  exits 0 with 42/42 chapters current: 31 `ok`, 11 `fixed` after re-check; D12 "Big Sis" applied and in the glossary).
-  **Phase 7 start:** build `tools/build.py` with the English and work the two Phase-7 items below (arm9 relocation for
-  `insert.ARM9_DEFERRED`, save-slot date labels), then width/overflow lint, control codes, `romdiff.py`.
+- **Phase:** 8. QA in the emulator: next (phase 7 done 2026-12-10: `build.py` green with all English in, 56 arm9
+  strings relocated, the build's ROM check passes (romdiff on arm9 with the write log, appended blocks, NitroFS file
+  set, `jp_left.py` over pointer-reached arm9 text: 0 runs). `check.py --slow` passes (44 tests, lint 0, 20337 entries,
+  0 problems, incl. `script/keep_jp.txt`); `boxes.py` 0 problems; no Japanese in any English; smoke ok).
+  **Phase 8 start:** `warp_all.py --rom build/seitokai_en.nds --states` on the English build. The 2026-12-10 run at
+  `-j 6` was stopped by Claude Code for low system memory after 91/263 scenes (all 91 landed, none failed: book, chara,
+  menus, maps; `work/qa/warp_all_en/`). Use `-j 3`. Then tours and visual QA per the skill. Graphics text is still
+  Japanese: status screen (PocketBook_*), the 20 nickname cards and emblems (Title_*), menu labels, Book tabs
+  (docs/re/graphics.md, phase 8 redraws). The arm9 epithets (One-Way Street...) were not seen on screen yet: find where
+  they draw. Mottos draw in the load-screen ticker (seen, relocated, ok).
+  Phase-7 notes: save-slot dates stay "Mo.04 / Wk.2" (34 px field; D4 flagged cut; relocation now allows longer
+  strings if phase 8 widens the field). The full-width digit and "．" glyph tables stay (keep_jp.txt): check that
+  numbers drawn from them don't look too wide.
   Any line changed now costs its chapter its story verdict (re-run `chapters.py`, `qa_gate init`, re-review that chapter).
 - **Phase-6 review follow-up (2026-12-10, harness review `phase6.md`):** the 196 translator NEW TERM reports are
   merged: 36 recurring terms are new lint-enforced glossary rows, the rest are under "Decisions from earlier batches".
@@ -52,11 +60,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The 11 re-checks then finished (all `fixed`, `work/qa/story/verdicts/<ch>.fix.tsv`); D12 (Mafuyu says "Big Sis")
   applied across the script and committed 2026-12-10.
   work/ is gitignored: if work/tl is lost, `batches.py split` re-batches whatever has no English in script/.
-  Phase-7 item from review: save-slot date labels `arm9:0BEEA8/B0/B8` are "Mo.0%d"/"Mo.%d"/"Wk.%d" to fit 34 px;
-  full "Month %d"/"Week %d" needs the slot card's date fields moved or the strings repointed (D4).
-  Phase-7 item: `insert.py` leaves arm9 English over its in-place byte budget Japanese (`insert.ARM9_DEFERRED`,
-  the build prints a WARNING with the count) until arm9 relocation is written. Last builds 2026-12-09 20:37, both with font + VWF, both
-  smoke ok: `build/seitokai_en.nds` (no English yet, sha1 1ef4beb3...), `build/seitokai_marker.nds` (sha1 0974020f...).
+  Last builds 2026-12-10: `build/seitokai_en.nds` (all English, sha1 c7e30ce9..., smoke ok, rom check ok),
+  `build/seitokai_marker.nds` (rom check ok). arm9 relocation and the ROM check: docs/re/text-locations.md §Free space.
 - **Done:**
   - Step 0: DeSmuME QA fork `qa-3` in `tools/desmume/desmume-qa/`, guard hook, pre-commit runs `tools/check.py`,
     `rom.sha1`, AGENTS.md. Smoke and scripted input work.

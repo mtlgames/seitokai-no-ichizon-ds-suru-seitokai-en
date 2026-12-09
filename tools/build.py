@@ -49,6 +49,9 @@ def apply_edits(rom: ndspy.rom.NintendoDSRom, marker: bool = False, qa=None, rul
     import font
     import insert
     import vwf
+    import arm9log
+    arm9log.WRITES.clear()
+    insert.ARM9_RELOCATED.clear()
     text_for = insert.en_text
     if ruler:
         import groups
@@ -59,9 +62,23 @@ def apply_edits(rom: ndspy.rom.NintendoDSRom, marker: bool = False, qa=None, rul
         insert.write_marker_ids(ROOT / "work" / "marker_ids.tsv")
         text_for = insert.marker_text()
     insert.apply(rom, text_for, qa=qa, log=print)
-    if insert.ARM9_DEFERRED:
-        print(f"WARNING: {len(insert.ARM9_DEFERRED)} arm9 strings over their in-place budget left Japanese "
-              f"(relocation is phase 7): {', '.join(insert.ARM9_DEFERRED[:5])}")
+    if insert.ARM9_RELOCATED:
+        print(f"arm9: {len(insert.ARM9_RELOCATED)} strings relocated to a new autoload block")
+
+
+def allowed_files():
+    """NitroFS files the build may change: the fonts and every file the text comes from."""
+    import datafiles
+    import font
+    import insert
+    return set(font.FONTS) | set(datafiles.FILES) | {s for s, _ in insert.load_docs() if s.startswith("_Data/")}
+
+
+def rom_check(orig: bytes, built: bytes, english: bool = True) -> list:
+    """pipeline.md §Checks, ROM level: arm9 main section vs the write log (romdiff.py), appended blocks, NitroFS,
+    and (English builds) no Japanese that an arm9 pointer still reaches (jp_left.py)."""
+    import arm9log
+    return arm9log.check(orig, built, allowed_files(), english)
 
 
 def build(orig: bytes, identity: bool = False, marker: bool = False, qa=None, ruler: bool = False) -> bytes:
@@ -106,7 +123,12 @@ def main():
             print(f"NOT identical: first difference at {i:#x} (sizes {len(built):#x} / {len(orig):#x})")
             return 1
         print("identical")
-    return 0
+        return 0
+    problems = rom_check(orig, built, english=not (args.marker or args.ruler or qa))
+    for p in problems:
+        print(f"ROM CHECK: {p}")
+    print(f"rom check: {'FAILED' if problems else 'ok'} (arm9 romdiff with build/arm9_writes.txt, blocks, NitroFS)")
+    return 1 if problems else 0
 
 
 if __name__ == "__main__":

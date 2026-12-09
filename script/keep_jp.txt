@@ -1,0 +1,14 @@
+# Entries with Japanese and no English on purpose (pipeline.md §Checks): one id and its reason per line.
+# All are glyph tables, not text (groups.NOT_TEXT). Revisit in phase 8 if numbers drawn from them look too wide.
+arm9:0B1D64	full-width "．" glyph the number formatter appends (one 2-byte character, pointer 02F2D8)
+arm9:0B9E1C	digit table 0-9 at 0x073400: full-width "０", copied as one 2-byte glyph per digit
+arm9:0B9E20	digit table: "１"
+arm9:0B9E24	digit table: "２"
+arm9:0B9E28	digit table: "３"
+arm9:0B9E2C	digit table: "４"
+arm9:0B9E30	digit table: "５"
+arm9:0B9E34	digit table: "６"
+arm9:0B9E38	digit table: "７"
+arm9:0B9E3C	digit table: "８"
+arm9:0B9E40	digit table: "９"
+arm9:0BEEC0	"☆" glyph (kept in English text per the glossary punctuation rules)
