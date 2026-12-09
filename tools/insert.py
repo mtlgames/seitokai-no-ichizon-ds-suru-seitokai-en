@@ -49,6 +49,28 @@ def en_text(e):
     return e["en"] or None
 
 
+PAD = 0x60   # tools/font.py PAD: blank glyph, zero advance
+
+
+def even(b: bytes) -> bytes:
+    """Align encoded text to the engine's 2-byte units (docs/re/fonts.md): a control code (1B xx) or a 2-byte
+    Shift-JIS character must start on an even offset and the string must end on one, else the layout loop reads it
+    split across two units (a hidden line break, a broken glyph). Pads with the zero-width PAD byte. Even input with
+    no single-byte characters (all Japanese text) comes back unchanged."""
+    out, i = bytearray(), 0
+    while i < len(b):
+        c = b[i]
+        wide = c == 0x1B or 0x81 <= c <= 0x9F or 0xE0 <= c <= 0xFC
+        if wide and len(out) % 2:
+            out.append(PAD)
+        n = 2 if wide else 1
+        out += b[i:i + n]
+        i += n
+    if len(out) % 2:
+        out.append(PAD)
+    return bytes(out)
+
+
 FW = str.maketrans("0123456789", "０１２３４５６７８９")
 
 
@@ -140,7 +162,7 @@ def apply(rom, text_for=en_text, qa=None, docs=None, log=None):
             strs = _script_strs(source, units)
             for e, t in picks:
                 if t is not None:
-                    strs[e["id"]].raw = sc.encode(t)
+                    strs[e["id"]].raw = even(sc.encode(t))
                     changed += 1
             rom.setFileByName(source, sc.build_file(source, units))
         elif source in datafiles.FILES:
@@ -151,7 +173,7 @@ def apply(rom, text_for=en_text, qa=None, docs=None, log=None):
                 raise ValueError(f"{source}: {len(ents)} entries, file has {len(strings)} strings")
             for k, (e, t) in enumerate(picks):
                 if t is not None:
-                    strings[k] = sc.encode(t)
+                    strings[k] = even(sc.encode(t))
                     changed += 1
             rom.setFileByName(source, rebuild(data, strings))
         elif source == "arm9":

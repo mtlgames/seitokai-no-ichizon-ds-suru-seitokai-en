@@ -37,7 +37,38 @@ def test_qa_override_hits_its_string_only(docs):
     new = sc.parse_file(WEEK0, rom.getFileByName(WEEK0))
     diffs = [(n, a, b) for n, ((_, a), (_, b)) in enumerate(zip(orig[0][1].cmds, new[0][1].cmds)) if a != b]
     assert len(diffs) == 1 and diffs[0][0] == 59
-    assert [p.raw for p in diffs[0][2] if isinstance(p, sc.Str)] == [b"Hello there\x1b\x01line two"]
+    assert [p.raw for p in diffs[0][2] if isinstance(p, sc.Str)] == [b"Hello there`\x1b\x01line two"]
+
+
+def test_even_pads_to_units():
+    e = insert.even
+    assert e(b"ab") == b"ab"
+    assert e(b"abc") == b"abc`"
+    assert e(b"a\x1b\x01bc") == b"a`\x1b\x01bc"
+    assert e("a会b".encode("cp932")) == b"a`" + "会".encode("cp932") + b"b`"
+    jp = "会長[n]です".replace("[n]", "\x1b\x01")
+    assert e(jp.encode("cp932")) == jp.encode("cp932")   # all-2-byte text is unchanged
+
+
+def test_vwf_patch():
+    import struct
+
+    import font
+    import vwf
+    rom = extract.load_rom()
+    font.apply(rom)
+    vwf.apply(rom)
+    arm9 = rom.loadArm9()
+    hook = [s for s in arm9.sections if s.ramAddress == vwf.HOOK_AT]
+    assert len(hook) == 1 and len(hook[0].data) % 32 == 0
+    lit = vwf._word(arm9, vwf.ARENA_LO_LIT)
+    assert struct.unpack_from("<I", lit[0].data, lit[1])[0] == vwf.HOOK_AT + len(hook[0].data)
+    f = NFTR(rom.getFileByName(vwf.FONT))
+    code_len = len(vwf._asm(vwf.HOOK_ASM, vwf.HOOK_AT))
+    table = hook[0].data[code_len:code_len + 256]
+    assert table[ord("M")] == f.width(f.cmap[ord("M")])[2] and table[ord("`")] == 0 and table[0] == 0
+    with pytest.raises(ValueError):
+        vwf.apply(rom)   # a second patch finds the patched words and refuses
 
 
 def test_qa_unknown_id_fails(docs):

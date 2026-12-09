@@ -13,13 +13,17 @@ from nftr import NFTR  # noqa: E402
 
 FONTS = ["_Data/font/Font1212.NFTR", "_Data/font/Font1010.NFTR", "_Data/font/Font1010ROT90.NFTR"]
 SPACE = 3   # advance of the ASCII space
+PAD = 0x60  # "`": blank, zero advance. The encoder pads odd single-byte runs with it (text is read in 2-byte units)
 
 
 def tighten(f: NFTR):
     for code in range(0x20, 0x7F):
         g = f.cmap[code]
         left, gw, adv = f.width(g)
-        if code == 0x20:
+        if code == PAD:
+            f.set_width(g, 0, 0, 0)
+            f.set_bitmap(g, [[0] * f.cell_w for _ in range(f.cell_h)])
+        elif code == 0x20:
             f.set_width(g, 0, 0, SPACE)
         else:
             f.set_width(g, 0, gw, gw + 1)

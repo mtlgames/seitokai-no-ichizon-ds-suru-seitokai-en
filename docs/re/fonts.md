@@ -38,6 +38,24 @@ glyph's CWDH and ink). Verified: glyph counts and CMAP ranges add up to 7,111 fo
   line instead of the baseline. So the drawing routine reads CWDH (or the bitmap's ink box) per 2-byte unit in a way
   not yet understood. Text drawing goes through `0x02047B90` (callers `0x020729D0`, `0x020729FC`).
 
-**Font/VWF decision (open, next step):** proportional English is reachable (advances do change the layout), but needs
-RE of `0x02047B90` and the per-unit glyph placement before the widths are trusted. Fallback that works today: the
-original fixed 6 px pitch (39 chars a line, 3 lines a box) with even-padded runs.
+## VWF (verified in game 2026-12-09, `tools/vwf.py`, torture line shot `work/qa/spike5/zoom.png`)
+
+Why the spike looked odd: text drawing itself is plain NNS (`0x0206DFC8` DrawText: SJIS reader `0x0206E438`,
+x += CWDH advance + hSpace 0 per character; `0x0206DA4C` DrawChar returns the advance). But the typewriter draws only
+the **new units** each frame (a pending line buffer, `Msg+0x6E6 + line*0x38`, cleared by the flush `0x0207254C`) at
+x = x0 + column*12, column = `Msg+0x918` (copied from the running column `+0x91C` at the flush; `+0x920` is the
+cursor column, `+0x91E/+0x922` the line). So each 2-byte unit started on a 12 px grid. Traced with
+`tools/lua/drawlog.lua` (DrawText x, string per call).
+
+Fix (`tools/vwf.py`): the layout step's `column += 1` (`0x02072820/24`) becomes `column += width(unit)` in pixels
+(hook: 2-byte SJIS = 12, or 10 in rotated mode `Msg+0x6A4 != 0`; two single bytes = sum of a 256-byte advance table
+built from the shipped font), icons add 12, and the `*12` / `*10` multipliers at `0x02072B14`, `0x02072A8C`
+(rotated) and `0x02072FB8` (wait cursor) become `*1`. Hook + tables (640 bytes) sit in a new arm9 autoload block
+at `0x0217BDC0` (main arena start = overlay 0 end); the arena-lo literal `0x0200634C` is raised past it.
+Font (`tools/font.py`): ASCII CWDH = (0, ink width, ink width + 1), space advance 3, "`" = blank zero-width pad.
+Encoder (`insert.even`): control codes and 2-byte characters start on even offsets, strings end on one.
+
+Result: proportional English with correct punctuation; "The quick brown fox, jumps over the lazy dog." (45 chars)
+fits one line. Limits: per-line buffer 0x38 bytes (keep lines <= 54 bytes, **guess** for the terminator), the
+pixel width of the box (measured in the width gate, `docs/boxes.tsv`). Names, choices and other whole strings are
+drawn by DrawText in one call, so they are proportional without the hook.
