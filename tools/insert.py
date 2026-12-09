@@ -1,0 +1,180 @@
+"""insert.py: put the text of script/**.json back into an unpacked ROM (called by tools/build.py).
+
+A text function picks what each entry becomes: text_for(entry) -> str (codec of tools/script.py) or None (keep the
+original bytes). Modes:
+  en       the entry's "en" when it is non-empty, else the original (the normal build)
+  marker   every entry becomes "<n>" + filler (the marker build: n = the entry's marker number, see marker_ids())
+plus qa overrides {id: text} on top of either (build.py --qa ID=TEXT).
+
+What goes where (docs/re/text-locations.md):
+  script files   _Data/Script/**.dat: rebuilt with script.build_file (strings may grow; u8 length = 255 bytes max)
+  data files     datafiles.FILES rebuild functions (counts and sizes recomputed)
+  arm9 strings   in place, up to the entry's "bytes" budget (relocation: phase 7)
+  banner         not touched yet
+"""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+import datafiles  # noqa: E402
+import script as sc  # noqa: E402
+
+SCRIPT_DIR = ROOT / "script"
+
+
+def load_docs():
+    """[(source, entries)] for every script/**.json, in a fixed order"""
+    out = []
+    for p in sorted(SCRIPT_DIR.rglob("*.json")):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        out.append((d["file"], d["entries"]))
+    return out
+
+
+def marker_ids(docs=None):
+    """{entry id: marker number}: entries numbered 1.. in load_docs() order"""
+    docs = docs if docs is not None else load_docs()
+    ids, n = {}, 0
+    for _, ents in docs:
+        for e in ents:
+            n += 1
+            ids[e["id"]] = n
+    return ids
+
+
+def en_text(e):
+    return e["en"] or None
+
+
+FW = str.maketrans("0123456789", "０１２３４５６７８９")
+
+
+def marker_text(docs=None):
+    """Text function of the marker build: the first characters of each entry become "＃<n>" in full-width
+    characters (2 bytes each: the message engine consumes text in 2-byte units, docs/re/fonts.md), the rest of the
+    Japanese stays, so every box keeps its original size and shows its marker number (work/marker_ids.tsv maps
+    number -> id). arm9 strings whose marker would pass their byte budget keep the original."""
+    ids = marker_ids(docs)
+
+    def text_for(e):
+        tag = "＃" + str(ids[e["id"]]).translate(FW)
+        jp = e["jp"]
+        head, sep, rest = jp.partition("[n]")
+        # drop as many leading characters as the tag adds, but never split a [..] token
+        cut = 0
+        while cut < len(head) and len(head[:cut]) < len(tag):
+            if head[cut] == "[":
+                break
+            cut += 1
+        t = tag + head[cut:] + sep + rest
+        if "bytes" in e and len(sc.encode(t, lf=True)) > e["bytes"]:
+            return None
+        return t
+    return text_for
+
+
+def write_marker_ids(path, docs=None):
+    docs = docs if docs is not None else load_docs()
+    ids = marker_ids(docs)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write("n\tid\tsource\tjp\n")
+        for source, ents in docs:
+            for e in ents:
+                f.write(f"{ids[e['id']]}\t{e['id']}\t{source}\t{e['jp']}\n")
+
+
+def _script_strs(path, units):
+    """{entry id: Str} for one script file, numbered exactly as extract.script_entries numbers them"""
+    base = path[len("_Data/Script/"):].rsplit(".", 1)[0]
+    out = {}
+    for idx, s in units:
+        uid = base if idx is None else f"{base}#{idx}"
+        for n, (op, parts) in enumerate(s.cmds):
+            k = 0
+            for p in parts:
+                if not isinstance(p, sc.Str):
+                    continue
+                if p.role == "name":
+                    out[f"{uid}:{n:04d}.name"] = p
+                elif p.role == "choice":
+                    out[f"{uid}:{n:04d}.c{k}"] = p
+                    k += 1
+                else:
+                    out[f"{uid}:{n:04d}"] = p
+    return out
+
+
+def _arm9_write(code, addr, b):
+    """write b at RAM address addr into the section of an ndspy MainCodeFile that holds it"""
+    for s in code.sections:
+        if s.ramAddress <= addr and addr + len(b) <= s.ramAddress + len(s.data):
+            o = addr - s.ramAddress
+            s.data = bytearray(s.data)
+            s.data[o:o + len(b)] = b
+            return
+    raise ValueError(f"no arm9 section holds {addr:#x}..{addr + len(b):#x}")
+
+
+def apply(rom, text_for=en_text, qa=None, docs=None, log=None):
+    """Write the chosen text of every entry into rom (ndspy NintendoDSRom). Returns the number of entries changed."""
+    qa = dict(qa or {})
+    docs = docs if docs is not None else load_docs()
+    changed = 0
+
+    def pick(e):
+        if e["id"] in qa:
+            return qa.pop(e["id"])
+        return text_for(e)
+
+    arm9 = None
+    for source, ents in docs:
+        picks = [(e, pick(e)) for e in ents]
+        if all(t is None for _, t in picks):
+            continue
+        if source.startswith("_Data/Script/"):
+            units = sc.parse_file(source, rom.getFileByName(source))
+            strs = _script_strs(source, units)
+            for e, t in picks:
+                if t is not None:
+                    strs[e["id"]].raw = sc.encode(t)
+                    changed += 1
+            rom.setFileByName(source, sc.build_file(source, units))
+        elif source in datafiles.FILES:
+            get, rebuild = datafiles.FILES[source]
+            data = rom.getFileByName(source)
+            strings = get(data)
+            if len(strings) != len(ents):
+                raise ValueError(f"{source}: {len(ents)} entries, file has {len(strings)} strings")
+            for k, (e, t) in enumerate(picks):
+                if t is not None:
+                    strings[k] = sc.encode(t)
+                    changed += 1
+            rom.setFileByName(source, rebuild(data, strings))
+        elif source == "arm9":
+            if arm9 is None:
+                arm9 = rom.loadArm9()
+            for e, t in picks:
+                if t is None:
+                    continue
+                off, budget = int(e["id"].split(":")[1], 16), e["bytes"]
+                b = sc.encode(t, lf=True)
+                if len(b) > budget:
+                    raise ValueError(f"{e['id']}: {len(b)} bytes over the in-place budget {budget} "
+                                     "(relocation not written yet)")
+                _arm9_write(arm9, datafiles.ARM9_BASE + off, b + b"\0" * (budget + 1 - len(b)))
+                changed += 1
+        elif source == "banner":
+            continue
+        else:
+            raise ValueError(f"no inserter for {source}")
+    if arm9 is not None:
+        rom.arm9 = arm9.save(compress=True)
+    if qa:
+        raise ValueError(f"--qa ids not found: {', '.join(qa)}")
+    if log:
+        log(f"insert: {changed} entries")
+    return changed

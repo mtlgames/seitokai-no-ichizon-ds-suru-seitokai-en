@@ -2,9 +2,11 @@
 
     python -X utf8 tools/build.py              # -> build/seitokai_en.nds
     python -X utf8 tools/build.py --identity   # repack with no edits; exit 1 unless byte-identical
+    python -X utf8 tools/build.py --marker     # every line = its marker number -> build/seitokai_marker.nds
+    ... --qa "ID=TEXT" [--qa ...] [--out F]    # override single lines (stress / width tests)
 
-Pipeline: check the dump (rom.sha1) -> unpack with ndspy -> apply edits (none yet: text insertion arrives in
-phase 7) -> repack -> fix ndspy's two non-exact spots (docs/re/rom.md):
+Pipeline: check the dump (rom.sha1) -> unpack with ndspy -> apply edits (tools/insert.py: script/**.json "en",
+untranslated entries keep their original bytes) -> repack -> fix ndspy's two non-exact spots (docs/re/rom.md):
   - save() writes the ROM size word into the zero gap at 0x1000: restore the original 4 bytes;
   - save() does not pad to the cartridge size: pad with 0xFF up to len(orig).
 """
@@ -23,6 +25,7 @@ import check_rom  # noqa: E402
 ROM = ROOT / "rom" / "Seitokai no Ichizon - DS Suru Seitokai (Japan).nds"
 OUT = ROOT / "build" / "seitokai_en.nds"
 IDENTITY_OUT = ROOT / "build" / "identity.nds"
+MARKER_OUT = ROOT / "build" / "seitokai_marker.nds"
 
 
 def unpack(data: bytes) -> ndspy.rom.NintendoDSRom:
@@ -39,14 +42,21 @@ def repack(rom: ndspy.rom.NintendoDSRom, orig: bytes) -> bytes:
     return bytes(out)
 
 
-def apply_edits(rom: ndspy.rom.NintendoDSRom) -> None:
-    """Every change to the ROM goes here. Empty until text insertion (phase 7)."""
+def apply_edits(rom: ndspy.rom.NintendoDSRom, marker: bool = False, qa=None, font_spike: bool = False) -> None:
+    """Every change to the ROM goes here: the text of script/**.json (tools/insert.py)."""
+    import font
+    import insert
+    if font_spike:
+        font.apply(rom, log=print)
+    if marker:
+        insert.write_marker_ids(ROOT / "work" / "marker_ids.tsv")
+    insert.apply(rom, insert.marker_text() if marker else insert.en_text, qa=qa, log=print)
 
 
-def build(orig: bytes, identity: bool = False) -> bytes:
+def build(orig: bytes, identity: bool = False, marker: bool = False, qa=None, font_spike: bool = False) -> bytes:
     rom = unpack(orig)
     if not identity:
-        apply_edits(rom)
+        apply_edits(rom, marker=marker, qa=qa, font_spike=font_spike)
     return repack(rom, orig)
 
 
@@ -60,12 +70,20 @@ def first_diff(a: bytes, b: bytes) -> int:
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true", help="repack with no edits and compare to the original")
+    ap.add_argument("--marker", action="store_true",
+                    help="marker build: every line becomes its marker number + filler -> build/seitokai_marker.nds")
+    ap.add_argument("--qa", action="append", default=[], metavar="ID=TEXT",
+                    help="override one entry's text (script codec), e.g. --qa \"Other/Week/000:0059=Hello[n]world\"")
+    ap.add_argument("--out", type=Path, help="output path (default by mode)")
+    ap.add_argument("--font-spike", action="store_true",
+                    help="experimental: tools/font.py ASCII advance tightening (docs/re/fonts.md, not working yet)")
     args = ap.parse_args()
+    qa = dict(a.split("=", 1) for a in args.qa)
 
     check_rom.check()
     orig = ROM.read_bytes()
-    built = build(orig, identity=args.identity)
-    out = IDENTITY_OUT if args.identity else OUT
+    built = build(orig, identity=args.identity, marker=args.marker, qa=qa, font_spike=args.font_spike)
+    out = args.out.resolve() if args.out else (IDENTITY_OUT if args.identity else MARKER_OUT if args.marker else OUT)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_bytes(built)
     sha1 = hashlib.sha1(built).hexdigest()

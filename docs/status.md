@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build next (phase 4 extract done 2026-12-09). Last build:
-  `build/seitokai_en.nds` (no edits yet, = original, sha1 ffc5f6f3...), smoke ok.
+- **Phase:** 5. Engine spike and marker build in progress (insertion + marker build done; font/VWF and box
+  measurement left). Last builds: `build/seitokai_en.nds` (no English yet, = original, sha1 ffc5f6f3...);
+  `build/seitokai_marker.nds` (sha1 238f400d..., smoke ok, warps newgame/menu/book_character/room_0402_00/trial_00 ok).
 - **Done:**
   - Step 0: DeSmuME QA fork `qa-3` in `tools/desmume/desmume-qa/`, guard hook, pre-commit runs `tools/check.py`,
     `rom.sha1`, AGENTS.md. Smoke and scripted input work.
@@ -37,11 +38,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
     byte-exact, command offsets = game parser's, codec, length changes, pack sizes), `tests/test_extract.py` (JSON jp =
     ROM, data files byte-exact + length changes, coverage of arm9/overlay/every NitroFS file). Docs: `docs/re/script.md`,
     `opcodes.md`, `text-locations.md`.
-- **Next (phase 5, engine spike + marker build):** insertion in `build.apply_edits()` (script JSON -> `script.build_file`,
-  pack sizes; data files via `datafiles.FILES[...][1]`; arm9 strings need relocation or in-place fit: `bytes` field is
-  the budget, `ptrs` the one pointer each; banner into both copies); font/VWF decision (`docs/re/fonts.md`: both NFTR
-  fonts map ASCII; check the renderer's advance for ASCII); marker build `[id]` per line; measure every text group's
-  box (Msg window, name plate, choice box, book lists, proposal, arm9 dialogs, nickname 12-byte slots) for `boxes.py`.
+  - Phase 5 so far: `tools/insert.py` (script/**.json -> ROM: scripts via `script.build_file`, data files via
+    `datafiles.FILES`, arm9 in place up to `bytes`; banner not yet), wired into `build.py` (`--marker`, `--qa ID=TEXT`,
+    `--out`, `--font-spike`). Marker build: each entry starts with full-width `＃<n>` (rest of the JP kept, so boxes keep
+    their size); `work/marker_ids.tsv` maps n -> id (written by `--marker`). `tools/nftr.py` (NFTR read/patch),
+    `tools/font.py` (experimental ASCII advance tightening). `tests/test_insert.py`. Engine findings in
+    `docs/re/fonts.md` §Engine spike: no auto-wrap, ~39 half-width chars a line at the fixed 6 px pitch, **text is read
+    in 2-byte units** (odd ASCII runs swallow the next `[n]`: the encoder must pad runs to even), CWDH advances are
+    honoured but placement per unit is odd (gaps after narrow pairs, `,.` drawn at the top).
+- **Next (phase 5):**
+  1. RE the glyph draw `0x02047B90` (called from `0x020729D0`/`0x020729FC`) to see how a 2-byte ASCII unit is
+     placed with CWDH; then decide the font: proportional via CWDH (maybe with redrawn 5-7 px glyphs in the 11x11
+     cell) or a hook that draws ASCII one byte at a time. Prove it with a torture line (`--qa`, `--font-spike`).
+  2. Encoder: pad each run between control codes to an even byte count (zero-width pad glyph) in `insert.py`.
+  3. English-width marker build (`[n] The quick brown fox...` at the measured width) and measure every text group's
+     box (Msg window, name plate, choice box, book lists, proposal, arm9 dialogs, nickname 12-byte slots) with shots
+     for `boxes.py`; arm9 relocation for strings over their `bytes` budget; banner title.
   Speaker 0 lines in Trial packs are probably the heroine (guess; check in the marker build).
 - **Debug-tool gaps (add when a later phase needs them):** trial game over (`GameOver_00/01`) has no scene (needs the
   trial's fail state); gallery/杉崎チャプター entries are empty on a fresh save (unlock flags not mapped, nor where the

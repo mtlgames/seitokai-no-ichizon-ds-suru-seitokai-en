@@ -3,7 +3,7 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `$SKILL` = the directory holding its SKILL.md, printed by `python tools/skill.py`). Read it before ROM, text or QA work.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`        -> build/seitokai_en.nds (checks the dump against `rom.sha1` first; written in phase 3)
+- Build:    `python -X utf8 tools/build.py`        -> build/seitokai_en.nds (checks the dump against `rom.sha1` first); `--marker` -> build/seitokai_marker.nds; `--qa "ID=TEXT"` overrides one line (insertion: `tools/insert.py`)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs it; `--slow` adds rebuild tests). Deps: `pip install -r requirements.txt`
 - Extract:  `python -X utf8 tools/extract.py` -> `script/**.json` (writes missing files only; `--refresh` updates jp, keeps English). Script format: `tools/script.py`, other text: `tools/datafiles.py`
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/seitokai_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
