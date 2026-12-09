@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build next (phase 2 debug tool done 2026-12-09). Last build: none yet (no build.py until phase 3).
+- **Phase:** 4. Extract next (phase 3 identity build done 2026-12-09). Last build: `build/seitokai_en.nds`
+  (no edits yet, = original, sha1 ffc5f6f3...), smoke ok.
 - **Done:**
   - Step 0: DeSmuME QA fork `qa-3` in `tools/desmume/desmume-qa/`, guard hook, pre-commit runs `tools/check.py`,
     `rom.sha1`, AGENTS.md. Smoke and scripted input work.
@@ -24,9 +25,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
       Fixtures (gitignored, the hook refuses `.dsv`): `work/saves/blank.dsv` (formatted empty), `slot1_0402.dsv`
       (slot 1 on the 4/2 map); regenerate both with `python -X utf8 tools/debug/make_saves.py`.
     - `tools/opnames.py`: all 204 opcodes and 23 proc ids named from RTTI (head start for phase 4).
-- **Next (phase 3, identity build):** `tools/build.py` with ndspy: unpack, repack unchanged, restore
-  `orig[0x1000:0x1004]` and pad to 0x08000000 with 0xFF; byte-identical test. Then phase 4: opcode field layouts
-  (each class's parse method via its vtable +0xC, see `tools/opnames.py`), extractor + roundtrip test.
+  - Phase 3 identity build: `tools/build.py` (ndspy unpack -> `apply_edits()` (empty) -> repack, restore
+    `orig[0x1000:0x1004]`, pad 0xFF to 128 MiB); `--identity` writes `build/identity.nds` and checks it.
+    `tests/test_build.py`: byte-identical, also with every file written back; arm9 BLZ recompress is not byte-exact
+    but decodes to the same code (docs/re/rom.md). No nested archives to roundtrip.
+- **Next (phase 4, extract):** opcode field layouts (each class's parse method via its vtable +0xC, see
+  `tools/opnames.py`), a script `.dat` parser/writer with a per-file byte-identical roundtrip test, extractor to
+  `script/*.json`, text-range coverage check; insertion later plugs into `build.apply_edits()`.
 - **Debug-tool gaps (add when a later phase needs them):** trial game over (`GameOver_00/01`) has no scene (needs the
   trial's fail state); gallery/杉崎チャプター entries are empty on a fresh save (unlock flags not mapped, nor where the
   G+0x480C block sits in the EEPROM); each ending's staff roll uses ending=0 only (G+0x5401, **guess**); week scripts

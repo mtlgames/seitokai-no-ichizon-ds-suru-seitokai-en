@@ -12,5 +12,9 @@
 - **Free space (verified):** last file ends at ROM 0x06CCD040; 19.2 MiB of 0xFF follow up to the 128 MiB cartridge
   end. ndspy can grow any file.
 - ndspy `save()` gotchas (platform-nds.md): restore `orig[0x1000:0x1004]` (here `00 00 00 00`) and pad to
-  0x08000000 with 0xFF for the identity build.
+  0x08000000 with 0xFF for the identity build. **Verified** by `tests/test_build.py` (`tools/build.py --identity`
+  prints "identical"; also with every file written back).
+- No nested archives (no NARC/PAK): files are plain Nitro graphics, script `.dat`, sound. The only compressed parts
+  are arm9 and overlay 0. Overlay 0 recompresses byte-exact; arm9 does **not** (ndspy BLZ gives the same length,
+  different bytes) but decompresses back to the same code (tested), so a build that patches arm9 can recompress it.
 - Banner at ROM 0xBB200: all six language title slots hold the Japanese kana title (text-locations.md).

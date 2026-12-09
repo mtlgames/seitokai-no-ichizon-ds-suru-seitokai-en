@@ -1,0 +1,83 @@
+"""build.py: build the English ROM.
+
+    python -X utf8 tools/build.py              # -> build/seitokai_en.nds
+    python -X utf8 tools/build.py --identity   # repack with no edits; exit 1 unless byte-identical
+
+Pipeline: check the dump (rom.sha1) -> unpack with ndspy -> apply edits (none yet: text insertion arrives in
+phase 7) -> repack -> fix ndspy's two non-exact spots (docs/re/rom.md):
+  - save() writes the ROM size word into the zero gap at 0x1000: restore the original 4 bytes;
+  - save() does not pad to the cartridge size: pad with 0xFF up to len(orig).
+"""
+import argparse
+import hashlib
+import sys
+from pathlib import Path
+
+import ndspy.rom
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+import check_rom  # noqa: E402
+
+ROM = ROOT / "rom" / "Seitokai no Ichizon - DS Suru Seitokai (Japan).nds"
+OUT = ROOT / "build" / "seitokai_en.nds"
+IDENTITY_OUT = ROOT / "build" / "identity.nds"
+
+
+def unpack(data: bytes) -> ndspy.rom.NintendoDSRom:
+    return ndspy.rom.NintendoDSRom(data)
+
+
+def repack(rom: ndspy.rom.NintendoDSRom, orig: bytes) -> bytes:
+    """ndspy save() plus the two fixes that make an unedited repack byte-identical."""
+    out = bytearray(rom.save())
+    out[0x1000:0x1004] = orig[0x1000:0x1004]
+    if len(out) > len(orig):
+        sys.exit(f"built ROM is {len(out):#x} bytes, over the {len(orig):#x}-byte cartridge")
+    out += b"\xFF" * (len(orig) - len(out))
+    return bytes(out)
+
+
+def apply_edits(rom: ndspy.rom.NintendoDSRom) -> None:
+    """Every change to the ROM goes here. Empty until text insertion (phase 7)."""
+
+
+def build(orig: bytes, identity: bool = False) -> bytes:
+    rom = unpack(orig)
+    if not identity:
+        apply_edits(rom)
+    return repack(rom, orig)
+
+
+def first_diff(a: bytes, b: bytes) -> int:
+    for i, (x, y) in enumerate(zip(a, b)):
+        if x != y:
+            return i
+    return min(len(a), len(b))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--identity", action="store_true", help="repack with no edits and compare to the original")
+    args = ap.parse_args()
+
+    check_rom.check()
+    orig = ROM.read_bytes()
+    built = build(orig, identity=args.identity)
+    out = IDENTITY_OUT if args.identity else OUT
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(built)
+    sha1 = hashlib.sha1(built).hexdigest()
+    print(f"{out.relative_to(ROOT)}  {len(built):,} bytes  sha1 {sha1}")
+    if args.identity:
+        if built != orig:
+            i = first_diff(built, orig)
+            print(f"NOT identical: first difference at {i:#x} (sizes {len(built):#x} / {len(orig):#x})")
+            return 1
+        print("identical")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
