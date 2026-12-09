@@ -5,751 +5,876 @@
    "id": "Trial/PackScript15#0:0005",
    "speaker": "",
    "jp": "……な、なんですか？",
-   "en": ""
+   "en": "...Wh-what is it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#0:0012",
    "speaker": "",
    "jp": "真冬に何か用ですか？[n]後にしていただきたいのですが……。",
-   "en": ""
+   "en": "Do you need something from Mafuyu?[n]Could it wait until later, please...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#0:0019",
    "speaker": "",
    "jp": "い、今読書中ですので、[n]あ、あの、後ででいいですか？",
-   "en": ""
+   "en": "M-Mafuyu is reading right now,[n]so, um, could it wait until later?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#0:0026",
    "speaker": "",
    "jp": "…………。[n]真冬は、読書中です。",
-   "en": ""
+   "en": ".........[n]Mafuyu is reading.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#1:0005",
    "speaker": "",
    "jp": "……。[n]引っ張っちゃダメですよ？",
-   "en": ""
+   "en": "...[n]Please don't pull on it, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#1:0012",
    "speaker": "",
    "jp": "……。[n]どうして触るんですか？",
-   "en": ""
+   "en": "...[n]Why are you touching it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#1:0019",
    "speaker": "",
    "jp": "…………。[n]先輩、邪魔ですよ？",
-   "en": ""
+   "en": ".........[n]Senpai, you're in the way.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#2:0005",
    "speaker": "",
    "jp": "目のマッサージですか？[n]後でいいです。",
-   "en": ""
+   "en": "An eye massage?[n]Later is fine.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#2:0012",
    "speaker": "",
    "jp": "あ、あの、今は読書中なので……。",
-   "en": ""
+   "en": "U-um, Mafuyu is reading right now, so...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#2:0019",
    "speaker": "",
    "jp": "せ、先輩……。[n]本が見づらいです……。",
-   "en": ""
+   "en": "S-Senpai...[n]It's hard to see the book...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#3:0005",
    "speaker": "",
    "jp": "あ、あの……。[n]どうしてそんなに見てるんですか？",
-   "en": ""
+   "en": "U-um...[n]Why are you staring like that?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#3:0012",
    "speaker": "",
    "jp": "は、恥ずかしいです。[n]そんなに見ないで下さい……。",
-   "en": ""
+   "en": "Th-this is embarrassing.[n]Please don't look at me so much...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#3:0019",
    "speaker": "",
    "jp": "…………。[n]そんなに見つめないで下さい……。",
-   "en": ""
+   "en": ".........[n]Please don't gaze at me like that...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#4:0005",
    "speaker": "",
    "jp": "あ、あの……。[n]何してるんですか？",
-   "en": ""
+   "en": "U-um...[n]What are you doing?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#4:0012",
    "speaker": "",
    "jp": "ふぇ？[n]ほっぺたつつかないで下さい。",
-   "en": ""
+   "en": "Fweh?[n]Please don't poke Mafuyu's cheeks.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#4:0019",
    "speaker": "",
    "jp": "うぅ……。[n]やめてください……。",
-   "en": ""
+   "en": "Uuu...[n]Please stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#5:0005",
    "speaker": "",
    "jp": "あ……。[n]先輩、びっくりしました……。",
-   "en": ""
+   "en": "Ah...[n]Senpai, you startled Mafuyu...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#5:0012",
    "speaker": "",
    "jp": "せ、先輩……。[n]本が読みにくいので、程々に……。",
-   "en": ""
+   "en": "S-Senpai...[n]It's hard to read, so in moderation...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#5:0019",
    "speaker": "",
    "jp": "ふみゅ？[n]なにしてるんですか？",
-   "en": ""
+   "en": "Fumyu?[n]What are you doing?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#6:0005",
    "speaker": "",
    "jp": "きゃっ！[n]や、やめてください……。",
-   "en": ""
+   "en": "Kyaa![n]P-please stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#6:0012",
    "speaker": "",
    "jp": "ふぇ？[n]いきなりなんですか？",
-   "en": ""
+   "en": "Fweh?[n]What is it, all of a sudden?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#6:0019",
    "speaker": "",
    "jp": "きゃん！[n]もう……。",
-   "en": ""
+   "en": "Kyan![n]Geez...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#7:0005",
    "speaker": "",
    "jp": "あ、あぅ……。[n]触ったら、やですよ？",
-   "en": ""
+   "en": "Ah, auu...[n]Mafuyu doesn't like being touched, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#7:0012",
    "speaker": "",
    "jp": "え、えっと……[n]触っちゃ、ダメですよ？",
-   "en": ""
+   "en": "U-um...[n]No touching, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#7:0019",
    "speaker": "",
    "jp": "あ、あの……。[n]や、やめてください！",
-   "en": ""
+   "en": "U-um...[n]P-please stop!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#8:0005",
    "speaker": "",
    "jp": "あ、肩を揉んでくださるんですか？[n]ありがとうございます。",
-   "en": ""
+   "en": "Oh, you're giving Mafuyu a shoulder rub?[n]Thank you very much.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#8:0012",
    "speaker": "",
    "jp": "肩揉みですか？[n]杉崎先輩なら……。",
-   "en": ""
+   "en": "A shoulder rub?[n]Well, if it's Sugisaki-senpai...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#8:0019",
    "speaker": "",
    "jp": "あ、あの……。[n]肩はこってませんよ？",
-   "en": ""
+   "en": "U-um...[n]Mafuyu's shoulders aren't stiff, though.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#9:0005",
    "speaker": "",
    "jp": "はぅ。[n]先輩、肩揉み上手ですぅ……。",
-   "en": ""
+   "en": "Hau.[n]Senpai, you're so good at shoulder rubs...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#9:0012",
    "speaker": "",
    "jp": "うふふ。[n]先輩は肩揉みがお上手ですね。",
-   "en": ""
+   "en": "Ufufu.[n]Senpai, you give wonderful shoulder rubs.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#9:0019",
    "speaker": "",
    "jp": "きゃっ、[n]どきどきします。",
-   "en": ""
+   "en": "Kya,[n]Mafuyu's heart is pounding.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#9:0026",
    "speaker": "",
    "jp": "え、えっと……、[n]やっぱり触られるのは…。",
-   "en": ""
+   "en": "U-um...[n]Being touched is still a little...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#10:0005",
    "speaker": "",
    "jp": "は、恥ずかしいです。[n]触らないでくださいね。",
-   "en": ""
+   "en": "Th-this is embarrassing.[n]Please don't touch, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#10:0012",
    "speaker": "",
    "jp": "はぅ。[n]そんなところ触っちゃ、やですよ？",
-   "en": ""
+   "en": "Hau.[n]Mafuyu doesn't like being touched there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#10:0019",
    "speaker": "",
    "jp": "えっと……、[n]触っちゃダメですよ？",
-   "en": ""
+   "en": "Um...[n]No touching, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#10:0026",
    "speaker": "",
    "jp": "あぅ。[n]ダメですよ？",
-   "en": ""
+   "en": "Auu.[n]That's not allowed, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#11:0005",
    "speaker": "",
    "jp": "こ、こんなの……、[n]やめてください！",
-   "en": ""
+   "en": "Th-this kind of thing...[n]Please stop!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#11:0012",
    "speaker": "",
    "jp": "ぜ、絶対に触っちゃダメですよ？",
-   "en": ""
+   "en": "Y-you absolutely mustn't touch, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#11:0019",
    "speaker": "",
    "jp": "あ、あの、先輩？[n]集中できないんですけど……。",
-   "en": ""
+   "en": "U-um, Senpai?[n]Mafuyu can't concentrate...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#12:0005",
    "speaker": "",
    "jp": "きゃっ！[n]もう……くすぐったらダメですよ？",
-   "en": ""
+   "en": "Kya![n]Geez... no tickling, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#12:0012",
    "speaker": "",
    "jp": "はぅ。[n]触っちゃダメですよ？",
-   "en": ""
+   "en": "Hau.[n]No touching, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#12:0019",
    "speaker": "",
    "jp": "……だ、ダメです。[n]触らないでくださいね？",
-   "en": ""
+   "en": "...N-no.[n]Please don't touch, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#12:0026",
    "speaker": "",
    "jp": "あ、あの……。[n]くすぐったらダメですからね？",
-   "en": ""
+   "en": "U-um...[n]Tickling is not allowed, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#13:0005",
    "speaker": "",
    "jp": "せ、先輩……。[n]くすぐらないで下さい！",
-   "en": ""
+   "en": "S-Senpai...[n]Please don't tickle Mafuyu!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#13:0012",
    "speaker": "",
    "jp": "も、もう！[n]くすぐっちゃダメです！",
-   "en": ""
+   "en": "G-geez![n]No tickling!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#13:0019",
    "speaker": "",
    "jp": "せ、先輩！[n]くすぐったいです！",
-   "en": ""
+   "en": "S-Senpai![n]That tickles!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#13:0026",
    "speaker": "",
    "jp": "あ、あぅ。[n]本が読めません！",
-   "en": ""
+   "en": "Ah, auu.[n]Mafuyu can't read her book!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#14:0005",
    "speaker": "",
    "jp": "せ、先輩！[n]先輩も読んでみたいんですね！？",
-   "en": ""
+   "en": "S-Senpai![n]You want to read it too, don't you!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#14:0012",
    "speaker": "",
    "jp": "一緒に読みましょう、先輩！",
-   "en": ""
+   "en": "Let's read it together, Senpai!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#14:0019",
    "speaker": "",
    "jp": "これですか？[n]もちろんＢＬですよ？",
-   "en": ""
+   "en": "This one?[n]It's BL, of course.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#14:0026",
    "speaker": "",
    "jp": "先輩も、いよいよ開眼ですね！[n]真冬、嬉しいです！",
-   "en": ""
+   "en": "Senpai, your eyes are finally opening![n]Mafuyu is so happy!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#15:0005",
    "speaker": "",
    "jp": "あ、あぅ……。[n]あんまり邪魔しないで下さいね？",
-   "en": ""
+   "en": "Ah, auu...[n]Please don't disturb Mafuyu too much, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#15:0012",
    "speaker": "",
    "jp": "……ふぇ？",
-   "en": ""
+   "en": "...Fweh?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#15:0019",
    "speaker": "",
    "jp": "あの、真冬に何か？",
-   "en": ""
+   "en": "Um, did you need Mafuyu for something?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#15:0026",
    "speaker": "",
    "jp": "……はい？[n]なんですか、先輩。",
-   "en": ""
+   "en": "...Yes?[n]What is it, Senpai?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#16:0005",
    "speaker": "",
    "jp": "ま、真冬は読書中です！",
-   "en": ""
+   "en": "M-Mafuyu is reading!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#16:0012",
    "speaker": "",
    "jp": "あ、あの……。[n]読書中ですから、後にして下さいね？",
-   "en": ""
+   "en": "U-um...[n]Mafuyu is reading, so later, please?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#16:0019",
    "speaker": "",
    "jp": "えっと、あの……。[n]た、楽しいですか？",
-   "en": ""
+   "en": "Um, er...[n]I-is this fun for you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#16:0026",
    "speaker": "",
    "jp": "あ、あの……。[n]用があるなら後にして下さい……。",
-   "en": ""
+   "en": "U-um...[n]If you need something, please wait...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#100:0005",
    "speaker": "",
    "jp": "集中できないから[n]髪に触らないでください！",
-   "en": ""
+   "en": "Mafuyu can't concentrate, so[n]please don't touch her hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#100:0012",
    "speaker": "",
    "jp": "気が散るから[n]髪はやめてください！",
-   "en": ""
+   "en": "It's distracting, so[n]please leave Mafuyu's hair alone!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#100:0019",
    "speaker": "",
    "jp": "髪が乱れるからやめて下さい！",
-   "en": ""
+   "en": "Please stop, it'll mess up Mafuyu's hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#100:0026",
    "speaker": "",
    "jp": "もう髪に触るのやめて下さい！",
-   "en": ""
+   "en": "Please stop touching Mafuyu's hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#101:0005",
    "speaker": "",
    "jp": "リボンとっちゃダメです。",
-   "en": ""
+   "en": "You mustn't take the ribbon off.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#101:0012",
    "speaker": "",
    "jp": "触らないでください。[n]リボンがとれちゃいます。",
-   "en": ""
+   "en": "Please don't touch it.[n]The ribbon will come off.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#101:0019",
    "speaker": "",
    "jp": "や、です。[n]リボンに触らないでください。",
-   "en": ""
+   "en": "Mafuyu doesn't like it.[n]Please don't touch the ribbon.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#102:0005",
    "speaker": "",
    "jp": "もう！[n]本が読めません！",
-   "en": ""
+   "en": "Geez![n]Mafuyu can't read her book!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#102:0012",
    "speaker": "",
    "jp": "手が邪魔です！",
-   "en": ""
+   "en": "Your hand is in the way!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#102:0019",
    "speaker": "",
    "jp": "本が読めませんから、[n]手をどけてください！",
-   "en": ""
+   "en": "Mafuyu can't read her book,[n]so please move your hand!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#103:0005",
    "speaker": "",
    "jp": "あの……。[n]もう見ないで下さい。",
-   "en": ""
+   "en": "Um...[n]Please stop looking at Mafuyu.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#103:0012",
    "speaker": "",
    "jp": "読書に集中したいので[n]もう見ないで下さい。",
-   "en": ""
+   "en": "Mafuyu wants to focus on reading,[n]so please stop looking.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#103:0019",
    "speaker": "",
    "jp": "気が散るのであまり見ないで下さい。",
-   "en": ""
+   "en": "It's distracting, so please don't stare.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#108:0005",
    "speaker": "",
    "jp": "もう……読む気がないなら[n]邪魔しないで下さい！",
-   "en": ""
+   "en": "Geez... if you're not going to read it,[n]please don't get in the way!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#108:0012",
    "speaker": "",
    "jp": "これは真冬が読んでるんです。",
-   "en": ""
+   "en": "Mafuyu is the one reading this.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#108:0019",
    "speaker": "",
    "jp": "ページがめくれないから、[n]手をどけてください！",
-   "en": ""
+   "en": "Mafuyu can't turn the pages,[n]so please move your hand!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#109:0005",
    "speaker": "",
    "jp": "触らないでください。",
-   "en": ""
+   "en": "Please don't touch.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#109:0012",
    "speaker": "",
    "jp": "もうやめて下さい。",
-   "en": ""
+   "en": "Please stop it now.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#109:0019",
    "speaker": "",
    "jp": "どんと、たっち、みー！",
-   "en": ""
+   "en": "Don't, touch, me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#109:0026",
    "speaker": "",
    "jp": "や、です。[n]触らないで下さい。",
-   "en": ""
+   "en": "Mafuyu doesn't like it.[n]Please don't touch.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#110:0005",
    "speaker": "",
    "jp": "やめてください！[n]真冬のこと嫌いですか？",
-   "en": ""
+   "en": "Please stop![n]Do you hate Mafuyu?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#110:0012",
    "speaker": "",
    "jp": "やめて下さい……。",
-   "en": ""
+   "en": "Please stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#110:0019",
    "speaker": "",
    "jp": "ひ、酷いです。[n]触らないで下さい。",
-   "en": ""
+   "en": "Th-that's mean.[n]Please don't touch.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#111:0005",
    "speaker": "",
    "jp": "もう……。[n]最悪です……。",
-   "en": ""
+   "en": "Geez...[n]This is the worst...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#111:0012",
    "speaker": "",
    "jp": "や、です。[n]邪魔しないでください。",
-   "en": ""
+   "en": "Mafuyu doesn't like it.[n]Please don't disturb her.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#111:0019",
    "speaker": "",
    "jp": "い、痛いです……。[n]やめてください……。",
-   "en": ""
+   "en": "I-it hurts...[n]Please stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#112:0005",
    "speaker": "",
    "jp": "ひ、ひどいです。[n]なんでこんなことするんですか？",
-   "en": ""
+   "en": "Th-that's mean.[n]Why are you doing this?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#112:0012",
    "speaker": "",
    "jp": "ぐす……、[n]もういい加減にして下さい！",
-   "en": ""
+   "en": "Sniff...[n]Please, that's enough already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#112:0019",
    "speaker": "",
    "jp": "やめてください！[n]どうして聞いてくれないんですか？",
-   "en": ""
+   "en": "Please stop![n]Why won't you listen to Mafuyu?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#112:0026",
    "speaker": "",
    "jp": "最悪です。[n]真冬の好感度が下がりました。",
-   "en": ""
+   "en": "This is the worst.[n]Mafuyu's affection has gone down.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#700:0002",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃん）",
-   "en": ""
+   "en": "(Mafuyu-chan.)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#700:0005",
    "speaker": "椎名真冬",
    "jp": "（…………）",
-   "en": ""
+   "en": "(.........)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#700:0008",
    "speaker": "杉崎鍵",
    "jp": "（無視はいただけないなぁ）",
-   "en": ""
+   "en": "(Ignoring me? Not cool.)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#700:0011",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん！　真・冬・ちゃ・ん！[n]……ＢＬ小説に没頭してるようだ。",
-   "en": ""
+   "en": "Mafuyu-chan! Ma-fu-yu-chan![n]...Looks like she's lost in a BL novel.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#700:0014",
    "speaker": "椎名真冬",
    "jp": "…………。",
-   "en": ""
+   "en": ".........",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#700:0017",
    "speaker": "杉崎鍵",
    "jp": "よし、こうなったら……。",
-   "en": ""
+   "en": "All right, in that case...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#700:0022",
    "speaker": "椎名真冬",
    "jp": "……真冬は今、読書中です。[n]邪魔しないで下さい。",
-   "en": ""
+   "en": "...Mafuyu is reading right now.[n]Please don't disturb her.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0007",
    "speaker": "",
    "jp": "だ、ダメです。[n]やめてください。",
-   "en": ""
+   "en": "N-no.[n]Please stop.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0015",
    "speaker": "",
    "jp": "んん。[n]ま、待ってください！",
-   "en": ""
+   "en": "Nnn.[n]P-please wait!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0024",
    "speaker": "",
    "jp": "ああっ。[n]も、もうやめてください！",
-   "en": ""
+   "en": "Aah.[n]P-please stop already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0032",
    "speaker": "",
    "jp": "だ、ダメです。[n]す、杉崎先輩……。",
-   "en": ""
+   "en": "N-no.[n]S-Sugisaki-senpai...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0040",
    "speaker": "",
    "jp": "んん。[n]なんか変ですよ？　杉崎先輩。",
-   "en": ""
+   "en": "Nnn.[n]Something's strange, Sugisaki-senpai.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0053",
    "speaker": "",
    "jp": "はぁ…はぁ…。[n]体力には自信がないのです……。",
-   "en": ""
+   "en": "Hah... hah...[n]Mafuyu has no stamina to speak of...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0061",
    "speaker": "",
    "jp": "だ、ダメです。[n]真冬はそういうの嫌です。",
-   "en": ""
+   "en": "N-no.[n]Mafuyu doesn't like that kind of thing.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0069",
    "speaker": "",
    "jp": "ああっ。[n]ひ、ひどいと思います！",
-   "en": ""
+   "en": "Aah.[n]Th-that's really mean!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0082",
    "speaker": "",
    "jp": "はぁ…はぁ…。[n]もう、終わりにしてください。",
-   "en": ""
+   "en": "Hah... hah...[n]Please, let's end it here.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0090",
    "speaker": "",
    "jp": "んん。[n]杉崎先輩…なにを考えてるんですか？",
-   "en": ""
+   "en": "Nnn.[n]Sugisaki-senpai... what are you thinking?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0098",
    "speaker": "",
    "jp": "ああっ。[n]真冬はこんなお願いしてません！",
-   "en": ""
+   "en": "Aah.[n]Mafuyu never asked for this!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#890:0111",
    "speaker": "",
    "jp": "はぁ…はぁ…。[n]なんか…ひどくないですか？",
-   "en": ""
+   "en": "Hah... hah...[n]Isn't this... kind of mean?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#900:0005",
    "speaker": "",
    "jp": "触らないで下さい。[n]触ったらサイテーですからね！",
-   "en": ""
+   "en": "Please don't touch.[n]If you do, you're the lowest of the low!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#900:0012",
    "speaker": "",
    "jp": "最悪です…。[n]見損ないますよ？",
-   "en": ""
+   "en": "This is the worst...[n]Mafuyu is losing all respect for you.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#900:0019",
    "speaker": "",
    "jp": "ホントにやめてくださいね。[n]先輩を嫌いになりますよ？",
-   "en": ""
+   "en": "Please, really stop.[n]Or Mafuyu will start to hate you, Senpai.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#901:0005",
    "speaker": "",
    "jp": "もうやめてください！[n]サイテーですよ？",
-   "en": ""
+   "en": "Please stop it![n]You're the lowest of the low!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#901:0012",
    "speaker": "",
    "jp": "ぐす……。[n]ホントにサイテーです。",
-   "en": ""
+   "en": "Sniff...[n]You really are the lowest.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#901:0019",
    "speaker": "",
    "jp": "どんと、たっち、みー！[n]なにしてるんですか？",
-   "en": ""
+   "en": "Don't, touch, me![n]What are you doing?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#902:0005",
    "speaker": "",
    "jp": "や、です。",
-   "en": ""
+   "en": "No, thank you.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#902:0012",
    "speaker": "",
    "jp": "先輩。[n]スカート触っちゃダメですよ？",
-   "en": ""
+   "en": "Senpai.[n]You mustn't touch Mafuyu's skirt.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#902:0019",
    "speaker": "",
    "jp": "……邪魔です。[n]気が散って本が読めません！",
-   "en": ""
+   "en": "...You're in the way.[n]Mafuyu is too distracted to read!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#903:0005",
    "speaker": "",
    "jp": "なんでそんなこと……。[n]破れちゃいます！",
-   "en": ""
+   "en": "Why would you do that...[n]It'll tear!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#903:0012",
    "speaker": "",
    "jp": "い、イヤです……。[n]手を放してください！",
-   "en": ""
+   "en": "N-no...[n]Please let go!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#903:0019",
    "speaker": "",
    "jp": "やめてください、[n]ひどいですよ、先輩……。",
-   "en": ""
+   "en": "Please stop.[n]That's mean, Senpai...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#995:0005",
    "speaker": "",
    "jp": "……………………。",
-   "en": ""
+   "en": ".....................",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#995:0012",
    "speaker": "",
    "jp": "真冬は読書中ですから、[n]そのまま静かにしてて下さいね？",
-   "en": ""
+   "en": "Mafuyu is reading, so please[n]stay nice and quiet like that, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#995:0019",
    "speaker": "",
    "jp": "真冬は読書に集中してます。",
-   "en": ""
+   "en": "Mafuyu is concentrating on her book.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#998:0005",
    "speaker": "",
    "jp": "ぐす……。[n]どうして、真冬の邪魔をするんですか？",
-   "en": ""
+   "en": "Sniff...[n]Why do you keep disturbing Mafuyu?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript15#999:0006",
    "speaker": "",
    "jp": "もう、先輩ったら！",
-   "en": ""
+   "en": "Geez, Senpai, honestly!",
+   "status": "done"
   }
  ]
 }

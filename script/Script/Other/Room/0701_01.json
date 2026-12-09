@@ -5,523 +5,610 @@
    "id": "Other/Room/0701_01:0017",
    "speaker": "桜野くりむ",
    "jp": "……じゃあまずは国語！",
-   "en": ""
+   "en": "...Then first, Japanese!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0021",
    "speaker": "桜野くりむ",
    "jp": "一番得意な人、[n]試験でいい点取るコツを教え合おう！",
-   "en": ""
+   "en": "Whoever's best at it, share your[n]tips for scoring well on the test!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0024",
    "speaker": "杉崎鍵",
    "jp": "結局、やるんですね。",
-   "en": ""
+   "en": "So we're doing it after all.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0038",
    "speaker": "椎名真冬",
    "jp": "国語なら真冬の得意科目です！[n]コツは真冬にお任せくださいっ。",
-   "en": ""
+   "en": "Japanese is Mafuyu's best subject![n]Leave the tips to Mafuyu.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0041",
    "speaker": "椎名真冬",
    "jp": "いいですか、会長さん？[n]国語とはすなわち、シナリオです！",
-   "en": ""
+   "en": "Listen, President.[n]Japanese class is, in essence, scenario!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0046",
    "speaker": "桜野くりむ",
    "jp": "し、シナリオ？",
-   "en": ""
+   "en": "S-Scenario?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0050",
    "speaker": "椎名真冬",
    "jp": "もし『えんぴつと消しゴム、どちらが[n]攻めでどちらが受けかを百文字以内で[n]記せ』という問題が出たとしたら……。",
-   "en": ""
+   "en": "Say the test asks: \"Pencil and eraser:[n]in 100 characters or less, explain[n]which is the top and which the bottom.\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0055",
    "speaker": "桜野くりむ",
    "jp": "なんの問題！？　それ国語！？",
-   "en": ""
+   "en": "What kind of question is that!?[n]Is that even Japanese!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0060",
    "speaker": "椎名真冬",
    "jp": "国語です！[n]まごうことなき国語です！",
-   "en": ""
+   "en": "It's Japanese![n]Japanese class, beyond any doubt!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0065",
    "speaker": "桜野くりむ",
    "jp": "うぅ……えっと……、[n]とりあえず先生を殴るでしょうね。",
-   "en": ""
+   "en": "Ugh... um...[n]I'd probably punch Sensei first.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0070",
    "speaker": "椎名真冬",
    "jp": "そんなことだからダメなのです！",
-   "en": ""
+   "en": "That's exactly why you fail!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0074",
    "speaker": "椎名真冬",
    "jp": "ここは出題者さえ悶えさせる[n]文章を書かなければ[n]真のボーイズラバーとは言えません！！",
-   "en": ""
+   "en": "Unless you write something that makes[n]even the examiner squirm, you can't[n]call yourself a true Boys' Lover!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0079",
    "speaker": "桜野くりむ",
    "jp": "なにボーイズラバーって！？[n]国語の問題じゃなかったの！？",
-   "en": ""
+   "en": "What's a Boys' Lover!? Wasn't this[n]a Japanese test question!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0085",
    "speaker": "椎名真冬",
    "jp": "ふぅ……。[n]会長さんにはどうやら[n]国語の才能がないようです。",
-   "en": ""
+   "en": "Sigh...[n]It seems you have no talent[n]for Japanese, President.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0091",
    "speaker": "椎名真冬",
    "jp": "真冬にできることは何もありません。[n]次の教科に移りましょう。",
-   "en": ""
+   "en": "There's nothing Mafuyu can do for you.[n]Let's move on to the next subject.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0106",
    "speaker": "桜野くりむ",
    "jp": "うぅ……なんか釈然としないわね……。",
-   "en": ""
+   "en": "Ugh... Somehow that doesn't sit right...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0110",
    "speaker": "桜野くりむ",
    "jp": "まぁいいわ。[n]次、深夏。深夏は何か得意教科あるの？[n]もちろん体育以外で！",
-   "en": ""
+   "en": "Well, fine. Next, Minatsu. Do you[n]have a best subject, Minatsu?[n]Other than P.E., obviously!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0124",
    "speaker": "椎名深夏",
    "jp": "よくぞ聞いてくれた会長さん！[n]あたしは数学が得意なんだぞ！",
-   "en": ""
+   "en": "Glad you asked, Prez![n]Math is my strong suit, y'know!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0128",
    "speaker": "深夏以外",
    "jp": "えっ[c:14][c:08]…………。",
-   "en": ""
+   "en": "Huh[c:14][c:08]......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0134",
    "speaker": "椎名深夏",
    "jp": "な、なんだよその[n]意外そうなリアクションは？",
-   "en": ""
+   "en": "Wh-What's with that[n]\"no way\" reaction?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0138",
    "speaker": "杉崎鍵",
    "jp": "い、いや……なんていうか……。",
-   "en": ""
+   "en": "W-Well... how do I put it...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0143",
    "speaker": "紅葉知弦",
    "jp": "なんか、キャラクターが[n]ブレちゃったわ。私の中で。",
-   "en": ""
+   "en": "Your character just went all[n]out of focus. In my mind.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0148",
    "speaker": "椎名深夏",
    "jp": "なんで残念そうに言うんだよっ！",
-   "en": ""
+   "en": "Why do you sound disappointed!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0153",
    "speaker": "椎名真冬",
    "jp": "真冬は、お姉ちゃんの知ってはいけない[n]一面を知ってしまった気がします。",
-   "en": ""
+   "en": "Mafuyu feels she's seen a side of[n]Big Sis she was never meant to know.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0158",
    "speaker": "椎名深夏",
    "jp": "どうして禁忌扱い！？[n]妹なら普通、受け入れるだろっ！",
-   "en": ""
+   "en": "Why's it taboo!? A little sister's[n]supposed to accept that stuff!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0163",
    "speaker": "椎名真冬",
    "jp": "お姉ちゃんはもう、真冬の知ってる[n]お姉ちゃんじゃないんだね……。[n]でも真冬、信じてるからっ！",
-   "en": ""
+   "en": "Big Sis, you're not the Big Sis[n]Mafuyu knew anymore...[n]But Mafuyu still believes in you!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0166",
    "speaker": "椎名深夏",
    "jp": "重いよ！　今のセリフ！！[n]あたしが道を[n]踏み外しちまったみたいじゃねーかっ！",
-   "en": ""
+   "en": "That's heavy! That line, I mean!![n]You make it sound like I went[n]down the wrong path or somethin'!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0169",
    "speaker": "杉崎鍵",
    "jp": "なんだか、こうヒロインとして[n]いまいちバランスが[n]取れてないんだよなぁ。",
-   "en": ""
+   "en": "It's just, as a heroine, you're[n]not quite balanced, you know?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0177",
    "speaker": "椎名深夏",
    "jp": "そのバランス必要か！？",
-   "en": ""
+   "en": "Do I even need that balance!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0180",
    "speaker": "杉崎鍵",
    "jp": "本来なら深夏は、なんというか……、[n]『運動はできるけど勉強はダメ』とか[n]そういうキャラであるべきというか。",
-   "en": ""
+   "en": "By rights, Minatsu, you should be...[n]how to put it... the \"great at sports[n]but hopeless at studying\" type.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0184",
    "speaker": "椎名深夏",
    "jp": "性格で得意分野まで決めつけんなよっ！",
-   "en": ""
+   "en": "Don't decide my best subjects[n]based on my personality!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0189",
    "speaker": "椎名深夏",
    "jp": "……とにかくっ！　会長さんは[n]数学のコツが知りたいんだろ？",
-   "en": ""
+   "en": "...Anyway! Prez, you wanna know[n]the trick to math, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0199",
    "speaker": "桜野くりむ",
    "jp": "あ、うん。……っていうか、えと、[n]私は全教科できるんだけどねっ！[n]杉崎たちは聞きたいだろうからっ！",
-   "en": ""
+   "en": "Ah, yeah. ...I mean, um, I'm good[n]at every subject, of course! It's just[n]that Sugisaki and the others want to know!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0203",
    "speaker": "椎名深夏",
    "jp": "……まぁいい、心して聞けよ。[n]あたし達がテストに用意すべきは……[n]ただ一点！　『圧倒的武力！』",
-   "en": ""
+   "en": "...Whatever. Listen up good. For tests,[n]we need to prepare just one thing...[n]\"Overwhelming military might!\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0207",
    "speaker": "桜野くりむ",
    "jp": "………………はい？",
-   "en": ""
+   "en": "...Excuse me?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0211",
    "speaker": "椎名深夏",
    "jp": "隣のヤツに見せてもらえばいい！[n]武力で脅して！",
-   "en": ""
+   "en": "Just get the guy next to you to show[n]you his answers! Threaten him!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0217",
    "speaker": "桜野くりむ",
    "jp": "それを人はカンニングと言うよ！",
-   "en": ""
+   "en": "People call that cheating!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0223",
    "speaker": "椎名深夏",
    "jp": "違うな。相手も同意の上だ。[n]こそこそ見るのと一緒にされちゃあ[n]困るぜ、会長さんよ。",
-   "en": ""
+   "en": "Nope. He agrees to it. Don't lump it[n]in with sneaky peeking, Prez.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0228",
    "speaker": "桜野くりむ",
    "jp": "どう違うのか、まったくわからないよ！",
-   "en": ""
+   "en": "I have no idea how that's different!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0237",
    "speaker": "紅葉知弦",
    "jp": "武力はともかく……、手段を選ばず[n]点数を取りに行くというのは、[n]私も決して否定はしないわよ？",
-   "en": ""
+   "en": "Force aside... I wouldn't reject[n]going after points by any means[n]necessary either, you know?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0243",
    "speaker": "桜野くりむ",
    "jp": "えっ、ち、知弦もカンニング肯定派！？",
-   "en": ""
+   "en": "Huh? Ch-Chizuru, you're pro-cheating too!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0248",
    "speaker": "紅葉知弦",
    "jp": "点数を取ることだけを考えたら、[n]それは必ずしも否定される[n]方法論ではないわ。",
-   "en": ""
+   "en": "If you only think about scoring points,[n]it's not necessarily a method[n]to be rejected.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0252",
    "speaker": "桜野くりむ",
    "jp": "悪人だ！",
-   "en": ""
+   "en": "You're a villain!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0256",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、誤解してるわね。",
-   "en": ""
+   "en": "Aka-chan, you've misunderstood.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0259",
    "speaker": "桜野くりむ",
    "jp": "なにが誤解なのよぅ？",
-   "en": ""
+   "en": "What did I misunderstand?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0262",
    "speaker": "紅葉知弦",
    "jp": "『その場で点数を取るためだけ』なら[n]否定はしない、と言ったのよ。",
-   "en": ""
+   "en": "I said I wouldn't reject it \"just[n]for scoring points on the spot.\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0265",
    "speaker": "紅葉知弦",
    "jp": "カンニングは、リスクの割に[n]リターンが低いもの……。",
-   "en": ""
+   "en": "Cheating carries a high risk[n]for a low return, after all...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0270",
    "speaker": "桜野くりむ",
    "jp": "……えっ？　えっ？",
-   "en": ""
+   "en": "...Huh? Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0275",
    "speaker": "椎名真冬",
    "jp": "つまり、それで実力がつくわけでなく、[n]しかも発覚したときのリスクが膨大だ、[n]ということですか？",
-   "en": ""
+   "en": "So you mean it doesn't actually make[n]you any better, and the risk if you're[n]caught is enormous?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0280",
    "speaker": "紅葉知弦",
    "jp": "その通り。[n]リターンは、一回限りの点数だけ。[n]次の試験には役に立たないわ。",
-   "en": ""
+   "en": "Exactly.[n]The only return is a one-time score.[n]It won't help on the next test.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0284",
    "speaker": "紅葉知弦",
    "jp": "入試だって、カンニングがバレたら[n]それまでの受験勉強が全て水の泡。[n]そんなリスクは、お勧めしないわね。",
-   "en": ""
+   "en": "Even on entrance exams, get caught[n]cheating and all your studying goes[n]down the drain. I wouldn't risk it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0288",
    "speaker": "桜野くりむ",
    "jp": "そ、そうよね！　カンニングは却下っ！",
-   "en": ""
+   "en": "R-Right! Cheating is rejected!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0292",
    "speaker": "椎名真冬",
    "jp": "会長さんだと、真っ先に[n]見つかっちゃいそうですし……。",
-   "en": ""
+   "en": "You'd probably be the very first[n]one caught anyway, President...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0296",
    "speaker": "紅葉知弦",
    "jp": "そんなことよりも、もっと単純で、[n]もっと効果的な方法があるわよ？",
-   "en": ""
+   "en": "More to the point, there's a simpler,[n]more effective method, you know?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0299",
    "speaker": "杉崎鍵",
    "jp": "なんです？",
-   "en": ""
+   "en": "What is it?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0304",
    "speaker": "紅葉知弦",
    "jp": "あら、学年一位のキー君が[n]こんなこと知りたいの？",
-   "en": ""
+   "en": "My, Key-kun, top of the year,[n]wants to know something like this?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0308",
    "speaker": "杉崎鍵",
    "jp": "もちろん！[n]知弦さんの勉強法、興味ありますよ。",
-   "en": ""
+   "en": "Of course![n]I'm curious how you study, Chizuru-san.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0312",
    "speaker": "紅葉知弦",
    "jp": "でも……、キー君は[n]もうすでに実践してるわ。",
-   "en": ""
+   "en": "But... Key-kun,[n]you already practice it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0315",
    "speaker": "杉崎鍵",
    "jp": "……？　ああ、なるほど！[n]会長に最も不足している……。",
-   "en": ""
+   "en": "...? Oh, I get it![n]The thing the President lacks most...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0319",
    "speaker": "桜野くりむ",
    "jp": "もったいぶらないで教えてよ！[n]なんなの、その方法って！？",
-   "en": ""
+   "en": "Stop teasing and tell me![n]What is it, this method!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0323.name",
    "kind": "name",
    "jp": "知弦＆杉崎",
-   "en": ""
+   "en": "Chizuru, Ken",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0323",
    "speaker": "紅葉知弦",
    "jp": "日々の努力！",
-   "en": ""
+   "en": "Daily effort!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0327",
    "speaker": "桜野くりむ",
    "jp": "う……。[n]うぅ……。",
-   "en": ""
+   "en": "Ugh...[n]Uuugh...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0330",
    "speaker": "椎名深夏",
    "jp": "ああ、会長さんが[n]バッサリ斬られた！",
-   "en": ""
+   "en": "Whoa, Prez just got[n]cut down in one stroke!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0333",
    "speaker": "椎名真冬",
    "jp": "正論ほど鋭い刃はありません……。",
-   "en": ""
+   "en": "No blade cuts deeper than[n]a sound argument...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0341",
    "speaker": "桜野くりむ",
    "jp": "ぜ、全然勉強してこなかったもん。[n]も、もう手遅れだよぉ……。",
-   "en": ""
+   "en": "B-But I haven't studied at all.[n]I-It's too late nowww...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0347",
    "speaker": "紅葉知弦",
    "jp": "そうかもしれないわね……。",
-   "en": ""
+   "en": "That may be so...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0354",
    "speaker": "桜野くりむ",
    "jp": "ち、知弦ぅ……。[n]お願い、助けてよぅ……。[n]う……ぅわぁぁぁぁぁぁぁん！",
-   "en": ""
+   "en": "Ch-Chizuruuu...[n]Please, help meee...[n]Uu... Waaaaaaaaah!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0361",
    "speaker": "紅葉知弦",
    "jp": "うふふ。仕方ないわね、アカちゃん。[n]……今回だけよ。",
-   "en": ""
+   "en": "Ufufu. Oh, all right, Aka-chan.[n]...Just this once.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0387",
    "speaker": "桜野くりむ",
    "jp": "ノート！[n]貸してくれるの！？",
-   "en": ""
+   "en": "Your notes![n]You'll lend them to me!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0391",
    "speaker": "紅葉知弦",
    "jp": "貸さないわよ。",
-   "en": ""
+   "en": "I won't.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0396",
    "speaker": "桜野くりむ",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0400",
    "speaker": "紅葉知弦",
    "jp": "私がこのノートにアカちゃんよりも[n]成績のいい生徒たちの名前を書くの。[n]なぜかアカちゃんの順位がぐんぐんと。",
-   "en": ""
+   "en": "I write the names of students with[n]better grades than you in this notebook.[n]And somehow your rank shoots up.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0404",
    "speaker": "桜野くりむ",
    "jp": "えっ？[n]じゃあ試しに杉崎の名前書いてみて。",
-   "en": ""
+   "en": "Huh?[n]Then try writing Sugisaki's name.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0407",
    "speaker": "杉崎鍵",
    "jp": "ちょ、ちょーっと待ったー！",
-   "en": ""
+   "en": "H-Hold it right there!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0410",
    "speaker": "杉崎鍵",
    "jp": "まさかとは思いますが、[n]そのノートの元の持ち主って、[n]リンゴしか食べなかったりします？",
-   "en": ""
+   "en": "I really doubt it, but... the original[n]owner of that notebook... he didn't[n]happen to eat only apples, did he?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0414",
    "speaker": "紅葉知弦",
    "jp": "……どうして知ってるのかしら？",
-   "en": ""
+   "en": "...Now how would you know that?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0418",
    "speaker": "杉崎鍵",
    "jp": "ぅわぁぁぁぁぁん、ダメェー！[n]名前書いちゃダメェーーッ！",
-   "en": ""
+   "en": "Waaaah, nooo![n]Don't write my naaame!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0432",
    "speaker": "椎名深夏",
    "jp": "……鍵、これで〆るのは[n]さすがにどうかと思うぞ。",
-   "en": ""
+   "en": "...Ken, ending it on that[n]is kinda pushing it, y'know.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0435",
    "speaker": "杉崎鍵",
    "jp": "いや、それはそうなんだが……。",
-   "en": ""
+   "en": "No, I know, but...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0456",
    "speaker": "桜野くりむ",
    "jp": "知弦ぅ、ここんとこのコレは？",
-   "en": ""
+   "en": "Chizuruuu, what about this part here?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0459",
    "speaker": "紅葉知弦",
    "jp": "ああ、それはね……。",
-   "en": ""
+   "en": "Oh, that one is...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0465",
    "speaker": "杉崎鍵",
    "jp": "マジメに勉強し始めたから、[n]オチのつけようがないんだ。",
-   "en": ""
+   "en": "She's actually studying now,[n]so there's no punchline to give it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0473",
    "speaker": "椎名真冬",
    "jp": "良い結末なのに、そこはかとなく[n]残念な気持ちになるのは[n]なぜなんでしょう？",
-   "en": ""
+   "en": "It's a good ending, so why does[n]Mafuyu feel vaguely let down?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0476",
    "speaker": "杉崎鍵",
    "jp": "ああ、まったくだ……。",
-   "en": ""
+   "en": "Yeah, tell me about it...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0479",
    "speaker": "杉崎鍵",
    "jp": "っと、待てよ……[n]なにかを忘れているような……？[n]………………あ。",
-   "en": ""
+   "en": "Wait a second...[n]I feel like I'm forgetting something...?[n]......Ah.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0484",
    "speaker": "椎名深夏",
    "jp": "……ん？　どうした？",
-   "en": ""
+   "en": "...Hm? What's up?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0488",

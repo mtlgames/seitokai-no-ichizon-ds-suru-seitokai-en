@@ -5,763 +5,890 @@
    "id": "Trial/PackScript17#0:0005",
    "speaker": "",
    "jp": "せ、先輩……。[n]髪は大丈夫ですよね？",
-   "en": ""
+   "en": "S-Senpai...[n]Mafuyu's hair is all right, isn't it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#0:0012",
    "speaker": "",
    "jp": "あ、ゴミついてました？",
-   "en": ""
+   "en": "Oh, was there something in it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#0:0019",
    "speaker": "",
    "jp": "ふぇ？[n]髪にダメージはありませんよ。",
-   "en": ""
+   "en": "Fweh?[n]Mafuyu's hair hasn't taken any damage.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#1:0005",
    "speaker": "",
    "jp": "せ、先輩？[n]髪は回復の必要ありません。",
-   "en": ""
+   "en": "S-Senpai?[n]Mafuyu's hair doesn't need healing.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#1:0012",
    "speaker": "",
    "jp": "あぅ……。[n]ど、どうして髪に触ってるんですか？",
-   "en": ""
+   "en": "Auu...[n]W-why are you touching Mafuyu's hair?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#1:0019",
    "speaker": "",
    "jp": "先輩……、[n]治してくださいね。",
-   "en": ""
+   "en": "Senpai...[n]Please heal Mafuyu, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#2:0005",
    "speaker": "",
    "jp": "だ、大丈夫です。[n]ちゃんと見えてますよ。",
-   "en": ""
+   "en": "Mafuyu's f-fine.[n]She can see perfectly well.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#2:0012",
    "speaker": "",
    "jp": "目はなんとも無いみたいです。",
-   "en": ""
+   "en": "Mafuyu's eyes seem to be fine.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#2:0019",
    "speaker": "",
    "jp": "目は大丈夫ですよ。[n]先輩の顔、ちゃんと見えてます。",
-   "en": ""
+   "en": "Mafuyu's eyes are fine.[n]She can see your face clearly, Senpai.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#3:0005",
    "speaker": "",
    "jp": "せ、先輩……。[n]真冬は大丈夫ですよ。",
-   "en": ""
+   "en": "S-Senpai...[n]Mafuyu is all right.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#3:0012",
    "speaker": "",
    "jp": "ま、真冬のこと[n]そんなに心配してくれてるんですね。",
-   "en": ""
+   "en": "Y-you're really that[n]worried about Mafuyu...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#3:0019",
    "speaker": "",
    "jp": "そ、そんなに心配しないでください。",
-   "en": ""
+   "en": "P-please don't worry so much.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#4:0005",
    "speaker": "",
    "jp": "きゃっ！[n]いきなりでびっくりしました……。",
-   "en": ""
+   "en": "Kya![n]That was so sudden, it startled Mafuyu...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#4:0012",
    "speaker": "",
    "jp": "ふみゅっ！[n]分かります？　腕に傷が……。",
-   "en": ""
+   "en": "Fumyu![n]You can tell? Mafuyu's arm is hurt...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#4:0019",
    "speaker": "",
    "jp": "せ、先輩……、さすがです。[n]傷が分かるんですね？",
-   "en": ""
+   "en": "S-Senpai... impressive.[n]You can tell where she's hurt?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#5:0005",
    "speaker": "",
    "jp": "あ……。[n]ちょっと楽になってきました！",
-   "en": ""
+   "en": "Ah...[n]It's starting to feel a little better!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#5:0012",
    "speaker": "",
    "jp": "ああ……。[n]段々痛みが引いていきます……。",
-   "en": ""
+   "en": "Aah...[n]The pain is slowly fading...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#5:0019",
    "speaker": "",
    "jp": "どきどきします……。[n]先輩の魔法力、すごいです！",
-   "en": ""
+   "en": "Mafuyu's heart is pounding...[n]Your magic power is amazing, Senpai!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#6:0005",
    "speaker": "",
    "jp": "はぅ。[n]そこは大丈夫です。",
-   "en": ""
+   "en": "Hau.[n]That part's fine.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#6:0012",
    "speaker": "",
    "jp": "手に怪我は無いです。",
-   "en": ""
+   "en": "Mafuyu's hands aren't hurt.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#6:0019",
    "speaker": "",
    "jp": "きゃっ！[n]手は無傷ですから。",
-   "en": ""
+   "en": "Kya![n]Mafuyu's hands are unharmed.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#7:0005",
    "speaker": "",
    "jp": "せ、先輩……。[n]真冬は大丈夫ですよ……。",
-   "en": ""
+   "en": "S-Senpai...[n]Mafuyu is all right...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#7:0012",
    "speaker": "",
    "jp": "手を繋いでいるみたいで[n]なんだか緊張します……。",
-   "en": ""
+   "en": "It's like we're holding hands,[n]it makes Mafuyu kind of nervous...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#7:0019",
    "speaker": "",
    "jp": "真冬はだいじょうぶですよ、[n]先輩が治してくれるんですから。",
-   "en": ""
+   "en": "Mafuyu will be fine,[n]because you're healing her, Senpai.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#8:0005",
    "speaker": "",
    "jp": "あぅ……。[n]そこにも傷が……？",
-   "en": ""
+   "en": "Auu...[n]Is Mafuyu hurt there too...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#8:0012",
    "speaker": "",
    "jp": "あ、そんなところにも[n]傷があったんですね……。",
-   "en": ""
+   "en": "Oh, Mafuyu was even[n]hurt in a place like that...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#8:0019",
    "speaker": "",
    "jp": "せ、先輩……、さすがです。[n]傷が分かるんですね？",
-   "en": ""
+   "en": "S-Senpai... impressive.[n]You can tell where she's hurt?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#9:0005",
    "speaker": "",
    "jp": "はぅ……。[n]回復してる気がします……。",
-   "en": ""
+   "en": "Hau...[n]Mafuyu feels like she's recovering...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#9:0012",
    "speaker": "",
    "jp": "えっと……。[n]先輩の魔法、優しいです……。",
-   "en": ""
+   "en": "Um...[n]Your magic is so gentle, Senpai...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#9:0019",
    "speaker": "",
    "jp": "あ、あぅ……。[n]ちょっと強いです……。",
-   "en": ""
+   "en": "Ah, auu...[n]That's a little strong...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#10:0005",
    "speaker": "",
    "jp": "か、顔に傷とか出来ちゃってますか？",
-   "en": ""
+   "en": "I-is there some kind of[n]wound on Mafuyu's face?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#10:0012",
    "speaker": "",
    "jp": "きゃっ！[n]え？　顔にも傷が……？",
-   "en": ""
+   "en": "Kya![n]Eh? Mafuyu's face is hurt too...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#10:0019",
    "speaker": "",
    "jp": "え、えっと……。[n]どんな感じですか？",
-   "en": ""
+   "en": "U-um...[n]How does it look?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#11:0005",
    "speaker": "",
    "jp": "せ、先輩……。[n]傷まで消せるんでしょうか……？",
-   "en": ""
+   "en": "S-Senpai...[n]Can you even erase scars...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#11:0012",
    "speaker": "",
    "jp": "あの、その……。[n]ちょっと恥ずかしいです……。",
-   "en": ""
+   "en": "Um, well...[n]This is a little embarrassing...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#11:0019",
    "speaker": "",
    "jp": "えっと……。[n]もう大丈夫だとおもいます！",
-   "en": ""
+   "en": "Um...[n]Mafuyu thinks she's fine now!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#12:0005",
    "speaker": "",
    "jp": "きゃっ！[n]いきなりでびっくりしました！",
-   "en": ""
+   "en": "Kya![n]That was so sudden, it startled Mafuyu!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#12:0012",
    "speaker": "",
    "jp": "ふぇ？[n]そこは、なんともないですよ？",
-   "en": ""
+   "en": "Fweh?[n]Nothing's wrong there, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#12:0019",
    "speaker": "",
    "jp": "きゃん！[n]首は大丈夫ですよ……？",
-   "en": ""
+   "en": "Kyan![n]Mafuyu's neck is fine...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#13:0005",
    "speaker": "",
    "jp": "えっと……、[n]そこは魔力の無駄遣いでは？",
-   "en": ""
+   "en": "Um...[n]Isn't that a waste of magic power?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#13:0012",
    "speaker": "",
    "jp": "あ、あぅ……[n]首筋は無傷です……。",
-   "en": ""
+   "en": "Ah, auu...[n]Mafuyu's nape is unharmed...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#13:0019",
    "speaker": "",
    "jp": "はぅ……。[n]パワーは伝わりますが……。",
-   "en": ""
+   "en": "Hau...[n]Mafuyu can feel the power, but...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#14:0005",
    "speaker": "",
    "jp": "きゃっ！[n]聴覚には異常ありません！",
-   "en": ""
+   "en": "Kya![n]Mafuyu's hearing is perfectly normal!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#14:0012",
    "speaker": "",
    "jp": "はぅ。[n]耳はちゃんと聞こえてます……。",
-   "en": ""
+   "en": "Hau.[n]Mafuyu's ears can hear just fine...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#14:0019",
    "speaker": "",
    "jp": "く、くすぐったいです……。",
-   "en": ""
+   "en": "Th-that tickles...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#15:0005",
    "speaker": "",
    "jp": "ふみゅっ！[n]こ、ここはダメージないですから！",
-   "en": ""
+   "en": "Fumyu![n]Th-this part hasn't taken any damage!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#15:0012",
    "speaker": "",
    "jp": "うぅ……。[n]そ、そこは怪我してないですよ……。",
-   "en": ""
+   "en": "Uuu...[n]Th-that part isn't hurt...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#15:0019",
    "speaker": "",
    "jp": "えっと……。[n]耳は大丈夫ですから他を……。",
-   "en": ""
+   "en": "Um...[n]Mafuyu's ears are fine, so somewhere else...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#16:0005",
    "speaker": "",
    "jp": "ん……。[n]そ、そこもちょっと痛いです。",
-   "en": ""
+   "en": "Nn...[n]Th-that spot hurts a little too.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#16:0012",
    "speaker": "",
    "jp": "えっと……。[n]治癒、できますか？",
-   "en": ""
+   "en": "Um...[n]Can you heal it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#16:0019",
    "speaker": "",
    "jp": "ふみゅっ！[n]ちょっとダメージあるかもです。",
-   "en": ""
+   "en": "Fumyu![n]Mafuyu might have some damage there.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#17:0005",
    "speaker": "",
    "jp": "せ、先輩……、凄いです、[n]痛みが少しづつ消えていきます。",
-   "en": ""
+   "en": "S-Senpai... amazing,[n]the pain is fading little by little.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#17:0012",
    "speaker": "",
    "jp": "ふふふ。[n]先輩の回復魔法、さすがです！",
-   "en": ""
+   "en": "Ufufu.[n]Your healing magic is the best, Senpai!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#17:0019",
    "speaker": "",
    "jp": "うぅ……。[n]ちょっと場所が違うかもです……。",
-   "en": ""
+   "en": "Uuu...[n]That might be the wrong spot...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#100:0005",
    "speaker": "",
    "jp": "あ、あの……。[n]リボンは関係ないんじゃ……。",
-   "en": ""
+   "en": "U-um...[n]The ribbon has nothing to do with it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#100:0012",
    "speaker": "",
    "jp": "リボンには触らないでくださいね。",
-   "en": ""
+   "en": "Please don't touch the ribbon, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#100:0019",
    "speaker": "",
    "jp": "や、です。[n]リボンがとれちゃいます！",
-   "en": ""
+   "en": "Mafuyu doesn't like it.[n]The ribbon will come off!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#101:0005",
    "speaker": "",
    "jp": "リボンで遊んでないで、[n]真冬の治療をお願いします……。",
-   "en": ""
+   "en": "Stop playing with the ribbon[n]and treat Mafuyu, please...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#101:0012",
    "speaker": "",
    "jp": "とっちゃダメです！[n]早く治療して下さい！",
-   "en": ""
+   "en": "You mustn't take it![n]Please hurry up and treat Mafuyu!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#101:0019",
    "speaker": "",
    "jp": "触らないでください！[n]リボンがとれちゃいます。",
-   "en": ""
+   "en": "Please don't touch![n]The ribbon will come off.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#102:0005",
    "speaker": "",
    "jp": "あぅ……。[n]先輩のせいで目が痛いです。",
-   "en": ""
+   "en": "Auu...[n]Mafuyu's eye hurts because of you, Senpai.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#102:0012",
    "speaker": "",
    "jp": "ひ、ひどいです！[n]指が目に入りました！",
-   "en": ""
+   "en": "Th-that's mean![n]Your finger went in Mafuyu's eye!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#102:0019",
    "speaker": "",
    "jp": "や、やめて下さい！[n]痛いです！",
-   "en": ""
+   "en": "P-please stop![n]That hurts!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#103:0005",
    "speaker": "",
    "jp": "し、心配なのはわかりましたから。[n]……早く治してほしいです。",
-   "en": ""
+   "en": "M-Mafuyu knows you're worried.[n]...But she'd like to be healed soon.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#103:0012",
    "speaker": "",
    "jp": "み、見てばかりじゃなく[n]治療をお願いします……。",
-   "en": ""
+   "en": "P-please don't just look,[n]treat Mafuyu, please...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#103:0019",
    "speaker": "",
    "jp": "ま、真冬は大丈夫ですから、[n]治療をお願いします！",
-   "en": ""
+   "en": "M-Mafuyu is all right,[n]so please treat her!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#104:0005",
    "speaker": "",
    "jp": "か、髪はもういいです。",
-   "en": ""
+   "en": "Th-that's enough with the hair.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#104:0012",
    "speaker": "",
    "jp": "いやです……、[n]髪ばかり触らないでください。",
-   "en": ""
+   "en": "Mafuyu doesn't like it...[n]Please stop touching only her hair.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#104:0019",
    "speaker": "",
    "jp": "やめてください……。[n]もう髪には触らないで下さい。",
-   "en": ""
+   "en": "Please stop...[n]Don't touch Mafuyu's hair anymore.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#105:0005",
    "speaker": "",
    "jp": "い、痛いです。[n]ひっぱらないでください！",
-   "en": ""
+   "en": "Th-that hurts.[n]Please don't pull!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#105:0012",
    "speaker": "",
    "jp": "髪はもういいですから、[n]回復魔法をお願いします……。",
-   "en": ""
+   "en": "That's enough with the hair,[n]so healing magic, please...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#105:0019",
    "speaker": "",
    "jp": "そんなに乱暴に触られたら、[n]か、髪が乱れちゃいます！",
-   "en": ""
+   "en": "If you touch it that roughly,[n]M-Mafuyu's hair will get all messy!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#110:0005",
    "speaker": "",
    "jp": "そこは怪我してないので、[n]治療は結構です！",
-   "en": ""
+   "en": "Mafuyu isn't hurt there,[n]so no treatment needed, thank you!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#110:0012",
    "speaker": "",
    "jp": "そこはノーダメージです。[n]他をお願いします。",
-   "en": ""
+   "en": "That spot has taken zero damage.[n]Somewhere else, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#110:0019",
    "speaker": "",
    "jp": "やめてください……。[n]そこは大丈夫って言いましたよね？",
-   "en": ""
+   "en": "Please stop...[n]Mafuyu said that part was fine, didn't she?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#111:0005",
    "speaker": "",
    "jp": "そこはなんともないですから、[n]手を近づけないでください。",
-   "en": ""
+   "en": "Nothing's wrong there,[n]so please keep your hands away.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#111:0012",
    "speaker": "",
    "jp": "そこは怪我してない所です！[n]関係ないですからね！",
-   "en": ""
+   "en": "Mafuyu isn't hurt there![n]It has nothing to do with it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#111:0019",
    "speaker": "",
    "jp": "そこは怪我なんてしてない[n]ですからっ！",
-   "en": ""
+   "en": "Mafuyu isn't hurt[n]there at all!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#112:0005",
    "speaker": "",
    "jp": "あぅ……。[n]もうそこは大丈夫みたいです。",
-   "en": ""
+   "en": "Auu...[n]That spot seems to be fine now.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#112:0012",
    "speaker": "",
    "jp": "えっと……、[n]そこは大丈夫だと言ったはずです。",
-   "en": ""
+   "en": "Um...[n]Mafuyu already said that part was fine.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#112:0019",
    "speaker": "",
    "jp": "はぅ。[n]そこは怪我とは関係ないです。",
-   "en": ""
+   "en": "Hau.[n]That has nothing to do with the injury.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#113:0005",
    "speaker": "",
    "jp": "そこは関係ないです！[n]さっきも言いました！",
-   "en": ""
+   "en": "That has nothing to do with it![n]Mafuyu said so just now!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#113:0012",
    "speaker": "",
    "jp": "えっと……、もう大丈夫です。[n]終わりにしてください。",
-   "en": ""
+   "en": "Um... Mafuyu's fine now.[n]Please stop there.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#113:0019",
    "speaker": "",
    "jp": "さ、最悪です……。[n]本当にもうやめてください。",
-   "en": ""
+   "en": "Th-this is the worst...[n]Please, really stop now.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#114:0005",
    "speaker": "",
    "jp": "あ、あの……。[n]もう大丈夫なんで離れてください。",
-   "en": ""
+   "en": "U-um...[n]Mafuyu's fine now, so please step back.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#114:0012",
    "speaker": "",
    "jp": "もう回復しましたから。[n]終了してください。",
-   "en": ""
+   "en": "Mafuyu has recovered now.[n]Please end the treatment.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#114:0019",
    "speaker": "",
    "jp": "そこはもう痛くないですから、[n]終わりにしてください。",
-   "en": ""
+   "en": "That spot doesn't hurt anymore,[n]so please stop there.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#115:0005",
    "speaker": "",
    "jp": "ひ、ひどいです。[n]真剣じゃないと思います！",
-   "en": ""
+   "en": "Th-that's mean.[n]You're not taking this seriously!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#115:0012",
    "speaker": "",
    "jp": "うぅ。もしかして魔法が使えるって[n]嘘じゃないですよね……？",
-   "en": ""
+   "en": "Uuu. You weren't lying about[n]being able to use magic... were you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#115:0019",
    "speaker": "",
    "jp": "えっと、本当に治せるんですか？[n]真冬、ちょっと怪しい気がします。",
-   "en": ""
+   "en": "Um, can you really heal Mafuyu?[n]Mafuyu's starting to have her doubts.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#700:0002",
    "speaker": "椎名真冬",
    "jp": "うう、痛いですぅ……。[n]遭遇した魔物にやられましたぁ。",
-   "en": ""
+   "en": "Uuu, it hurts...[n]Mafuyu got beaten up by[n]a monster she ran into...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#700:0005",
    "speaker": "杉崎鍵",
    "jp": "大丈夫だよ、真冬ちゃん。[n]いや、ウィンター。[n]俺が湿布を貼ってあげるからね。",
-   "en": ""
+   "en": "It's okay, Mafuyu-chan.[n]No, Winter.[n]I'll put a compress on it for you.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#700:0008",
    "speaker": "杉崎鍵",
    "jp": "『湿布道』を極めた俺の前では、[n]この程度の傷……[n]湿布を貼るまでもない！！",
-   "en": ""
+   "en": "Before me, master of the[n]Way of the Compress, a wound like[n]this... doesn't even need one!!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#700:0011",
    "speaker": "椎名真冬",
    "jp": "え？　湿布を貼らないんですか？",
-   "en": ""
+   "en": "Huh? You're not putting a compress on?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#700:0014",
    "speaker": "杉崎鍵",
    "jp": "俺の右手は、すでに湿布の能力を[n]取得している。この手を傷にかざせば、[n]傷はたちどころに！！",
-   "en": ""
+   "en": "My right hand has already acquired[n]the power of the compress. Hold it[n]over a wound and the wound instantly...!!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#700:0017",
    "speaker": "椎名真冬",
    "jp": "本当ですか？",
-   "en": ""
+   "en": "Really?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#700:0020",
    "speaker": "杉崎鍵",
    "jp": "本当だよ。[n]ちょっと冷たいかもしれないけど、[n]おとなしくしていてね。",
-   "en": ""
+   "en": "Really.[n]It might feel a little cold,[n]so hold still, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#700:0023",
    "speaker": "椎名真冬",
    "jp": "はぅ、わかりましたぁ。",
-   "en": ""
+   "en": "Hau, okaaay.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#700:0028",
    "speaker": "椎名真冬",
    "jp": "ほ、本当に効果があるんですか？[n]……なんだか不安です。",
-   "en": ""
+   "en": "D-does it really work?[n]...Mafuyu's a little worried.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0007",
    "speaker": "",
    "jp": "だ、ダメです。[n]やめてください。",
-   "en": ""
+   "en": "N-no.[n]Please stop.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0015",
    "speaker": "",
    "jp": "んん。[n]ま、待ってください！",
-   "en": ""
+   "en": "Nnn.[n]P-please wait!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0024",
    "speaker": "",
    "jp": "ああっ。[n]も、もうやめてください！",
-   "en": ""
+   "en": "Aah.[n]P-please stop already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0032",
    "speaker": "",
    "jp": "だ、ダメです。[n]す、杉崎先輩……。",
-   "en": ""
+   "en": "N-no.[n]S-Sugisaki-senpai...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0040",
    "speaker": "",
    "jp": "んん。[n]なんか変ですよ？　杉崎先輩。",
-   "en": ""
+   "en": "Nnn.[n]Something's strange, Sugisaki-senpai.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0053",
    "speaker": "",
    "jp": "はぁ…はぁ…。[n]体力には自信がないのです……。",
-   "en": ""
+   "en": "Hah... hah...[n]Mafuyu has no stamina to speak of...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0061",
    "speaker": "",
    "jp": "だ、ダメです。[n]真冬はそういうの嫌です。",
-   "en": ""
+   "en": "N-no.[n]Mafuyu doesn't like that kind of thing.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0069",
    "speaker": "",
    "jp": "ああっ。[n]ひ、ひどいと思います！",
-   "en": ""
+   "en": "Aah.[n]Th-that's really mean!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0082",
    "speaker": "",
    "jp": "はぁ…はぁ…。[n]もう、終わりにしてください。",
-   "en": ""
+   "en": "Hah... hah...[n]Please, let's end it here.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0090",
    "speaker": "",
    "jp": "んん。[n]杉崎先輩…なにを考えてるんですか？",
-   "en": ""
+   "en": "Nnn.[n]Sugisaki-senpai... what are you thinking?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0098",
    "speaker": "",
    "jp": "ああっ。[n]真冬はこんなお願いしてません！",
-   "en": ""
+   "en": "Aah.[n]Mafuyu never asked for this!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#890:0111",
    "speaker": "",
    "jp": "はぁ…はぁ…。[n]なんか…ひどくないですか？",
-   "en": ""
+   "en": "Hah... hah...[n]Isn't this... kind of mean?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#900:0005",
    "speaker": "",
    "jp": "そこは大丈夫ですから。[n]ダメージないですからっ！",
-   "en": ""
+   "en": "That part is fine.[n]It hasn't taken any damage!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#900:0012",
    "speaker": "",
    "jp": "弱みに付け込んだら、[n]真冬でも怒りますからね？",
-   "en": ""
+   "en": "If you take advantage of her weakness,[n]even Mafuyu will get angry, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#900:0019",
    "speaker": "",
    "jp": "ふみゅっ！[n]そこはダメージありません！",
-   "en": ""
+   "en": "Fumyu![n]That part hasn't taken any damage!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#901:0005",
    "speaker": "",
    "jp": "どんと、たっち、みー！[n]魔法が使えるようには見えません！",
-   "en": ""
+   "en": "Don't, touch, me![n]You don't look like you can use magic!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#901:0012",
    "speaker": "",
    "jp": "ひ、ひどいです！　モンスターより[n]先輩のほうがずっとひどいです！",
-   "en": ""
+   "en": "Th-that's mean! You're way worse[n]than any monster, Senpai!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#901:0019",
    "speaker": "",
    "jp": "触らないでください！[n]手を触れなくても治せるはずです！",
-   "en": ""
+   "en": "Please don't touch![n]You should be able to heal without touching!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#902:0005",
    "speaker": "",
    "jp": "ふぇ？[n]それは防具ですよ？",
-   "en": ""
+   "en": "Fweh?[n]That's armor, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#902:0012",
    "speaker": "",
    "jp": "その下は全然平気です。[n]防具ですから！",
-   "en": ""
+   "en": "Underneath is perfectly fine.[n]It's armor, after all!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#902:0019",
    "speaker": "",
    "jp": "その辺りは大丈夫です！[n]他を治癒してください。",
-   "en": ""
+   "en": "That area is fine![n]Please heal somewhere else.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#903:0005",
    "speaker": "",
    "jp": "やめてください！[n]それは防具だと言ったはずです！",
-   "en": ""
+   "en": "Please stop![n]Mafuyu told you that's armor!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#903:0012",
    "speaker": "",
    "jp": "がっかりです……。[n]ちょっとだけ信用したのに……。",
-   "en": ""
+   "en": "Mafuyu's disappointed...[n]She trusted you, just a little...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#903:0019",
    "speaker": "",
    "jp": "それ以上手を近づけたら、[n]真冬の魔法で攻撃しますよ？",
-   "en": ""
+   "en": "If your hand comes any closer,[n]Mafuyu will attack with her magic, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#995:0005",
    "speaker": "",
    "jp": "あ、あのー。[n]やるなら早くしてほしいです……。",
-   "en": ""
+   "en": "U-um...[n]If you're going to do it, please hurry...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#995:0012",
    "speaker": "",
    "jp": "せ、先輩……？[n]治療してくれないんですか？",
-   "en": ""
+   "en": "S-Senpai...?[n]Aren't you going to treat Mafuyu?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#998:0005",
    "speaker": "",
    "jp": "やっぱり嘘だったんですね？[n]先輩……見損ないました。",
-   "en": ""
+   "en": "So it was a lie after all?[n]Senpai... Mafuyu's lost all respect for you.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript17#999:0006",
    "speaker": "",
    "jp": "ほ、本当に痛みが減ってます！[n]先輩、ありがとうございました！",
-   "en": ""
+   "en": "Th-the pain really is going away![n]Thank you very much, Senpai!",
+   "status": "done"
   }
  ]
 }

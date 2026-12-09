@@ -5,241 +5,281 @@
    "id": "Theme/008/099:0013",
    "speaker": "杉崎鍵",
    "jp": "議事録、議事録っと。",
-   "en": ""
+   "en": "Minutes, minutes...",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0022",
    "speaker": "杉崎鍵",
    "jp": "深夏の提案も、らしいといえば[n]らしいけど……あれは無理だよな……。",
-   "en": ""
+   "en": "Minatsu's proposal was very her,[n]but... there's no way that'll work...",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0025",
    "speaker": "杉崎鍵",
    "jp": "実施したら、間違いなく[n]ＰＴＡから苦情が来るぞ……。[n]さて、どう書こう……。",
-   "en": ""
+   "en": "If we did it, the PTA would[n]definitely complain...[n]Now, how should I write it...",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0028.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it is",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0028.c1",
    "kind": "choice",
    "jp": "議事録にかけるわけがない",
-   "en": ""
+   "en": "No way it goes in the minutes",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0028.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write something vague",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0032",
    "speaker": "杉崎鍵",
    "jp": "話し合いのときに出た[n]ひとつのアイデアだし、大丈夫だよな。",
-   "en": ""
+   "en": "It was just one idea that came up[n]in the discussion, so it should be fine.",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0039",
    "speaker": "杉崎鍵",
    "jp": "書かないほうが無難だな。[n]これで問題が起こったら、[n]さすがにフォローしきれないし。",
-   "en": ""
+   "en": "Leaving it out is the safe bet.[n]If it caused trouble, even I[n]couldn't cover for it.",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0044",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "Being a bit vague once in a while[n]won't hurt anybody.",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0052",
    "speaker": "杉崎鍵",
    "jp": "よし、次。",
-   "en": ""
+   "en": "Okay, next.",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0055",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、今回、[n]かなり無茶な提案をしていたっけ。[n]これは議事録に書いてもいいのか……？",
-   "en": ""
+   "en": "Chizuru-san made a pretty[n]outrageous proposal this time.[n]Is it okay to put it in the minutes...?",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0058.c0",
    "kind": "choice",
    "jp": "怖いのでやめておく",
-   "en": ""
+   "en": "Too scary. Skip it",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0058.c1",
    "kind": "choice",
    "jp": "勇気を出して書く",
-   "en": ""
+   "en": "Be brave and write it",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0058.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write something vague",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0062",
    "speaker": "杉崎鍵",
    "jp": "これが俺の生存ルートだ！",
-   "en": ""
+   "en": "This is my survival route!",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0069",
    "speaker": "杉崎鍵",
    "jp": "最期の言葉にならないことを[n]祈るばかりだ……。",
-   "en": ""
+   "en": "I can only pray these won't[n]be my last words...",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0074",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "Being a bit vague once in a while[n]won't hurt anybody.",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0082",
    "speaker": "杉崎鍵",
    "jp": "こんなもんでいいか。[n]さて、次は……。",
-   "en": ""
+   "en": "Guess that'll do.[n]Now, next up...",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0085",
    "speaker": "杉崎鍵",
    "jp": "おやつの時間を設けるなんて、[n]会長もいきなりすぎる……。",
-   "en": ""
+   "en": "Making a snack time out of nowhere...[n]The President's too much sometimes...",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0088",
    "speaker": "杉崎鍵",
    "jp": "そのまま書いたら生徒会の活動が[n]疑われてしまう恐れがあるな……。",
-   "en": ""
+   "en": "If I write it as is, people might[n]start doubting what the student[n]council actually does...",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0091",
    "speaker": "杉崎鍵",
    "jp": "さて、どう書こうか……。",
-   "en": ""
+   "en": "Now, how should I write this...",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0094.c0",
    "kind": "choice",
    "jp": "書かないでおく",
-   "en": ""
+   "en": "Leave it out",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0094.c1",
    "kind": "choice",
    "jp": "事実はねじまげられない！",
-   "en": ""
+   "en": "I can't twist the facts!",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0094.c2",
    "kind": "choice",
    "jp": "フォローする",
-   "en": ""
+   "en": "Smooth it over",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0097",
    "speaker": "杉崎鍵",
    "jp": "それが優しさだよな。[n]俺の半分は優しさで出来ているんだぜ？",
-   "en": ""
+   "en": "That's the kind thing to do.[n]Half of me is made of kindness, y'know?",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0104",
    "speaker": "杉崎鍵",
    "jp": "事実を書いてこそ、議事録といえよう。[n]よって、俺は、事実を書く！",
-   "en": ""
+   "en": "Minutes are only minutes if they[n]record the facts. So I'll write the facts!",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0111",
    "speaker": "杉崎鍵",
    "jp": "甘いものを食べると、[n]脳にいいって言うし、その辺を踏まえて[n]一応、フォローはしておくか。",
-   "en": ""
+   "en": "They say sweets are good for the brain,[n]so with that in mind, I'll smooth it[n]over a little, at least.",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0119",
    "speaker": "杉崎鍵",
    "jp": "大体こんな感じでいいかな。[n]よし、次。",
-   "en": ""
+   "en": "That's about right.[n]Okay, next.",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0122",
    "speaker": "杉崎鍵",
    "jp": "そういえば、真冬ちゃんの提案は[n]どんなのだったっけ……。",
-   "en": ""
+   "en": "Come to think of it, what was[n]Mafuyu-chan's proposal again...",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0125.c0",
    "kind": "choice",
    "jp": "ＢＬは不滅です！",
-   "en": ""
+   "en": "BL is forever!",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0125.c1",
    "kind": "choice",
    "jp": "ゲームは一日８時間！",
-   "en": ""
+   "en": "Games: eight hours a day!",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0125.c2",
    "kind": "choice",
    "jp": "健康第一！",
-   "en": ""
+   "en": "Health comes first!",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0129",
    "speaker": "杉崎鍵",
    "jp": "なんのこっちゃ……。",
-   "en": ""
+   "en": "What the heck...",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0135",
    "speaker": "杉崎鍵",
    "jp": "ＢＬよりはマシ……か？",
-   "en": ""
+   "en": "Better than BL... I guess?",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0143",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんが言うと[n]なんか怖いなコレ……。",
-   "en": ""
+   "en": "Coming from Mafuyu-chan,[n]this is kinda scary...",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0153",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to my part-time job.",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0158",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から夏休みか！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, summer break starts next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0165",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から修学旅行か！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, the school trip is next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0170.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Theme/008/099:0170.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

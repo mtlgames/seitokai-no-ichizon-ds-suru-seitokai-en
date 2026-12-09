@@ -5,67 +5,78 @@
    "id": "Theme/000/900:0011",
    "speaker": "桜野くりむ",
    "jp": "杉崎提案",
-   "en": ""
+   "en": "Sugisaki Proposal",
+   "status": "done"
   },
   {
    "id": "Theme/000/900:0014",
    "speaker": "桜野くりむ",
    "jp": "杉崎提案　提案内容",
-   "en": ""
+   "en": "Sugisaki Proposal: Proposal Content",
+   "status": "done"
   },
   {
    "id": "Theme/000/900:0017",
    "speaker": "桜野くりむ",
    "jp": "杉崎提案　提案終了",
-   "en": ""
+   "en": "Sugisaki Proposal: Proposal End",
+   "status": "done"
   },
   {
    "id": "Theme/000/900:0024",
    "speaker": "杉崎鍵",
    "jp": "議事録作成！",
-   "en": ""
+   "en": "Writing the minutes!",
+   "status": "done"
   },
   {
    "id": "Theme/000/900:0027.c0",
    "kind": "choice",
    "jp": "議事録選択　１",
-   "en": ""
+   "en": "Minutes choice 1",
+   "status": "done"
   },
   {
    "id": "Theme/000/900:0027.c1",
    "kind": "choice",
    "jp": "議事録選択　２",
-   "en": ""
+   "en": "Minutes choice 2",
+   "status": "done"
   },
   {
    "id": "Theme/000/900:0027.c2",
    "kind": "choice",
    "jp": "議事録選択　３",
-   "en": ""
+   "en": "Minutes choice 3",
+   "status": "done"
   },
   {
    "id": "Theme/000/900:0029",
    "speaker": "杉崎鍵",
    "jp": "選択１個目。",
-   "en": ""
+   "en": "First choice.",
+   "status": "done"
   },
   {
    "id": "Theme/000/900:0034",
    "speaker": "杉崎鍵",
    "jp": "選択２個目。",
-   "en": ""
+   "en": "Second choice.",
+   "status": "done"
   },
   {
    "id": "Theme/000/900:0039",
    "speaker": "杉崎鍵",
    "jp": "選択３個目。",
-   "en": ""
+   "en": "Third choice.",
+   "status": "done"
   },
   {
    "id": "Theme/000/900:0044",
    "speaker": "桜野くりむ",
    "jp": "議事録仮組み終了",
-   "en": ""
+   "en": "Minutes draft complete",
+   "status": "done"
   }
  ]
 }

@@ -5,901 +5,1051 @@
    "id": "Trial/PackScript03#0:0005",
    "speaker": "",
    "jp": "ふぇ？[n]帽子の中には、ないよ？",
-   "en": ""
+   "en": "Huh?[n]It's not inside my hat, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#0:0012",
    "speaker": "",
    "jp": "あぅ……。[n]帽子をとったらダメだよ？",
-   "en": ""
+   "en": "Auu...[n]Don't take my hat off, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#0:0019",
    "speaker": "",
    "jp": "えへへー。[n]似合ってるかな？",
-   "en": ""
+   "en": "Ehehe.[n]Does it suit me?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#1:0005",
    "speaker": "",
    "jp": "あ……やん！[n]そんなに強く掴んじゃダメだよぅ。",
-   "en": ""
+   "en": "Ah... eek![n]Don't grab it so hard!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#1:0012",
    "speaker": "",
    "jp": "帽子の中になんて入ってないでしょ？",
-   "en": ""
+   "en": "There's nothing inside my hat, is there?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#1:0019",
    "speaker": "",
    "jp": "やん！　帽子が取れちゃうから[n]気をつけてよね？",
-   "en": ""
+   "en": "Eek! My hat's going to come off,[n]so be careful, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#2:0005",
    "speaker": "",
    "jp": "か、髪はどうでもいいから、[n]探すの手伝ってよね。",
-   "en": ""
+   "en": "N-Never mind my hair,[n]help me look, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#2:0012",
    "speaker": "",
    "jp": "や、やだ……。[n]私の髪で遊んじゃダメだよぅ。",
-   "en": ""
+   "en": "N-No...[n]Don't play with my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#3:0005",
    "speaker": "",
    "jp": "あぅ……。[n]か、髪に隠れるほど小さくないよぅ。",
-   "en": ""
+   "en": "Auu...[n]I-It's not so small it'd hide in my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#3:0012",
    "speaker": "",
    "jp": "私がサンタさんなんだから、[n]頭をなでるのは、私の役目だよ！",
-   "en": ""
+   "en": "I'm the Santa here, so[n]patting heads is MY job!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#3:0019",
    "speaker": "",
    "jp": "あぅ……。[n]撫でてないで探そうよ。",
-   "en": ""
+   "en": "Auu...[n]Stop patting me and let's look.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#4:0005",
    "speaker": "",
    "jp": "ふぇ？[n]ちゃんと見えてるよ？",
-   "en": ""
+   "en": "Huh?[n]I can see just fine, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#4:0012",
    "speaker": "",
    "jp": "べ、べつに、目が悪いから[n]見つからないわけじゃないよ！",
-   "en": ""
+   "en": "I-It's not like I can't find it[n]because I have bad eyesight!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#4:0019",
    "speaker": "",
    "jp": "な、なによ……。[n]大丈夫よ！　ちゃんと見つかるから！",
-   "en": ""
+   "en": "Wh-What...?[n]It's fine! I'll find it, okay!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#5:0005",
    "speaker": "",
    "jp": "な、なによぉ……。[n]そんなに見られたら恥ずかしいよ……。",
-   "en": ""
+   "en": "Wh-What is it...?[n]It's embarrassing when you stare like that...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#5:0012",
    "speaker": "",
    "jp": "は、恥ずかしいから[n]もう見ちゃダメ！",
-   "en": ""
+   "en": "I-It's embarrassing,[n]so no more looking!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#5:0019",
    "speaker": "",
    "jp": "て、手伝うなら、[n]早く手伝ってよ……。",
-   "en": ""
+   "en": "I-If you're helping,[n]then hurry up and help...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#6:0005",
    "speaker": "",
    "jp": "にゃわっ！[n]ほ、ほっぺたを突かないでよぉ！",
-   "en": ""
+   "en": "Nyawa![n]D-Don't poke my cheeks!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#6:0012",
    "speaker": "",
    "jp": "にゃっ！？[n]い、痛いよ！",
-   "en": ""
+   "en": "Nya!?[n]Th-That hurts!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#7:0005",
    "speaker": "",
    "jp": "あぅ……。[n]私の顔で遊ばないでよぅ。",
-   "en": ""
+   "en": "Auu...[n]Don't play with my face!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#7:0012",
    "speaker": "",
    "jp": "にゃっ！？[n]い、悪戯しちゃダメだよ……。",
-   "en": ""
+   "en": "Nya!?[n]N-No pranks...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#8:0005",
    "speaker": "",
    "jp": "ひゃん！[n]遊ばないの！",
-   "en": ""
+   "en": "Hyah![n]No playing around!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#8:0012",
    "speaker": "",
    "jp": "ふぇ？[n]なにしてるの？",
-   "en": ""
+   "en": "Huh?[n]What are you doing?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#8:0019",
    "speaker": "",
    "jp": "やん！[n]悪戯しちゃダメだよ？",
-   "en": ""
+   "en": "Eek![n]No pranks, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#9:0005",
    "speaker": "",
    "jp": "や、やだ……。[n]くすぐったいからダメ！",
-   "en": ""
+   "en": "N-No...[n]It tickles, so stop!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#9:0012",
    "speaker": "",
    "jp": "く、くすぐったい！[n]耳は禁止！！",
-   "en": ""
+   "en": "Th-That tickles![n]Ears are off-limits!!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#9:0019",
    "speaker": "",
    "jp": "遊んでないで、[n]ちゃんと手伝ってよ？",
-   "en": ""
+   "en": "Quit playing around[n]and help me properly, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#10:0005",
    "speaker": "",
    "jp": "ひゃん！[n]ちゃんと探さないと知らないよわ？",
-   "en": ""
+   "en": "Hyah![n]If you don't look properly, I don't care!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#10:0012",
    "speaker": "",
    "jp": "……にゃわっ！[n]いきなりはびっくりするでしょ！",
-   "en": ""
+   "en": "...Nyawa![n]Doing that out of nowhere startles me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#11:0005",
    "speaker": "",
    "jp": "ちょ、ちょっと、[n]真面目に探しなさい！",
-   "en": ""
+   "en": "H-Hey,[n]search seriously!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#11:0012",
    "speaker": "",
    "jp": "だ、ダメ。[n]そこにあるわけないでしょ？",
-   "en": ""
+   "en": "N-No.[n]There's no way it's there, is there?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#12:0005",
    "speaker": "",
    "jp": "やん！[n]なに背中つついてるのよ？",
-   "en": ""
+   "en": "Eek![n]Why are you poking my back?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#12:0012",
    "speaker": "",
    "jp": "こ、こら！[n]背中にあるわけないでしょ？",
-   "en": ""
+   "en": "H-Hey![n]It's not going to be on my back, is it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#13:0005",
    "speaker": "",
    "jp": "にゃわっ！[n]手を入れようとしてない！？",
-   "en": ""
+   "en": "Nyawa![n]Are you trying to put your hand in!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#13:0012",
    "speaker": "",
    "jp": "チャックはずそうなんて[n]思ってないわよね？",
-   "en": ""
+   "en": "You're not thinking of undoing[n]my zipper, are you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#13:0019",
    "speaker": "",
    "jp": "せ、背中は、[n]くすぐったいから禁止！",
-   "en": ""
+   "en": "M-My back is[n]off-limits, it tickles!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#14:0005",
    "speaker": "",
    "jp": "く、くすぐったいよ。[n]そんなとこに入ってないよ！",
-   "en": ""
+   "en": "Th-That tickles.[n]It's not in there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#14:0012",
    "speaker": "",
    "jp": "ひゃん！[n]そこにはないわよ？",
-   "en": ""
+   "en": "Hyah![n]It's not there, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#15:0005",
    "speaker": "",
    "jp": "探してくれるのはいいけど[n]くすぐったいよ。",
-   "en": ""
+   "en": "It's nice that you're looking for it,[n]but it tickles.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#15:0012",
    "speaker": "",
    "jp": "まさか、くすぐってるだけ……[n]なんてことないわよね？",
-   "en": ""
+   "en": "You're not just... tickling me,[n]are you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#15:0019",
    "speaker": "",
    "jp": "っ……。[n]く、くすぐったい。",
-   "en": ""
+   "en": "Nn...![n]Th-That tickles.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#16:0005",
    "speaker": "",
    "jp": "ふぇ？　なにか用？[n]はやく見つけたいんだけど……。",
-   "en": ""
+   "en": "Huh? Do you need something?[n]I want to find it soon...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#16:0012",
    "speaker": "",
    "jp": "肩叩きなら、[n]見つけてからお願いね。",
-   "en": ""
+   "en": "If you want to rub my shoulders,[n]do it after we find it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#17:0005",
    "speaker": "",
    "jp": "ほら、早く探すの！",
-   "en": ""
+   "en": "Come on, hurry up and look!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#17:0012",
    "speaker": "",
    "jp": "どこかなぁ……。[n]見つからないなぁ……。",
-   "en": ""
+   "en": "Where could it be...?[n]I can't find it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#18:0005",
    "speaker": "",
    "jp": "ふぇ？[n]なにしたいの？",
-   "en": ""
+   "en": "Huh?[n]What do you want to do?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#18:0012",
    "speaker": "",
    "jp": "な、なによ……、[n]早く探そ？",
-   "en": ""
+   "en": "Wh-What is it...?[n]Let's hurry and look, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#18:0019",
    "speaker": "",
    "jp": "あぅ……。[n]は、早く探そうよ……。",
-   "en": ""
+   "en": "Auu...[n]L-Let's hurry and look...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#19:0005",
    "speaker": "",
    "jp": "そんなとこ掴んでないで、[n]は、はやく探そうよぉ……。",
-   "en": ""
+   "en": "Stop grabbing there[n]and l-let's hurry and look...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#19:0012",
    "speaker": "",
    "jp": "こ、こら！[n]ちゃんと探してよね？",
-   "en": ""
+   "en": "H-Hey![n]Look properly, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#19:0019",
    "speaker": "",
    "jp": "や、やだ……。[n]お、お願い、ちゃんと探して。",
-   "en": ""
+   "en": "N-No...[n]P-Please, look properly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#20:0005",
    "speaker": "",
    "jp": "それはプレゼントじゃないわよ。",
-   "en": ""
+   "en": "That's not a present, you know.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#20:0012",
    "speaker": "",
    "jp": "取れちゃうから、[n]あんまり触っちゃ、ダーメ！",
-   "en": ""
+   "en": "It'll come off, so no touching[n]it too much. No-no!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#20:0019",
    "speaker": "",
    "jp": "えへへー。[n]可愛いベルでしょ？",
-   "en": ""
+   "en": "Ehehe.[n]It's a cute bell, right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#21:0005",
    "speaker": "",
    "jp": "もぅ。[n]遊んでないで、早く探してね。",
-   "en": ""
+   "en": "Geez.[n]Quit playing and hurry up and look.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#21:0012",
    "speaker": "",
    "jp": "こ、こら！[n]馴らしちゃダメだよ？",
-   "en": ""
+   "en": "H-Hey![n]Don't ring it, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#21:0019",
    "speaker": "",
    "jp": "な、なによ……あげないからね。[n]ねぇ、早くプレゼント探そ？",
-   "en": ""
+   "en": "Wh-What...? You can't have it.[n]Hey, let's hurry and find the present?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#22:0005",
    "speaker": "",
    "jp": "ひゃん！[n]そこに隠れてるわけないでしょ！",
-   "en": ""
+   "en": "Hyah![n]There's no way it's hiding there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#22:0012",
    "speaker": "",
    "jp": "こ、こら！[n]関係ないとこは禁止！",
-   "en": ""
+   "en": "H-Hey![n]Unrelated places are off-limits!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#23:0005",
    "speaker": "",
    "jp": "だから！[n]そんなとこにないってば！",
-   "en": ""
+   "en": "I told you![n]It's not there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#23:0012",
    "speaker": "",
    "jp": "もう！[n]ちゃんと探さないとやめちゃうよ？",
-   "en": ""
+   "en": "Geez![n]If you don't look properly, I'll quit!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#23:0019",
    "speaker": "",
    "jp": "にゃわっ！[n]どさくさに紛れて、なにしてんの！",
-   "en": ""
+   "en": "Nyawa![n]What are you doing in all the confusion!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#100:0005",
    "speaker": "",
    "jp": "こら！[n]もう帽子はいいの！",
-   "en": ""
+   "en": "Hey![n]Enough with my hat already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#100:0012",
    "speaker": "",
    "jp": "何してんのよ！[n]帽子を取ったらダメよ！",
-   "en": ""
+   "en": "What are you doing!?[n]Don't take my hat off!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#100:0019",
    "speaker": "",
    "jp": "めっ！[n]もう帽子はほっときなさい！",
-   "en": ""
+   "en": "No![n]Leave my hat alone already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#101:0005",
    "speaker": "",
    "jp": "何してんのよ！[n]帽子はもういいの！",
-   "en": ""
+   "en": "What are you doing!?[n]Enough with my hat!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#101:0012",
    "speaker": "",
    "jp": "帽子はもうほっといてよ！",
-   "en": ""
+   "en": "Just leave my hat alone already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#101:0019",
    "speaker": "",
    "jp": "むー！[n]帽子には何もなかったでしょ！",
-   "en": ""
+   "en": "Hmph![n]There was nothing in my hat, was there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#102:0005",
    "speaker": "",
    "jp": "リボンなんてどうでもいいでしょ？",
-   "en": ""
+   "en": "Who cares about my ribbon?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#102:0012",
    "speaker": "",
    "jp": "リボンが気になるの？",
-   "en": ""
+   "en": "Are you curious about my ribbon?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#102:0019",
    "speaker": "",
    "jp": "リボンなんか気にしないで[n]早く探してよ！",
-   "en": ""
+   "en": "Never mind my ribbon,[n]hurry up and look!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#103:0005",
    "speaker": "",
    "jp": "めっ！[n]解けちゃうでしょ。",
-   "en": ""
+   "en": "No![n]It'll come undone.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#103:0012",
    "speaker": "",
    "jp": "こらっ！[n]取っちゃダメだからね？",
-   "en": ""
+   "en": "Hey![n]Don't you dare take it off, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#103:0019",
    "speaker": "",
    "jp": "そんなに触らないで！[n]解けたらどうすんのよ。",
-   "en": ""
+   "en": "Don't touch it so much![n]What if it comes undone?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#104:0005",
    "speaker": "",
    "jp": "こら！[n]もう髪に触っちゃダメ！",
-   "en": ""
+   "en": "Hey![n]No more touching my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#104:0012",
    "speaker": "",
    "jp": "私の髪はどうでもいいの！",
-   "en": ""
+   "en": "Never mind my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#105:0005",
    "speaker": "",
    "jp": "うー！[n]私の髪で遊ばないでよ！",
-   "en": ""
+   "en": "Hnngh![n]Don't play with my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#105:0012",
    "speaker": "",
    "jp": "もうっ！[n]髪が乱れちゃうでしょっ！",
-   "en": ""
+   "en": "Geez![n]You'll mess up my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#106:0005",
    "speaker": "",
    "jp": "私の目はちゃんと見えてるわよ！",
-   "en": ""
+   "en": "My eyes can see just fine!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#106:0012",
    "speaker": "",
    "jp": "私の目はどうでもいいの！[n]早く探しなさいよ！",
-   "en": ""
+   "en": "Never mind my eyes![n]Hurry up and look!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#107:0005",
    "speaker": "",
    "jp": "こらっ！[n]もう、見ちゃダメ！",
-   "en": ""
+   "en": "Hey![n]Geez, no looking!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#107:0012",
    "speaker": "",
    "jp": "むー、なによ？",
-   "en": ""
+   "en": "Hmph, what?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#107:0019",
    "speaker": "",
    "jp": "何時まで見てるつもり？[n]手伝うなら、早くしてよ！",
-   "en": ""
+   "en": "How long are you going to stare?[n]If you're helping, hurry up!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#110:0005",
    "speaker": "",
    "jp": "いやっ！[n]やめてって言ってるでしょっ！",
-   "en": ""
+   "en": "No![n]I told you to stop, didn't I!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#110:0012",
    "speaker": "",
    "jp": "これ以上ふざけると、[n]もうプレゼントあげないよっ！？",
-   "en": ""
+   "en": "Mess around any more and[n]I won't give you a present at all!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#110:0019",
    "speaker": "",
    "jp": "むー！[n]悪い子にはプレゼントあげないよ！？",
-   "en": ""
+   "en": "Hmph![n]Naughty boys don't get presents!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#111:0005",
    "speaker": "",
    "jp": "むきゃー！[n]もう怒るわよ！？",
-   "en": ""
+   "en": "Mukyaa![n]I'm going to get mad, you know!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#111:0012",
    "speaker": "",
    "jp": "これ以上つづけるなら、[n]杉崎には、プレゼントあげない！",
-   "en": ""
+   "en": "If you keep this up,[n]no present for Sugisaki!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#111:0019",
    "speaker": "",
    "jp": "こらっ！[n]プレゼント見つけても没収！",
-   "en": ""
+   "en": "Hey![n]Even if we find it, it's confiscated!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#114:0005",
    "speaker": "",
    "jp": "……はあ。[n]スカートの中にあるわけ無いでしょ？",
-   "en": ""
+   "en": "...Sigh.[n]There's no way it's under my skirt, is there?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#114:0012",
    "speaker": "",
    "jp": "むー！[n]スカートいじらないでよ？",
-   "en": ""
+   "en": "Hmph![n]Don't mess with my skirt, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#114:0019",
    "speaker": "",
    "jp": "こらっ！[n]スカートに触ったらダメ！",
-   "en": ""
+   "en": "Hey![n]No touching my skirt!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#115:0005",
    "speaker": "",
    "jp": "「服を脱いで調べましょう」[n]とか言ったら怒るからね？",
-   "en": ""
+   "en": "If you say \"Let's take your clothes[n]off and check,\" I'll get mad, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#115:0012",
    "speaker": "",
    "jp": "何してんのよ！[n]そんなとこに、あるわけないでしょ！？",
-   "en": ""
+   "en": "What are you doing!?[n]There's no way it's there, is there!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#115:0019",
    "speaker": "",
    "jp": "うー！[n]杉崎はそんなとこ探さなくていいの！",
-   "en": ""
+   "en": "Hnngh![n]You don't need to search there, Sugisaki!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#116:0005",
    "speaker": "",
    "jp": "鳴らしたら怒るからね。",
-   "en": ""
+   "en": "If you ring it, I'll get mad.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#116:0012",
    "speaker": "",
    "jp": "遊ぶのは後！！",
-   "en": ""
+   "en": "Playtime comes later!!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#117:0005",
    "speaker": "",
    "jp": "めっ！[n]そんなに乱暴に触ったら取れちゃう！",
-   "en": ""
+   "en": "No![n]It'll come off if you're that rough!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#117:0012",
    "speaker": "",
    "jp": "むー、うるさいよ！[n]もう触っちゃダメ！",
-   "en": ""
+   "en": "Hmph, it's so noisy![n]No more touching!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#118:0005",
    "speaker": "",
    "jp": "……はぁ。[n]ねぇ、はやく探そうよ。",
-   "en": ""
+   "en": "...Sigh.[n]Hey, let's hurry and look.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#118:0012",
    "speaker": "",
    "jp": "……はぁ。[n]そろそろ、真面目に探してよ。",
-   "en": ""
+   "en": "...Sigh.[n]Time to start looking seriously.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#118:0019",
    "speaker": "",
    "jp": "……はぁ。[n]真面目に探してよね。",
-   "en": ""
+   "en": "...Sigh.[n]Look seriously, would you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#119:0005",
    "speaker": "",
    "jp": "こらっ！[n]いつまでも触ってないの！",
-   "en": ""
+   "en": "Hey![n]Stop touching me forever!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#119:0012",
    "speaker": "",
    "jp": "いつまで触ってるつもり？[n]真面目にやってよね！",
-   "en": ""
+   "en": "How long are you going to keep touching?[n]Do it seriously!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#119:0019",
    "speaker": "",
    "jp": "むー！[n]ちゃんと探してよー！",
-   "en": ""
+   "en": "Hmph![n]Look properly, would youuu!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#120:0005",
    "speaker": "",
    "jp": "ぐす……。[n]うぅ……ひどいよ杉崎ぃ！",
-   "en": ""
+   "en": "*sniff*...[n]Uuu... You're so mean, Sugisakiii!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#120:0012",
    "speaker": "",
    "jp": "もう、いいかげんにしてよ！[n]手伝わないなら、あっち行ってて！",
-   "en": ""
+   "en": "Geez, cut it out already![n]If you won't help, go over there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#120:0019",
    "speaker": "",
    "jp": "いやだって言ってるでしょ！[n]もういいかげんにして！",
-   "en": ""
+   "en": "I told you I don't want that![n]Cut it out already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#121:0005",
    "speaker": "",
    "jp": "さいあくー。[n]自分で手伝うって言ったくせに……。",
-   "en": ""
+   "en": "Worst. Ever.[n]You're the one who offered to help...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#121:0012",
    "speaker": "",
    "jp": "うぅぅぅ、[n]手伝う気ないなら、邪魔しないで！",
-   "en": ""
+   "en": "Grrrr,[n]if you won't help, don't get in the way!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#121:0019",
    "speaker": "",
    "jp": "嫌だっていってるのに！[n]ひどいよ杉崎……。",
-   "en": ""
+   "en": "Even though I said I don't want it![n]You're so mean, Sugisaki...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#700:0005",
    "speaker": "桜野くりむ",
    "jp": "ハァーイ！[n]今年もいい子にしてたかなー？",
-   "en": ""
+   "en": "Hellooo![n]Have you been a good boy this year?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#700:0009",
    "speaker": "杉崎鍵",
    "jp": "おお！[n]およそらしからぬサンタさん！",
-   "en": ""
+   "en": "Whoa![n]The least Santa-like Santa ever!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#700:0012",
    "speaker": "桜野くりむ",
    "jp": "そんなこと言っていいのかなー？[n]プレゼントあげないわよ？",
-   "en": ""
+   "en": "Should you really be saying that?[n]I might not give you a present.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#700:0015",
    "speaker": "杉崎鍵",
    "jp": "っと、[n]失礼しました！",
-   "en": ""
+   "en": "Oops,[n]my apologies!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#700:0018",
    "speaker": "桜野くりむ",
    "jp": "よしよし、素直だねー。[n]じゃあさっそく……あれ？",
-   "en": ""
+   "en": "Good boy, so obedient.[n]Now then, right away... huh?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#700:0021",
    "speaker": "杉崎鍵",
    "jp": "……どうしました？",
-   "en": ""
+   "en": "...What's wrong?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#700:0024",
    "speaker": "桜野くりむ",
    "jp": "杉崎へのプレゼント……あれっ？[n]どこにしまったかなぁ？",
-   "en": ""
+   "en": "Sugisaki's present... huh?[n]Where did I put it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#700:0027",
    "speaker": "杉崎鍵",
    "jp": "………………。[n]なんなら、一緒に探しましょうか？",
-   "en": ""
+   "en": "..................[n]Want me to help you look for it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#700:0030",
    "speaker": "桜野くりむ",
    "jp": "う、うん……お願い。",
-   "en": ""
+   "en": "O-Okay... please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#700:0035",
    "speaker": "桜野くりむ",
    "jp": "ご、ごめんね、探させちゃって……。[n]でも、ありがとう。",
-   "en": ""
+   "en": "S-Sorry for making you search...[n]But thank you.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0007",
    "speaker": "",
    "jp": "だ、ダメっ！[n]や、やめてよっ！",
-   "en": ""
+   "en": "N-No![n]S-Stop it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0015",
    "speaker": "",
    "jp": "ひゃん！[n]や、やめてよ。",
-   "en": ""
+   "en": "Hyah![n]S-Stop it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0024",
    "speaker": "",
    "jp": "ひゃん！[n]ま、まってよ！",
-   "en": ""
+   "en": "Hyah![n]W-Wait!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0032",
    "speaker": "",
    "jp": "だ、ダメっ。[n]そんなことしちゃ！",
-   "en": ""
+   "en": "N-No.[n]You can't do that!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0040",
    "speaker": "",
    "jp": "はぅ！[n]やり過ぎだよ！",
-   "en": ""
+   "en": "Hauu![n]That's too much!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0053",
    "speaker": "",
    "jp": "んっ！[n]もうヤメっ！",
-   "en": ""
+   "en": "Nn![n]Stop already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0061",
    "speaker": "",
    "jp": "だ、ダメっ！[n]いやだよ。",
-   "en": ""
+   "en": "N-No![n]I don't want to.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0069",
    "speaker": "",
    "jp": "ひゃん！[n]ちょ、ちょっと！",
-   "en": ""
+   "en": "Hyah![n]H-Hey, wait!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0082",
    "speaker": "",
    "jp": "んっ！[n]やめてってば！",
-   "en": ""
+   "en": "Nn![n]I said stop!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0090",
    "speaker": "",
    "jp": "はぅ！[n]そうじゃなくて。",
-   "en": ""
+   "en": "Hauu![n]Not like that.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0098",
    "speaker": "",
    "jp": "んっ！[n]ダメだってば！",
-   "en": ""
+   "en": "Nn![n]I said no!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#890:0111",
    "speaker": "",
    "jp": "はぅ！[n]もう終わりっ！",
-   "en": ""
+   "en": "Hauu![n]That's it, we're done!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#900:0005",
    "speaker": "",
    "jp": "こらっ！[n]ここにはないわよっ！",
-   "en": ""
+   "en": "Hey![n]It's not in here!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#900:0012",
    "speaker": "",
    "jp": "な、なに疑ってんのよ！？[n]ここには隠してないわよ！",
-   "en": ""
+   "en": "Wh-What are you suspecting!?[n]I didn't hide it in here!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#900:0019",
    "speaker": "",
    "jp": "な、なんにも入れてないわよ！",
-   "en": ""
+   "en": "Th-There's nothing stuffed in there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#901:0005",
    "speaker": "",
    "jp": "わざわざ調べなくても分かるでしょ！？",
-   "en": ""
+   "en": "You can tell without checking, can't you!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#901:0012",
    "speaker": "",
    "jp": "むー！[n]なにその哀れみの目は！？",
-   "en": ""
+   "en": "Hmph![n]What's with that pitying look!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#901:0019",
    "speaker": "",
    "jp": "ここに入るわけないでしょ！[n]うぅ……自分で言ってて悲しいよぅ。",
-   "en": ""
+   "en": "There's no way it'd fit in here![n]Uuu... saying that myself makes me sad.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#902:0005",
    "speaker": "",
    "jp": "何してんのよ！[n]真面目に探しなさい！",
-   "en": ""
+   "en": "What are you doing!?[n]Search seriously!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#902:0012",
    "speaker": "",
    "jp": "……はぁ。[n]杉崎サイテー。",
-   "en": ""
+   "en": "...Sigh.[n]Sugisaki, you're the worst.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#902:0019",
    "speaker": "",
    "jp": "こらっ！[n]いいかげん怒るわよ！？",
-   "en": ""
+   "en": "Hey![n]I'm really going to get mad!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#903:0005",
    "speaker": "",
    "jp": "こらっ！[n]それは良い子のする事じゃないでしょ！",
-   "en": ""
+   "en": "Hey![n]That's not what good boys do!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#903:0012",
    "speaker": "",
    "jp": "ちゃんと探さないなら[n]プレゼント没収だからねっ！",
-   "en": ""
+   "en": "If you don't search properly,[n]your present's confiscated!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#903:0019",
    "speaker": "",
    "jp": "なにしてんのよ！[n]そんなとこにあるわけないでしょ！",
-   "en": ""
+   "en": "What are you doing!?[n]There's no way it's there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#995:0005",
    "speaker": "",
    "jp": "ねぇ、はやくぅ。[n]一緒に探してくれるんでしょ？",
-   "en": ""
+   "en": "Hey, hurry uuup.[n]You're going to help me look, right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#995:0012",
    "speaker": "",
    "jp": "……もう一緒に探してくれないの？",
-   "en": ""
+   "en": "...Aren't you going to help me look anymore?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#998:0005",
    "speaker": "",
    "jp": "な、なんてことするのよ！",
-   "en": ""
+   "en": "Wh-What do you think you're doing!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#998:0008",
    "speaker": "",
    "jp": "こんな悪い子には[n]プレゼント上げません！",
-   "en": ""
+   "en": "Naughty boys like you[n]don't get any presents!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript03#999:0006",
    "speaker": "",
    "jp": "見つけたー！　これよこれ！[n]じゃあ改めて……はい、プレゼント！",
-   "en": ""
+   "en": "Found it! This is it, this one![n]So, once more... here, your present!",
+   "status": "done"
   }
  ]
 }

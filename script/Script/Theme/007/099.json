@@ -5,133 +5,155 @@
    "id": "Theme/007/099:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Now, I'd better write the minutes.",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0023",
    "speaker": "杉崎鍵",
    "jp": "そもそも俺、[n]どうしてあんな議題を……！？",
-   "en": ""
+   "en": "Why did I even bring up[n]a topic like that in the first place...!?",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0026.c0",
    "kind": "choice",
    "jp": "５月第４週のせい",
-   "en": ""
+   "en": "Blame May, week 4",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0026.c1",
    "kind": "choice",
    "jp": "６月第２週のせい",
-   "en": ""
+   "en": "Blame June, week 2",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0026.c2",
    "kind": "choice",
    "jp": "７月第１週のせい",
-   "en": ""
+   "en": "Blame July, week 1",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0029",
    "speaker": "杉崎鍵",
    "jp": "……なんかあったっけ？",
-   "en": ""
+   "en": "...Did something happen then?",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0038",
    "speaker": "杉崎鍵",
    "jp": "も、もう思い出したくない……。",
-   "en": ""
+   "en": "I-I don't want to remember it anymore...",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0044",
    "speaker": "杉崎鍵",
    "jp": "……なんかあったっけ？",
-   "en": ""
+   "en": "...Did something happen then?",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0052",
    "speaker": "杉崎鍵",
    "jp": "よし、次。",
-   "en": ""
+   "en": "Okay, next.",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0055",
    "speaker": "杉崎鍵",
    "jp": "なんやかんやで、みんな[n]俺のこと心配してくれてたんだな。[n]この感動、いかにして議事録に残そう。",
-   "en": ""
+   "en": "One way or another, everyone[n]was worried about me. How should[n]I preserve this feeling in the minutes?",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0058.c0",
    "kind": "choice",
    "jp": "捏造しつつ全力で書く",
-   "en": ""
+   "en": "Go all out, with embellishment",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0058.c1",
    "kind": "choice",
    "jp": "真面目に書く",
-   "en": ""
+   "en": "Write it seriously",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0058.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write it as I see fit",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0061",
    "speaker": "杉崎鍵",
    "jp": "この記念すべき日の出来事は[n]全力で書かないとダメだよな。[n]行くぜ、俺！",
-   "en": ""
+   "en": "The events of this momentous day[n]deserve everything I've got.[n]Here I go!",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0070",
    "speaker": "杉崎鍵",
    "jp": "余計なことを入れると、[n]みんなから批判されそうだし、[n]ここは真面目にやっておくか。",
-   "en": ""
+   "en": "If I add anything extra, everyone'll[n]probably criticize me, so I'll just[n]play it straight this time.",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0075",
    "speaker": "杉崎鍵",
    "jp": "おっと！　今回の『適当』は、[n]いい加減じゃなくて、[n]適切・正当な方の意味だからな？",
-   "en": ""
+   "en": "Whoa! This time \"as I see fit\" doesn't[n]mean \"however I feel like,\" it means[n]\"properly and appropriately,\" okay?",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0078",
    "speaker": "杉崎鍵",
    "jp": "プレイヤーのみんな、[n]くれぐれも勘違いしないでくれよ！",
-   "en": ""
+   "en": "Players out there,[n]please don't get the wrong idea!",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0088",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]今日は早く終わったな。[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Right. Done![n]Finished early today.[n]Now, off to my part-time job.",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0093",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から夏休みか！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, summer vacation starts next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0100",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から修学旅行か！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, the school trip starts next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0105.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Theme/007/099:0105.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

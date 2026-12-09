@@ -5,859 +5,1002 @@
    "id": "Trial/PackScript16#0:0005",
    "speaker": "",
    "jp": "えへん。[n]水中用リボンです！",
-   "en": ""
+   "en": "Ta-da![n]A swimming ribbon!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#0:0012",
    "speaker": "",
    "jp": "そのリボンは[n]水に濡れても大丈夫なんですよ？",
-   "en": ""
+   "en": "This ribbon is fine[n]even when it gets wet, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#0:0019",
    "speaker": "",
    "jp": "今日の真冬のリボンは特別製です！",
-   "en": ""
+   "en": "Mafuyu's ribbon today is a special make!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#1:0005",
    "speaker": "",
    "jp": "あ……。[n]まとめてた方がよかったですか？",
-   "en": ""
+   "en": "Oh...[n]Should Mafuyu have tied her hair up?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#1:0012",
    "speaker": "",
    "jp": "あ、はい。[n]濡れるとちょっと重いですね。",
-   "en": ""
+   "en": "Ah, yes.[n]It's a little heavy when it's wet.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#1:0019",
    "speaker": "",
    "jp": "そうですね。[n]髪が長いとちょっと大変です。",
-   "en": ""
+   "en": "That's true.[n]Long hair is a bit of a hassle.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#2:0005",
    "speaker": "",
    "jp": "ふぇ？[n]目に水は入ってないです。",
-   "en": ""
+   "en": "Fweh?[n]Mafuyu didn't get water in her eyes.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#2:0012",
    "speaker": "",
    "jp": "真冬は水中で目を開けられません。",
-   "en": ""
+   "en": "Mafuyu can't open her eyes underwater.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#2:0019",
    "speaker": "",
    "jp": "先輩は水の中で[n]目を開けていられますか？",
-   "en": ""
+   "en": "Senpai, can you keep[n]your eyes open underwater?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#3:0005",
    "speaker": "",
    "jp": "せ、先輩……。[n]真冬がんばります！",
-   "en": ""
+   "en": "S-Senpai...[n]Mafuyu will do her best!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#3:0012",
    "speaker": "",
    "jp": "せ、先輩……。[n]そんなにじっと見ないでください。",
-   "en": ""
+   "en": "S-Senpai...[n]Please don't stare at Mafuyu like that.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#3:0019",
    "speaker": "",
    "jp": "だ、大丈夫です先輩！[n]真冬がんばります！",
-   "en": ""
+   "en": "Mafuyu's fine, Senpai![n]Mafuyu will do her best!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#4:0005",
    "speaker": "",
    "jp": "実際に泳ぐときは、[n]呼吸のタイミングも重要ですね！",
-   "en": ""
+   "en": "When you actually swim,[n]breathing timing matters too, right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#4:0012",
    "speaker": "",
    "jp": "息継ぎ、ですか……。[n]自信はありませんっ！",
-   "en": ""
+   "en": "Coming up for air, you mean...[n]Mafuyu isn't confident at all!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#4:0019",
    "speaker": "",
    "jp": "はぁ……はぁ……。[n]息継ぎの練習です！",
-   "en": ""
+   "en": "Hah... hah...[n]Breathing practice!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#5:0005",
    "speaker": "",
    "jp": "えっと……。[n]真冬なにか間違えましたか？",
-   "en": ""
+   "en": "Um...[n]Did Mafuyu do something wrong?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#5:0012",
    "speaker": "",
    "jp": "真冬は……、[n]早く泳げるようになりたいです。",
-   "en": ""
+   "en": "Mafuyu wants to...[n]learn to swim soon.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#5:0019",
    "speaker": "",
    "jp": "えっと……、[n]顔を水につけるんですか？",
-   "en": ""
+   "en": "Um...[n]Do you put your face in the water?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#6:0005",
    "speaker": "",
    "jp": "ふ、ふぇ？[n]力みすぎですか？",
-   "en": ""
+   "en": "F-fweh?[n]Is Mafuyu too tense?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#6:0012",
    "speaker": "",
    "jp": "ええ？[n]そ、そんなに強張ってますか？",
-   "en": ""
+   "en": "Eh?[n]I-is Mafuyu really that stiff?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#6:0019",
    "speaker": "",
    "jp": "ふみゅっ！[n]息継ぎはそっち側ですか？",
-   "en": ""
+   "en": "Fumyu![n]Do you breathe on that side?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#7:0005",
    "speaker": "",
    "jp": "きゃっ……。[n]なるほど、水をかくんですね？",
-   "en": ""
+   "en": "Kya...[n]I see, you pull the water back?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#7:0012",
    "speaker": "",
    "jp": "ふぇ？[n]真冬の腕、おかしいですか？",
-   "en": ""
+   "en": "Fweh?[n]Is something wrong with Mafuyu's arms?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#7:0019",
    "speaker": "",
    "jp": "せ、先輩、[n]この動きでいいんですか？",
-   "en": ""
+   "en": "S-Senpai,[n]is this motion right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#8:0005",
    "speaker": "",
    "jp": "は、はい！[n]背筋を伸ばすんですね！",
-   "en": ""
+   "en": "Y-yes![n]Straighten your back, right!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#8:0012",
    "speaker": "",
    "jp": "あ、はい！[n]リラックス、リラックス……。",
-   "en": ""
+   "en": "Ah, yes![n]Relax, relax...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#8:0019",
    "speaker": "",
    "jp": "すぅー……はぁー……。[n]ちょっと落ち着きました。",
-   "en": ""
+   "en": "Hoo... haa...[n]Mafuyu calmed down a little.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#8:0026",
    "speaker": "",
    "jp": "え、えっと……、[n]背中を反るのですね？",
-   "en": ""
+   "en": "U-um...[n]So you arch your back?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#9:0005",
    "speaker": "",
    "jp": "は、はい、[n]そこの力を使うんですね？",
-   "en": ""
+   "en": "Y-yes,[n]so you use the strength from there?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#9:0012",
    "speaker": "",
    "jp": "え、えっと……、[n]真冬、背筋がないかもしれません。",
-   "en": ""
+   "en": "U-um...[n]Mafuyu might not have any back muscles.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#9:0019",
    "speaker": "",
    "jp": "はぁ……はぁ……。[n]やっぱり緊張します……。",
-   "en": ""
+   "en": "Hah... hah...[n]Mafuyu is still nervous...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#10:0005",
    "speaker": "",
    "jp": "はぅ。[n]……腹筋が弱い、ですか？",
-   "en": ""
+   "en": "Hau.[n]...Mafuyu's stomach muscles are weak?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#10:0012",
    "speaker": "",
    "jp": "え、えっと……。[n]よく、わからないです……。",
-   "en": ""
+   "en": "U-um...[n]Mafuyu doesn't really get it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#10:0019",
    "speaker": "",
    "jp": "ふみゅっ！[n]え？　力みすぎ、ですか？",
-   "en": ""
+   "en": "Fumyu![n]Eh? Too tense, you mean?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#11:0005",
    "speaker": "",
    "jp": "せ、先輩……。[n]真冬、腹筋もないかもしません。",
-   "en": ""
+   "en": "S-Senpai...[n]Mafuyu might not have[n]stomach muscles either.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#11:0012",
    "speaker": "",
    "jp": "く、くすぐったいです。",
-   "en": ""
+   "en": "Th-that tickles.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#11:0019",
    "speaker": "",
    "jp": "え、えっと……、[n]力を抜くんですか？",
-   "en": ""
+   "en": "U-um...[n]So Mafuyu should relax?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#12:0005",
    "speaker": "",
    "jp": "ふぇ？[n]そこは関係ないと思います！",
-   "en": ""
+   "en": "Fweh?[n]Mafuyu doesn't think that part matters!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#12:0012",
    "speaker": "",
    "jp": "せ、先輩……。[n]真冬、なにか違う気がします！",
-   "en": ""
+   "en": "S-Senpai...[n]Mafuyu thinks something's off here!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#12:0019",
    "speaker": "",
    "jp": "え、えっと……[n]力を抜けばいいのですか？",
-   "en": ""
+   "en": "U-um...[n]So Mafuyu just has to relax?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#13:0005",
    "speaker": "",
    "jp": "あ、あの……、先輩……、[n]悪さしようとしてませんか？",
-   "en": ""
+   "en": "U-um... Senpai...[n]you're not trying anything naughty, are you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#13:0012",
    "speaker": "",
    "jp": "こ、こんなの……、[n]泳ぎと関係ない気がします！",
-   "en": ""
+   "en": "Th-this kind of thing...[n]has nothing to do with swimming!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#13:0019",
    "speaker": "",
    "jp": "あぅ……。[n]そこは泳ぎと関係が……。",
-   "en": ""
+   "en": "Auu...[n]That part has nothing to do with swimming...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#14:0005",
    "speaker": "",
    "jp": "はぅ…。[n]ここに力を込めるんですか？",
-   "en": ""
+   "en": "Hau...[n]Put strength into here?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#14:0012",
    "speaker": "",
    "jp": "もっと強く蹴るんですね？",
-   "en": ""
+   "en": "So kick harder, right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#14:0019",
    "speaker": "",
    "jp": "えい！[n]これでどうでしょう？",
-   "en": ""
+   "en": "Hyah![n]How's this?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#14:0026",
    "speaker": "",
    "jp": "は、はい。[n]このまま蹴ればいいんですね？",
-   "en": ""
+   "en": "Y-yes.[n]So just keep kicking like this?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#15:0005",
    "speaker": "",
    "jp": "は、はい！[n]こ、こうですか？",
-   "en": ""
+   "en": "Y-yes![n]L-like this?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#15:0012",
    "speaker": "",
    "jp": "も、もっと強く、ですか？",
-   "en": ""
+   "en": "H-harder, you mean?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#15:0019",
    "speaker": "",
    "jp": "そうやって動かせばいいんですね。",
-   "en": ""
+   "en": "So Mafuyu just moves them like that.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#15:0026",
    "speaker": "",
    "jp": "あ、あぅ……。[n]真冬には無理ですぅ……。",
-   "en": ""
+   "en": "Ah, auu...[n]Mafuyu can't do it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#16:0005",
    "speaker": "",
    "jp": "うぅ…、[n]これは真冬の命綱です……。",
-   "en": ""
+   "en": "Uuu...[n]This is Mafuyu's lifeline...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#16:0012",
    "speaker": "",
    "jp": "はぅ。[n]それがないと、真冬、不安です……。",
-   "en": ""
+   "en": "Hau.[n]Without it, Mafuyu feels uneasy...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#16:0019",
    "speaker": "",
    "jp": "せ、先輩……。[n]とらないでください……。",
-   "en": ""
+   "en": "S-Senpai...[n]Please don't take it away...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#17:0005",
    "speaker": "",
    "jp": "きゃっ！[n]びっくりしました。",
-   "en": ""
+   "en": "Kya![n]You startled Mafuyu.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#17:0012",
    "speaker": "",
    "jp": "ふぇ？[n]いきなりなんですか？",
-   "en": ""
+   "en": "Fweh?[n]What is it, all of a sudden?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#17:0019",
    "speaker": "",
    "jp": "きゃっ！[n]ふざけないでください！",
-   "en": ""
+   "en": "Kya![n]Please don't fool around!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#18:0005",
    "speaker": "",
    "jp": "あ、あぅ……。[n]そこは関係ないと思います！",
-   "en": ""
+   "en": "Ah, auu...[n]Mafuyu doesn't think that part matters!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#18:0012",
    "speaker": "",
    "jp": "せ、先輩……？[n]真冬は真剣なんですよ？",
-   "en": ""
+   "en": "S-Senpai...?[n]Mafuyu is being serious, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#18:0019",
    "speaker": "",
    "jp": "ふぇ？[n]くすぐったいですぅ。",
-   "en": ""
+   "en": "Fweh?[n]That tickles...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#19:0005",
    "speaker": "",
    "jp": "やん！[n]そんなに触ったら取れちゃいます……。",
-   "en": ""
+   "en": "Yan![n]If you touch it that much, it'll come off...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#19:0012",
    "speaker": "",
    "jp": "せ、先輩……。[n]リボンとっちゃダメですよ？",
-   "en": ""
+   "en": "S-Senpai...[n]You mustn't take the ribbon off, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#20:0005",
    "speaker": "",
    "jp": "ひっぱらないように[n]気をつけてくださいね。",
-   "en": ""
+   "en": "Please be careful[n]not to pull it, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#20:0012",
    "speaker": "",
    "jp": "あぅ……。[n]髪は関係ないですよね？",
-   "en": ""
+   "en": "Auu...[n]Hair has nothing to do with it, right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#20:0019",
    "speaker": "",
    "jp": "え、えっと……この髪型、[n]泳ぎに向いてないですか！？",
-   "en": ""
+   "en": "U-um... is this hairstyle[n]bad for swimming!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#100:0005",
    "speaker": "",
    "jp": "リボンはいじっちゃダメです！",
-   "en": ""
+   "en": "No playing with the ribbon!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#100:0012",
    "speaker": "",
    "jp": "特別製なんですからあげませんよ？",
-   "en": ""
+   "en": "It's special-made, so you can't have it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#100:0019",
    "speaker": "",
    "jp": "先輩！[n]もうリボンに触んないで下さい！",
-   "en": ""
+   "en": "Senpai![n]Please stop touching the ribbon!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#105:0005",
    "speaker": "",
    "jp": "これは絶対に必要ですっ！",
-   "en": ""
+   "en": "Mafuyu absolutely needs this!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#105:0012",
    "speaker": "",
    "jp": "真冬は絶対に離しません！",
-   "en": ""
+   "en": "Mafuyu will never let go!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#105:0019",
    "speaker": "",
    "jp": "て、手を放してください！[n]取っちゃダメです！",
-   "en": ""
+   "en": "P-please let go![n]You mustn't take it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#106:0005",
    "speaker": "",
    "jp": "あ、あの……。[n]そろそろ、指導をお願いします。",
-   "en": ""
+   "en": "U-um...[n]Could you start coaching now, please?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#106:0012",
    "speaker": "",
    "jp": "せ、先輩！[n]ちゃんと教えてください！",
-   "en": ""
+   "en": "S-Senpai![n]Please teach Mafuyu properly!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#106:0019",
    "speaker": "",
    "jp": "早く泳げるようになりたいです。[n]ちゃんと指導してください。",
-   "en": ""
+   "en": "Mafuyu wants to learn to swim soon.[n]Please coach her properly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#107:0005",
    "speaker": "",
    "jp": "それはもう分かりましたから、[n]他のことも教えてください。",
-   "en": ""
+   "en": "Mafuyu understands that part now,[n]so please teach her something else.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#107:0012",
    "speaker": "",
    "jp": "や、やめて下さい……。[n]もう大丈夫です、泳げます！",
-   "en": ""
+   "en": "P-please stop...[n]Mafuyu's fine now, she can swim!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#107:0019",
    "speaker": "",
    "jp": "や、です。[n]もうちゃんとできてますよね？",
-   "en": ""
+   "en": "Mafuyu doesn't want to.[n]She's doing it right now, isn't she?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#108:0005",
    "speaker": "",
    "jp": "ひ、ひどいです！[n]真冬は真剣なんですよ！？",
-   "en": ""
+   "en": "Th-that's mean![n]Mafuyu is being serious here!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#108:0012",
    "speaker": "",
    "jp": "なんでそんなこと、するんですか？",
-   "en": ""
+   "en": "Why would you do something like that?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#108:0019",
    "speaker": "",
    "jp": "嫌だって言っているのに……。[n]真冬のこと嫌いですか？",
-   "en": ""
+   "en": "Even though Mafuyu said no...[n]Do you hate Mafuyu?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#109:0005",
    "speaker": "",
    "jp": "せ、先輩……。[n]そろそろちゃんと教えてください。",
-   "en": ""
+   "en": "S-Senpai...[n]Please teach Mafuyu properly now.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#109:0012",
    "speaker": "",
    "jp": "せ、先輩？　遊んでませんか？[n]そろそろ指導を再開して下さい。",
-   "en": ""
+   "en": "S-Senpai? Aren't you just playing?[n]Please get back to coaching.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#109:0019",
    "speaker": "",
    "jp": "余計なことをしないで、[n]ちゃんと教えてください！",
-   "en": ""
+   "en": "Please stop doing unnecessary things[n]and teach Mafuyu properly!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#110:0005",
    "speaker": "",
    "jp": "あ、あの……。[n]いつまで続ければいいんですか？",
-   "en": ""
+   "en": "U-um...[n]How long does Mafuyu have to keep going?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#110:0012",
    "speaker": "",
    "jp": "真冬、そろそろ疲れてきました……。",
-   "en": ""
+   "en": "Mafuyu is getting tired...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#110:0019",
    "speaker": "",
    "jp": "ま、まだ続けないとダメですか？[n]ちょっと疲れました……。",
-   "en": ""
+   "en": "D-does Mafuyu still have to keep going?[n]She's a little tired...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#111:0005",
    "speaker": "",
    "jp": "最悪です……。[n]教える気がないと思います！",
-   "en": ""
+   "en": "This is the worst...[n]You don't want to teach at all!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#111:0012",
    "speaker": "",
    "jp": "ぐす……。[n]先輩、サイテーです……。",
-   "en": ""
+   "en": "Sniff...[n]Senpai, you're the lowest...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#111:0019",
    "speaker": "",
    "jp": "うぅ……。[n]もういい加減に終わりにしてください！",
-   "en": ""
+   "en": "Uuu...[n]Please, just end this already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#112:0005",
    "speaker": "",
    "jp": "リボンで遊んでないで、[n]指導をお願いします！",
-   "en": ""
+   "en": "Stop playing with the ribbon[n]and coach Mafuyu, please!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#112:0012",
    "speaker": "",
    "jp": "取っちゃダメです！[n]もう……真面目にやってください！",
-   "en": ""
+   "en": "You mustn't take it![n]Geez... please take this seriously!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#112:0019",
    "speaker": "",
    "jp": "だ、ダメですよ！[n]リボン、取れちゃいます！",
-   "en": ""
+   "en": "N-no, you mustn't![n]The ribbon will come off!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#113:0005",
    "speaker": "",
    "jp": "か、髪はもういいです。",
-   "en": ""
+   "en": "Th-that's enough with the hair.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#113:0012",
    "speaker": "",
    "jp": "髪ばかり触らないで下さい！",
-   "en": ""
+   "en": "Please stop fiddling with Mafuyu's hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#113:0019",
    "speaker": "",
    "jp": "い、いやです……。[n]もう髪に触らないで下さい。",
-   "en": ""
+   "en": "N-no...[n]Please stop touching Mafuyu's hair.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#114:0005",
    "speaker": "",
    "jp": "い、痛いです！[n]ひっぱったらダメです！",
-   "en": ""
+   "en": "Th-that hurts![n]You mustn't pull!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#114:0012",
    "speaker": "",
    "jp": "そんなに乱暴にさわったら、[n]髪が乱れちゃいます！",
-   "en": ""
+   "en": "If you touch it that roughly,[n]Mafuyu's hair will get all messy!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#114:0019",
    "speaker": "",
    "jp": "髪ばかり触ってないで、[n]ちゃんと指導して下さい！",
-   "en": ""
+   "en": "Stop touching Mafuyu's hair[n]and coach her properly!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0003",
    "speaker": "椎名真冬",
    "jp": "……はぁ、はぁ……っぷはぁ！",
-   "en": ""
+   "en": "...Hah, hah... pwah!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0009",
    "speaker": "杉崎鍵",
    "jp": "ほら、もっとしっかり蹴って！",
-   "en": ""
+   "en": "Come on, kick harder!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0012",
    "speaker": "椎名真冬",
    "jp": "はぁ、はぁ……は、はい！",
-   "en": ""
+   "en": "Hah, hah... Y-yes!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0015",
    "speaker": "杉崎鍵",
    "jp": "もっと足を開いて、そして蹴る！",
-   "en": ""
+   "en": "Spread your legs wider, then kick!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0018",
    "speaker": "椎名真冬",
    "jp": "でっ、でもっ………。",
-   "en": ""
+   "en": "B-but...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0021",
    "speaker": "杉崎鍵",
    "jp": "そんなキックでは[n]世間の荒波にすぐ流されちゃうぞ！",
-   "en": ""
+   "en": "With a kick like that, the rough[n]seas of life will sweep you away!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0024",
    "speaker": "椎名真冬",
    "jp": "は、はいっ！[n]こ、こうですか？",
-   "en": ""
+   "en": "Y-yes![n]L-like this?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0027",
    "speaker": "杉崎鍵",
    "jp": "……うーん。[n]どうも違うんだよなぁ……。",
-   "en": ""
+   "en": "...Hmm.[n]Something's just not right...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0030",
    "speaker": "椎名真冬",
    "jp": "うぅ……やっぱり真冬は[n]ダメダメなんですね……。",
-   "en": ""
+   "en": "Uuu... Mafuyu really is[n]totally hopeless, isn't she...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0033",
    "speaker": "杉崎鍵",
    "jp": "いや、ダメダメってわけじゃなくて、[n]ええと……。",
-   "en": ""
+   "en": "No, it's not that you're hopeless,[n]it's, uh...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0036",
    "speaker": "椎名真冬",
    "jp": "こっ、言葉じゃわかりません！[n]ぐ、具体的にお願いします……っ！",
-   "en": ""
+   "en": "M-Mafuyu can't get it from words![n]P-please show her for real...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0039",
    "speaker": "杉崎鍵",
    "jp": "わ、わかった！[n]じゃ、じゃあ……。",
-   "en": ""
+   "en": "O-okay![n]Th-then...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#700:0044",
    "speaker": "椎名真冬",
    "jp": "ま、真冬も泳げるようになりたいです。[n]よろしくお願いします、先輩！",
-   "en": ""
+   "en": "M-Mafuyu wants to learn to swim too.[n]Please teach her, Senpai!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0007",
    "speaker": "",
    "jp": "だ、ダメです。[n]やめてください。",
-   "en": ""
+   "en": "N-no.[n]Please stop.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0015",
    "speaker": "",
    "jp": "んん。[n]ま、待ってください！",
-   "en": ""
+   "en": "Nnn.[n]P-please wait!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0024",
    "speaker": "",
    "jp": "ああっ。[n]も、もうやめてください！",
-   "en": ""
+   "en": "Aah.[n]P-please stop already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0032",
    "speaker": "",
    "jp": "だ、ダメです。[n]す、杉崎先輩……。",
-   "en": ""
+   "en": "N-no.[n]S-Sugisaki-senpai...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0040",
    "speaker": "",
    "jp": "んん。[n]なんか変ですよ？　杉崎先輩。",
-   "en": ""
+   "en": "Nnn.[n]Something's strange, Sugisaki-senpai.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0053",
    "speaker": "",
    "jp": "はぁ…はぁ…。[n]体力には自信がないのです……。",
-   "en": ""
+   "en": "Hah... hah...[n]Mafuyu has no stamina to speak of...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0061",
    "speaker": "",
    "jp": "だ、ダメです。[n]真冬はそういうの嫌です。",
-   "en": ""
+   "en": "N-no.[n]Mafuyu doesn't like that kind of thing.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0069",
    "speaker": "",
    "jp": "ああっ。[n]ひ、ひどいと思います！",
-   "en": ""
+   "en": "Aah.[n]Th-that's really mean!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0082",
    "speaker": "",
    "jp": "はぁ…はぁ…。[n]もう、終わりにしてください。",
-   "en": ""
+   "en": "Hah... hah...[n]Please, let's end it here.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0090",
    "speaker": "",
    "jp": "んん。[n]杉崎先輩…なにを考えてるんですか？",
-   "en": ""
+   "en": "Nnn.[n]Sugisaki-senpai... what are you thinking?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0098",
    "speaker": "",
    "jp": "ああっ。[n]真冬はこんなお願いしてません！",
-   "en": ""
+   "en": "Aah.[n]Mafuyu never asked for this!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#890:0111",
    "speaker": "",
    "jp": "はぁ…はぁ…。[n]なんか…ひどくないですか？",
-   "en": ""
+   "en": "Hah... hah...[n]Isn't this... kind of mean?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#891:0017",
    "speaker": "",
    "jp": "さ、最悪です……。[n]やめてとお願いしてるのに……。",
-   "en": ""
+   "en": "Th-this is the worst...[n]Mafuyu keeps asking you to stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#891:0023",
    "speaker": "",
    "jp": "ひ、ひどいです！[n]見損ないました！",
-   "en": ""
+   "en": "Th-that's mean![n]Mafuyu has lost all respect for you!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#891:0029",
    "speaker": "",
    "jp": "も、もうやめてください！[n]そんなお願いしてません！",
-   "en": ""
+   "en": "P-please stop already![n]Mafuyu never asked for that!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#900:0005",
    "speaker": "",
    "jp": "ひどいです！[n]ちゃんと指導してください！",
-   "en": ""
+   "en": "That's mean![n]Please coach Mafuyu properly!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#900:0012",
    "speaker": "",
    "jp": "やめてください！[n]水泳と関係ありません！",
-   "en": ""
+   "en": "Please stop![n]That has nothing to do with swimming!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#900:0019",
    "speaker": "",
    "jp": "どんと、たっち、みー！[n]そこは関係ありません！",
-   "en": ""
+   "en": "Don't, touch, me![n]That part has nothing to do with it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#901:0005",
    "speaker": "",
    "jp": "せ、先輩……、[n]ホントに指導なんですか？",
-   "en": ""
+   "en": "S-Senpai...[n]Is this really coaching?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#901:0012",
    "speaker": "",
    "jp": "ぐす……、[n]これは指導じゃないと思います！",
-   "en": ""
+   "en": "Sniff...[n]Mafuyu doesn't think this is coaching!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#901:0019",
    "speaker": "",
    "jp": "やめてください！[n]ちゃんと泳ぎを教えてください！",
-   "en": ""
+   "en": "Please stop![n]Teach Mafuyu how to swim properly!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#902:0005",
    "speaker": "",
    "jp": "きゃっ！[n]そこ、違うと思います！",
-   "en": ""
+   "en": "Kya![n]Mafuyu thinks that's the wrong spot!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#902:0012",
    "speaker": "",
    "jp": "水泳と関係ないと思います！",
-   "en": ""
+   "en": "That has nothing to do with swimming!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#902:0019",
    "speaker": "",
    "jp": "教える気がないなら帰ります！",
-   "en": ""
+   "en": "If you won't teach, Mafuyu is going home!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#903:0005",
    "speaker": "",
    "jp": "やめてください！[n]先輩、わざとですか……？",
-   "en": ""
+   "en": "Please stop![n]Senpai, are you doing this on purpose...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#903:0012",
    "speaker": "",
    "jp": "泳ぎのためなら我慢しますけど、[n]違うと思います！",
-   "en": ""
+   "en": "Mafuyu would put up with it for swimming,[n]but this isn't that!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#903:0019",
    "speaker": "",
    "jp": "さ、最悪です……。[n]先輩、ホントは……。",
-   "en": ""
+   "en": "Th-this is the worst...[n]Senpai, you were really...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#995:0005",
    "speaker": "",
    "jp": "え、えっと……。[n]はやく教えてください。",
-   "en": ""
+   "en": "U-um...[n]Please hurry and teach Mafuyu.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#995:0012",
    "speaker": "",
    "jp": "あ、あのー。[n]だ、大丈夫ですか？",
-   "en": ""
+   "en": "U-um...[n]A-are you all right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#995:0019",
    "speaker": "",
    "jp": "ど、どうかしましたか？",
-   "en": ""
+   "en": "I-is something wrong?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#998:0005",
    "speaker": "",
    "jp": "こ、こんなことをされるんだったら、[n]真冬は、泳げないままでいいです！",
-   "en": ""
+   "en": "I-if this is what Mafuyu gets,[n]she'd rather never learn to swim!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript16#999:0006",
    "speaker": "",
    "jp": "はぁはぁ……つ、疲れましたぁ。[n]ま、真冬はもう、だめですぅ……。",
-   "en": ""
+   "en": "Hah, hah... Mafuyu's s-so tired...[n]M-Mafuyu can't go on...",
+   "status": "done"
   }
  ]
 }

@@ -5,241 +5,281 @@
    "id": "Theme/001/099:0013",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録、議事録っと。",
-   "en": ""
+   "en": "Okay, the minutes, the minutes.",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0022",
    "speaker": "杉崎鍵",
    "jp": "今回の活動、ラジオで終わったな。[n]さて、俺がパーソナリティを務める[n]ラジオタイトルは…。",
-   "en": ""
+   "en": "This time it was radio all the way.[n]Now, the title of the radio show[n]I hosted was...",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0025.c0",
    "kind": "choice",
    "jp": "オールナイト超時空",
-   "en": ""
+   "en": "All Night Hyperspace",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0025.c1",
    "kind": "choice",
    "jp": "オールナイト神時空",
-   "en": ""
+   "en": "All Night Godspace",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0025.c2",
    "kind": "choice",
    "jp": "オールナイト全時空",
-   "en": ""
+   "en": "All Night Omniverse",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0027",
    "speaker": "杉崎鍵",
    "jp": "次回もお楽しみに！[n]キラッ☆",
-   "en": ""
+   "en": "Tune in next time![n]Kira☆",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0035",
    "speaker": "杉崎鍵",
    "jp": "確か…うん。[n]…アレ？",
-   "en": ""
+   "en": "It was... yeah.[n]...Huh?",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0043",
    "speaker": "杉崎鍵",
    "jp": "コッソリ会長の番組を[n]乗っ取ってしまおう。",
-   "en": ""
+   "en": "I'll quietly hijack[n]the President's show.",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0051",
    "speaker": "杉崎鍵",
    "jp": "こんな感じでいいかな。[n]さて、次は…。",
-   "en": ""
+   "en": "That should do it.[n]Okay, next...",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0054",
    "speaker": "杉崎鍵",
    "jp": "『椎名姉妹の、姉妹でユリユリ♪』[n]コーナーの内容、議事録に書いても[n]大丈夫なのか…？",
-   "en": ""
+   "en": "The \"Shiina Sisters' Sisterly Yuri-Yuri♪\"[n]corner... Is it really okay to put[n]that in the minutes...?",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0057.c0",
    "kind": "choice",
    "jp": "議事録なので書く",
-   "en": ""
+   "en": "They're minutes, so write it",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0057.c1",
    "kind": "choice",
    "jp": "フォローしながら書く",
-   "en": ""
+   "en": "Write it, but smooth it over",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0057.c2",
    "kind": "choice",
    "jp": "不安なのでやめておく",
-   "en": ""
+   "en": "Too risky, so skip it",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0062",
    "speaker": "杉崎鍵",
    "jp": "議事録だし、[n]書かないわけにはいかないよな。[n]これも一応、俺の仕事だし。",
-   "en": ""
+   "en": "They're the minutes,[n]so I can't just leave it out.[n]This is technically my job, after all.",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0070",
    "speaker": "杉崎鍵",
    "jp": "姉妹の楽しい語らいとか、[n]コミュニケーションをとっていたとか、[n]そういう方向で書いておくか。",
-   "en": ""
+   "en": "I'll write it up as the sisters[n]having a fun chat, bonding,[n]that kind of thing.",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0076",
    "speaker": "杉崎鍵",
    "jp": "内容も内容だし、[n]書かないほうが、ふたりのためだよな。[n]恥ずかしがっていたし。",
-   "en": ""
+   "en": "Considering what it was, it's better[n]for both of them if I don't write it.[n]They were embarrassed, too.",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0088",
    "speaker": "杉崎鍵",
    "jp": "よし、次っと。",
-   "en": ""
+   "en": "Okay, next.",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0091",
    "speaker": "杉崎鍵",
    "jp": "それにしても会長、いきなり[n]『くりねえのお悩み相談！』なんて[n]始めてびっくりしたな。",
-   "en": ""
+   "en": "Still, I was surprised when the[n]President suddenly started[n]\"Kuri-nee's Advice Booth!\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0094",
    "speaker": "杉崎鍵",
    "jp": "でも、最終的には[n]『説教部屋のコーナー』に[n]なってたっけ……。",
-   "en": ""
+   "en": "But in the end, it turned into[n]the \"Lecture Room\" corner,[n]didn't it...",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0097",
    "speaker": "杉崎鍵",
    "jp": "うーん…。[n]これはそのまま書いていいのか？",
-   "en": ""
+   "en": "Hmm...[n]Can I write this as it happened?",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0100.c0",
    "kind": "choice",
    "jp": "事実を書く",
-   "en": ""
+   "en": "Write the facts",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0100.c1",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0100.c2",
    "kind": "choice",
    "jp": "なんともいえないので書かない",
-   "en": ""
+   "en": "Hard to say, so don't write it",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0103",
    "speaker": "杉崎鍵",
    "jp": "まぁ、悩みを相談して、[n]説教に至ったから、別にいいのかな。",
-   "en": ""
+   "en": "Well, she gave advice and[n]it turned into a lecture, so it's fine.",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0108",
    "speaker": "杉崎鍵",
    "jp": "大したことじゃないし、[n]適当に書いておくか。",
-   "en": ""
+   "en": "It's no big deal, so I'll[n]just write whatever.",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0116",
    "speaker": "杉崎鍵",
    "jp": "書かないのが一番！",
-   "en": ""
+   "en": "Not writing it is best!",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0125",
    "speaker": "杉崎鍵",
    "jp": "さてと、次は…。",
-   "en": ""
+   "en": "Now then, next...",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0128",
    "speaker": "杉崎鍵",
    "jp": "ま、まさか知弦さんに[n]本気でシバかれると思わなかったぞ…。",
-   "en": ""
+   "en": "I-I never thought Chizuru-san[n]would really give me a beating...",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0131",
    "speaker": "杉崎鍵",
    "jp": "いや、それよりも、この件、[n]議事録にどうやって書けばいいんだ…。[n]というか、書いても大丈夫なのか…？",
-   "en": ""
+   "en": "No, more importantly, how should I[n]put this in the minutes...?[n]Or is it even safe to write...?",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0134.c0",
    "kind": "choice",
    "jp": "書かないのが一番！",
-   "en": ""
+   "en": "Not writing it is best!",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0134.c1",
    "kind": "choice",
    "jp": "フォローする",
-   "en": ""
+   "en": "Smooth it over",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0134.c2",
    "kind": "choice",
    "jp": "書かないわけにはいかない",
-   "en": ""
+   "en": "I can't leave it out",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0138",
    "speaker": "杉崎鍵",
    "jp": "これこそが真の平和的解決だな。",
-   "en": ""
+   "en": "THIS is a truly peaceful resolution.",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0144",
    "speaker": "杉崎鍵",
    "jp": "うまいことフォローしておくか。",
-   "en": ""
+   "en": "I'll smooth it over nicely.",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0151",
    "speaker": "杉崎鍵",
    "jp": "事実を書いてこそ、議事録。[n]嘘を書くことは俺にはできない！[n]知弦さん、ごめんなさい！",
-   "en": ""
+   "en": "Minutes are about writing the facts.[n]I can't write lies![n]Chizuru-san, I'm sorry!",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0162",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to my part-time job.",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0167",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から夏休みか！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, summer vacation starts next week![n]Things'll get pretty busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0174",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から修学旅行か！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, the school trip starts next week![n]Things'll get pretty busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0179.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Theme/001/099:0179.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

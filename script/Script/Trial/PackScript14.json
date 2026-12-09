@@ -5,739 +5,862 @@
    "id": "Trial/PackScript14#0:0005",
    "speaker": "",
    "jp": "あたしの耳じゃねーから、[n]触っても意味ねーぞ？",
-   "en": ""
+   "en": "They ain't my real ears,[n]so touchin' 'em won't do squat.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#0:0012",
    "speaker": "",
    "jp": "借り物なんだから、[n]あんまり触るなよ……。",
-   "en": ""
+   "en": "They're borrowed, so[n]don't go touchin' 'em too much...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#0:0019",
    "speaker": "",
    "jp": "お、おい……？[n]悪戯するなよ？",
-   "en": ""
+   "en": "H-hey...?[n]No funny business, got it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#1:0005",
    "speaker": "",
    "jp": "んっ……。[n]なんだよ、気に入ったのか？",
-   "en": ""
+   "en": "Nn...[n]What, you like 'em or somethin'?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#1:0012",
    "speaker": "",
    "jp": "お、おい……、耳とるなよ？",
-   "en": ""
+   "en": "H-hey... don't take the ears off, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#1:0019",
    "speaker": "",
    "jp": "ふふ……。[n]そんなにウサ耳が好きか？",
-   "en": ""
+   "en": "Heh...[n]You really dig bunny ears that much?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#2:0005",
    "speaker": "",
    "jp": "んっ……。[n]乱暴に触るなよ？",
-   "en": ""
+   "en": "Nn...[n]Don't be so rough, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#2:0012",
    "speaker": "",
    "jp": "お、おい……なんで髪に触るんだよ？",
-   "en": ""
+   "en": "H-hey... why're you touchin' my hair?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#3:0005",
    "speaker": "",
    "jp": "こ、こら……、[n]髪に触るなよ……。",
-   "en": ""
+   "en": "C-cut it out...[n]Quit touchin' my hair...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#3:0012",
    "speaker": "",
    "jp": "や、やめろよ……。[n]調子狂うぜ……。",
-   "en": ""
+   "en": "C-come on, stop it...[n]You're throwin' me off my game...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#4:0005",
    "speaker": "",
    "jp": "お、おい！？[n]とったらダメだからな。",
-   "en": ""
+   "en": "H-hey!?[n]You ain't allowed to take that off.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#4:0012",
    "speaker": "",
    "jp": "こ、こら！[n]リボンをほどくな！",
-   "en": ""
+   "en": "C-cut it out![n]Don't untie my ribbon!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#5:0005",
    "speaker": "",
    "jp": "だ、ダメだって……。[n]そんなに見たいもんか？",
-   "en": ""
+   "en": "I-I said no...[n]You really wanna see that bad?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#5:0012",
    "speaker": "",
    "jp": "や、やめろよ……、とるなよ？",
-   "en": ""
+   "en": "C-come on, stop it...[n]Don't take it off, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#6:0005",
    "speaker": "",
    "jp": "お、おい！？[n]テンション上がりすぎじゃねーか？",
-   "en": ""
+   "en": "H-hey!?[n]Ain't you gettin' a little too pumped?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#6:0012",
    "speaker": "",
    "jp": "んっ？[n]やめろよ、じっと見るなよ。",
-   "en": ""
+   "en": "Hm?[n]Quit it. Stop starin' at me.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#6:0019",
    "speaker": "",
    "jp": "こ、こら、早くしろよ……。",
-   "en": ""
+   "en": "C-c'mon, hurry it up already...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#7:0005",
    "speaker": "",
    "jp": "そ、そんなに見るなよ……。",
-   "en": ""
+   "en": "D-don't stare at me so much...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#7:0012",
    "speaker": "",
    "jp": "は、恥ずかしいから、[n]そんなに見ないでくれよ。",
-   "en": ""
+   "en": "I-it's embarrassin', so[n]quit lookin' at me like that.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#7:0019",
    "speaker": "",
    "jp": "こ、こら！[n]ジロジロ見んなよ……。",
-   "en": ""
+   "en": "C-cut it out![n]Quit gawkin' at me...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#8:0005",
    "speaker": "",
    "jp": "あうっ！[n]な、なんだよ……。",
-   "en": ""
+   "en": "Ah![n]Wh-what's the big idea...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#8:0012",
    "speaker": "",
    "jp": "んっ……。[n]悪戯するなよ？",
-   "en": ""
+   "en": "Nn...[n]No funny business, got it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#9:0005",
    "speaker": "",
    "jp": "んっ……。[n]さっさと片付けようぜ？",
-   "en": ""
+   "en": "Nn...[n]Let's just get this over with, yeah?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#9:0012",
    "speaker": "",
    "jp": "お、おい！？[n]顔は関係ねーだろっ？",
-   "en": ""
+   "en": "H-hey!?[n]My face ain't got nothin' to do with it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#10:0005",
    "speaker": "",
    "jp": "あうっ！[n]どこつっついてんだよ？",
-   "en": ""
+   "en": "Ah![n]Where d'you think you're pokin'?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#10:0012",
    "speaker": "",
    "jp": "うわっ！？[n]いきなり触ろうとするなよ！",
-   "en": ""
+   "en": "Whoa!?[n]Don't just grab at me outta nowhere!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#11:0005",
    "speaker": "",
    "jp": "や、やめろよ……。[n]余計緊張しちまうよ……。",
-   "en": ""
+   "en": "C-come on, stop it...[n]You're just makin' me more nervous...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#11:0012",
    "speaker": "",
    "jp": "こ、こら！[n]頼んでねーだろ、そんなこと。",
-   "en": ""
+   "en": "C-cut it out![n]Nobody asked you to do that.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#12:0005",
    "speaker": "",
    "jp": "あうっ！[n]せ、背中を突っつくな！",
-   "en": ""
+   "en": "Ah![n]D-don't poke my back!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#12:0012",
    "speaker": "",
    "jp": "わあっ！？[n]くすぐったいだろっ！",
-   "en": ""
+   "en": "Whoa!?[n]That tickles, dammit!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#13:0005",
    "speaker": "",
    "jp": "お、おい！？[n]ジッパー外すだけだぞ！？",
-   "en": ""
+   "en": "H-hey!?[n]You're just undoin' the zipper, got it!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#13:0012",
    "speaker": "",
    "jp": "わあっ！？[n]いきなりはやめろよ！",
-   "en": ""
+   "en": "Whoa!?[n]Don't spring it on me like that!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#13:0019",
    "speaker": "",
    "jp": "んっ……！[n]ちょっと場所が違わねーか？",
-   "en": ""
+   "en": "Nn...![n]Ain't that the wrong spot?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#14:0005",
    "speaker": "",
    "jp": "んっ……？[n]力を抜けって言われてもなぁ。",
-   "en": ""
+   "en": "Nn...?[n]Easy for you to say \"relax.\"",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#14:0012",
    "speaker": "",
    "jp": "こ、こら！[n]よ、余計なことすんなよ。",
-   "en": ""
+   "en": "C-cut it out![n]D-don't do anything you weren't asked to.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#15:0005",
    "speaker": "",
    "jp": "お、おい！？[n]カフスを外すなよ？",
-   "en": ""
+   "en": "H-hey!?[n]Don't take my cuffs off, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#15:0012",
    "speaker": "",
    "jp": "んっ……？[n]こっちを先に外すのか？",
-   "en": ""
+   "en": "Nn...?[n]You're takin' these off first?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#16:0005",
    "speaker": "",
    "jp": "お、おい、[n]くすぐるんじゃねーぞ？",
-   "en": ""
+   "en": "H-hey,[n]don't you dare tickle me, got it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#16:0012",
    "speaker": "",
    "jp": "あうっ！　[n]つっつくんじゃなーぞ？",
-   "en": ""
+   "en": "Ah![n]Don't you dare poke me, got it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#17:0005",
    "speaker": "",
    "jp": "こ、こら！[n]くすぐったいだろっ！",
-   "en": ""
+   "en": "C-cut it out![n]That tickles, dammit!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#17:0012",
    "speaker": "",
    "jp": "お、おい、[n]こら、やめろって！",
-   "en": ""
+   "en": "H-hey,[n]c'mon, I said stop it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#18:0005",
    "speaker": "",
    "jp": "お、おい……。[n]ちょっと外すだけだぞ？",
-   "en": ""
+   "en": "H-hey...[n]You're only takin' it off a little, right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#18:0012",
    "speaker": "",
    "jp": "わあっ！？[n]ま、まだダメだって！",
-   "en": ""
+   "en": "Whoa!?[n]N-not yet, I said!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#19:0005",
    "speaker": "",
    "jp": "こ、こら！[n]そんなに乱暴にするなよ。",
-   "en": ""
+   "en": "C-cut it out![n]Don't be so rough about it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#19:0012",
    "speaker": "",
    "jp": "や、やめろよ！[n]もういい、もういいよ！",
-   "en": ""
+   "en": "C-cut it out![n]That's enough, that's enough!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#20:0005",
    "speaker": "",
    "jp": "なんだよ？[n]尻尾が気になるのか？",
-   "en": ""
+   "en": "What?[n]Somethin' about the tail bugging you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#20:0012",
    "speaker": "",
    "jp": "お、おい……悪戯するなよ？",
-   "en": ""
+   "en": "H-hey... no funny business, got it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#21:0005",
    "speaker": "",
    "jp": "どこ触ってんだ！？[n]……って、ああ、尻尾か。",
-   "en": ""
+   "en": "Where're you touchin'!?[n]...Oh. Right. The tail.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#21:0012",
    "speaker": "",
    "jp": "さわり心地いいのはわかるが、[n]とったらダメだからな？",
-   "en": ""
+   "en": "I get that it feels nice, but[n]you ain't allowed to take it off, 'kay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#21:0019",
    "speaker": "",
    "jp": "や、やめろよ、[n]尻尾がとれるだろ。",
-   "en": ""
+   "en": "C-come on, stop it,[n]you're gonna pull the tail off.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#22:0005",
    "speaker": "",
    "jp": "わあっ！[n]なにしてんだっ？",
-   "en": ""
+   "en": "Whoa![n]What're you doin'?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#22:0012",
    "speaker": "",
    "jp": "こ、こら！[n]そんなこと頼んでねーからな！",
-   "en": ""
+   "en": "C-cut it out![n]I never asked for that!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#23:0005",
    "speaker": "",
    "jp": "どこ触ろうとしてんだ！？",
-   "en": ""
+   "en": "Where're you tryin' to touch!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#23:0012",
    "speaker": "",
    "jp": "や、やめろよ……。[n]そんなとこ！",
-   "en": ""
+   "en": "C-come on, stop it...[n]Not there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#23:0019",
    "speaker": "",
    "jp": "お、おい！？[n]……余計に力が入っちまうよ。",
-   "en": ""
+   "en": "H-hey!?[n]...Now I'm tensin' up even more.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#24:0005",
    "speaker": "",
    "jp": "あー、そこそこ。[n]マッサージならいいぞ？",
-   "en": ""
+   "en": "Ahh, yeah, right there.[n]A massage, I'm cool with.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#24:0012",
    "speaker": "",
    "jp": "くすぐったいだろ。[n]足の裏くすぐるなよ？",
-   "en": ""
+   "en": "That tickles.[n]Don't tickle the soles of my feet, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#25:0005",
    "speaker": "",
    "jp": "こ、こら！[n]くすぐるんじゃねーよ！",
-   "en": ""
+   "en": "C-cut it out![n]Quit ticklin' me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#25:0012",
    "speaker": "",
    "jp": "や、やめろよ……。[n]くっ……あははは！",
-   "en": ""
+   "en": "C-come on, stop it...[n]Kh... ahahaha!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#100:0005",
    "speaker": "",
    "jp": "借り物なんだから、[n]乱暴にあつかうなよ？",
-   "en": ""
+   "en": "They're borrowed, so[n]don't go manhandlin' 'em, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#100:0012",
    "speaker": "",
    "jp": "やめろよ！[n]ウサ耳がとれるだろ！",
-   "en": ""
+   "en": "Knock it off![n]You're gonna pull the bunny ears off!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#101:0005",
    "speaker": "",
    "jp": "しつこいぞ！[n]とらねーって言ってんだよ！",
-   "en": ""
+   "en": "You're relentless![n]I said I ain't takin' it off!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#101:0012",
    "speaker": "",
    "jp": "やれやれだぜ……。[n]リボンはとらねーって。",
-   "en": ""
+   "en": "Gimme a break...[n]The ribbon's stayin' on, I said.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#102:0005",
    "speaker": "",
    "jp": "いてっ！　やめろよ！[n]髪、引っ張ってるぞ！",
-   "en": ""
+   "en": "Ow! Knock it off![n]You're pullin' my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#102:0012",
    "speaker": "",
    "jp": "やめろよ！[n]そんなに触ったら髪が乱れるだろ！",
-   "en": ""
+   "en": "Knock it off![n]You're gonna mess up my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#103:0005",
    "speaker": "",
    "jp": "なにすんだよ！[n]目に入ったぞ。",
-   "en": ""
+   "en": "What's your problem!?[n]That went right in my eye.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#103:0012",
    "speaker": "",
    "jp": "いてーじゃねーか！[n]気をつけろよ！",
-   "en": ""
+   "en": "That hurt, dammit![n]Watch it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#104:0005",
    "speaker": "",
    "jp": "なに見てんだよ。[n]見せもんじゃねーぞ！",
-   "en": ""
+   "en": "What're you lookin' at?[n]I ain't some sideshow!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#104:0012",
    "speaker": "",
    "jp": "おい……。[n]ジロジロ見てんじゃねーよ！",
-   "en": ""
+   "en": "Hey...[n]Quit gawkin' at me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#107:0005",
    "speaker": "",
    "jp": "しつこいぞ！[n]まだダメだって言っただろうが！",
-   "en": ""
+   "en": "You're relentless![n]I told you, not yet!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#107:0012",
    "speaker": "",
    "jp": "やめろよ！[n]もういいって言っただろっ！",
-   "en": ""
+   "en": "Knock it off![n]I told you, that's enough!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#108:0005",
    "speaker": "",
    "jp": "おい……。いつまでも[n]尻尾に触ってんじゃねぇよ。",
-   "en": ""
+   "en": "Hey... How long you plannin'[n]on pawin' at my tail?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#108:0012",
    "speaker": "",
    "jp": "何しやがる！[n]尻尾を引っ張るんじゃねぇよ！",
-   "en": ""
+   "en": "The hell're you doin'![n]Don't yank on my tail!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#111:0005",
    "speaker": "",
    "jp": "やれやれだぜ……。[n]触るんじゃねーぞ？",
-   "en": ""
+   "en": "Gimme a break...[n]Hands off, got it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#111:0012",
    "speaker": "",
    "jp": "おい……。[n]触ろうとしてんじゃねーぞ？",
-   "en": ""
+   "en": "Hey...[n]Don't you even try to touch me.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#112:0005",
    "speaker": "",
    "jp": "おい……。[n]そろそろやめてくれ。",
-   "en": ""
+   "en": "Hey...[n]Time to cut it out.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#112:0012",
    "speaker": "",
    "jp": "やめろよ！[n]もうやめだ！",
-   "en": ""
+   "en": "Knock it off![n]We're done here!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#113:0005",
    "speaker": "",
    "jp": "やれやれだぜ……。[n]殴られてーみたいだな？",
-   "en": ""
+   "en": "Gimme a break...[n]Lookin' to get punched, huh?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#113:0012",
    "speaker": "",
    "jp": "何しやがる！[n]つっつくんじゃねーよ！",
-   "en": ""
+   "en": "The hell're you doin'![n]Quit pokin' me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#114:0005",
    "speaker": "",
    "jp": "いい加減にしろよ？[n]そろそろ、怒るぜ？",
-   "en": ""
+   "en": "Give it a rest, will ya?[n]I'm about to get mad, y'know.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#114:0012",
    "speaker": "",
    "jp": "……喧嘩うってんのか？[n]あたしは、嫌だって言ってるんだよ。",
-   "en": ""
+   "en": "...You pickin' a fight?[n]I'm tellin' you I don't want this.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#115:0005",
    "speaker": "",
    "jp": "いい加減にしろよ、[n]あたしは、やめろと言ったんだぜ？",
-   "en": ""
+   "en": "Give it a rest already.[n]I told you to stop, didn't I?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#115:0012",
    "speaker": "",
    "jp": "しつこいぞ！[n]終わりと言ったら終わりだよ！",
-   "en": ""
+   "en": "You're relentless![n]When I say it's over, it's over!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#116:0005",
    "speaker": "",
    "jp": "ホント、救いようがねーな。[n]一回死なないと、わかんねーかな？",
-   "en": ""
+   "en": "You're seriously hopeless.[n]Do I gotta kill you once to get it through?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#116:0012",
    "speaker": "",
    "jp": "あたしに触るんじゃねぇ！[n]何回言わせりゃ気が済むんだ！",
-   "en": ""
+   "en": "Don't you touch me![n]How many times I gotta say it!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0002",
    "speaker": "椎名深夏",
    "jp": "鍵……。",
-   "en": ""
+   "en": "Ken...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0007",
    "speaker": "杉崎鍵",
    "jp": "（キター！[n]　体育祭の記憶もあるから[n]　細部までクッキリだーー！）",
-   "en": ""
+   "en": "(Here it comes! With my memories[n]of Sports Day, I can picture[n]every last detail in HD!)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0010",
    "speaker": "椎名深夏",
    "jp": "鍵、どうした？",
-   "en": ""
+   "en": "Ken, what's up?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0013",
    "speaker": "杉崎鍵",
    "jp": "いや、こっちの話だ。",
-   "en": ""
+   "en": "Nah, just talkin' to myself.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0016",
    "speaker": "椎名深夏",
    "jp": "……まぁいいや。[n]ちょっと頼みたいんだが……。",
-   "en": ""
+   "en": "...Whatever.[n]Listen, I need a favor...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0019",
    "speaker": "杉崎鍵",
    "jp": "なんだ？",
-   "en": ""
+   "en": "What is it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0022",
    "speaker": "椎名深夏",
    "jp": "窮屈で着替えたいから、背中。[n]ファスナーを下ろしてくれ。",
-   "en": ""
+   "en": "This thing's tight, I wanna change. My back.[n]Pull the zipper down for me.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0025",
    "speaker": "杉崎鍵",
    "jp": "えっ！　おっ、俺っ！？[n]ほんとに？　俺でいいのか！？",
-   "en": ""
+   "en": "Huh! M-me!?[n]Seriously? You're okay with me!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0028",
    "speaker": "椎名深夏",
    "jp": "仕方ないだろっ！[n]ここにはおまえしかいないんだから。",
-   "en": ""
+   "en": "Got no choice, do I!?[n]You're the only one here.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0031",
    "speaker": "杉崎鍵",
    "jp": "（落ち着け、落ち着け俺……。[n]　ゆっくりと、やさしく……）",
-   "en": ""
+   "en": "(Calm down, calm down, me...[n]Slowly, gently...)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0034",
    "speaker": "椎名深夏",
    "jp": "早くしろよ！　あたしだって好きで[n]おまえに頼んでんじゃないんだから！",
-   "en": ""
+   "en": "Hurry it up! It's not like I'm[n]askin' you 'cause I want to!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0037",
    "speaker": "杉崎鍵",
    "jp": "（ふふふ……、深夏のヤツ、[n]　さては照れてるな？）",
-   "en": ""
+   "en": "(Heh heh heh... Minatsu,[n]you're totally embarrassed, aren't you?)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#700:0042",
    "speaker": "椎名深夏",
    "jp": "お、おい……。[n]見てないで、早く手伝ってくれよ……。",
-   "en": ""
+   "en": "H-hey...[n]Quit starin' and help me out already...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0007",
    "speaker": "",
    "jp": "だ、ダメだって。[n]や、やめろよ！",
-   "en": ""
+   "en": "N-no, I said.[n]C-cut it out!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0015",
    "speaker": "",
    "jp": "ま、待って。[n]もう、やめてくれよ？",
-   "en": ""
+   "en": "W-wait.[n]Stop already, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0024",
    "speaker": "",
    "jp": "んっ！[n]そこは違うだろっ？",
-   "en": ""
+   "en": "Nn![n]That's the wrong spot!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0032",
    "speaker": "",
    "jp": "ま、待って。[n]ちょい待ち！　ストップ！",
-   "en": ""
+   "en": "W-wait.[n]Hold up! Stop!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0040",
    "speaker": "",
    "jp": "だ、ダメだって。[n]なに考えてんだおまえ！",
-   "en": ""
+   "en": "N-no, I said.[n]What're you thinkin'!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0053",
    "speaker": "",
    "jp": "ああっ！[n]おい、やめやがれっ！",
-   "en": ""
+   "en": "Aah![n]Hey, knock it the hell off!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0061",
    "speaker": "",
    "jp": "ま、待って。[n]おい、ちょっと待てって！",
-   "en": ""
+   "en": "W-wait.[n]Hey, hold on a sec!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0069",
    "speaker": "",
    "jp": "だ、ダメだって。[n]いい加減にしろよっ！",
-   "en": ""
+   "en": "N-no, I said.[n]Give it a rest already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0082",
    "speaker": "",
    "jp": "ああっ！[n]なにがしてえんだ？",
-   "en": ""
+   "en": "Aah![n]What're you even tryin' to do?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0090",
    "speaker": "",
    "jp": "ま、待って。[n]もうやめだ、やめ！",
-   "en": ""
+   "en": "W-wait.[n]That's it, we're done!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0098",
    "speaker": "",
    "jp": "んっ！[n]もう終わりにしとけって！",
-   "en": ""
+   "en": "Nn![n]Time to wrap it up already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#890:0111",
    "speaker": "",
    "jp": "ああっ！[n]もう終わりだ終わり！",
-   "en": ""
+   "en": "Aah![n]It's over, over!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#900:0005",
    "speaker": "",
    "jp": "おい……あたしの胸を触ったら[n]ただじゃ済まねーからな……。",
-   "en": ""
+   "en": "Hey... you touch my chest and[n]you ain't gettin' off easy...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#900:0012",
    "speaker": "",
    "jp": "やめろよ！[n]触ろうとするんじゃねぇ！",
-   "en": ""
+   "en": "Knock it off![n]Don't even try touchin' me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#901:0005",
    "speaker": "",
    "jp": "なにしやがる！[n]このバカ！",
-   "en": ""
+   "en": "The hell're you doin'![n]You idiot!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#901:0012",
    "speaker": "",
    "jp": "やめろよ！[n]なに考えてんだ？",
-   "en": ""
+   "en": "Knock it off![n]What're you thinkin'?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#902:0005",
    "speaker": "",
    "jp": "……喧嘩売ってんのか？",
-   "en": ""
+   "en": "...You pickin' a fight?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#902:0012",
    "speaker": "",
    "jp": "やれやれだぜ……。[n]ほんと、懲りねー奴だな。",
-   "en": ""
+   "en": "Gimme a break...[n]You really never learn, huh.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#903:0005",
    "speaker": "",
    "jp": "おい……。[n]今すぐ手を離せ……。",
-   "en": ""
+   "en": "Hey...[n]Let go of me. Right now...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#903:0012",
    "speaker": "",
    "jp": "いい加減にしろよ？[n]なにしてんだ？",
-   "en": ""
+   "en": "Give it a rest, will ya?[n]What're you doin'?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#995:0005",
    "speaker": "",
    "jp": "ん……どうした？[n]手伝ってくれないのか？",
-   "en": ""
+   "en": "Hm... what's up?[n]You ain't gonna help me?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#995:0012",
    "speaker": "",
    "jp": "おっ？　もう終わりか？[n]中途半端は許さねーぞ？",
-   "en": ""
+   "en": "Oh? Done already?[n]I ain't lettin' you quit halfway, y'know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#998:0005",
    "speaker": "",
    "jp": "……もういい。[n]あたし一人でやるからお前は出ていけ！",
-   "en": ""
+   "en": "...Forget it. I'll do it myself,[n]so get outta here!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#999:0006",
    "speaker": "",
    "jp": "ふー、ありがとよ！",
-   "en": ""
+   "en": "Phew, thanks a bunch!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript14#999:0009",
    "speaker": "",
    "jp": "胸の締め付けが[n]キツかったから解放されるぜー。",
-   "en": ""
+   "en": "My chest was gettin' squeezed[n]so tight. Feels great to be free!",
+   "status": "done"
   }
  ]
 }

@@ -4,132 +4,158 @@
   {
    "id": "book05_bg:00",
    "jp": "生徒会室1",
-   "en": ""
+   "en": "Council Room 1",
+   "status": "done"
   },
   {
    "id": "book05_bg:01",
    "jp": "生徒会室2",
-   "en": ""
+   "en": "Council Room 2",
+   "status": "done"
   },
   {
    "id": "book05_bg:02",
    "jp": "生徒会室3",
-   "en": ""
+   "en": "Council Room 3",
+   "status": "done"
   },
   {
    "id": "book05_bg:03",
    "jp": "生徒会室4",
-   "en": ""
+   "en": "Council Room 4",
+   "status": "done"
   },
   {
    "id": "book05_bg:04",
    "jp": "生徒会室5",
-   "en": ""
+   "en": "Council Room 5",
+   "status": "done"
   },
   {
    "id": "book05_bg:05",
    "jp": "生徒会室6",
-   "en": ""
+   "en": "Council Room 6",
+   "status": "done"
   },
   {
    "id": "book05_bg:06",
    "jp": "生徒会室7",
-   "en": ""
+   "en": "Council Room 7",
+   "status": "done"
   },
   {
    "id": "book05_bg:07",
    "jp": "廊下1",
-   "en": ""
+   "en": "Hallway 1",
+   "status": "done"
   },
   {
    "id": "book05_bg:08",
    "jp": "廊下2",
-   "en": ""
+   "en": "Hallway 2",
+   "status": "done"
   },
   {
    "id": "book05_bg:09",
    "jp": "廊下3",
-   "en": ""
+   "en": "Hallway 3",
+   "status": "done"
   },
   {
    "id": "book05_bg:10",
    "jp": "廊下4",
-   "en": ""
+   "en": "Hallway 4",
+   "status": "done"
   },
   {
    "id": "book05_bg:11",
    "jp": "廊下5",
-   "en": ""
+   "en": "Hallway 5",
+   "status": "done"
   },
   {
    "id": "book05_bg:12",
    "jp": "廊下6",
-   "en": ""
+   "en": "Hallway 6",
+   "status": "done"
   },
   {
    "id": "book05_bg:13",
    "jp": "教室1",
-   "en": ""
+   "en": "Classroom 1",
+   "status": "done"
   },
   {
    "id": "book05_bg:14",
    "jp": "教室2",
-   "en": ""
+   "en": "Classroom 2",
+   "status": "done"
   },
   {
    "id": "book05_bg:15",
    "jp": "教室3",
-   "en": ""
+   "en": "Classroom 3",
+   "status": "done"
   },
   {
    "id": "book05_bg:16",
    "jp": "体育館1",
-   "en": ""
+   "en": "Gym 1",
+   "status": "done"
   },
   {
    "id": "book05_bg:17",
    "jp": "体育館2",
-   "en": ""
+   "en": "Gym 2",
+   "status": "done"
   },
   {
    "id": "book05_bg:18",
    "jp": "体育館3",
-   "en": ""
+   "en": "Gym 3",
+   "status": "done"
   },
   {
    "id": "book05_bg:19",
    "jp": "体育館4",
-   "en": ""
+   "en": "Gym 4",
+   "status": "done"
   },
   {
    "id": "book05_bg:20",
    "jp": "体育館5",
-   "en": ""
+   "en": "Gym 5",
+   "status": "done"
   },
   {
    "id": "book05_bg:21",
    "jp": "体育館6",
-   "en": ""
+   "en": "Gym 6",
+   "status": "done"
   },
   {
    "id": "book05_bg:22",
    "jp": "体育館7",
-   "en": ""
+   "en": "Gym 7",
+   "status": "done"
   },
   {
    "id": "book05_bg:23",
    "jp": "屋上1",
-   "en": ""
+   "en": "Rooftop 1",
+   "status": "done"
   },
   {
    "id": "book05_bg:24",
    "jp": "屋上2",
-   "en": ""
+   "en": "Rooftop 2",
+   "status": "done"
   },
   {
    "id": "book05_bg:25",
    "jp": "生徒玄関1",
-   "en": ""
+   "en": "School Entrance 1",
+   "status": "done"
   },
   {
    "id": "book05_bg:26",

@@ -5,253 +5,295 @@
    "id": "Theme/004/099:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録、議事録っと。[n]今日は色々あったなぁ。",
-   "en": ""
+   "en": "Now then, the minutes, the minutes.[n]Lots happened today.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0023",
    "speaker": "杉崎鍵",
    "jp": "真儀瑠先生が最初に出した議題は[n]さすがにヤバすぎだろ。[n]これ、どうやって書こうか……。",
-   "en": ""
+   "en": "Magiru-sensei's first topic was[n]way too dangerous, though.[n]How do I even write this up...",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0026.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it happened",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0026.c1",
    "kind": "choice",
    "jp": "フォローする",
-   "en": ""
+   "en": "Smooth it over",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0026.c2",
    "kind": "choice",
    "jp": "書かない",
-   "en": ""
+   "en": "Don't write it",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0030",
    "speaker": "杉崎鍵",
    "jp": "なんやかんやで、[n]生徒会の活動だし、書いておくか。",
-   "en": ""
+   "en": "One way or another, it's still[n]council business. I'll write it down.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0037",
    "speaker": "杉崎鍵",
    "jp": "これはフォローしておかないと[n]後々問題になりそうだよな。[n]……うまいこと書いておくか。",
-   "en": ""
+   "en": "If I don't smooth this over, it'll[n]probably cause trouble later.[n]...I'll word it nicely.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0044",
    "speaker": "杉崎鍵",
    "jp": "なぜか、書かないほうが[n]幸せになれる気がするな。",
-   "en": ""
+   "en": "For some reason, I feel like[n]everyone'll be happier if I don't.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0052",
    "speaker": "杉崎鍵",
    "jp": "よし、次。",
-   "en": ""
+   "en": "Okay, next.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0055",
    "speaker": "杉崎鍵",
    "jp": "会長、「バキュン」で死んだ気に[n]なるなんて、かわいいなあ……。",
-   "en": ""
+   "en": "The President thinking she died from[n]a \"BANG\"... How adorable...",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0058",
    "speaker": "杉崎鍵",
    "jp": "ただ、一般的に見て、[n]この行動はちょっと……。[n]この件、どう書こうか……。",
-   "en": ""
+   "en": "Still, to most people,[n]acting like that is a bit...[n]How should I write this one...",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0061.c0",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0061.c1",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it happened",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0061.c2",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Smooth it over",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0063",
    "speaker": "杉崎鍵",
    "jp": "そこまで大した内容じゃあないし、[n]適当に書いておくか。",
-   "en": ""
+   "en": "It's nothing that big a deal,[n]so I'll just write whatever.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0070",
    "speaker": "杉崎鍵",
    "jp": "会長、すいません……。",
-   "en": ""
+   "en": "Sorry, President...",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0077",
    "speaker": "杉崎鍵",
    "jp": "相手にあわせたっていう方向で[n]フォローしておくか。[n]そのほうが、会長のためでもあるし。",
-   "en": ""
+   "en": "I'll smooth it over as her just[n]playing along. That's better[n]for the President, too.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0085",
    "speaker": "杉崎鍵",
    "jp": "こんな感じでいいかな。[n]さて、次はっと……。",
-   "en": ""
+   "en": "That should do it.[n]Now, next up...",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0088",
    "speaker": "杉崎鍵",
    "jp": "最終的に、会長が真儀瑠先生から[n]付けられた名前は……。",
-   "en": ""
+   "en": "In the end, the name Magiru-sensei[n]gave the President was...",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0091.c0",
    "kind": "choice",
    "jp": "残響死滅",
-   "en": ""
+   "en": "Reverb Annihilation",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0091.c1",
    "kind": "choice",
    "jp": "きなこ太郎",
-   "en": ""
+   "en": "Kinako Taro",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0091.c2",
    "kind": "choice",
    "jp": "ああああ",
-   "en": ""
+   "en": "AAAA",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0096",
    "speaker": "杉崎鍵",
    "jp": "深夏じゃあるまいし……。",
-   "en": ""
+   "en": "What, is she Minatsu now...?",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0102",
    "speaker": "杉崎鍵",
    "jp": "真儀瑠先生……。",
-   "en": ""
+   "en": "Magiru-sensei...",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0111",
    "speaker": "杉崎鍵",
    "jp": "適当すぎる……。",
-   "en": ""
+   "en": "Way too lazy...",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0119",
    "speaker": "杉崎鍵",
    "jp": "よし、次はっと……。",
-   "en": ""
+   "en": "Okay, next up...",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0122",
    "speaker": "杉崎鍵",
    "jp": "今回の生徒会解散騒動の件で、[n]あらためて、みんなが生徒会のことを[n]想っていると思い知らされたな。",
-   "en": ""
+   "en": "This whole council-disbanding fuss[n]really drove home how much everyone[n]cares about the student council.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0125",
    "speaker": "杉崎鍵",
    "jp": "深夏も果敢にも真儀瑠先生に向かって[n]いったし、真冬ちゃんも戦っていたな。",
-   "en": ""
+   "en": "Minatsu boldly took on Magiru-sensei,[n]and Mafuyu-chan fought too.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0128",
    "speaker": "杉崎鍵",
    "jp": "会長は……すぐに切られたが……[n]知弦さんも最後まで戦った。",
-   "en": ""
+   "en": "The President... got cut down[n]right away... but Chizuru-san[n]fought to the very end.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0131",
    "speaker": "杉崎鍵",
    "jp": "本気でダメかと思ったけど、[n]生徒会は現メンバーで運営できることに[n]なったから、よかった……。",
-   "en": ""
+   "en": "I really thought we were done for,[n]but the current members get to keep[n]running the council. What a relief...",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0134",
    "speaker": "杉崎鍵",
    "jp": "さて、どう書こうかな。",
-   "en": ""
+   "en": "Now, how should I write it?",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0137.c0",
    "kind": "choice",
    "jp": "会長が役に立たなかった",
-   "en": ""
+   "en": "The President was useless",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0137.c1",
    "kind": "choice",
    "jp": "終わりよければすべてよし",
-   "en": ""
+   "en": "All's well that ends well",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0137.c2",
    "kind": "choice",
    "jp": "会長以外の勇姿を書く",
-   "en": ""
+   "en": "The others' valiant stand",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0141",
    "speaker": "杉崎鍵",
    "jp": "死んだふりしていたし、[n]先生には遊ばれていたし……。[n]いいところなしだったな、会長……。",
-   "en": ""
+   "en": "She played dead, and Sensei toyed[n]with her... She had no good moments[n]at all, poor President...",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0146",
    "speaker": "杉崎鍵",
    "jp": "まさにこれだな。",
-   "en": ""
+   "en": "That sums it up exactly.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0156",
    "speaker": "杉崎鍵",
    "jp": "この勇姿を書かないわけには[n]いかないな。よし……！",
-   "en": ""
+   "en": "I can't not write about their[n]valiant stand. All right...!",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0166",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to my part-time job.",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0171",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から夏休みか！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, summer vacation starts next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0178",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から修学旅行か！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, the school trip starts next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0183.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Theme/004/099:0183.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

@@ -5,853 +5,995 @@
    "id": "Trial/PackScript04#0:0005",
    "speaker": "",
    "jp": "あぅ……。[n]な、なんで髪触るのよぅ。",
-   "en": ""
+   "en": "Auu...[n]Wh-Why are you touching my hair?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#0:0012",
    "speaker": "",
    "jp": "ふぇ？[n]どーしたの？",
-   "en": ""
+   "en": "Huh?[n]What's up?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#0:0019",
    "speaker": "",
    "jp": "や、やだ……。[n]髪で遊んじゃダメだよぅ。",
-   "en": ""
+   "en": "N-No...[n]Don't play with my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#1:0005",
    "speaker": "",
    "jp": "えへへー。[n]なんか、なでられると嬉しいな。",
-   "en": ""
+   "en": "Ehehe.[n]Getting patted makes me kinda happy.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#1:0012",
    "speaker": "",
    "jp": "ふぇ？[n]あ、なんか気持ちいいな……。",
-   "en": ""
+   "en": "Huh?[n]Oh, that kinda feels nice...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#1:0019",
    "speaker": "",
    "jp": "あぅ……。[n]な、なんで髪をなでるの？",
-   "en": ""
+   "en": "Auu...[n]Wh-Why are you patting my hair?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#2:0005",
    "speaker": "",
    "jp": "こ、こら！[n]目のサイズなんて測らなくていいわよ！",
-   "en": ""
+   "en": "H-Hey![n]You don't need to measure my eyes!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#2:0012",
    "speaker": "",
    "jp": "な、なによ……。[n]目なんか測らないでよね。",
-   "en": ""
+   "en": "Wh-What...?[n]Don't go measuring my eyes.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#2:0019",
    "speaker": "",
    "jp": "ふぇ？[n]目はどうでもいーんじゃない？",
-   "en": ""
+   "en": "Huh?[n]My eyes don't matter, do they?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#3:0005",
    "speaker": "",
    "jp": "な、なによ……。[n]なんでそんなに見つめるのよぅ。",
-   "en": ""
+   "en": "Wh-What is it...?[n]Why are you staring at me like that?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#3:0012",
    "speaker": "",
    "jp": "こ、こら！[n]目はいいってば！",
-   "en": ""
+   "en": "H-Hey![n]I said leave my eyes out of it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#3:0019",
    "speaker": "",
    "jp": "な、なによぉ……。[n]そんなに見られたら恥ずかしいよ……。",
-   "en": ""
+   "en": "Wh-What is it...?[n]It's embarrassing when you stare like that...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#4:0005",
    "speaker": "",
    "jp": "やん！[n]な、なんで耳を触るのよ？",
-   "en": ""
+   "en": "Eek![n]Wh-Why are you touching my ears?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#4:0012",
    "speaker": "",
    "jp": "やだ……。[n]耳は測らないでいいでしょ？",
-   "en": ""
+   "en": "No...[n]You don't need to measure my ears, do you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#4:0019",
    "speaker": "",
    "jp": "ひゃん！[n]いきなりびっくりするよ。",
-   "en": ""
+   "en": "Hyah![n]Doing that out of nowhere startles me.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#5:0005",
    "speaker": "",
    "jp": "や、やだ……。[n]く、くすぐったいからやめて。",
-   "en": ""
+   "en": "N-No...[n]I-It tickles, so stop.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#5:0012",
    "speaker": "",
    "jp": "み、耳はいいってば！",
-   "en": ""
+   "en": "I-I said leave my ears out of it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#5:0019",
    "speaker": "",
    "jp": "にゃわっ！[n]耳を測るの禁止っ！",
-   "en": ""
+   "en": "Nyawa![n]No measuring my ears!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#6:0005",
    "speaker": "",
    "jp": "にゃわっ！[n]顔を突かないでよぉ！",
-   "en": ""
+   "en": "Nyawa![n]Don't poke my face!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#6:0012",
    "speaker": "",
    "jp": "にゃっ！？[n]顔は関係ないでしょ？",
-   "en": ""
+   "en": "Nya!?[n]My face has nothing to do with it, right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#6:0019",
    "speaker": "",
    "jp": "や、やだ……。[n]顔とか測らないでいいよぅ。",
-   "en": ""
+   "en": "N-No...[n]You don't need to measure my face!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#7:0005",
    "speaker": "",
    "jp": "ふぇ？[n]な、なんで顔も測るの？",
-   "en": ""
+   "en": "Huh?[n]Wh-Why are you measuring my face too?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#7:0012",
    "speaker": "",
    "jp": "あぅ……。[n]顔のサイズはいいの！",
-   "en": ""
+   "en": "Auu...[n]Never mind the size of my face!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#7:0019",
    "speaker": "",
    "jp": "にゃわっ？[n]帽子は作らないでしょ？",
-   "en": ""
+   "en": "Nyawa?[n]We're not making a hat, are we?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#8:0005",
    "speaker": "",
    "jp": "あぅ……。[n]首をつっつかない！",
-   "en": ""
+   "en": "Auu...[n]No poking my neck!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#8:0012",
    "speaker": "",
    "jp": "ひゃん！[n]悪戯しないの！",
-   "en": ""
+   "en": "Hyah![n]No pranks!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#8:0019",
    "speaker": "",
    "jp": "測るなら、[n]早く測っちゃってよね。",
-   "en": ""
+   "en": "If you're measuring,[n]hurry up and get it done.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#9:0005",
    "speaker": "",
    "jp": "強くしたら苦しいから[n]気をつけてね。",
-   "en": ""
+   "en": "If it's too tight, I can't breathe,[n]so be careful, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#9:0012",
    "speaker": "",
    "jp": "ホントに首まわりを[n]測る必要があるの？",
-   "en": ""
+   "en": "Do you really need[n]to measure around my neck?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#9:0019",
    "speaker": "",
    "jp": "くすぐったいから[n]早くしてね？",
-   "en": ""
+   "en": "It tickles, so[n]hurry up, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#10:0005",
    "speaker": "",
    "jp": "ひゃん！[n]ん……今度は肩幅？",
-   "en": ""
+   "en": "Hyah![n]Mm... shoulder width this time?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#10:0012",
    "speaker": "",
    "jp": "肩を揉んでくれるんなら、[n]お願いしようかなぁ？",
-   "en": ""
+   "en": "If you're going to massage my shoulders,[n]maybe I'll let you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#10:0019",
    "speaker": "",
    "jp": "肩叩きなら、[n]測った後にしてくれる？",
-   "en": ""
+   "en": "If you want to rub my shoulders,[n]can it wait till after measuring?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#11:0005",
    "speaker": "",
    "jp": "えへへー。[n]肩幅も、ちゃんと測らないとね。",
-   "en": ""
+   "en": "Ehehe.[n]Gotta measure my shoulders properly too.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#11:0012",
    "speaker": "",
    "jp": "やんっ！[n]くすぐったいったら……。",
-   "en": ""
+   "en": "Eek![n]I said it tickles...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#11:0019",
    "speaker": "",
    "jp": "マッサージしてくれるの？[n]杉崎にしては気が利くじゃない。",
-   "en": ""
+   "en": "You're giving me a massage?[n]That's thoughtful, for Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#12:0005",
    "speaker": "",
    "jp": "そうだね。[n]腕も測らないとね。",
-   "en": ""
+   "en": "That's right.[n]We have to measure my arms too.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#12:0012",
    "speaker": "",
    "jp": "こ、こら、杉崎！[n]く、くすぐったいってば！",
-   "en": ""
+   "en": "H-Hey, Sugisaki![n]I-I said it tickles!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#13:0005",
    "speaker": "",
    "jp": "ふぇ？　邪魔かな？[n]腕はどうすればいいの？",
-   "en": ""
+   "en": "Huh? Am I in the way?[n]What should I do with my arms?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#13:0012",
    "speaker": "",
    "jp": "えへへー、[n]手、長いでしょー？",
-   "en": ""
+   "en": "Ehehe,[n]my arms are long, right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#14:0005",
    "speaker": "",
    "jp": "えへへー。[n]ついでに手の大きさも測ってみる？",
-   "en": ""
+   "en": "Ehehe.[n]Want to measure my hands while you're at it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#14:0012",
    "speaker": "",
    "jp": "『会長ハンド』！[n]叩かれても痛くないと、評判なのだ！",
-   "en": ""
+   "en": "The \"President Hand\"! Famous for[n]not hurting even when it hits you!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#15:0005",
    "speaker": "",
    "jp": "あぅ……。[n]手は関係ないと思う……。",
-   "en": ""
+   "en": "Auu...[n]I don't think my hands matter...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#15:0012",
    "speaker": "",
    "jp": "えへへー。[n]指、キレイでしょー。",
-   "en": ""
+   "en": "Ehehe.[n]My fingers are pretty, right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#15:0019",
    "speaker": "",
    "jp": "ホントは手を[n]繋ぎたいだけじゃないの？",
-   "en": ""
+   "en": "Don't you actually just[n]want to hold my hand?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#18:0005",
    "speaker": "",
    "jp": "やん！[n]は、早く測りなさいよ。",
-   "en": ""
+   "en": "Eek![n]H-Hurry up and measure.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#18:0012",
    "speaker": "",
    "jp": "ふぇ？[n]ねぇ、早く測ってよぅ。",
-   "en": ""
+   "en": "Huh?[n]Hey, hurry up and measure!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#18:0019",
    "speaker": "",
    "jp": "うん？[n]ウエストも、なの？",
-   "en": ""
+   "en": "Hm?[n]My waist too?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#19:0005",
    "speaker": "",
    "jp": "サイズを公表したら[n]許さないからね？",
-   "en": ""
+   "en": "If you make my measurements public,[n]I'll never forgive you, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#19:0012",
    "speaker": "",
    "jp": "もう……。[n]さっさと測って！",
-   "en": ""
+   "en": "Geez...[n]Just measure already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#19:0019",
    "speaker": "",
    "jp": "えと……、[n]太ってないわよ、ね？",
-   "en": ""
+   "en": "Um...[n]I'm not fat, r-right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#20:0005",
    "speaker": "",
    "jp": "なによ、杉崎。[n]ボールで遊びたいの？",
-   "en": ""
+   "en": "What, Sugisaki?[n]You want to play with the ball?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#20:0012",
    "speaker": "",
    "jp": "こら！[n]ボールはあげないわよ？",
-   "en": ""
+   "en": "Hey![n]You can't have the ball, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#20:0019",
    "speaker": "",
    "jp": "えへへー。[n]ボールはあげないよー。",
-   "en": ""
+   "en": "Ehehe.[n]You can't have the ball~.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#21:0005",
    "speaker": "",
    "jp": "ひゃん！[n]そこ、関係なくない？",
-   "en": ""
+   "en": "Hyah![n]That's got nothing to do with it, right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#21:0012",
    "speaker": "",
    "jp": "にゃっ！[n]そこは測る必要ないでしょ？",
-   "en": ""
+   "en": "Nya![n]There's no need to measure there, is there?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#21:0019",
    "speaker": "",
    "jp": "にゃわっ！[n]ここは関係ないよ！",
-   "en": ""
+   "en": "Nyawa![n]This has nothing to do with it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#22:0005",
    "speaker": "",
    "jp": "そ、そこは、[n]ぜったい関係ないよー。",
-   "en": ""
+   "en": "Th-That spot definitely[n]has nothing to do with it~.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#22:0012",
    "speaker": "",
    "jp": "そ、そこは[n]必要ないってばぁ。",
-   "en": ""
+   "en": "Th-That spot's not[n]necessary, I said~.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#22:0019",
    "speaker": "",
    "jp": "あぅ……。[n]そこ関係ない！　くすぐったいっ！",
-   "en": ""
+   "en": "Auu...[n]That's got nothing to do with it! It tickles!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#23:0005",
    "speaker": "",
    "jp": "やん！[n]くすぐったらダメだよ？",
-   "en": ""
+   "en": "Eek![n]No tickling, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#23:0012",
    "speaker": "",
    "jp": "足のサイズは関係ないでしょ？",
-   "en": ""
+   "en": "My leg size has nothing to do with it, right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#24:0005",
    "speaker": "",
    "jp": "えへへー。杉崎も『会長レッグ』の[n]魅力にやられちゃったねー。",
-   "en": ""
+   "en": "Ehehe. Looks like even Sugisaki fell[n]for the charm of the \"President Legs.\"",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#24:0012",
    "speaker": "",
    "jp": "足は……関係ないんだから！[n]も、もうやめてよ？",
-   "en": ""
+   "en": "My legs have... nothing to do with it![n]S-Stop it now, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#100:0005",
    "speaker": "",
    "jp": "こら！[n]もう髪に触っちゃダメ！",
-   "en": ""
+   "en": "Hey![n]No more touching my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#100:0012",
    "speaker": "",
    "jp": "めっ！[n]髪にさわっちゃダメだったら！",
-   "en": ""
+   "en": "No![n]I said no touching my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#101:0005",
    "speaker": "",
    "jp": "うー！[n]私の髪で遊ばないでよ！",
-   "en": ""
+   "en": "Hnngh![n]Don't play with my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#101:0012",
    "speaker": "",
    "jp": "さいあくー。[n]ぐしゃぐしゃにしないでよー！",
-   "en": ""
+   "en": "Worst. Ever.[n]Don't make it all messy!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#101:0019",
    "speaker": "",
    "jp": "こら、杉崎！[n]いつまでも髪に触ってちゃダメよ！",
-   "en": ""
+   "en": "Hey, Sugisaki![n]Stop touching my hair forever!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#102:0005",
    "speaker": "",
    "jp": "リボンなんてどうでもいいでしょ？",
-   "en": ""
+   "en": "Who cares about my ribbon?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#102:0012",
    "speaker": "",
    "jp": "リボンが気になるの？",
-   "en": ""
+   "en": "Are you curious about my ribbon?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#102:0019",
    "speaker": "",
    "jp": "リボンなんか気にしないで[n]早くしてよ！",
-   "en": ""
+   "en": "Never mind my ribbon,[n]hurry up!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#103:0005",
    "speaker": "",
    "jp": "めっ！[n]解けちゃうでしょ。",
-   "en": ""
+   "en": "No![n]It'll come undone.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#103:0012",
    "speaker": "",
    "jp": "こらっ！[n]取っちゃダメだからね？",
-   "en": ""
+   "en": "Hey![n]Don't you dare take it off, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#103:0019",
    "speaker": "",
    "jp": "そんなに触らないで！[n]解けたらどうすんのよ。",
-   "en": ""
+   "en": "Don't touch it so much![n]What if it comes undone?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#104:0005",
    "speaker": "",
    "jp": "むきゃー！[n]目に入ったわよ！",
-   "en": ""
+   "en": "Mukyaa![n]It got in my eye!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#104:0012",
    "speaker": "",
    "jp": "うー、目に入った！[n]もっと丁寧にやんなさいよね！",
-   "en": ""
+   "en": "Hnngh, it got in my eye![n]Be more careful, would you!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#105:0005",
    "speaker": "",
    "jp": "こらっ！[n]もう、見ちゃダメ！",
-   "en": ""
+   "en": "Hey![n]Geez, no looking!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#105:0012",
    "speaker": "",
    "jp": "むー、なによ？",
-   "en": ""
+   "en": "Hmph, what?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#105:0019",
    "speaker": "",
    "jp": "何時まで見てるつもり？[n]測るなら、早くしてよ！",
-   "en": ""
+   "en": "How long are you going to stare?[n]If you're measuring, hurry up!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#106:0005",
    "speaker": "",
    "jp": "むー！[n]何回測るつもりなのよ！",
-   "en": ""
+   "en": "Hmph![n]How many times are you going to measure!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#106:0012",
    "speaker": "",
    "jp": "……はぁ。[n]ねぇ、まだ測れないの？",
-   "en": ""
+   "en": "...Sigh.[n]Hey, still not done measuring?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#107:0005",
    "speaker": "",
    "jp": "こらっ！[n]そんなやり方じゃ苦しいからダメ！",
-   "en": ""
+   "en": "Hey![n]Not like that, I can't breathe!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#107:0012",
    "speaker": "",
    "jp": "何してんのよ、[n]もっと丁寧にやってよね！",
-   "en": ""
+   "en": "What are you doing?[n]Be more careful, would you!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#112:0005",
    "speaker": "",
    "jp": "ボールで遊んでないで、[n]ちゃんとやってよね！",
-   "en": ""
+   "en": "Quit playing with the ball[n]and do it properly!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#112:0012",
    "speaker": "",
    "jp": "そんなにボールで遊びたいの？[n]意外とお子様だよね、杉崎は。",
-   "en": ""
+   "en": "You want to play with the ball that much?[n]You're more of a kid than I thought, Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#113:0005",
    "speaker": "",
    "jp": "……はぁ。[n]ねぇ、早くすませてよ！",
-   "en": ""
+   "en": "...Sigh.[n]Hey, hurry up and finish!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#113:0012",
    "speaker": "",
    "jp": "……はぁ。[n]そろそろ、終わってほしいんだけど？",
-   "en": ""
+   "en": "...Sigh.[n]I'd kinda like you to be done about now?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#114:0005",
    "speaker": "",
    "jp": "そんなとこはいいから、[n]早く測ってよ！",
-   "en": ""
+   "en": "Never mind there,[n]hurry up and measure!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#114:0012",
    "speaker": "",
    "jp": "こら、もういいでしょ！[n]終わりにするわよ！？",
-   "en": ""
+   "en": "Hey, that's enough, isn't it![n]I'm calling it quits, okay!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#115:0005",
    "speaker": "",
    "jp": "めっ！[n]もう終わりよ。",
-   "en": ""
+   "en": "No![n]We're done.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#115:0012",
    "speaker": "",
    "jp": "こらっ！[n]もう終わりって言ったでしょ！",
-   "en": ""
+   "en": "Hey![n]I said we're done!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#116:0005",
    "speaker": "",
    "jp": "そこは関係ないわ！[n]早く手を離しなさいよ！",
-   "en": ""
+   "en": "That's got nothing to do with it![n]Let go already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#116:0012",
    "speaker": "",
    "jp": "うー！[n]早く終わらせてよ！",
-   "en": ""
+   "en": "Hnngh![n]Hurry up and finish!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#117:0005",
    "speaker": "",
    "jp": "ぐす……。[n]ひどいよ杉崎ぃ……。",
-   "en": ""
+   "en": "*sniff*...[n]You're so mean, Sugisakiii...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#117:0012",
    "speaker": "",
    "jp": "もう……いいかげんにしなさいよ！[n]杉崎になんか、頼まないよ！",
-   "en": ""
+   "en": "Geez... cut it out already![n]I'm never asking you, Sugisaki!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#117:0019",
    "speaker": "",
    "jp": "いやだって言ってるでしょ！[n]いいかげんにして！",
-   "en": ""
+   "en": "I told you I don't want that![n]Cut it out!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#118:0005",
    "speaker": "",
    "jp": "さいあくー。[n]頼んだことも、まともに出来ないんだ。",
-   "en": ""
+   "en": "Worst. Ever.[n]You can't even do what I ask properly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#118:0012",
    "speaker": "",
    "jp": "うぅぅぅ！[n]真面目にしないなら、あっちいってよ！",
-   "en": ""
+   "en": "Grrrr![n]If you won't take it seriously, go away!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#118:0019",
    "speaker": "",
    "jp": "ぐす……。[n]もうやめてって言ってるのに！",
-   "en": ""
+   "en": "*sniff*...[n]Even though I keep telling you to stop!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#700:0002",
    "speaker": "杉崎鍵",
    "jp": "会長、ジッとしていてください。[n]制服のサンプルを作りたいのに、[n]これじゃあサイズが測れません。",
-   "en": ""
+   "en": "President, please hold still.[n]I want to make a sample uniform,[n]but I can't take your measurements like this.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#700:0005",
    "speaker": "桜野くりむ",
    "jp": "じっとしてるよ？[n]ぷるぷるしてるのは、[n]私の意志じゃないもんっ！",
-   "en": ""
+   "en": "I am holding still![n]The jiggling isn't[n]of my own free will!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#700:0010",
    "speaker": "杉崎鍵",
    "jp": "（ちょ、いくら妄想でも、[n]　これは巨乳すぎだろう！）",
-   "en": ""
+   "en": "(Whoa, even for a daydream,[n]these boobs are way too big!)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#700:0013",
    "speaker": "桜野くりむ",
    "jp": "どうしたの？　杉崎。[n]はやくぅ。",
-   "en": ""
+   "en": "What's wrong, Sugisaki?[n]Hurry uuup.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#700:0016",
    "speaker": "杉崎鍵",
    "jp": "（……ゴクッ）",
-   "en": ""
+   "en": "(...*gulp*)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#700:0019",
    "speaker": "杉崎鍵",
    "jp": "（いや、これはこれで……）",
-   "en": ""
+   "en": "(No, this works in its own way...)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#700:0022",
    "speaker": "杉崎鍵",
    "jp": "（ロリ巨乳な会長、アリ！[n]　ぜんっぜんアリっ！）",
-   "en": ""
+   "en": "(A loli President with huge boobs: approved![n]TOTALLY approved!)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#700:0027",
    "speaker": "桜野くりむ",
    "jp": "ほら、はやくぅー。[n]ちゃーんと測ってね？",
-   "en": ""
+   "en": "Come on, hurry uuup.[n]Measure me pro-per-ly, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0007",
    "speaker": "",
    "jp": "だ、ダメっ！[n]や、やめてよっ！",
-   "en": ""
+   "en": "N-No![n]S-Stop it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0015",
    "speaker": "",
    "jp": "ひゃん！[n]や、やめてよ。",
-   "en": ""
+   "en": "Hyah![n]S-Stop it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0024",
    "speaker": "",
    "jp": "ひゃん！[n]ま、まってよ！",
-   "en": ""
+   "en": "Hyah![n]W-Wait!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0032",
    "speaker": "",
    "jp": "だ、ダメっ。[n]そんなことしちゃ！",
-   "en": ""
+   "en": "N-No.[n]You can't do that!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0040",
    "speaker": "",
    "jp": "はぅ！[n]やり過ぎだよ！",
-   "en": ""
+   "en": "Hauu![n]That's too much!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0053",
    "speaker": "",
    "jp": "んっ！[n]もうヤメっ！",
-   "en": ""
+   "en": "Nn![n]Stop already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0061",
    "speaker": "",
    "jp": "だ、ダメっ！[n]いやだよ。",
-   "en": ""
+   "en": "N-No![n]I don't want to.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0069",
    "speaker": "",
    "jp": "ひゃん！[n]ちょ、ちょっと！",
-   "en": ""
+   "en": "Hyah![n]H-Hey, wait!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0082",
    "speaker": "",
    "jp": "んっ！[n]やめてってば！",
-   "en": ""
+   "en": "Nn![n]I said stop!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0090",
    "speaker": "",
    "jp": "はぅ！[n]そうじゃなくて。",
-   "en": ""
+   "en": "Hauu![n]Not like that.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0098",
    "speaker": "",
    "jp": "んっ！[n]ダメだってば！",
-   "en": ""
+   "en": "Nn![n]I said no!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#890:0111",
    "speaker": "",
    "jp": "はぅ！[n]もう終わりっ！",
-   "en": ""
+   "en": "Hauu![n]That's it, we're done!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#891:0017",
    "speaker": "",
    "jp": "むきゃー！[n]うきゃきゃきゃきゃきゃー！",
-   "en": ""
+   "en": "Mukyaa![n]Ukyakyakyakyakyaa!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#891:0023",
    "speaker": "",
    "jp": "何してんのよ！[n]触るんじゃないわよ！",
-   "en": ""
+   "en": "What are you doing!?[n]Don't you touch me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#891:0029",
    "speaker": "",
    "jp": "いや！[n]もう触んないで！",
-   "en": ""
+   "en": "No![n]Don't touch me anymore!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#900:0005",
    "speaker": "",
    "jp": "ここも……測るの？",
-   "en": ""
+   "en": "You're... measuring here too?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#900:0012",
    "speaker": "",
    "jp": "にゃっ！？[n]大目に見ると思ったら大間違いよ？",
-   "en": ""
+   "en": "Nya!?[n]If you think I'll let it slide, you're dead wrong!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#900:0019",
    "speaker": "",
    "jp": "むきゃー！[n]もうちょっと気をつけてよ……。",
-   "en": ""
+   "en": "Mukyaa![n]Be a little more careful...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#901:0005",
    "speaker": "",
    "jp": "早く……、[n]早く測りなさいよぅ。",
-   "en": ""
+   "en": "Hurry...[n]Hurry up and measure!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#901:0012",
    "speaker": "",
    "jp": "ほらっ！[n]よそ見しないでさっさと測って！",
-   "en": ""
+   "en": "Come on![n]Stop looking away and measure already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#901:0019",
    "speaker": "",
    "jp": "なんで杉崎が[n]測ってるのかなぁ……。",
-   "en": ""
+   "en": "Why is Sugisaki the one[n]measuring me, anyway...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#902:0005",
    "speaker": "",
    "jp": "いやっ！[n]今のは絶対にわざとだよ！",
-   "en": ""
+   "en": "No![n]That was definitely on purpose!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#902:0012",
    "speaker": "",
    "jp": "ちょっとぉ……。[n]図に乗ってない？",
-   "en": ""
+   "en": "Hey, come on...[n]Aren't you getting full of yourself?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#903:0005",
    "speaker": "",
    "jp": "こらっ！[n]調子に乗りすぎよ、杉崎！",
-   "en": ""
+   "en": "Hey![n]You're getting way too cocky, Sugisaki!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#903:0012",
    "speaker": "",
    "jp": "ふざけないで！[n]それのどこが計測なのよ！？",
-   "en": ""
+   "en": "Don't mess around![n]How is that measuring!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#904:0005",
    "speaker": "",
    "jp": "……はぁ。[n]そんなとこ測る必要ないでしょ……。",
-   "en": ""
+   "en": "...Sigh.[n]There's no need to measure there...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#904:0012",
    "speaker": "",
    "jp": "真面目にやりなさい！[n]……まったく。",
-   "en": ""
+   "en": "Do it seriously![n]...Honestly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#904:0019",
    "speaker": "",
    "jp": "顔を見たら、何考えてるか[n]分かるんだからね？",
-   "en": ""
+   "en": "I can tell what you're thinking[n]just by looking at your face, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#905:0005",
    "speaker": "",
    "jp": "何してんのよ！[n]ぜったい測ってないわね！？",
-   "en": ""
+   "en": "What are you doing!?[n]You're definitely not measuring, are you!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#905:0012",
    "speaker": "",
    "jp": "んっ？[n]変なこと考えてるでしょ！",
-   "en": ""
+   "en": "Hm?[n]You're thinking something weird, aren't you!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#995:0005",
    "speaker": "",
    "jp": "ねぇ、はやくぅ。[n]ちゃんと測ってよぅ。",
-   "en": ""
+   "en": "Hey, hurry uuup.[n]Measure me properly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#995:0012",
    "speaker": "",
    "jp": "もうおわり？[n]まだ、測れてないんじゃないの？",
-   "en": ""
+   "en": "Done already?[n]You haven't finished measuring, have you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#998:0005",
    "speaker": "",
    "jp": "ちょ、調子にのりすぎ！[n]副会長失格！　あんたクビよ！",
-   "en": ""
+   "en": "Y-You're getting way too cocky![n]You're unfit to be vice president![n]You're fired!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript04#999:0006",
    "speaker": "",
    "jp": "えへへー、ちゃんと測れたよね？[n]ねえ、何センチだったぁ？",
-   "en": ""
+   "en": "Ehehe, you measured properly, right?[n]Hey, how many centimeters was it?",
+   "status": "done"
   }
  ]
 }

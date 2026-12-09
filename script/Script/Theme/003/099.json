@@ -5,145 +5,169 @@
    "id": "Theme/003/099:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Okay, gotta write the minutes.",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0023",
    "speaker": "杉崎鍵",
    "jp": "それにしても、[n]今日はすごく騒がしかったな……。[n]えーっと、ゲストは……。",
-   "en": ""
+   "en": "Man, today was[n]really noisy...[n]Let's see, the guests were...",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0026.c0",
    "kind": "choice",
    "jp": "宇宙巡",
-   "en": ""
+   "en": "Meguru Uchu",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0026.c1",
    "kind": "choice",
    "jp": "リリシアと善樹",
-   "en": ""
+   "en": "Lilicia and Zenki",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0026.c2",
    "kind": "choice",
    "jp": "真儀瑠先生",
-   "en": ""
+   "en": "Magiru-sensei",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0029",
    "speaker": "杉崎鍵",
    "jp": "まぁ、確かに巡なら、騒がしいよな。",
-   "en": ""
+   "en": "Well, sure, Meguru would be noisy.",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0038",
    "speaker": "杉崎鍵",
    "jp": "我ながら上手くまとめたよな。",
-   "en": ""
+   "en": "If I say so myself, I wrapped it up well.",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0044",
    "speaker": "杉崎鍵",
    "jp": "そういうことにしておこう。",
-   "en": ""
+   "en": "Let's just say that's how it went.",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0052",
    "speaker": "杉崎鍵",
    "jp": "こんな感じかな。[n]さてと、次は……。",
-   "en": ""
+   "en": "Something like this, I guess.[n]Now, next up...",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0055",
    "speaker": "杉崎鍵",
    "jp": "そういえば、真冬ちゃん、[n]今日はずっと、酷い状態だったな。[n]あれがＢＬの力というものか……。",
-   "en": ""
+   "en": "Come to think of it, Mafuyu-chan[n]was in an awful state all day.[n]So that's the power of BL...",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0058",
    "speaker": "杉崎鍵",
    "jp": "言っておくが、真冬ちゃんの脳内で[n]繰り広げられていることについては[n]言及しないからな？",
-   "en": ""
+   "en": "Just so we're clear, I won't be[n]mentioning what was playing out[n]inside Mafuyu-chan's head, okay?",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0061",
    "speaker": "杉崎鍵",
    "jp": "さてと……[n]真冬ちゃんについて、どう書こうかな。",
-   "en": ""
+   "en": "Now then...[n]how should I write up Mafuyu-chan?",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0064",
    "speaker": "杉崎鍵",
    "jp": "ありのまま書くと、人として、[n]まずそうな気もするけど……。",
-   "en": ""
+   "en": "Writing it as it was seems like[n]it'd be bad for her as a human being...",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0067.c0",
    "kind": "choice",
    "jp": "伏せて書く",
-   "en": ""
+   "en": "Keep it vague",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0067.c1",
    "kind": "choice",
    "jp": "さらに酷く書く",
-   "en": ""
+   "en": "Make it even worse",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0067.c2",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it happened",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0071",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんのことを思えば、[n]伏せないわけにはいかない！",
-   "en": ""
+   "en": "For Mafuyu-chan's sake,[n]I've got no choice but to keep it vague!",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0079",
    "speaker": "杉崎鍵",
    "jp": "これで、自重してくれないかな、[n]真冬ちゃん……。",
-   "en": ""
+   "en": "Maybe this'll get her to tone it[n]down a bit, Mafuyu-chan...",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0085",
    "speaker": "杉崎鍵",
    "jp": "よい子のみんなは、捏造なんて[n]ブラックなこと、しちゃダメだぞ！[n]ということで、ありのまま書くか。",
-   "en": ""
+   "en": "Good boys and girls, don't do shady[n]stuff like making things up![n]So I guess I'll write it as it was.",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0095",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]今日は早く終わったな。[n]さて、バイト、バイトっと……。",
-   "en": ""
+   "en": "Okay. Done![n]Finished early today.[n]Now, off to work, off to work...",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0100",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から夏休みか！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, summer break starts next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0107",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から修学旅行か！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, the school trip's next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0112.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Theme/003/099:0112.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

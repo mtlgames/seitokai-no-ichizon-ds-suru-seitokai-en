@@ -3622,522 +3622,626 @@
   {
    "id": "book03_voice:603",
    "jp": "会話36",
-   "en": ""
+   "en": "Conversation 36",
+   "status": "done"
   },
   {
    "id": "book03_voice:604",
    "jp": "会話37",
-   "en": ""
+   "en": "Conversation 37",
+   "status": "done"
   },
   {
    "id": "book03_voice:605",
    "jp": "会話38",
-   "en": ""
+   "en": "Conversation 38",
+   "status": "done"
   },
   {
    "id": "book03_voice:606",
    "jp": "会話39",
-   "en": ""
+   "en": "Conversation 39",
+   "status": "done"
   },
   {
    "id": "book03_voice:607",
    "jp": "会話40",
-   "en": ""
+   "en": "Conversation 40",
+   "status": "done"
   },
   {
    "id": "book03_voice:608",
    "jp": "タイトルコール",
-   "en": ""
+   "en": "Title Call",
+   "status": "done"
   },
   {
    "id": "book03_voice:609",
    "jp": "システム01",
-   "en": ""
+   "en": "System 01",
+   "status": "done"
   },
   {
    "id": "book03_voice:610",
    "jp": "システム02",
-   "en": ""
+   "en": "System 02",
+   "status": "done"
   },
   {
    "id": "book03_voice:611",
    "jp": "システム03",
-   "en": ""
+   "en": "System 03",
+   "status": "done"
   },
   {
    "id": "book03_voice:612",
    "jp": "システム04",
-   "en": ""
+   "en": "System 04",
+   "status": "done"
   },
   {
    "id": "book03_voice:613",
    "jp": "システム05",
-   "en": ""
+   "en": "System 05",
+   "status": "done"
   },
   {
    "id": "book03_voice:614",
    "jp": "システム06",
-   "en": ""
+   "en": "System 06",
+   "status": "done"
   },
   {
    "id": "book03_voice:615",
    "jp": "システム07",
-   "en": ""
+   "en": "System 07",
+   "status": "done"
   },
   {
    "id": "book03_voice:616",
    "jp": "システム08",
-   "en": ""
+   "en": "System 08",
+   "status": "done"
   },
   {
    "id": "book03_voice:617",
    "jp": "妄想ボイス01",
-   "en": ""
+   "en": "Daydream Voice 01",
+   "status": "done"
   },
   {
    "id": "book03_voice:618",
    "jp": "妄想ボイス02",
-   "en": ""
+   "en": "Daydream Voice 02",
+   "status": "done"
   },
   {
    "id": "book03_voice:619",
    "jp": "妄想ボイス03",
-   "en": ""
+   "en": "Daydream Voice 03",
+   "status": "done"
   },
   {
    "id": "book03_voice:620",
    "jp": "妄想ボイス04",
-   "en": ""
+   "en": "Daydream Voice 04",
+   "status": "done"
   },
   {
    "id": "book03_voice:621",
    "jp": "妄想ボイス05",
-   "en": ""
+   "en": "Daydream Voice 05",
+   "status": "done"
   },
   {
    "id": "book03_voice:622",
    "jp": "妄想ボイス06",
-   "en": ""
+   "en": "Daydream Voice 06",
+   "status": "done"
   },
   {
    "id": "book03_voice:623",
    "jp": "妄想ボイス07",
-   "en": ""
+   "en": "Daydream Voice 07",
+   "status": "done"
   },
   {
    "id": "book03_voice:624",
    "jp": "妄想ボイス08",
-   "en": ""
+   "en": "Daydream Voice 08",
+   "status": "done"
   },
   {
    "id": "book03_voice:625",
    "jp": "妄想ボイス09",
-   "en": ""
+   "en": "Daydream Voice 09",
+   "status": "done"
   },
   {
    "id": "book03_voice:626",
    "jp": "妄想ボイス10",
-   "en": ""
+   "en": "Daydream Voice 10",
+   "status": "done"
   },
   {
    "id": "book03_voice:627",
    "jp": "妄想ボイス11",
-   "en": ""
+   "en": "Daydream Voice 11",
+   "status": "done"
   },
   {
    "id": "book03_voice:628",
    "jp": "妄想ボイス12",
-   "en": ""
+   "en": "Daydream Voice 12",
+   "status": "done"
   },
   {
    "id": "book03_voice:629",
    "jp": "妄想ボイス13",
-   "en": ""
+   "en": "Daydream Voice 13",
+   "status": "done"
   },
   {
    "id": "book03_voice:630",
    "jp": "妄想ボイス14",
-   "en": ""
+   "en": "Daydream Voice 14",
+   "status": "done"
   },
   {
    "id": "book03_voice:631",
    "jp": "妄想ボイス15",
-   "en": ""
+   "en": "Daydream Voice 15",
+   "status": "done"
   },
   {
    "id": "book03_voice:632",
    "jp": "妄想ボイス16",
-   "en": ""
+   "en": "Daydream Voice 16",
+   "status": "done"
   },
   {
    "id": "book03_voice:633",
    "jp": "妄想ボイス17",
-   "en": ""
+   "en": "Daydream Voice 17",
+   "status": "done"
   },
   {
    "id": "book03_voice:634",
    "jp": "妄想ボイス18",
-   "en": ""
+   "en": "Daydream Voice 18",
+   "status": "done"
   },
   {
    "id": "book03_voice:635",
    "jp": "妄想ボイス19",
-   "en": ""
+   "en": "Daydream Voice 19",
+   "status": "done"
   },
   {
    "id": "book03_voice:636",
    "jp": "妄想ボイス20",
-   "en": ""
+   "en": "Daydream Voice 20",
+   "status": "done"
   },
   {
    "id": "book03_voice:637",
    "jp": "妄想ボイス21",
-   "en": ""
+   "en": "Daydream Voice 21",
+   "status": "done"
   },
   {
    "id": "book03_voice:638",
    "jp": "妄想ボイス22",
-   "en": ""
+   "en": "Daydream Voice 22",
+   "status": "done"
   },
   {
    "id": "book03_voice:639",
    "jp": "妄想ボイス23",
-   "en": ""
+   "en": "Daydream Voice 23",
+   "status": "done"
   },
   {
    "id": "book03_voice:640",
    "jp": "妄想ボイス24",
-   "en": ""
+   "en": "Daydream Voice 24",
+   "status": "done"
   },
   {
    "id": "book03_voice:641",
    "jp": "妄想ボイス25",
-   "en": ""
+   "en": "Daydream Voice 25",
+   "status": "done"
   },
   {
    "id": "book03_voice:642",
    "jp": "妄想ボイス26",
-   "en": ""
+   "en": "Daydream Voice 26",
+   "status": "done"
   },
   {
    "id": "book03_voice:643",
    "jp": "妄想ボイス27",
-   "en": ""
+   "en": "Daydream Voice 27",
+   "status": "done"
   },
   {
    "id": "book03_voice:644",
    "jp": "妄想ボイス28",
-   "en": ""
+   "en": "Daydream Voice 28",
+   "status": "done"
   },
   {
    "id": "book03_voice:645",
    "jp": "妄想ボイス29",
-   "en": ""
+   "en": "Daydream Voice 29",
+   "status": "done"
   },
   {
    "id": "book03_voice:646",
    "jp": "妄想ボイス30",
-   "en": ""
+   "en": "Daydream Voice 30",
+   "status": "done"
   },
   {
    "id": "book03_voice:647",
    "jp": "妄想ボイス31",
-   "en": ""
+   "en": "Daydream Voice 31",
+   "status": "done"
   },
   {
    "id": "book03_voice:648",
    "jp": "妄想ボイス32",
-   "en": ""
+   "en": "Daydream Voice 32",
+   "status": "done"
   },
   {
    "id": "book03_voice:649",
    "jp": "妄想ボイス33",
-   "en": ""
+   "en": "Daydream Voice 33",
+   "status": "done"
   },
   {
    "id": "book03_voice:650",
    "jp": "妄想ボイス34",
-   "en": ""
+   "en": "Daydream Voice 34",
+   "status": "done"
   },
   {
    "id": "book03_voice:651",
    "jp": "妄想ボイス35",
-   "en": ""
+   "en": "Daydream Voice 35",
+   "status": "done"
   },
   {
    "id": "book03_voice:652",
    "jp": "妄想ボイス36",
-   "en": ""
+   "en": "Daydream Voice 36",
+   "status": "done"
   },
   {
    "id": "book03_voice:653",
    "jp": "妄想ボイス37",
-   "en": ""
+   "en": "Daydream Voice 37",
+   "status": "done"
   },
   {
    "id": "book03_voice:654",
    "jp": "妄想ボイス38",
-   "en": ""
+   "en": "Daydream Voice 38",
+   "status": "done"
   },
   {
    "id": "book03_voice:655",
    "jp": "妄想ボイス39",
-   "en": ""
+   "en": "Daydream Voice 39",
+   "status": "done"
   },
   {
    "id": "book03_voice:656",
    "jp": "妄想ボイス40",
-   "en": ""
+   "en": "Daydream Voice 40",
+   "status": "done"
   },
   {
    "id": "book03_voice:657",
    "jp": "妄想ボイス41",
-   "en": ""
+   "en": "Daydream Voice 41",
+   "status": "done"
   },
   {
    "id": "book03_voice:658",
    "jp": "妄想ボイス42",
-   "en": ""
+   "en": "Daydream Voice 42",
+   "status": "done"
   },
   {
    "id": "book03_voice:659",
    "jp": "妄想ボイス43",
-   "en": ""
+   "en": "Daydream Voice 43",
+   "status": "done"
   },
   {
    "id": "book03_voice:660",
    "jp": "妄想ボイス44",
-   "en": ""
+   "en": "Daydream Voice 44",
+   "status": "done"
   },
   {
    "id": "book03_voice:661",
    "jp": "妄想ボイス45",
-   "en": ""
+   "en": "Daydream Voice 45",
+   "status": "done"
   },
   {
    "id": "book03_voice:662",
    "jp": "妄想ボイス46",
-   "en": ""
+   "en": "Daydream Voice 46",
+   "status": "done"
   },
   {
    "id": "book03_voice:663",
    "jp": "妄想ボイス47",
-   "en": ""
+   "en": "Daydream Voice 47",
+   "status": "done"
   },
   {
    "id": "book03_voice:664",
    "jp": "妄想ボイス48",
-   "en": ""
+   "en": "Daydream Voice 48",
+   "status": "done"
   },
   {
    "id": "book03_voice:665",
    "jp": "妄想ボイス49",
-   "en": ""
+   "en": "Daydream Voice 49",
+   "status": "done"
   },
   {
    "id": "book03_voice:666",
    "jp": "妄想ボイス50",
-   "en": ""
+   "en": "Daydream Voice 50",
+   "status": "done"
   },
   {
    "id": "book03_voice:667",
    "jp": "妄想ボイス51",
-   "en": ""
+   "en": "Daydream Voice 51",
+   "status": "done"
   },
   {
    "id": "book03_voice:668",
    "jp": "妄想ボイス52",
-   "en": ""
+   "en": "Daydream Voice 52",
+   "status": "done"
   },
   {
    "id": "book03_voice:669",
    "jp": "妄想ボイス53",
-   "en": ""
+   "en": "Daydream Voice 53",
+   "status": "done"
   },
   {
    "id": "book03_voice:670",
    "jp": "妄想ボイス54",
-   "en": ""
+   "en": "Daydream Voice 54",
+   "status": "done"
   },
   {
    "id": "book03_voice:671",
    "jp": "妄想ボイス55",
-   "en": ""
+   "en": "Daydream Voice 55",
+   "status": "done"
   },
   {
    "id": "book03_voice:672",
    "jp": "妄想ボイス56",
-   "en": ""
+   "en": "Daydream Voice 56",
+   "status": "done"
   },
   {
    "id": "book03_voice:673",
    "jp": "妄想ボイス57",
-   "en": ""
+   "en": "Daydream Voice 57",
+   "status": "done"
   },
   {
    "id": "book03_voice:674",
    "jp": "妄想ボイス58",
-   "en": ""
+   "en": "Daydream Voice 58",
+   "status": "done"
   },
   {
    "id": "book03_voice:675",
    "jp": "妄想ボイス59",
-   "en": ""
+   "en": "Daydream Voice 59",
+   "status": "done"
   },
   {
    "id": "book03_voice:676",
    "jp": "妄想ボイス60",
-   "en": ""
+   "en": "Daydream Voice 60",
+   "status": "done"
   },
   {
    "id": "book03_voice:677",
    "jp": "妄想ボイス61",
-   "en": ""
+   "en": "Daydream Voice 61",
+   "status": "done"
   },
   {
    "id": "book03_voice:678",
    "jp": "妄想ボイス62",
-   "en": ""
+   "en": "Daydream Voice 62",
+   "status": "done"
   },
   {
    "id": "book03_voice:679",
    "jp": "妄想ボイス63",
-   "en": ""
+   "en": "Daydream Voice 63",
+   "status": "done"
   },
   {
    "id": "book03_voice:680",
    "jp": "妄想ボイス64",
-   "en": ""
+   "en": "Daydream Voice 64",
+   "status": "done"
   },
   {
    "id": "book03_voice:681",
    "jp": "妄想ボイス65",
-   "en": ""
+   "en": "Daydream Voice 65",
+   "status": "done"
   },
   {
    "id": "book03_voice:682",
    "jp": "会話01",
-   "en": ""
+   "en": "Conversation 01",
+   "status": "done"
   },
   {
    "id": "book03_voice:683",
    "jp": "会話02",
-   "en": ""
+   "en": "Conversation 02",
+   "status": "done"
   },
   {
    "id": "book03_voice:684",
    "jp": "会話03",
-   "en": ""
+   "en": "Conversation 03",
+   "status": "done"
   },
   {
    "id": "book03_voice:685",
    "jp": "会話04",
-   "en": ""
+   "en": "Conversation 04",
+   "status": "done"
   },
   {
    "id": "book03_voice:686",
    "jp": "会話05",
-   "en": ""
+   "en": "Conversation 05",
+   "status": "done"
   },
   {
    "id": "book03_voice:687",
    "jp": "会話06",
-   "en": ""
+   "en": "Conversation 06",
+   "status": "done"
   },
   {
    "id": "book03_voice:688",
    "jp": "会話07",
-   "en": ""
+   "en": "Conversation 07",
+   "status": "done"
   },
   {
    "id": "book03_voice:689",
    "jp": "会話08",
-   "en": ""
+   "en": "Conversation 08",
+   "status": "done"
   },
   {
    "id": "book03_voice:690",
    "jp": "会話09",
-   "en": ""
+   "en": "Conversation 09",
+   "status": "done"
   },
   {
    "id": "book03_voice:691",
    "jp": "会話10",
-   "en": ""
+   "en": "Conversation 10",
+   "status": "done"
   },
   {
    "id": "book03_voice:692",
    "jp": "会話11",
-   "en": ""
+   "en": "Conversation 11",
+   "status": "done"
   },
   {
    "id": "book03_voice:693",
    "jp": "会話12",
-   "en": ""
+   "en": "Conversation 12",
+   "status": "done"
   },
   {
    "id": "book03_voice:694",
    "jp": "会話13",
-   "en": ""
+   "en": "Conversation 13",
+   "status": "done"
   },
   {
    "id": "book03_voice:695",
    "jp": "会話14",
-   "en": ""
+   "en": "Conversation 14",
+   "status": "done"
   },
   {
    "id": "book03_voice:696",
    "jp": "会話15",
-   "en": ""
+   "en": "Conversation 15",
+   "status": "done"
   },
   {
    "id": "book03_voice:697",
    "jp": "会話16",
-   "en": ""
+   "en": "Conversation 16",
+   "status": "done"
   },
   {
    "id": "book03_voice:698",
    "jp": "会話17",
-   "en": ""
+   "en": "Conversation 17",
+   "status": "done"
   },
   {
    "id": "book03_voice:699",
    "jp": "会話18",
-   "en": ""
+   "en": "Conversation 18",
+   "status": "done"
   },
   {
    "id": "book03_voice:700",
    "jp": "会話19",
-   "en": ""
+   "en": "Conversation 19",
+   "status": "done"
   },
   {
    "id": "book03_voice:701",
    "jp": "会話20",
-   "en": ""
+   "en": "Conversation 20",
+   "status": "done"
   },
   {
    "id": "book03_voice:702",
    "jp": "会話21",
-   "en": ""
+   "en": "Conversation 21",
+   "status": "done"
   },
   {
    "id": "book03_voice:703",
    "jp": "会話22",
-   "en": ""
+   "en": "Conversation 22",
+   "status": "done"
   },
   {
    "id": "book03_voice:704",
    "jp": "会話23",
-   "en": ""
+   "en": "Conversation 23",
+   "status": "done"
   },
   {
    "id": "book03_voice:705",
    "jp": "会話24",
-   "en": ""
+   "en": "Conversation 24",
+   "status": "done"
   },
   {
    "id": "book03_voice:706",
    "jp": "会話25",
-   "en": ""
+   "en": "Conversation 25",
+   "status": "done"
   }
  ]
 }

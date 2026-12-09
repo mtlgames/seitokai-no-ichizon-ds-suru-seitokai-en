@@ -56,7 +56,7 @@ be in the English; spellings in the Avoid column fail. Terms match whole kanji/k
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 碧陽学園 | Hekiyou Academy | | the school | Hekiyo |
-| 生徒会室 | student council room | | | |
+| 生徒会室 | student council room / council room | | "council room" only where the full term can't fit (Book scene list, 96 px: D11); dialogue uses the full term | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |

@@ -5,829 +5,967 @@
    "id": "Trial/PackScript08#0:0005",
    "speaker": "",
    "jp": "うふふ。キー君。[n]はやくみつけてね？",
-   "en": ""
+   "en": "Ufufu. Key-kun.[n]Find it soon, hm?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#0:0012",
    "speaker": "",
    "jp": "うふふ。緊張しているのね。[n]遠慮しないで、早く探して…。",
-   "en": ""
+   "en": "Ufufu. You're nervous, aren't you?[n]Don't hold back, hurry and search...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#0:0019",
    "speaker": "",
    "jp": "あら。そこが気になるのね。[n]でも、そこにあるかしら？",
-   "en": ""
+   "en": "My. So that spot interests you.[n]But will it be there, I wonder?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#1:0005",
    "speaker": "",
    "jp": "！？　もう…。[n]そこはダメよ。いい？",
-   "en": ""
+   "en": "!? Honestly...[n]Not there. All right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#1:0012",
    "speaker": "",
    "jp": "…！？　そこは違うわ。[n]他のところを探して。",
-   "en": ""
+   "en": "...!? That's not it.[n]Look somewhere else.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#1:0019",
    "speaker": "",
    "jp": "そこには、なにもないの。[n]だから、違うところを探して。",
-   "en": ""
+   "en": "There's nothing there.[n]So look somewhere else.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#2:0005",
    "speaker": "",
    "jp": "だ、ダメよ……。[n]そこは触っちゃ…ダメだからねっ！",
-   "en": ""
+   "en": "N-no......[n]You're not... allowed to touch there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#2:0012",
    "speaker": "",
    "jp": "！？　も、もう…。[n]ちゃ、ちゃんと探してちょうだい…。",
-   "en": ""
+   "en": "!? R-really...[n]S-search properly, please...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#2:0019",
    "speaker": "",
    "jp": "……っ！？　なにかしら、[n]この感じ…。",
-   "en": ""
+   "en": "......!? What is[n]this feeling...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#3:0005",
    "speaker": "",
    "jp": "はやくみつけてね？[n]でないと…お仕置きしちゃうわよ？",
-   "en": ""
+   "en": "Find it soon, hm?[n]Or else... I'll have to punish you.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#3:0012",
    "speaker": "",
    "jp": "うふふ。みつかるかしら？[n]キー君、落ち着いて…ね…？",
-   "en": ""
+   "en": "Ufufu. Will you find it?[n]Calm down, Key-kun... all right...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#3:0019",
    "speaker": "",
    "jp": "大胆ね……？　でも、もう少し[n]優しくしてくれると、嬉しいわ。",
-   "en": ""
+   "en": "Bold, aren't you......? But I'd be happy[n]if you were a little gentler.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#4:0005",
    "speaker": "",
    "jp": "！？　そこには、なにもないわ。[n]他を探して。",
-   "en": ""
+   "en": "!? There's nothing there.[n]Look elsewhere.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#4:0012",
    "speaker": "",
    "jp": "…っ！？[n]そういう探し方はダメよ、キー君。",
-   "en": ""
+   "en": "...!?[n]That's no way to search, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#4:0019",
    "speaker": "",
    "jp": "そこが気になるのかしら？[n]うふふ。いいのよ。早くみつけて。",
-   "en": ""
+   "en": "Does that spot interest you?[n]Ufufu. It's fine. Find it soon.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#5:0005",
    "speaker": "",
    "jp": "だ、ダメよ……。キー君…。[n]そこは、もういいから…！",
-   "en": ""
+   "en": "N-no...... Key-kun...[n]That spot, that's enough...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#5:0012",
    "speaker": "",
    "jp": "…っ！？　キ、キー君…。[n]そ、そこじゃないわ……。",
-   "en": ""
+   "en": "...!? K-Key-kun...[n]Th-that's not where it is......",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#5:0019",
    "speaker": "",
    "jp": "！？　そこにはないでしょ？[n]同じとこばかりじゃダメよ。",
-   "en": ""
+   "en": "!? It's not there, is it?[n]Don't keep searching the same spot.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#6:0005",
    "speaker": "",
    "jp": "あら。髪が気になるのかしら？[n]それとも、邪魔なのかしら？",
-   "en": ""
+   "en": "My. Curious about my hair?[n]Or is it in your way?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#6:0012",
    "speaker": "",
    "jp": "あら。そんなに髪が気になるなら[n]じっくり調べたら？",
-   "en": ""
+   "en": "My. If my hair interests you so much,[n]why not examine it closely?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#6:0019",
    "speaker": "",
    "jp": "髪を探して、みつかるかしら？[n]うふふ。無理そうねぇ…？",
-   "en": ""
+   "en": "Will searching my hair find it?[n]Ufufu. Seems unlikely...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#7:0005",
    "speaker": "",
    "jp": "なーに？[n]髪を調べたって、見つからないわよ？",
-   "en": ""
+   "en": "Hmm?[n]Examining my hair won't find it, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#7:0012",
    "speaker": "",
    "jp": "んっ……。髪を調べて[n]キー君は、どうしたいのかしら？",
-   "en": ""
+   "en": "Nn...... What is it you want,[n]examining my hair, Key-kun?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#7:0019",
    "speaker": "",
    "jp": "大胆ね…？　でも、時間の無駄[n]じゃないかしら？　うふふ…。",
-   "en": ""
+   "en": "Bold, aren't you...? But isn't that[n]a waste of time? Ufufu...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#8:0005",
    "speaker": "",
    "jp": "うふふ。私の顔が気になるの？[n]でも、そこには、なにもないわ？",
-   "en": ""
+   "en": "Ufufu. Curious about my face?[n]But there's nothing there, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#8:0012",
    "speaker": "",
    "jp": "きゃっ！　びっくりしたわ…。[n]ほぉら、真面目に探す。",
-   "en": ""
+   "en": "Eek! You startled me...[n]Come on, search properly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#8:0019",
    "speaker": "",
    "jp": "こらっ！[n]顔は関係ないでしょ？",
-   "en": ""
+   "en": "Hey![n]My face has nothing to do with it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#9:0005",
    "speaker": "",
    "jp": "さぼってないで、早く探して？",
-   "en": ""
+   "en": "Stop slacking and search, would you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#9:0012",
    "speaker": "",
    "jp": "こういうことしても[n]見つからないわよ？",
-   "en": ""
+   "en": "Doing this kind of thing[n]won't find it, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#9:0019",
    "speaker": "",
    "jp": "優しくしてくれるのは嬉しい[n]けど、真面目に探してちょうだいね？",
-   "en": ""
+   "en": "I'm happy you're being gentle,[n]but do search properly, won't you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#10:0005",
    "speaker": "",
    "jp": "あら。私のメガネが気になるのかしら？[n]うふふ。じっくり見てもいいのよ？",
-   "en": ""
+   "en": "My. Curious about my glasses?[n]Ufufu. You may take a good look.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#10:0012",
    "speaker": "",
    "jp": "あら。メガネのズレを[n]直してくれたのね。ありがとう。",
-   "en": ""
+   "en": "My. You straightened[n]my glasses for me. Thank you.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#10:0019",
    "speaker": "",
    "jp": "早くみつけてね？　キー君なら、[n]やってくれるって思っているわ。",
-   "en": ""
+   "en": "Find it soon, hm? I'm sure[n]you can do it, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#11:0005",
    "speaker": "",
    "jp": "そんなに見つめちゃダメよ？[n]ふふ。早く探してちょうだい。",
-   "en": ""
+   "en": "Don't stare so much, all right?[n]Fufu. Hurry and search, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#11:0012",
    "speaker": "",
    "jp": "メガネがズレちゃうわ。[n]早く携帯を探して。",
-   "en": ""
+   "en": "You'll knock my glasses crooked.[n]Hurry and find my phone.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#11:0019",
    "speaker": "",
    "jp": "なーに？　私の顔に[n]なにかついているかしら？",
-   "en": ""
+   "en": "Hmm? Is there something[n]on my face?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#14:0005",
    "speaker": "",
    "jp": "ふふふ…。そこは口よ？",
-   "en": ""
+   "en": "Fufufu... That's my mouth, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#14:0012",
    "speaker": "",
    "jp": "なーに？　調べるだけじゃ物足りないの[n]かしら…？　ふふ、冗談よ。",
-   "en": ""
+   "en": "Hmm? Is just examining not enough[n]for you...? Fufu, just kidding.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#14:0019",
    "speaker": "",
    "jp": "！？　いきなり……。[n]キー君？",
-   "en": ""
+   "en": "!? All of a sudden......[n]Key-kun?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#15:0005",
    "speaker": "",
    "jp": "あらあら。どうしたのかしら？[n]そこからはなにも出ないわよ？",
-   "en": ""
+   "en": "My, my. What's the matter?[n]Nothing's going to come out of there.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#15:0012",
    "speaker": "",
    "jp": "キー君、早くみつけてね？　早く[n]みつけてくれたら、ご褒美あげるわ？",
-   "en": ""
+   "en": "Key-kun, find it soon, hm? If you find[n]it quickly, I'll give you a reward.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#15:0019",
    "speaker": "",
    "jp": "どうしたの？[n]ふふふ…。飽きてしまったのかしら？",
-   "en": ""
+   "en": "What's the matter?[n]Fufufu... Have you gotten bored?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#16:0005",
    "speaker": "",
    "jp": "なーに？　スカートは、[n]関係ないわよ？",
-   "en": ""
+   "en": "Hmm? My skirt has[n]nothing to do with it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#16:0012",
    "speaker": "",
    "jp": "きゃっ！　そこにはなにもないわよ？[n]なにをしようとしてるのかしら？",
-   "en": ""
+   "en": "Eek! There's nothing there, you know?[n]What are you trying to do?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#16:0019",
    "speaker": "",
    "jp": "あらあら。変なことを[n]考えてるんじゃないでしょうね？",
-   "en": ""
+   "en": "My, my. You're not thinking[n]anything strange, are you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#17:0005",
    "speaker": "",
    "jp": "こ、こら！　[n]ひっぱっちゃダメよ。もう…。",
-   "en": ""
+   "en": "H-hey![n]No tugging. Honestly...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#17:0012",
    "speaker": "",
    "jp": "大胆ね…？　でも、キー君。[n]ダメよ。わかってるわね？",
-   "en": ""
+   "en": "Bold, aren't you...? But, Key-kun.[n]No. You understand, don't you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#17:0019",
    "speaker": "",
    "jp": "もう…。そんなことしていないで、[n]早くみつけてね？",
-   "en": ""
+   "en": "Honestly... Instead of doing that,[n]find it soon, hm?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#18:0005",
    "speaker": "",
    "jp": "うふふ。どうしたのかしら？[n]顔が赤くない？",
-   "en": ""
+   "en": "Ufufu. What's the matter?[n]Isn't your face a little red?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#18:0012",
    "speaker": "",
    "jp": "なーに？　手を握りたいのかしら？[n]うふふ…。それはあとで…ね…？",
-   "en": ""
+   "en": "Hmm? Do you want to hold my hand?[n]Ufufu... That comes later... hm...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#18:0019",
    "speaker": "",
    "jp": "あらあら。そこを探したって、[n]みつからないわ？",
-   "en": ""
+   "en": "My, my. Searching there[n]won't find it, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#19:0005",
    "speaker": "",
    "jp": "手を握りたいの？[n]携帯をみつけるのが先でしょ？",
-   "en": ""
+   "en": "You want to hold my hand?[n]Finding my phone comes first, doesn't it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#19:0012",
    "speaker": "",
    "jp": "悪くないわね。でも、手には持って[n]いないわ？　他をあたってちょうだい。",
-   "en": ""
+   "en": "Not bad. But I'm not holding it in[n]my hand. Try somewhere else, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#19:0019",
    "speaker": "",
    "jp": "こら……！[n]早く携帯をみつけて？",
-   "en": ""
+   "en": "Hey......![n]Hurry and find my phone, would you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#20:0005",
    "speaker": "",
    "jp": "そこには、挟まっていないわ。[n]見てわかるでしょう？",
-   "en": ""
+   "en": "It isn't tucked in there.[n]You can see that, can't you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#20:0012",
    "speaker": "",
    "jp": "あら。持ってくれるのかしら？[n]でも、今は携帯のほうをお願い。",
-   "en": ""
+   "en": "My. Will you carry these for me?[n]But right now, the phone, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#20:0019",
    "speaker": "",
    "jp": "こら！　ファイルが落ちちゃう！[n]やめてちょうだい。",
-   "en": ""
+   "en": "Hey! I'll drop the files![n]Stop it, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#100:0005",
    "speaker": "",
    "jp": "なにをしてるか、[n]自分で分かってるのかしら？",
-   "en": ""
+   "en": "Do you even know[n]what you're doing?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#100:0012",
    "speaker": "",
    "jp": "……髪は女の命って知らないのかしら？[n]キー君に話しても無駄ね…。",
-   "en": ""
+   "en": "......Don't you know hair is a woman's life?[n]It's pointless telling you, Key-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#100:0019",
    "speaker": "",
    "jp": "なにをどうしたいのか[n]まったく、わからないわ…。",
-   "en": ""
+   "en": "I have no idea at all[n]what you're trying to do...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#101:0005",
    "speaker": "",
    "jp": "やめてくれるかしら？[n]ひっぱらないでちょうだい。",
-   "en": ""
+   "en": "Would you stop?[n]Don't pull, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#101:0012",
    "speaker": "",
    "jp": "…無駄な時間をすごしたくないの。[n]この意味、わかるわよね？",
-   "en": ""
+   "en": "...I don't want to waste my time.[n]You understand what I mean, don't you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#101:0019",
    "speaker": "",
    "jp": "いつまでやっているつもりかしら？[n]早く他のところを探してちょうだい。",
-   "en": ""
+   "en": "How long do you intend to keep this up?[n]Hurry and search somewhere else, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#102:0005",
    "speaker": "",
    "jp": "怒るわよ？[n]これ以上やるつもりなら…。",
-   "en": ""
+   "en": "I'll get angry, you know?[n]If you intend to go any further...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#102:0012",
    "speaker": "",
    "jp": "…キー君、[n]いいかげんにしてちょうだい…。",
-   "en": ""
+   "en": "...Key-kun,[n]that's quite enough, please...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#102:0019",
    "speaker": "",
    "jp": "頼まれてることが、[n]わかっていないのかしら……？",
-   "en": ""
+   "en": "Don't you understand[n]what you were asked to do......?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#103:0005",
    "speaker": "",
    "jp": "……私も我慢の限界。[n]キー君、本気で怒るわよ？",
-   "en": ""
+   "en": "......My patience is at its limit too.[n]Key-kun, I'll really get angry.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#103:0012",
    "speaker": "",
    "jp": "あのねぇ……！　やめてって[n]言っているのが、わからないのかしら？",
-   "en": ""
+   "en": "Look......! Don't you understand[n]when I tell you to stop?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#103:0019",
    "speaker": "",
    "jp": "…ガッカリね。こういうことするなんて[n]本当、ガッカリ。",
-   "en": ""
+   "en": "...How disappointing. Doing this sort[n]of thing... Truly disappointing.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#104:0005",
    "speaker": "",
    "jp": "ダメよ。今、手が離せないの。[n]早く探してちょうだい。",
-   "en": ""
+   "en": "No. My hands are full right now.[n]Hurry and search, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#104:0012",
    "speaker": "",
    "jp": "残念だわ。キー君がそんな男[n]だったなんて。",
-   "en": ""
+   "en": "What a pity. To think you were[n]that kind of man, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#104:0019",
    "speaker": "",
    "jp": "ほらっ！[n]そこは関係ないっ！",
-   "en": ""
+   "en": "Hey![n]That has nothing to do with it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#105:0005",
    "speaker": "",
    "jp": "…はぁ。キー君、[n]いいかげんにして。",
-   "en": ""
+   "en": "...Sigh. Key-kun,[n]that's enough.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#105:0012",
    "speaker": "",
    "jp": "サイテー。どこを触ろうとしてるか[n]わかってるわよね？",
-   "en": ""
+   "en": "The worst. You do know where[n]you're trying to touch, don't you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#105:0019",
    "speaker": "",
    "jp": "調子に乗らない！　そこを調べてもなに[n]もないことは、わかっているでしょう！",
-   "en": ""
+   "en": "Don't get carried away! You know full[n]well there's nothing there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#106:0005",
    "speaker": "",
    "jp": "ふーん、結局そうなんだ……。[n]サイテーよ？",
-   "en": ""
+   "en": "Hmm, so it comes to that in the end......[n]That's low, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#106:0012",
    "speaker": "",
    "jp": "サイテー。[n]もう許さないわよ？",
-   "en": ""
+   "en": "The worst.[n]Now I won't forgive you, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#106:0019",
    "speaker": "",
    "jp": "調子に乗らない！[n]もういいわ。ガッカリ……。",
-   "en": ""
+   "en": "Don't get carried away![n]That's enough. How disappointing......",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#107:0005",
    "speaker": "",
    "jp": "ダメよ。なにを調子に乗ってるの？[n]もう探さなくてもいいわよ。",
-   "en": ""
+   "en": "No. Why are you getting carried away?[n]You needn't search anymore.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#107:0012",
    "speaker": "",
    "jp": "…そういうことする人、嫌いよ。[n]さぁ、もう終わりよ。",
-   "en": ""
+   "en": "...I dislike people who do that.[n]Now, that's the end.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#107:0019",
    "speaker": "",
    "jp": "もういいでしょ？[n]これ以上、探す必要はないわ。",
-   "en": ""
+   "en": "That's enough, isn't it?[n]There's no need to search any more.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#108:0005",
    "speaker": "",
    "jp": "…はぁ。そんなことが楽しいの？[n]サイテーよ。",
-   "en": ""
+   "en": "...Sigh. Is that fun for you?[n]That's low.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#108:0012",
    "speaker": "",
    "jp": "…キー君、もう終わり。[n]いつまでやっているつもりかしら？",
-   "en": ""
+   "en": "...Key-kun, that's it.[n]How long do you plan to keep this up?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#108:0019",
    "speaker": "",
    "jp": "怒るわよ？[n]もう終わり！",
-   "en": ""
+   "en": "I'll get angry, you know?[n]That's it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#109:0005",
    "speaker": "",
    "jp": "あのねぇ……！　いつまでやってるの？[n]やめてちょうだい。",
-   "en": ""
+   "en": "Look......! How long will you keep this up?[n]Stop it, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#109:0012",
    "speaker": "",
    "jp": "残念だわ。期待はずれもいいところ。[n]今度から、別の人にお願いするわ。",
-   "en": ""
+   "en": "What a pity. What a total letdown.[n]From now on, I'll ask someone else.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#109:0019",
    "speaker": "",
    "jp": "この程度のことも[n]満足にできないなんて…。",
-   "en": ""
+   "en": "Can't even manage[n]something this simple...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#110:0005",
    "speaker": "",
    "jp": "ダメよ。そんなことしてほしいって、[n]私、言ってないでしょ？",
-   "en": ""
+   "en": "No. I never said[n]I wanted you to do that, did I?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#110:0012",
    "speaker": "",
    "jp": "そんなことしていいなんて、[n]一言も言っていないわよ？",
-   "en": ""
+   "en": "I never said a single word[n]about you doing that, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#110:0019",
    "speaker": "",
    "jp": "キー君が真面目に探す気がないって、[n]わかったわ。",
-   "en": ""
+   "en": "Now I know you have no intention[n]of searching seriously, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#111:0005",
    "speaker": "",
    "jp": "もう終わり。[n]今すぐ、やめてちょうだい。",
-   "en": ""
+   "en": "That's it.[n]Stop this right now, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#111:0012",
    "speaker": "",
    "jp": "これ以上やるなら、[n]それ相応の覚悟をしておきなさい。",
-   "en": ""
+   "en": "If you go any further,[n]be prepared for the consequences.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#111:0019",
    "speaker": "",
    "jp": "いい加減やめてちょうだい。[n]そろそろ、本気で怒るわよ？",
-   "en": ""
+   "en": "That's quite enough, please stop.[n]I'm about to get really angry.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#112:0005",
    "speaker": "",
    "jp": "あのねぇ……！　いい加減にしなさい。[n]どうしてそういうことばかりするの？",
-   "en": ""
+   "en": "Look......! That's quite enough.[n]Why do you only ever do this sort of thing?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#112:0012",
    "speaker": "",
    "jp": "キー君に頼んだのが[n]間違いだったようね…。",
-   "en": ""
+   "en": "It seems asking you was[n]a mistake, Key-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#112:0019",
    "speaker": "",
    "jp": "サイテーだわ……。[n]近寄らないでちょうだい。",
-   "en": ""
+   "en": "That's low......[n]Don't come near me.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#700:0000",
    "speaker": "杉崎鍵",
    "jp": "（ここはとあるオフィス……。[n]　俺は上司の知弦さんと共に、[n]　今日も目まぐるしく働く！）",
-   "en": ""
+   "en": "(This is an office somewhere...[n]Alongside my boss, Chizuru-san,[n]I work at a dizzying pace again today!)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#700:0004",
    "speaker": "杉崎鍵",
    "jp": "あ、知弦主任。[n]携帯電話が鳴ってますよ。",
-   "en": ""
+   "en": "Ah, Chief Chizuru.[n]Your cell phone is ringing.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#700:0007",
    "speaker": "紅葉知弦",
    "jp": "あら、ほんと……。",
-   "en": ""
+   "en": "Oh, so it is......",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#700:0010",
    "speaker": "紅葉知弦",
    "jp": "キー君。私、手が塞がってるの。[n]取ってくれる？",
-   "en": ""
+   "en": "Key-kun. My hands are full.[n]Would you get it for me?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#700:0013",
    "speaker": "杉崎鍵",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#700:0016",
    "speaker": "紅葉知弦",
    "jp": "一発で携帯を見つけられたら……。",
-   "en": ""
+   "en": "If you can find my phone on the first try......",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#700:0019",
    "speaker": "杉崎鍵",
    "jp": "見つけられたら！？",
-   "en": ""
+   "en": "If I can find it!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#700:0022",
    "speaker": "紅葉知弦",
    "jp": "いいこと、あるかもΩ",
-   "en": ""
+   "en": "Something nice might happenΩ",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#700:0025",
    "speaker": "杉崎鍵",
    "jp": "わっかりましたーー！！[n]お任せください！！！",
-   "en": ""
+   "en": "Understooood!![n]Leave it to me!!!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#700:0030",
    "speaker": "紅葉知弦",
    "jp": "一発で見つけられたら……。[n]どうなるのかしらね？　うふふ……。",
-   "en": ""
+   "en": "If you find it on the first try......[n]what will happen, I wonder? Ufufu......",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0007",
    "speaker": "",
    "jp": "だ、ダメよ。",
-   "en": ""
+   "en": "N-no.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0015",
    "speaker": "",
    "jp": "んっ！[n]そこにあるわけないでしょ？",
-   "en": ""
+   "en": "Nn![n]It couldn't possibly be there, could it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0024",
    "speaker": "",
    "jp": "ああっ。[n]遊んでるんじゃない？",
-   "en": ""
+   "en": "Ahh.[n]Aren't you just playing around?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0032",
    "speaker": "",
    "jp": "んっ！[n]ちゃんと探してるの？",
-   "en": ""
+   "en": "Nn![n]Are you searching properly?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0040",
    "speaker": "",
    "jp": "だ、ダメよ。[n]いつまでやってるの？",
-   "en": ""
+   "en": "N-no.[n]How long will you keep this up?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0053",
    "speaker": "",
    "jp": "ああっ。[n]そんなこと頼んでないわよ？",
-   "en": ""
+   "en": "Ahh.[n]I didn't ask for that, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0061",
    "speaker": "",
    "jp": "だ、ダメよ。[n]もうやめにするわよ？",
-   "en": ""
+   "en": "N-no.[n]I'm going to call it quits, all right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0069",
    "speaker": "",
    "jp": "んっ！[n]別のこと考えてない？",
-   "en": ""
+   "en": "Nn![n]Aren't you thinking about something else?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0082",
    "speaker": "",
    "jp": "ああっ。[n]やめなさいってば！",
-   "en": ""
+   "en": "Ahh.[n]I said stop it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0090",
    "speaker": "",
    "jp": "だ、ダメよ。[n]あとでおしおきよ？",
-   "en": ""
+   "en": "N-no.[n]You'll be punished later, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0098",
    "speaker": "",
    "jp": "んっ！[n]もう終わりにするわよ？",
-   "en": ""
+   "en": "Nn![n]I'm going to end this, all right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#890:0111",
    "speaker": "",
    "jp": "ああっ。[n]もう終わりよ？",
-   "en": ""
+   "en": "Ahh.[n]That's the end, all right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#891:0017",
    "speaker": "",
    "jp": "あのねぇ……！[n]ホントに、いい加減にしてちょうだい！",
-   "en": ""
+   "en": "Look......![n]Really, that's quite enough!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#891:0023",
    "speaker": "",
    "jp": "サイテー。幻滅だわ。[n]もうやめてちょうだい。",
-   "en": ""
+   "en": "The worst. I'm disillusioned.[n]Stop it, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#891:0029",
    "speaker": "",
    "jp": "キー君、なにをしているの！[n]いい加減にしないと、お仕置きよ？",
-   "en": ""
+   "en": "Key-kun, what are you doing![n]Stop it now, or it's punishment time.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#900:0005",
    "speaker": "",
    "jp": "ダメよ。やめて。[n]ほら、さっさと手を離す。",
-   "en": ""
+   "en": "No. Stop.[n]Come on, hands off, quickly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#900:0012",
    "speaker": "",
    "jp": "ふーん、そういうことするんだ……。[n]はぁ…。言っても無駄なのかしら…。",
-   "en": ""
+   "en": "Hmm, so that's what you do......[n]Sigh... Is telling you pointless...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#900:0019",
    "speaker": "",
    "jp": "もうダメよ？[n]言っても分からないのかしら？",
-   "en": ""
+   "en": "No more, all right?[n]Can't you understand when I tell you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#901:0005",
    "speaker": "",
    "jp": "探す気がないならもう終わり！[n]もちろん、わかっているわよね？",
-   "en": ""
+   "en": "If you won't search, then we're done![n]You understand that, of course?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#901:0012",
    "speaker": "",
    "jp": "調子に乗らない！[n]いつまでやってるのよ。",
-   "en": ""
+   "en": "Don't get carried away![n]How long will you keep this up?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#901:0019",
    "speaker": "",
    "jp": "キー君、ちゃんと探す気は[n]ないのかしら？",
-   "en": ""
+   "en": "Key-kun, don't you intend[n]to search properly?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#902:0005",
    "speaker": "",
    "jp": "こらっ！[n]なにしようとしてるの？",
-   "en": ""
+   "en": "Hey![n]What are you trying to do?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#902:0012",
    "speaker": "",
    "jp": "私を怒らせたいのかしら？[n]キー君……。",
-   "en": ""
+   "en": "Do you want to make me angry?[n]Key-kun......",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#902:0019",
    "speaker": "",
    "jp": "ん！？　なにをするつもり？[n]そんなとこに携帯はないわよ？",
-   "en": ""
+   "en": "Nn!? What are you up to?[n]My phone isn't in a place like that.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#903:0005",
    "speaker": "",
    "jp": "ダメよ……。[n]そこには、なにもないもの…。",
-   "en": ""
+   "en": "No......[n]There's nothing there...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#903:0012",
    "speaker": "",
    "jp": "！？　そこにあるわけないでしょ。[n]ちゃんと探して…。",
-   "en": ""
+   "en": "!? It couldn't possibly be there.[n]Search properly...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#903:0019",
    "speaker": "",
    "jp": "そこにないのは分かってるでしょ？[n]探すのは携帯よ？",
-   "en": ""
+   "en": "You know it isn't there, don't you?[n]It's my phone you're looking for.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#995:0005",
    "speaker": "",
    "jp": "早くしなさい？[n]私を待たせるつもり？",
-   "en": ""
+   "en": "Hurry up, would you?[n]Do you intend to keep me waiting?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#995:0012",
    "speaker": "",
    "jp": "もうお終いかしら？[n]まだ見つかっていないわよ？",
-   "en": ""
+   "en": "Finished already?[n]You haven't found it yet, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#995:0019",
    "speaker": "",
    "jp": "どうしたの？[n]手がとまっているわよ？",
-   "en": ""
+   "en": "What's the matter?[n]Your hands have stopped.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#998:0005",
    "speaker": "",
    "jp": "キミはもうちょっと出来る子だと[n]思っていたのに……。",
-   "en": ""
+   "en": "And here I thought you were a bit[n]more capable than this......",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript08#999:0006",
    "speaker": "",
    "jp": "ありがとう、助かったわ。[n]……ご褒美はもう充分よね？",
-   "en": ""
+   "en": "Thank you, you saved me.[n]......You've had enough of a reward, hm?",
+   "status": "done"
   }
  ]
 }

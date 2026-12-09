@@ -5,799 +5,932 @@
    "id": "Trial/PackScript01#0:0005",
    "speaker": "",
    "jp": "な、なによ……。[n]あんまり、み、見ないでよ……。",
-   "en": ""
+   "en": "Wh-what?[n]D-don't look at me so much...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#0:0012",
    "speaker": "",
    "jp": "は、恥ずかしいから[n]もう見ちゃダメ！",
-   "en": ""
+   "en": "I-it's embarrassing,[n]so no more looking!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#0:0019",
    "speaker": "",
    "jp": "は、早く塗ってよね。",
-   "en": ""
+   "en": "H-hurry up and put it on.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#1:0005",
    "speaker": "",
    "jp": "そうそう、そんな感じ。[n]そこはそっとやってね。",
-   "en": ""
+   "en": "Yeah, yeah, like that.[n]Be gentle there, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#1:0012",
    "speaker": "",
    "jp": "ひゃん！[n]も、もうちょっと丁寧に塗ってね？",
-   "en": ""
+   "en": "Hyan![n]P-put it on a bit more carefully, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#1:0019",
    "speaker": "",
    "jp": "くすぐったくなっちゃうから、[n]そーっと塗ってね？",
-   "en": ""
+   "en": "It'll start to tickle,[n]so rub it on gently, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#2:0005",
    "speaker": "",
    "jp": "そ、そんな塗り方したら、[n]くすぐったいよぉ！",
-   "en": ""
+   "en": "I-if you rub it on like that,[n]it tickles!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#2:0012",
    "speaker": "",
    "jp": "こ、こら！[n]くすぐったいから、もっと丁寧に！",
-   "en": ""
+   "en": "H-hey![n]It tickles, be more careful!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#2:0019",
    "speaker": "",
    "jp": "そ、そんなに乱暴にしちゃダメだって！[n]あ、あははは！",
-   "en": ""
+   "en": "I-I told you not to be so rough![n]Ah, ahahaha!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#3:0005",
    "speaker": "",
    "jp": "ひゃん！[n]あ、足の裏はくすぐったいよぉ！",
-   "en": ""
+   "en": "Hyan![n]Th-the soles of my feet tickle!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#3:0012",
    "speaker": "",
    "jp": "く、くすぐったいよ。[n]塗るならそーっと塗ってよ！",
-   "en": ""
+   "en": "Th-that tickles.[n]If you're putting it on, do it gently!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#3:0019",
    "speaker": "",
    "jp": "くすぐったいから、そ～っとよ？[n]そ～っと塗ってね。",
-   "en": ""
+   "en": "It tickles, so gently, okay?[n]Rub it on ge~ntly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#4:0005",
    "speaker": "",
    "jp": "あ、あははははは！[n]足の裏は塗らなくてもいいんじゃない？",
-   "en": ""
+   "en": "Ah, ahahahaha![n]You don't need to do the soles, do you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#4:0012",
    "speaker": "",
    "jp": "ちょ、ちょっとまってよ！[n]くすぐったいから、足の裏は禁止！",
-   "en": ""
+   "en": "H-hold on a sec![n]It tickles, so no soles!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#4:0019",
    "speaker": "",
    "jp": "んにゃぁ！[n]く、くすぐってるだけじゃないの！？",
-   "en": ""
+   "en": "Nnyaa![n]Y-you're just tickling me, aren't you!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#7:0005",
    "speaker": "",
    "jp": "えへへー、もしかして緊張してる？[n]ちゃんと塗ってよー。",
-   "en": ""
+   "en": "Ehehe~ Are you nervous, maybe?[n]Put it on properly~",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#7:0012",
    "speaker": "",
    "jp": "ちゃんと塗らないと[n]日焼けしちゃうからね。",
-   "en": ""
+   "en": "If you don't put it on properly,[n]I'll get sunburned.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#7:0019",
    "speaker": "",
    "jp": "んんっ！[n]ちゃ、ちゃんと塗ってほしいな。",
-   "en": ""
+   "en": "Nnn![n]I-I want you to put it on properly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#8:0005",
    "speaker": "",
    "jp": "んんっ……。[n]そうそう、その調子……。",
-   "en": ""
+   "en": "Nnn...[n]Yeah, yeah, keep it up...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#8:0012",
    "speaker": "",
    "jp": "えへへー。[n]杉崎は塗るの上手だねー。",
-   "en": ""
+   "en": "Ehehe~[n]You're good at this, Sugisaki~",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#8:0019",
    "speaker": "",
    "jp": "そうそう、そんな感じで[n]しっかり塗ってねー。",
-   "en": ""
+   "en": "Yeah, yeah, just like that.[n]Rub it in good~",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#8:0026",
    "speaker": "",
    "jp": "ひゃん！[n]も、もう充分じゃない？",
-   "en": ""
+   "en": "Hyan![n]I-isn't that enough already?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#9:0005",
    "speaker": "",
    "jp": "うーん。[n]なんか、ぎこちないわねー。",
-   "en": ""
+   "en": "Hmm.[n]You're kinda awkward at this~",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#9:0012",
    "speaker": "",
    "jp": "ほらほら、しっかり塗ってね！",
-   "en": ""
+   "en": "Come on, put it on properly!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#9:0019",
    "speaker": "",
    "jp": "つっつくんじゃなくて[n]ちゃんと塗るんだよ。",
-   "en": ""
+   "en": "Don't poke at me,[n]rub it on properly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#10:0005",
    "speaker": "",
    "jp": "やけに丁寧にぬるのね？",
-   "en": ""
+   "en": "You're being awfully careful, huh?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#10:0012",
    "speaker": "",
    "jp": "えへへー。[n]乱暴にしちゃダメだからね。",
-   "en": ""
+   "en": "Ehehe~[n]No being rough, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#10:0019",
    "speaker": "",
    "jp": "うんうん、いい感じ。[n]その調子でよろしくね！",
-   "en": ""
+   "en": "Mm-hm, that feels good.[n]Keep it up like that!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#10:0026",
    "speaker": "",
    "jp": "にゃわっ！[n]へ、へんな塗り方しないでよね！",
-   "en": ""
+   "en": "Nyawah![n]D-don't put it on in weird ways!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#11:0005",
    "speaker": "",
    "jp": "や、やだ……。[n]くすぐったいよ。",
-   "en": ""
+   "en": "N-no...[n]That tickles.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#11:0012",
    "speaker": "",
    "jp": "こ、こら！[n]塗るならちゃんと塗ってよね！",
-   "en": ""
+   "en": "H-hey![n]If you're putting it on, do it right!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#11:0019",
    "speaker": "",
    "jp": "ふぇ？[n]ちゃんと塗らないと焼けちゃうよ。",
-   "en": ""
+   "en": "Hweh?[n]If you don't do it right, I'll get burned.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#12:0005",
    "speaker": "",
    "jp": "脚もちゃんと塗らないと[n]日焼けしちゃうからね。",
-   "en": ""
+   "en": "If you don't do my legs properly too,[n]I'll get sunburned.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#12:0012",
    "speaker": "",
    "jp": "ん……！[n]急に脚に塗るからびっくりしたよ。",
-   "en": ""
+   "en": "Mm...![n]You surprised me, doing my legs so suddenly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#12:0019",
    "speaker": "",
    "jp": "ん……ふぅー。[n]……そのまま丁寧に塗るんだよー。",
-   "en": ""
+   "en": "Mm... phew.[n]...Keep putting it on carefully like that~",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#12:0026",
    "speaker": "",
    "jp": "んんっ……んー！[n]なんかいい気持ち……眠いかも。",
-   "en": ""
+   "en": "Mmmn... mmm![n]This feels kinda nice... I might fall asleep.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#13:0005",
    "speaker": "",
    "jp": "ん……、[n]肩までちゃんと塗ってね。",
-   "en": ""
+   "en": "Mm...[n]Do all the way up to my shoulders.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#13:0012",
    "speaker": "",
    "jp": "く、くすぐったいよ。[n]もっとべたーって感じでいいよ？",
-   "en": ""
+   "en": "Th-that tickles.[n]You can just slather it on, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#13:0019",
    "speaker": "",
    "jp": "もっと満遍なく塗らないとダメだよ？",
-   "en": ""
+   "en": "You have to spread it more evenly, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#14:0005",
    "speaker": "",
    "jp": "えへへー。[n]マッサージみたい。",
-   "en": ""
+   "en": "Ehehe~[n]It's like a massage.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#14:0012",
    "speaker": "",
    "jp": "そうそう。[n]ちゃーんと塗ってねー。",
-   "en": ""
+   "en": "Yeah, yeah.[n]Put it on pro~perly~",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#14:0019",
    "speaker": "",
    "jp": "これで、ゆーぶいかっとは完璧ね！",
-   "en": ""
+   "en": "Now my yoo-vee protection is perfect!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#15:0005",
    "speaker": "",
    "jp": "んー、いい感じ。[n]あんまり塗りすぎないでね？",
-   "en": ""
+   "en": "Mm, that feels good.[n]Don't put on too much, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#15:0012",
    "speaker": "",
    "jp": "えへへー。[n]優しく塗らないとダメだからね？",
-   "en": ""
+   "en": "Ehehe~[n]You have to put it on gently, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#15:0019",
    "speaker": "",
    "jp": "乱暴にしたらダメだよ？[n]優しく塗ってね。",
-   "en": ""
+   "en": "No being rough, okay?[n]Put it on gently.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#16:0005",
    "speaker": "",
    "jp": "み、耳は自分で出来るわよ。",
-   "en": ""
+   "en": "I-I can do my ears myself.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#16:0012",
    "speaker": "",
    "jp": "や、やだ……。[n]く、くすぐったいよ。",
-   "en": ""
+   "en": "N-no...[n]Th-that tickles.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#17:0005",
    "speaker": "",
    "jp": "だから耳はいいってばっ！",
-   "en": ""
+   "en": "I said my ears are fine!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#17:0012",
    "speaker": "",
    "jp": "くすぐったいってば！[n]耳はいいのっ！",
-   "en": ""
+   "en": "I said it tickles![n]My ears are fine!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#100:0005",
    "speaker": "",
    "jp": "こらっ！[n]そんな手で触らないでよ？",
-   "en": ""
+   "en": "Hey![n]Don't touch me with those hands, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#100:0012",
    "speaker": "",
    "jp": "ダメよ！[n]今、髪に触ろうとしたでしょ！？",
-   "en": ""
+   "en": "No![n]You were just about to touch my hair!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#100:0019",
    "speaker": "",
    "jp": "こ、こらっ！[n]そんな手で触っちゃダメ！",
-   "en": ""
+   "en": "H-hey![n]No touching with those hands!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#100:0026",
    "speaker": "",
    "jp": "ほらっ！[n]手にクリームついてる！",
-   "en": ""
+   "en": "Look![n]There's cream on your hands!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#100:0033",
    "speaker": "",
    "jp": "ちょ、触らないでよ！[n]髪がベトベトになっちゃうでしょ！？",
-   "en": ""
+   "en": "H-hey, don't touch![n]You'll make my hair all sticky!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#101:0005",
    "speaker": "",
    "jp": "何してんのよ！[n]髪がベトベトじゃないのよ！",
-   "en": ""
+   "en": "What are you doing!?[n]My hair's all gooey now!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#101:0012",
    "speaker": "",
    "jp": "ぐす……。[n]髪がベトベトだよぉ。",
-   "en": ""
+   "en": "*sniff*...[n]My hair's all gooey...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#101:0019",
    "speaker": "",
    "jp": "うぅぅぅ！[n]どーすんのよ、この髪！",
-   "en": ""
+   "en": "Grrrr![n]What am I supposed to do with this hair!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#101:0026",
    "speaker": "",
    "jp": "いやっ！[n]あぁ……髪が……。",
-   "en": ""
+   "en": "Nooo![n]Ahh... my hair...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#103:0005",
    "speaker": "",
    "jp": "うー！[n]つけ過ぎでベトベトじゃないのよぅ！",
-   "en": ""
+   "en": "Hnngh![n]You used way too much, it's all gooey!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#103:0012",
    "speaker": "",
    "jp": "ちょっと！　塗りすぎよ！[n]むー、ベタベタする……。",
-   "en": ""
+   "en": "Hey! You're piling it on![n]Hmph, it's all sticky...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#103:0019",
    "speaker": "",
    "jp": "そんなにつけたら[n]気持ち悪いじゃない！",
-   "en": ""
+   "en": "If you put on that much,[n]it feels gross!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#104:0005",
    "speaker": "",
    "jp": "にっがぁーい！[n]なんてことすんのよ！",
-   "en": ""
+   "en": "Bleeeh, so bitter![n]What do you think you're doing!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#104:0012",
    "speaker": "",
    "jp": "うー！[n]ぺっぺっぺ！",
-   "en": ""
+   "en": "Hnngh![n]Ptoo, ptoo, ptoo!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#104:0019",
    "speaker": "",
    "jp": "うぅぅぅ！[n]なんてもの口にいれんのよ！",
-   "en": ""
+   "en": "Grrrr![n]What are you putting in my mouth!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#104:0026",
    "speaker": "",
    "jp": "ぐす……。[n]うぇぇ、にがいよぉ……。",
-   "en": ""
+   "en": "*sniff*...[n]Blegh, it's so bitter...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#105:0005",
    "speaker": "",
    "jp": "使用上の注意に読んでないの！？[n]それ、目に入ったら危ないんだからね！",
-   "en": ""
+   "en": "Didn't you read the warnings!?[n]It's dangerous if it gets in your eyes!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#105:0012",
    "speaker": "",
    "jp": "こらっ！[n]目に入ったらどうすんのよ！",
-   "en": ""
+   "en": "Hey![n]What if it gets in my eyes!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#105:0019",
    "speaker": "",
    "jp": "ふ、ふざけないで！[n]目に入ったら危ないでしょ！",
-   "en": ""
+   "en": "D-Don't mess around![n]It's dangerous if it gets in my eyes!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#105:0026",
    "speaker": "",
    "jp": "めっ！[n]危ないからもうやめなさい！",
-   "en": ""
+   "en": "No![n]It's dangerous, so stop it right now!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#106:0005",
    "speaker": "",
    "jp": "めっ！[n]見てないで、早く塗りなさいよ！",
-   "en": ""
+   "en": "No![n]Quit staring and put it on already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#106:0012",
    "speaker": "",
    "jp": "もう！[n]いつまで見てるつもりよ！",
-   "en": ""
+   "en": "Geez![n]How long are you going to stare!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#106:0019",
    "speaker": "",
    "jp": "こっち見ないで！",
-   "en": ""
+   "en": "Don't look over here!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#113:0005",
    "speaker": "",
    "jp": "またくすぐるつもり？[n]他の場所やってね。",
-   "en": ""
+   "en": "Trying to tickle me again?[n]Do somewhere else.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#113:0012",
    "speaker": "",
    "jp": "もうそこは充分よ。[n]他の場所よろしくー。",
-   "en": ""
+   "en": "That spot's done enough.[n]Somewhere else, pleeease.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#113:0019",
    "speaker": "",
    "jp": "こらっ！[n]くすぐろうとしない！",
-   "en": ""
+   "en": "Hey![n]Don't try to tickle me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#114:0005",
    "speaker": "",
    "jp": "丁寧なのはいいけどさ、[n]それじゃ終わらないんじゃない？",
-   "en": ""
+   "en": "Being careful is nice and all, but[n]you'll never finish like that, will you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#114:0012",
    "speaker": "",
    "jp": "……はぁ。[n]もうちょっとしっかり塗ってよね。",
-   "en": ""
+   "en": "...Sigh.[n]Put it on a bit more properly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#114:0019",
    "speaker": "",
    "jp": "むー！[n]そんな塗り方じゃ全然ダメね！",
-   "en": ""
+   "en": "Hmph![n]That's no way to put it on at all!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#115:0005",
    "speaker": "",
    "jp": "こらっ！[n]くすぐらないの！",
-   "en": ""
+   "en": "Hey![n]No tickling!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#115:0012",
    "speaker": "",
    "jp": "く、くすぐってるだけじゃないの！[n]はやく、日焼け止め塗って！",
-   "en": ""
+   "en": "Y-You're just tickling me![n]Hurry up and put the sunscreen on!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#115:0019",
    "speaker": "",
    "jp": "くすぐってばかりいないで[n]真面目にやりなさい！",
-   "en": ""
+   "en": "Stop tickling me all the time[n]and do it properly!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#116:0005",
    "speaker": "",
    "jp": "こらっ！[n]そこはもう充分よ！",
-   "en": ""
+   "en": "Hey![n]That spot's done enough!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#116:0012",
    "speaker": "",
    "jp": "同じとこばっかじゃなくて[n]他のところもちゃんと塗ってよね！",
-   "en": ""
+   "en": "Don't just keep doing the same spot,[n]do the other places properly too!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#116:0019",
    "speaker": "",
    "jp": "もう充分塗れてるでしょ？[n]他の場所をよろしくね。",
-   "en": ""
+   "en": "That's plenty there, isn't it?[n]Somewhere else, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#117:0005",
    "speaker": "",
    "jp": "いい加減にしてよ！[n]そこはもう嫌だって言ったでしょ！",
-   "en": ""
+   "en": "Cut it out already![n]I told you I don't want it there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#117:0012",
    "speaker": "",
    "jp": "ダメだって言ったでしょ！[n]しつこいわよ！",
-   "en": ""
+   "en": "I told you no, didn't I![n]You're so persistent!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#117:0019",
    "speaker": "",
    "jp": "サイテー。[n]真面目にやらないとクビよ！",
-   "en": ""
+   "en": "You're the worst.[n]Do it properly or you're fired!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#118:0005",
    "speaker": "",
    "jp": "ぐす……。[n]やめてって言ってるじゃない！",
-   "en": ""
+   "en": "*sniff*...[n]I keep telling you to stop!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#118:0012",
    "speaker": "",
    "jp": "い、嫌だってば！[n]わ、わざとやってない？",
-   "en": ""
+   "en": "I-I said I don't want to![n]A-Are you doing this on purpose?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#118:0019",
    "speaker": "",
    "jp": "うぅ……うわーん！[n]やめてって言ってるでしょ…！？",
-   "en": ""
+   "en": "Uuu... Waaah![n]I told you to stop...!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#118:0026",
    "speaker": "",
    "jp": "ダメだって言ってるじゃない！[n]本当に杉崎はサイテーだよ！",
-   "en": ""
+   "en": "I keep telling you no![n]Sugisaki, you're seriously the worst!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#700:0001",
    "speaker": "杉崎鍵",
    "jp": "それじゃあ日焼け止め、[n]塗っていきますね。",
-   "en": ""
+   "en": "Okay then, I'll start[n]putting the sunscreen on.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#700:0004",
    "speaker": "杉崎鍵",
    "jp": "ちょっとぬるっとしますが、[n]我慢してくださいよ。",
-   "en": ""
+   "en": "It'll feel a little slimy,[n]so bear with it, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#700:0007",
    "speaker": "桜野くりむ",
    "jp": "はーい！",
-   "en": ""
+   "en": "Oka~y!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#700:0012",
    "speaker": "桜野くりむ",
    "jp": "ちゃーんと塗ってねー。[n]よろしくー。",
-   "en": ""
+   "en": "Do a pro-per job of it~.[n]Thanks~.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0007",
    "speaker": "",
    "jp": "だ、ダメっ！[n]や、やめてよっ！",
-   "en": ""
+   "en": "N-No![n]S-Stop it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0015",
    "speaker": "",
    "jp": "ひゃん！[n]や、やめてよ。",
-   "en": ""
+   "en": "Hyah![n]S-Stop it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0024",
    "speaker": "",
    "jp": "ひゃん！[n]ま、まってよ！",
-   "en": ""
+   "en": "Hyah![n]W-Wait!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0032",
    "speaker": "",
    "jp": "だ、ダメっ。[n]そんなことしちゃ！",
-   "en": ""
+   "en": "N-No.[n]You can't do that!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0040",
    "speaker": "",
    "jp": "はぅ！[n]やり過ぎだよ！",
-   "en": ""
+   "en": "Hauu![n]That's too much!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0053",
    "speaker": "",
    "jp": "んっ！[n]もうヤメっ！",
-   "en": ""
+   "en": "Nn![n]Stop already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0061",
    "speaker": "",
    "jp": "だ、ダメっ！[n]いやだよ。",
-   "en": ""
+   "en": "N-No![n]I don't want to.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0069",
    "speaker": "",
    "jp": "ひゃん！[n]ちょ、ちょっと！",
-   "en": ""
+   "en": "Hyah![n]H-Hey, wait!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0082",
    "speaker": "",
    "jp": "んっ！[n]やめてってば！",
-   "en": ""
+   "en": "Nn![n]I said stop!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0090",
    "speaker": "",
    "jp": "はぅ！[n]そうじゃなくて。",
-   "en": ""
+   "en": "Hauu![n]Not like that.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0098",
    "speaker": "",
    "jp": "んっ！[n]ダメだってば！",
-   "en": ""
+   "en": "Nn![n]I said no!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#890:0111",
    "speaker": "",
    "jp": "はぅ！[n]もう終わりっ！",
-   "en": ""
+   "en": "Hauu![n]That's it, we're done!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#900:0005",
    "speaker": "",
    "jp": "こらっ！[n]そこは自分でやれるからいいわよ！",
-   "en": ""
+   "en": "Hey![n]I can do that part myself, thanks!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#900:0012",
    "speaker": "",
    "jp": "だめっ！[n]悪いこと考えてるでしょ！？",
-   "en": ""
+   "en": "No![n]You're thinking naughty things, aren't you!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#900:0019",
    "speaker": "",
    "jp": "めっ！[n]調子に乗らないっ！",
-   "en": ""
+   "en": "No![n]Don't get carried away!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#900:0026",
    "speaker": "",
    "jp": "なにしてんの！[n]ダメだからね！",
-   "en": ""
+   "en": "What are you doing!?[n]That's not allowed!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#901:0005",
    "speaker": "",
    "jp": "むきゃー！[n]そこは塗らなくていいの！",
-   "en": ""
+   "en": "Mukyaa![n]You don't need to put any there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#901:0012",
    "speaker": "",
    "jp": "そこはいいの！　……って、なによ、[n]その露骨にがっかりした顔は！",
-   "en": ""
+   "en": "Not there! ...Hey, what's with[n]that blatantly disappointed face!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#901:0019",
    "speaker": "",
    "jp": "こ、こら……！[n]なに考え込んでるのよっ！？",
-   "en": ""
+   "en": "H-Hey...![n]What are you thinking so hard about!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#901:0026",
    "speaker": "",
    "jp": "こらっ！[n]別んとこ塗りなさいよ！",
-   "en": ""
+   "en": "Hey![n]Put it somewhere else!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#902:0005",
    "speaker": "",
    "jp": "日焼け止め塗るだけなんだからね？",
-   "en": ""
+   "en": "You're only putting sunscreen on, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#902:0012",
    "speaker": "",
    "jp": "そこは自分で塗るからいいわよ。",
-   "en": ""
+   "en": "I'll do that part myself, thanks.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#902:0019",
    "speaker": "",
    "jp": "あぅ……。[n]し、信頼は裏切っちゃダメだよ？",
-   "en": ""
+   "en": "Auu...[n]D-Don't betray my trust, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#903:0005",
    "speaker": "",
    "jp": "や、ダメ！[n]そこはいいから……。",
-   "en": ""
+   "en": "N-No![n]Not there...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#903:0012",
    "speaker": "",
    "jp": "え、えっ？　そこはいいから！[n]こ、これだから杉崎は……。",
-   "en": ""
+   "en": "Wh-What? Not there![n]Th-This is why you're Sugisaki...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#903:0019",
    "speaker": "",
    "jp": "うんっ？[n]そこは塗らなくていいわよ！",
-   "en": ""
+   "en": "Hm?[n]You don't need to put any there!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#903:0026",
    "speaker": "",
    "jp": "こ、こら！[n]もういいってば！",
-   "en": ""
+   "en": "H-Hey![n]I said that's enough!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#904:0005",
    "speaker": "",
    "jp": "むー！[n]そこ違う！",
-   "en": ""
+   "en": "Hmph![n]Wrong spot!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#904:0012",
    "speaker": "",
    "jp": "こらっ！！[n]変なこと考えてるでしょ！？",
-   "en": ""
+   "en": "Hey!![n]You're thinking something weird, aren't you!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#904:0019",
    "speaker": "",
    "jp": "……はぁ。[n]杉崎ってホントにろくでなしね……。",
-   "en": ""
+   "en": "...Sigh.[n]Sugisaki, you're really hopeless...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#905:0005",
    "speaker": "",
    "jp": "むー！[n]もうそこはいいのっ！",
-   "en": ""
+   "en": "Hmph![n]That spot's done already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#905:0012",
    "speaker": "",
    "jp": "こらっ！！[n]調子に乗るなっ！！",
-   "en": ""
+   "en": "Hey!![n]Don't get cocky!!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#905:0019",
    "speaker": "",
    "jp": "うぅぅぅ！[n]手を放しなさいよぅ！",
-   "en": ""
+   "en": "Grrrr![n]Let go of meee!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#905:0026",
    "speaker": "",
    "jp": "むー！[n]絶対許さないわよっ！？",
-   "en": ""
+   "en": "Hmph![n]I'll never forgive you, got it!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#995:0005",
    "speaker": "",
    "jp": "ねぇ、はやく塗ってよぉ。",
-   "en": ""
+   "en": "Hey, hurry up and put it on~.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#995:0012",
    "speaker": "",
    "jp": "どうかした……？[n]日焼け止め、塗ってくれないの？",
-   "en": ""
+   "en": "Is something wrong...?[n]Aren't you going to put the sunscreen on?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#998:0005",
    "speaker": "",
    "jp": "せっかくお願いしてあげたのに！[n]もう二度と頼まないからね！",
-   "en": ""
+   "en": "I went to the trouble of asking you![n]I'm never asking you again!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript01#999:0006",
    "speaker": "",
    "jp": "あ、終わったのね？[n]えへへー、ありがとう！",
-   "en": ""
+   "en": "Oh, are you done?[n]Ehehe, thank you!",
+   "status": "done"
   }
  ]
 }

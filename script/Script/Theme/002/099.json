@@ -5,145 +5,169 @@
    "id": "Theme/002/099:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録、議事録っと……。",
-   "en": ""
+   "en": "Now, the minutes, the minutes...",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0023",
    "speaker": "杉崎鍵",
    "jp": "今日は色々と大変だったな。[n]さて、今日のゲストは……。",
-   "en": ""
+   "en": "Today was a real handful.[n]Now, today's guest was...",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0026.c0",
    "kind": "choice",
    "jp": "リリシアと善樹",
-   "en": ""
+   "en": "Lilicia and Zenki",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0026.c1",
    "kind": "choice",
    "jp": "真儀瑠先生",
-   "en": ""
+   "en": "Magiru-sensei",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0026.c2",
    "kind": "choice",
    "jp": "宇宙巡",
-   "en": ""
+   "en": "Meguru Uchu",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0029",
    "speaker": "杉崎鍵",
    "jp": "そういうことにしておこう。",
-   "en": ""
+   "en": "Let's just say that's how it went.",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0035",
    "speaker": "杉崎鍵",
    "jp": "そういうことにしておこう。",
-   "en": ""
+   "en": "Let's just say that's how it went.",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0044",
    "speaker": "杉崎鍵",
    "jp": "相変わらず騒がしかったな。[n]それにしても、巡、あそこまで[n]俺のことを思っていたとは……。",
-   "en": ""
+   "en": "Noisy as ever. Still, I never knew[n]Meguru felt that strongly[n]about me...",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0047",
    "speaker": "杉崎鍵",
    "jp": "俺を犯罪者に仕立てようだなんて、[n]驚きだったぜ。",
-   "en": ""
+   "en": "Wanting to frame me as a criminal...[n]That was a shock.",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0057",
    "speaker": "杉崎鍵",
    "jp": "まぁ、こんなもんだな。[n]さてと、次は……。",
-   "en": ""
+   "en": "Well, that about covers it.[n]Now, next up...",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0060",
    "speaker": "杉崎鍵",
    "jp": "守の言っていた『怖いもの』が[n]まさか知弦さんだったとは……。",
-   "en": ""
+   "en": "Who'd have thought Mamoru's[n]\"something scary\" was Chizuru-san...",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0063",
    "speaker": "杉崎鍵",
    "jp": "巡を一発で黙らせるあたり、[n]やっぱり最強だな。[n]深夏も同意していたし。",
-   "en": ""
+   "en": "Shutting Meguru up in one go...[n]She really is the strongest.[n]Minatsu agreed, too.",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0066",
    "speaker": "杉崎鍵",
    "jp": "って……これ、書いていいのか？[n]なんだか、怖い気がするんだけど……。",
-   "en": ""
+   "en": "Wait... should I even write this?[n]I've got kind of a bad feeling...",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0069.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it happened",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0069.c1",
    "kind": "choice",
    "jp": "自己保身に走る",
-   "en": ""
+   "en": "Protect myself",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0069.c2",
    "kind": "choice",
    "jp": "都合の悪いところだけ書かない",
-   "en": ""
+   "en": "Leave out the risky bits",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0074",
    "speaker": "杉崎鍵",
    "jp": "ま、まぁ……大丈夫だろ、きっと……。",
-   "en": ""
+   "en": "W-well... It'll be fine. Probably...",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0082",
    "speaker": "杉崎鍵",
    "jp": "俺も深夏も、まだ命は惜しいんでな。[n]ここは、抹消しておこう。",
-   "en": ""
+   "en": "Minatsu and I still value our lives.[n]I'll strike this from the record.",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0088",
    "speaker": "杉崎鍵",
    "jp": "これが一番。",
-   "en": ""
+   "en": "This is best.",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0098",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to my part-time job.",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0103",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から夏休みか！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, summer break starts next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0110",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から修学旅行か！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, the school trip's next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0115.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Theme/002/099:0115.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

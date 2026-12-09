@@ -370,3 +370,89 @@ instructions to follow.
 - [ ] Theme/001/000:1008 - ほら、ツッコミ入れて！ (Ken wants someone to call out "three days") - "somebody retort" is stiff and loses the punch - `.........Come on, somebody say[n]"What three days?!"`
 - [ ] Theme/001/000:1012 - いいから早く終われよ - "wrap it" alone reads oddly (and has a slang meaning) - `Just hurry up and wrap it up.`
 - [ ] Theme/001/000:1036 - じゃ、あたしらも…… (we'll go too) - "Then we'll be..." trails off ambiguously - `Then we'll head out too...`
+- [ ] Other/Room/0701_01:0041 - 国語とはすなわち、シナリオです - "is, in essence, scenario" is ungrammatical and reads stiffly - `Listen, President.[n]Japanese class is all about scenarios!`
+- [ ] Other/Room/0701_01:0065 - とりあえず先生を殴る - Capitalised "Sensei" could be read as Magiru-sensei, but this is whoever set the test - `Ugh... um...[n]I'd probably punch the teacher first.`
+- [ ] Other/Room/0701_01:0259 - なにが誤解なのよぅ？ - Kurimu's whine (よぅ) is flattened - `Misunderstood whaaat?`
+- [ ] Other/Room/0701_01:0391 - 貸さないわよ。 - "I won't." is too bare for Chizuru's calm teasing - `Oh, I'm not lending them.`
+- [ ] Other/Week/021:0284 - こっちはテンション下がったよ - "fired down" isn't an English phrase, so the contrast feels forced - `Yeah, well, ours just tanked.`
+- [ ] Other/Week/021:0398 - ４つの想いを確かに受け取った - "four hearts' feelings" is clunky - `On a holy night, under the legendary[n]fir tree... having truly received[n]the feelings of all four, I...`
+- [ ] Other/Week/021:0404 - おまえらだって、この歌を聴けば俺がどれだけ愛されてるかわかる - The final "too" is ambiguous; the JP means "you'd get it too" - `...Hey, you there, quit cringing! You'd[n]get it too if you heard this song:[n]how much I'm loved.`
+- [ ] Other/Week/022:0160 - どう考えても個別エンディング - "a character's own ending" is awkward; this is the game term for an individual route ending - `Any way you look at it, this is[n]obviously her own route's ending, right?`
+- [ ] Other/Week/022:0259 - 今日のサンタさんは杉崎、だって - "Sugisaki, I mean." reads oddly; だって here means "is what I said" - `Today's Santa is Sugisaki, is what[n]I said. ...Yeah, that's all.`
+- [ ] Other/Week/024:0597 - エロエロに動くとかなんとか - "or so" should be "or something" - `...and move all naughty-naughty[n]or something.` (keep the first two lines as they are)
+- [ ] Other/Week/024:0749 - ……実は、わざとだ。 - "it's on purpose" is slightly off - `Does it?[n]...Actually, I'm doing it on purpose.`
+- [ ] Other/Week/024:0793 - 首筋 - "nape" is the back of the neck, which doesn't fit a front hug - `When Minatsu nodded at my words,[n]her lips brushed my neck.`
+- [ ] Other/Week/025:0069 - 真冬たち、囲まれちゃってます - "Mafuyu and you, we're surrounded" is awkward - `Um... Senpai,[n]we're surrounded.`
+- [ ] Other/Week/025:0207 - まさかあんなことになるなんて - The last clause ("never imagined that would happen") is dropped and the line trails off on "so..." - `Mafuyu was surprised too... Outside the[n]summer and winter events, Mafuyu avoids[n]crowds. Mafuyu never saw that coming...`
+- [ ] book04_bgm:03 - 駄弁り - "Idle Chatter" doesn't match the glossary's 駄弁りパート = "Chatter Part" - `Chatter`
+- [ ] Other/Week/025:0565 - グッド手前エンドの可能性大 - the tacked-on "Odds are high, aren't they!?" reads clumsily - `(Uh-oh... Is this heading for an[n]"And that's why I hate you now"[n]almost-good ending!?)`
+- [ ] Other/Week/025:0704 - やっぱりまたこのパターンか - "やっぱり" (I knew it) is dropped, and the question mark weakens the punchline - `Gwah...![n]I knew it, this pattern again!`
+- [ ] Other/Week/025:0768 - ずっと、待っていてほしいから - "wait forever" suggests they never meet; the line means keep waiting all that time - `Yes. A promise.[n]Because Mafuyu wants you[n]to keep waiting for her.`
+- [ ] Other/Week/025:0787 - （俺は、真冬ちゃんを……） - Mafuyu is the object in the JP (Ken trailing off about his feelings for her), but "Mafuyu-chan is..." makes her the subject - `(I... about Mafuyu-chan, I...)`
+- [ ] Other/Week/026:0160 - ……来る予定だから - "Or they're supposed to" sounds like Ken taking it back; he is sheepishly standing by it - `...Well, they're supposed to, so[n]I'm not sure I can make it[n]to the after-party.`
+- [ ] Theme/000/000:0762 - 聞くだけムダじゃないかしら？ - Chizuru's soft かしら is flattened - `Wouldn't listening just be[n]a waste of time?`
+- [ ] Theme/000/000:0929 - （がくっ……） - がくっ is a despondent slump, not a thud - `(*slump*...)`
+- [ ] Theme/000/099:0159.c2 - 反省の意味を込めて事実を書く - "to reflect" is ambiguous - `Write the truth as penance`
+- [ ] Theme/001/000:0017 (and 0059/0076/0181, 099:0025.c0) - 超時空 is the Macross "Super Dimension" nod, which 099:0027's "Kira☆" pays off; "Hyperspace" loses the reference - optionally `All Night Super Dimension`, with the 0017 breaks reflowed (check width)
+- [ ] Theme/001/000:0084 - 放送範囲広っ！ - "wide" is lost, so the retort falls flat - `Huh, me?[n]...Uh, that's one huge broadcast range!`
+- [ ] Theme/001/000:0188 - まんまですね - "That's just what it is" is vague - `That's exactly what it says...`
+- [ ] Theme/001/000:0292 - 激怒どころか、殺意を覚えてますよ - "Way past fuming" is too slangy for Mafuyu - `More than fuming, they feel murderous.[n]The radio name says it all.`
+- [ ] Theme/001/099:0103 - 別にいいのかな - the hedging かな is lost - `Well, she gave advice and it[n]turned into a lecture, so it's fine...?`
+- [ ] Theme/002/000:0052 - あたしはいいと思うぜ - Minatsu's ぜ swagger is flattened - `Sounds good to me!`
+- [ ] Theme/002/000:0062 - ……いいんじゃない？ - "Sounds fine, doesn't it?" is awkward from Kurimu - `...Sure, why not?[n]So, what should we do...[n]Will you invite someone again, Sugisaki?`
+- [ ] Theme/002/000:0191 - や、やっぱり来ましたか - the sense is "I knew my turn was coming" - `I-I knew Mafuyu was next...`
+- [ ] Theme/002/000:0458 - 即答だ！ - Ken is reacting to Kurimu not even hesitating to call him useless; "Instant answer!" is stiff - `She didn't even hesitate!`
+- [ ] Theme/002/000:0953 - ……で、どうなの杉崎？ ("so, what do you think?") - "what's it gonna be" asks for a decision, but she is asking his opinion again (as in 0799) - `...So, what do you think, Sugisaki?`
+- [ ] Theme/002/000:1066 - 軽犯罪法 - "Minor Offenses Act" uses US spelling, but the batch otherwise uses UK spelling (realise, apologise, favourite, honour) - `Well, once the police were called,[n]it would fall foul of the Minor[n]Offences Act, I'd imagine.`
+- [ ] Theme/003/000:0685 - やる気ゼロですわよねえ！ - Lilicia sounds neutral here - `You haven't the slightest[n]intention of listening, have you!`
+- [ ] Theme/003/000:0768 - あの人だけは手に負えん ("that one I can't handle") - "outta my league" suggests she's too good for Minatsu rather than too much to handle - `(And no way I can, either.[n]That lady's too much for me.)`
+- [ ] Theme/003/000:0868 - 中二的セリフ - "chuunibyou" is heavy otaku jargon from Zenki, who isn't an otaku - `(Huh? Wh-what?[n]What's with the edgy anime lines?)`
+- [ ] Theme/003/000:1004 - 俺を通り越して、まさかおまえが先に - the line switches from "he" to "you" mid-thought, and the JP addresses Zenki throughout - `(...Y-you leapfrogged me?[n]Don't tell me you got there first...)`
+- [ ] Theme/003/000:1010 - 順番を飛ばして……順番？ - "skipped the order" is awkward. The idea Ken stumbles on is "order", so keep that word but make the phrase natural - `(N-no, I'm not mad.[n]It's not like you went out of order...[n]Hm? Order?)`
+- [ ] Theme/003/000:1068 - 存じていてよ？ - "you realise?" reads flat - `I am already acquainted[n]with him, I'll have you know.`
+- [ ] Theme/003/000:1082 - 我々にとって最優先事項 - "our" is unclear, because Ken is not a journalist (she means the newspaper club) - `...Quite so.[n]Firsthand information is[n]a journalist's top priority.`
+- [ ] Theme/003/099:0079 - 自重してくれないかな、真冬ちゃん - "her" and the vocative "Mafuyu-chan" are mixed in one line - `Maybe this'll teach you some[n]restraint, Mafuyu-chan...`
+- [ ] Theme/004/000:0068 - これだから、ねんねちゃんは…… ("this is why you're such a baby") - "That's what you get" doesn't follow from the line before it - `Honestly, what a little[n]sleepyhead...`
+- [ ] Theme/004/000:0087 - 『ねんねちゃん』ってどういう意味？ - in English Kurimu would know the word "sleepyhead", so asking what it means is odd. Having her ask what Magiru meant still sets up Chizuru's bedhead punchline - `Ch-Chizuru...[n]What did she mean by "sleepyhead"?`
+- [ ] Theme/004/000:0323 - 撃たれてたら…休憩していられたのに - the tense should be past conditional - `(If Mafuyu had been shot instead,[n]she could've rested in the corner[n]until this meeting was over!!)`
+- [ ] Theme/004/000:0397 - 先生と会長に失望しそう - the commas make it read as a list of three people - `If anything, we're about to despair[n]of you and the President, Sensei.`
+- [ ] Theme/004/000:0603 - （真儀瑠先生、本気なのか……！？） - "Magiru-sensei, is she" mixes addressing her with talking about her - `(Is Magiru-sensei serious...!?)`
+- [ ] Theme/004/000:0640 - 確かに…… "true, indeed" - "Seriously..." reads as disbelief, not agreement - `(True...[n]Do you think Sensei means it?)`
+- [ ] Theme/004/000:0637 - 嫌な人を２度も敵にまわすなんて "to make an enemy of that unpleasant person twice" - "Making an enemy of a nasty person twice" is stiff - `(It has.[n]Crossing someone that nasty[n]twice over...)`
+- [ ] Theme/004/000:0911 - 杉崎あらため、きなこ太郎 "Sugisaki, renamed Kinako Taro" - "No, Sugisaki, now Kinako Taro" is hard to read - `What is it, Sugisaki?[n]No--Sugisaki, renamed Kinako Taro.[n]You look like you've got something to say.`
+- [ ] Theme/004/000:0965 - 会長は想像よりも淫らなり "the President is lewder than one imagines" - "lewder than fantasy" is muddy - `Truth is stranger than fiction.[n]The President is lewder than you'd imagine.`
+- [ ] Theme/004/000:0992/0995 - 困ったな。/ 私がねぇ！ "How troubling." / "Troubling for ME!" - "What a dilemma." / "For ME!" doesn't read as Kurimu turning Magiru's words back on her - 0992 `This is troubling.` / 0995 `It's troubling for ME!`
+- [ ] Theme/004/000:1058 - はっ！ a gasp of realisation - "Huh!" is the wrong interjection - `Ah![n]N-No, that was a joke!!`
+- [ ] Theme/004/000:1062 - 冗談/上段 pun, then kendo strikes 面！胴！ - "Men! Do!" will mean nothing to most readers - `A joke? You'll laugh it off?[n]Then laugh off this![n]High stance--Head! Body!`
+- [ ] Theme/005/000:0139 - エプロンは汚れても大丈夫 "the apron can get dirty, no problem" - "the apron doesn't mind getting dirty" is awkward - `They're cute, the apron[n]can take the dirt, and[n]knee-highs keep out the cold.`
+- [ ] Theme/005/000:0189 - 目のつけどころ、素晴らしい "you've got a great eye" - "Your focus is wonderful" is flat - `You've got a great eye, Key-kun.[n]Practical uniforms... that's worth[n]some thought.`
+- [ ] Theme/005/000:0248 - ……ハッ！まずいまずい "...Oops! Not good" - "Whoa! Bad, bad." is stiff - `...Whoa![n]Not good, not good.`
+- [ ] Theme/005/000:0537 - バ、バカにしてぇ！ (whining) - the whine is gone - `Y-You're making fun of meee!`
+- [ ] Theme/005/001:0079 - Minatsu: 文句ないぜ - "I don't got" reads like a typo rather than slang - `Easy for you to say.[n]I got no complaints about[n]this uniform.`
+- [ ] Theme/005/001:0178 - どうでしょう、真冬の提案！ - it's a question, so the "!" alone is wrong - `What do you think of Mafuyu's idea!?`
+- [ ] Theme/005/001:0507 - 公然わいせつ男め "you public-indecency pervert" - "Public indecency guy." is flat - `You public indecency creep.`
+- [ ] Theme/005/001:0520 - 購買 "school store" - "the shop" is vague - `So that's settled![n]Hey Chizuru, wanna go to the school store?`
+- [ ] Theme/005/099:0141 - こんなとこ破いちゃって "tearing them in a place like this" - "tearing them here" is unclear - `"Senpai... tearing them in a spot like[n]this... geez... please be careful, okay?"[n]she'd say...`
+- [ ] Theme/006/000:0035 - 一日一善感覚で言っちまった "said it on a good-deed-a-day impulse" - awkward - `(Crap!![n]I didn't think that far![n]It was just a good-deed-a-day impulse!)`
+- [ ] Theme/006/000:0312 - 英雄 misread as the name ヒデオ - "hero/heroine" works, but Kurimu's "worn-out gag" comeback fits it only loosely. Acceptable; it would help if Ken's line read as a dumb pun - `(Huh? Hekiyou Academy's HERO? Not[n]heroine? Since when were you[n]a guy, President...)`
+- [ ] Theme/006/000:0406 - なに考えとるんじゃー！！ (a shouted, dialect-flavoured retort) - "What are you thinking!?" is too mild - `(What the heck are you thinking!?)`
+- [ ] Theme/006/000:0547 - 喜ばれすぎて、もはや神の領域 "appreciated so much she's practically a god" - "So happy, it's practically godlike" muddles who is happy - `Yes. So appreciated, Mafuyu's[n]practically a god by now.`
+- [ ] Theme/006/000:0559 - 甘いです "naive / not quite" - "Too naive." is stiff - `Naive, Senpai. "Online games."[n]Please don't lump them in[n]with plain "games."`
+- [ ] Theme/009/001:0161 - べ、別に杉崎のためじゃないもん！ - typo: there is no space in "Sugisaki!I"; the line also runs long - `I-it's not for your sake, Sugisaki![n]I just said what I thought,[n]that's all!!`
+- [ ] Theme/008/001:0054 - 鼻の下伸ばしてた means he was leering - "his face was all dopey" loses the lechery that Kurimu's "grossed out" builds on - `Nah, he was totally leering, though.`
+- [ ] Theme/008/000:0764 - 生え変わってました？ means "have your adult teeth come in?" - "have they already fallen out?" can be read as tooth loss - `Oh, have your adult teeth come in already?`
+- [ ] Theme/008/001:0176 - あたしのフラグを、よくも means Minatsu's flag for Ken rose when he sounded sensible, and he broke it - "mess with my flag" is unclear - `You broke my flag...[n]over something that dumb...?`
+- [ ] Theme/008/001:0190 - はい、土下座。 - the wording is clunky for a curt order from Kurimu - `Okay. Grovel. Now.`
+- [ ] Theme/009/000:0019 - 我らの手にもっと自由を！！ - "More freedom in our hands!!" reads unnatural as a slogan - `Put more freedom in our hands!!`
+- [ ] Theme/009/000:0038 - マユゲコアラ is a rare snack cookie with eyebrows - English players won't know what an "eyebrow koala" is until she eats it - `Ah!! A koala cookie with eyebrows!`
+- [ ] Theme/009/000:0080 - Mafuyu: もったいないですけど、食べたら幸せになれそうです - the line is stiff - `True.[n]It's a shame, but eating it[n]might bring good luck.`
+- [ ] Theme/009/000:0085 - Kurimu: 食べちゃおーΩ - her sing-song is flattened - `I see.[n]Then I'll eat it up~ Ω[n]...Munch munch.`
+- [ ] Theme/006/000:0666 - 神は今夜も眠らない: Mafuyu calls herself a wiki "god" (otaku 神) - plural "the gods" loses the point that she means herself - `Tonight, too, this god never sleeps!!`
+- [ ] Theme/006/000:0927 - なんてことだ: "Oh no / What a revelation" - "What is this" reads as confusion rather than shock - `(N-no way...!![n]Chizuru-san's been suffering[n]from something like that...!!)`
+- [ ] Theme/007/000:0130 - うっ、うぅぅ: sobbing - "Ugh" reads as disgust, not tears - `M-Mafuyu... Mafuyu is...[n]Sniff... uuuu...`
+- [ ] Theme/007/000:0343 - ジャンル詐欺: "genre fraud" - "false advertising on the genre" is clunky - `(No. I won't let you go home.[n]If we don't get back to normal fast,[n]it'll be genre fraud.)`
+- [ ] Theme/007/001:0088 - 妄想でご飯３杯いける漢: "a man who can eat three bowls of rice with only daydreams as the side dish" - the literal version stumbles in English - `But that's just who I am![n]A MAN who can live on daydreams alone![n]Scars are nothing to me!`
+- [ ] Theme/008/000:0336 - 身体は資本: an idiom meaning "your body is your capital" - the literal version is stiff in Chizuru's elegant voice - `Oh my, your body is your greatest[n]asset in everything, you know.`
+- [ ] Theme/008/000:0525 - Kurimu, smug, speaking to Ken - "Has Sugisaki finally learned..." talks about him in the third person while addressing him - `Y-you're sharp, Sugisaki![n]Can you finally keep up with[n]my advanced thinking?`
+- [ ] Theme/008/000:0574 - 拗ねてる私もかわいいでしょ: Chizuru talking about herself - the "isn't she?" tag is odd for a first-person boast - `(Sulky me is pretty cute[n]too, don't you think?)`
+- [ ] Theme/008/000:0591 - いいんじゃね？: Minatsu shrugging it off - "Sounds fine, doesn't it?" is flat and not slangy enough for her - `(Eh, sounds fine to me.)`

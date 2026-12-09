@@ -5,283 +5,330 @@
    "id": "Theme/006/099:0013",
    "speaker": "杉崎鍵",
    "jp": "今日も議事録作りますか。[n]さて……。",
-   "en": ""
+   "en": "Time to write up today's minutes.[n]Now then...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0022",
    "speaker": "杉崎鍵",
    "jp": "深夏が、運動部の助っ人を[n]しているのは知っていたけど、",
-   "en": ""
+   "en": "I knew Minatsu helped out[n]the sports clubs, but...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0025",
    "speaker": "杉崎鍵",
    "jp": "まさかシュートするたびにサッカー部の[n]ゴールネットを破いてたなんて……。",
-   "en": ""
+   "en": "who knew she ripped the soccer club's[n]goal net every time she shot...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0028",
    "speaker": "杉崎鍵",
    "jp": "確かに会長が言っていたように[n]助っ人よりもクラッシャーだな……。[n]さて、どう書こうか……。",
-   "en": ""
+   "en": "Just like the President said, she's[n]more of a crusher than a helper...[n]Now, how should I write this...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0031.c0",
    "kind": "choice",
    "jp": "クラッシャーを強調する",
-   "en": ""
+   "en": "Stress the \"crusher\" part",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0031.c1",
    "kind": "choice",
    "jp": "助っ人を強調する",
-   "en": ""
+   "en": "Stress the \"helper\" part",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0031.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0035",
    "speaker": "杉崎鍵",
    "jp": "クラッシャー深夏……。[n]いつかそう呼ばれる日が[n]来るのだろうか……。",
-   "en": ""
+   "en": "Minatsu the Crusher...[n]Will the day come when[n]people call her that...?",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0041",
    "speaker": "杉崎鍵",
    "jp": "生徒会の活動もしているのに、[n]助っ人もしているなんて、[n]すごいよな。よく両立できるぜ。",
-   "en": ""
+   "en": "She does student council work[n]and helps out clubs on top of it.[n]Impressive. How does she juggle it all?",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0046",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "I can write whatever once in a while.[n]No one's gonna punish me for that.",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0054",
    "speaker": "杉崎鍵",
    "jp": "よし、次、次っと。",
-   "en": ""
+   "en": "Okay, next, next.",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0057",
    "speaker": "杉崎鍵",
    "jp": "会長も、発想がかわいいよな。[n]『会長命令で全世界の爆弾の[n]　発射スイッチを没収します』",
-   "en": ""
+   "en": "The President's ideas sure are cute.[n]\"By presidential order, I'll confiscate[n]every bomb launch switch in the world\"",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0060",
    "speaker": "杉崎鍵",
    "jp": "だなんて……。でも、そのあと、[n]自爆ボタンを押すって[n]言わなければよかったのに……。",
-   "en": ""
+   "en": "she says... But then she shouldn't[n]have said she'd press the[n]self-destruct buttons...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0063",
    "speaker": "杉崎鍵",
    "jp": "どう見ても、世界の破壊者ですよ、[n]悪のかたまり、ラスボスですよ、会長。[n]これは俺、どうしたらいいんだ……。",
-   "en": ""
+   "en": "That makes you the world's destroyer,[n]pure evil, the final boss, President.[n]What am I supposed to do with this...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0066.c0",
    "kind": "choice",
    "jp": "真の破壊者について書く",
-   "en": ""
+   "en": "Write about the true destroyer",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0066.c1",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it happened",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0066.c2",
    "kind": "choice",
    "jp": "どうにでもなれ……",
-   "en": ""
+   "en": "Whatever, who cares...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0070",
    "speaker": "杉崎鍵",
    "jp": "ロリで女子高生で生徒会長な[n]桜野くりむが、世界救済を掲げながら[n]世を崩壊へと追い込む！",
-   "en": ""
+   "en": "Loli, high school girl and student[n]council president Kurimu Sakurano drives[n]the world to ruin, preaching its salvation!",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0073",
    "speaker": "杉崎鍵",
    "jp": "そのいたいけな顔からは、[n]破壊者たる威厳は、まったくない！",
-   "en": ""
+   "en": "Her innocent face shows not a shred[n]of the dignity of a destroyer!",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0076",
    "speaker": "杉崎鍵",
    "jp": "無邪気ゆえの残酷さ。[n]それこそが、真の破壊者である証。",
-   "en": ""
+   "en": "Cruelty born of innocence.[n]That is the mark of a true destroyer.",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0079",
    "speaker": "杉崎鍵",
    "jp": "………急に壮大な話に[n]なってきたな……。[n]深夏あたりが喜びそうだ……。",
-   "en": ""
+   "en": ".........This suddenly got[n]awfully epic...[n]Minatsu would probably love it...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0084",
    "speaker": "杉崎鍵",
    "jp": "会長なりに考えた上での発言だよな。[n]ここは、世界救済に視点をあてて[n]書いていくとするか。",
-   "en": ""
+   "en": "The President did think it through[n]in her own way. I'll write it up[n]focusing on saving the world.",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0089",
    "speaker": "杉崎鍵",
    "jp": "すいません、会長……。[n]俺にはフォローできません……。",
-   "en": ""
+   "en": "Sorry, President...[n]I can't cover for this one...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0097",
    "speaker": "杉崎鍵",
    "jp": "さて、次は……。",
-   "en": ""
+   "en": "Now, next up...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0100",
    "speaker": "杉崎鍵",
    "jp": "『私は人の役に立つより、[n]　人が私の役に立つほうが好きだわ』[n]なんて、さすが知弦さんだよな……。",
-   "en": ""
+   "en": "\"Rather than being useful to others,[n]I prefer others being useful to me.\"[n]That's Chizuru-san for you...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0103",
    "speaker": "杉崎鍵",
    "jp": "というか、これは奉仕じゃ……？[n]いや、そう思うのはきっと、[n]気のせいだよな。",
-   "en": ""
+   "en": "Or rather, isn't that the opposite[n]of service...? No, I'm sure[n]it's just my imagination.",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0106",
    "speaker": "杉崎鍵",
    "jp": "それよりも、[n]知弦さんの肩がこる原因だけど、[n]これは、書いてもいいのか……？",
-   "en": ""
+   "en": "More importantly, the reason[n]Chizuru-san's shoulders get stiff...[n]should I even write that...?",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0109",
    "speaker": "杉崎鍵",
    "jp": "書いたら書いたで、[n]会長を傷つけてしまいそうだし……。[n]うーん……どうしよう……。",
-   "en": ""
+   "en": "If I write it, I'll probably[n]end up hurting the President...[n]Hmm... What should I do...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0112.c0",
    "kind": "choice",
    "jp": "会長のために書かない",
-   "en": ""
+   "en": "Leave it out for the President",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0112.c1",
    "kind": "choice",
    "jp": "事実はねじまげられない！",
-   "en": ""
+   "en": "I can't twist the facts!",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0112.c2",
    "kind": "choice",
    "jp": "この話題自体書かない",
-   "en": ""
+   "en": "Skip this topic entirely",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0116",
    "speaker": "杉崎鍵",
    "jp": "これが優しさってものだろ？",
-   "en": ""
+   "en": "That's what you call kindness, right?",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0124",
    "speaker": "杉崎鍵",
    "jp": "事実を書いてこそ、議事録といえよう。[n]よって、俺は、事実を書く！",
-   "en": ""
+   "en": "Minutes only count as minutes if they[n]record the facts. So I'll write the facts!",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0131",
    "speaker": "杉崎鍵",
    "jp": "これが一番だよな。[n]知弦さんも会長も、一番被害がないし。",
-   "en": ""
+   "en": "This is best, right?[n]Least damage to both Chizuru-san[n]and the President.",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0139",
    "speaker": "杉崎鍵",
    "jp": "よし、次。",
-   "en": ""
+   "en": "Okay, next.",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0142",
    "speaker": "杉崎鍵",
    "jp": "結局、奉仕活動は……。",
-   "en": ""
+   "en": "In the end, our service activity is...",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0145.c0",
    "kind": "choice",
    "jp": "知弦さんに仕える",
-   "en": ""
+   "en": "Serving Chizuru-san",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0145.c1",
    "kind": "choice",
    "jp": "ゴミ拾い",
-   "en": ""
+   "en": "Picking up trash",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0145.c2",
    "kind": "choice",
    "jp": "交換留学",
-   "en": ""
+   "en": "Student exchange",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0149",
    "speaker": "杉崎鍵",
    "jp": "『※ただし杉崎に限る！』",
-   "en": ""
+   "en": "\"*Offer valid for Sugisaki only!\"",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0158",
    "speaker": "杉崎鍵",
    "jp": "我がハーレムは清潔第一！",
-   "en": ""
+   "en": "Cleanliness comes first in my harem!",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0164",
    "speaker": "杉崎鍵",
    "jp": "海外の美少女との交流……。[n]ハーレムメンバーの嫉妬が怖い！",
-   "en": ""
+   "en": "Mingling with beautiful girls from abroad...[n]I fear my harem members' jealousy!",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0174",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Right. Done![n]Now, off to my part-time job.",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0179",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から夏休みか！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, summer vacation starts next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0186",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から修学旅行か！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, the school trip starts next week![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0191.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Theme/006/099:0191.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

@@ -5,1177 +5,1373 @@
    "id": "Trial/PackScript20#0:0005",
    "speaker": "",
    "jp": "そこは…か、関係ないよ…。[n]お、落ち着いて、ね…？",
-   "en": ""
+   "en": "Th-that spot... has nothing to do with it...[n]C-calm down, okay...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#0:0012",
    "speaker": "",
    "jp": "……？[n]なにしてるの…？",
-   "en": ""
+   "en": "...?[n]What are you doing...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#0:0019",
    "speaker": "",
    "jp": "え、ええと…[n]僕はどうしたらいいの…かな…？",
-   "en": ""
+   "en": "U-um...[n]What should I do... I wonder...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#0:0026",
    "speaker": "",
    "jp": "あれ？　そこは大丈夫だよ。[n]うん。本当。だから、安心して。",
-   "en": ""
+   "en": "Huh? That spot's fine.[n]Yeah. Really. So don't worry.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#1:0005",
    "speaker": "",
    "jp": "ま、待って…！[n]び、びっくりするよ…！",
-   "en": ""
+   "en": "W-wait...![n]Y-you'll startle me...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#1:0012",
    "speaker": "",
    "jp": "…！？　ふぅ…。[n]あっ…。なんでもないよ…！",
-   "en": ""
+   "en": "...!? Phew...[n]Ah... It's nothing...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#1:0019",
    "speaker": "",
    "jp": "杉崎君の気持ちが伝わってくる[n]ようだね…。嬉しいよ…！",
-   "en": ""
+   "en": "It's like I can feel what you feel,[n]Sugisaki-kun... I'm so glad...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#1:0026",
    "speaker": "",
    "jp": "ごめんね…。[n]杉崎君に迷惑かけて…。",
-   "en": ""
+   "en": "I'm sorry...[n]for being a bother, Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#2:0005",
    "speaker": "",
    "jp": "ボクは杉崎君を守れたなら…[n]それでいいんだ…。",
-   "en": ""
+   "en": "As long as I could protect you,[n]Sugisaki-kun... that's enough for me...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#2:0012",
    "speaker": "",
    "jp": "杉崎君が無事でよかった…。",
-   "en": ""
+   "en": "I'm glad you're safe, Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#2:0019",
    "speaker": "",
    "jp": "う…ん…！　ボクにとって[n]杉崎君はとても大切なんだ…。",
-   "en": ""
+   "en": "Mm... hm...! To me, Sugisaki-kun,[n]you're really precious...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#3:0005",
    "speaker": "",
    "jp": "ずっと…こういうふうになりたいって[n]思ってたんだ…。",
-   "en": ""
+   "en": "I always... wanted it[n]to be like this...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#3:0012",
    "speaker": "",
    "jp": "こんなふうに、優しくしてくれるなんて[n]ボク…すごく嬉しいよ…！",
-   "en": ""
+   "en": "For you to be this kind to me...[n]I'm... really happy...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#3:0019",
    "speaker": "",
    "jp": "杉崎君とずっと、こうしていたい…。[n]ダメ…かな…？",
-   "en": ""
+   "en": "I want to stay like this[n]with you forever, Sugisaki-kun...[n]Is that... not okay...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#3:0026",
    "speaker": "",
    "jp": "そこは大丈夫。安心して。[n]だから、そんな悲しい顔しないで。",
-   "en": ""
+   "en": "That spot's fine. Don't worry.[n]So please don't look so sad.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#4:0005",
    "speaker": "",
    "jp": "杉崎君を近くに感じることができて[n]ボクは今、すごく幸せだよ…。",
-   "en": ""
+   "en": "Feeling you so close, Sugisaki-kun...[n]I'm really happy right now...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#4:0012",
    "speaker": "",
    "jp": "え、えと…。[n]杉崎君はなにを考えてるの？",
-   "en": ""
+   "en": "U-um...[n]What are you thinking, Sugisaki-kun?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#4:0019",
    "speaker": "",
    "jp": "ボクは杉崎君をいつまでも守るよ。[n]いつまでも友達でいたいんだ。",
-   "en": ""
+   "en": "I'll always protect you, Sugisaki-kun.[n]I want us to be friends forever.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#4:0026",
    "speaker": "",
    "jp": "…っ！？　杉崎…君…。[n]杉崎君を守れて、本当によかった…。",
-   "en": ""
+   "en": "...!? Sugisaki... -kun...[n]I'm so glad I could protect you...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#5:0005",
    "speaker": "",
    "jp": "うん…。あたたかい…。[n]杉崎君の手のぬくもり…。",
-   "en": ""
+   "en": "Mm... So warm...[n]The warmth of your hand, Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#5:0012",
    "speaker": "",
    "jp": "あったかいな…。[n]杉崎君…ボクは、杉崎君のこと…。",
-   "en": ""
+   "en": "It's so warm...[n]Sugisaki-kun... I... about you...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#5:0019",
    "speaker": "",
    "jp": "やさしいね…。そんな杉崎君だから[n]ボクは守りたいと思えるんだ。",
-   "en": ""
+   "en": "You're kind... Because you're like that,[n]Sugisaki-kun, I want to protect you.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#5:0026",
    "speaker": "",
    "jp": "！？　そ、そこは…。[n]そこは…やめてくれる？",
-   "en": ""
+   "en": "!? Th-that spot...[n]Could you... not touch there?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#6:0005",
    "speaker": "",
    "jp": "もう…そんなふうに[n]いじっちゃダメだよ…。",
-   "en": ""
+   "en": "Geez... you shouldn't[n]mess with it like that...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#6:0012",
    "speaker": "",
    "jp": "えと…髪じゃなくて…、[n]ちゃんと見てほしいな。",
-   "en": ""
+   "en": "Um... not my hair...[n]I'd like you to look at me properly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#6:0019",
    "speaker": "",
    "jp": "か、髪が乱れちゃうよ。",
-   "en": ""
+   "en": "Y-you'll mess up my hair.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#7:0005",
    "speaker": "",
    "jp": "えと…心配してくれてるの…？[n]そうだったら、嬉しいな…！",
-   "en": ""
+   "en": "Um... are you worried about me...?[n]If you are, that makes me happy...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#7:0012",
    "speaker": "",
    "jp": "杉崎君…。[n]ボク、今、不思議な気分だよ…。",
-   "en": ""
+   "en": "Sugisaki-kun...[n]I feel kind of strange right now...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#7:0019",
    "speaker": "",
    "jp": "髪を撫でられると安心するよ。[n]ヘン…かな…？",
-   "en": ""
+   "en": "Having my hair stroked is soothing.[n]Is that... weird...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#8:0005",
    "speaker": "",
    "jp": "大丈夫。メガネは壊れていないよ。[n]そこまで気にかけてくれるなんて…。",
-   "en": ""
+   "en": "It's okay. My glasses aren't broken.[n]To think you'd worry about that...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#8:0012",
    "speaker": "",
    "jp": "…！？　そんなつっついちゃ[n]ダメだよ…。いじわるだね…。",
-   "en": ""
+   "en": "...!? You shouldn't poke me[n]like that... You're so mean...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#8:0019",
    "speaker": "",
    "jp": "だ、ダメだよ…。[n]メガネをつっつかないで…。",
-   "en": ""
+   "en": "D-don't...[n]Don't poke my glasses...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#9:0005",
    "speaker": "",
    "jp": "そんなに見つめられたら…[n]困っちゃうよ…。",
-   "en": ""
+   "en": "If you stare at me like that...[n]I won't know what to do...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#9:0012",
    "speaker": "",
    "jp": "うん…。なんでかな…。[n]杉崎君から目が離せないよ…。",
-   "en": ""
+   "en": "Mm... I wonder why...[n]I can't take my eyes off you, Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#9:0019",
    "speaker": "",
    "jp": "優しいね…。[n]ボクはそんな杉崎君が……。",
-   "en": ""
+   "en": "You're kind...[n]Sugisaki-kun, I... someone like you...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#9:0026",
    "speaker": "",
    "jp": "杉崎君となら…[n]ずっと、一緒にいられるかも…。",
-   "en": ""
+   "en": "With you, Sugisaki-kun...[n]maybe we could be together forever...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#10:0005",
    "speaker": "",
    "jp": "そこは…心配しないで。[n]大丈夫、怪我はしていないよ。",
-   "en": ""
+   "en": "Don't worry... about that spot.[n]It's okay, I'm not hurt there.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#10:0012",
    "speaker": "",
    "jp": "うん…。足は大丈夫。[n]ちゃんと歩けるよ。",
-   "en": ""
+   "en": "Mm... My legs are fine.[n]I can walk just fine.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#10:0019",
    "speaker": "",
    "jp": "ふふふ…。くすぐったいよ、杉崎君…。[n]足は大丈夫だから…。",
-   "en": ""
+   "en": "Hehehe... That tickles, Sugisaki-kun...[n]My legs are fine, really...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#10:0026",
    "speaker": "",
    "jp": "！？　くすぐったいよ…。[n]お願い…太ももはやめて…。",
-   "en": ""
+   "en": "!? That tickles...[n]Please... not my thighs...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#11:0005",
    "speaker": "",
    "jp": "心配してくれて、ありがとう…。でも、[n]ボクは杉崎君を守りたかったんだ…。",
-   "en": ""
+   "en": "Thanks for worrying about me... But[n]I wanted to protect you, Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#11:0012",
    "speaker": "",
    "jp": "そこには怪我はしていないよ。[n]安心して。",
-   "en": ""
+   "en": "I'm not hurt there.[n]Don't worry.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#11:0019",
    "speaker": "",
    "jp": "…うん、太ももは大丈夫。[n]杉崎君は心配性だね。ふふ…。",
-   "en": ""
+   "en": "...Yeah, my thighs are fine.[n]You worry too much, Sugisaki-kun. Hehe...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#11:0026",
    "speaker": "",
    "jp": "えと…優しいんだね…。杉崎君…。[n]心配かけてごめんね…。",
-   "en": ""
+   "en": "Um... you're so kind... Sugisaki-kun...[n]Sorry for making you worry...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#12:0005",
    "speaker": "",
    "jp": "あっ…。え、ええと……[n]お腹は大丈夫だよ…。",
-   "en": ""
+   "en": "Ah... U-um...[n]My tummy's fine...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#12:0012",
    "speaker": "",
    "jp": "んっ…！　あっ…。[n]痛くはないよ、大丈夫。",
-   "en": ""
+   "en": "Nn...! Ah...[n]It doesn't hurt, I'm okay.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#12:0019",
    "speaker": "",
    "jp": "や、やめて…。ふふ…ふふふっ…！[n]く…くすぐったいよ…！",
-   "en": ""
+   "en": "D-don't... Hehe... hehehe...![n]Th-that... that tickles...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#13:0005",
    "speaker": "",
    "jp": "う…ん…。優しいね…。[n]ありがとう、杉崎君…。",
-   "en": ""
+   "en": "Mm... hm... You're kind...[n]Thank you, Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#13:0012",
    "speaker": "",
    "jp": "も、もう…。[n]いきなりでびっくりしたよ…！",
-   "en": ""
+   "en": "G-geez...[n]That was so sudden, you startled me...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#13:0019",
    "speaker": "",
    "jp": "だ…大胆なんだね…。[n]びっくりしちゃったよ…。",
-   "en": ""
+   "en": "Y-you're so bold...[n]You startled me...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#16:0005",
    "speaker": "",
    "jp": "！？[n]お、おへそはダメ…だよ…。",
-   "en": ""
+   "en": "!?[n]N-not my belly button...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#16:0012",
    "speaker": "",
    "jp": "ま、待って…！[n]おへそは……！",
-   "en": ""
+   "en": "W-wait...![n]My belly button...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#16:0019",
    "speaker": "",
    "jp": "や、やめて…。[n]そこは嫌なんだ…。",
-   "en": ""
+   "en": "D-don't...[n]I don't like that spot...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#16:0026",
    "speaker": "",
    "jp": "そ、そんなところ…[n]さわっちゃダメだよ…！",
-   "en": ""
+   "en": "Y-you shouldn't touch[n]a place like that...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#17:0005",
    "speaker": "",
    "jp": "っ！？　く、くすぐったいよ…。[n]おへそは…や、やめて…。",
-   "en": ""
+   "en": "...!? Th-that tickles...[n]My belly button... p-please don't...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#17:0012",
    "speaker": "",
    "jp": "お願いだよ…。[n]おへそはやめて…。",
-   "en": ""
+   "en": "Please...[n]Not my belly button...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#17:0019",
    "speaker": "",
    "jp": "！？　も、もう…！[n]くすぐったいってば！",
-   "en": ""
+   "en": "!? G-geez...![n]I said it tickles!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#18:0005",
    "speaker": "",
    "jp": "んっ…。くすぐったいよ…。[n]やめて…。お願い…。",
-   "en": ""
+   "en": "Nn... That tickles...[n]Don't... Please...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#18:0012",
    "speaker": "",
    "jp": "く、首は関係ないよ…。[n]なんで…。",
-   "en": ""
+   "en": "M-my neck has nothing to do with it...[n]Why...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#18:0019",
    "speaker": "",
    "jp": "あぁっ…！[n]う、うん、なんでもないよ…。",
-   "en": ""
+   "en": "Aah...![n]U-um, it's nothing...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#18:0026",
    "speaker": "",
    "jp": "お願いだよ…。首には触らないで。[n]くすぐったいよ……。",
-   "en": ""
+   "en": "Please... Don't touch my neck.[n]It tickles...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#19:0005",
    "speaker": "",
    "jp": "あぁ…。[n]そ、その…なんでも…ないよ…？",
-   "en": ""
+   "en": "Aah...[n]Th-that... was... nothing...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#19:0012",
    "speaker": "",
    "jp": "う…ん…。そんなこと…。[n]く、くすぐったいってば…！",
-   "en": ""
+   "en": "Mm... hm... You can't...[n]I-I said it tickles...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#19:0019",
    "speaker": "",
    "jp": "そんなこと…。[n]お願いだよ、や、やめて…。",
-   "en": ""
+   "en": "You can't do that...[n]Please, d-don't...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#20:0005",
    "speaker": "",
    "jp": "…っ！？[n]も、もう…どうしたの…？",
-   "en": ""
+   "en": "...!?[n]G-geez... what's gotten into you...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#20:0012",
    "speaker": "",
    "jp": "！？[n]今、ぞわってした…。",
-   "en": ""
+   "en": "!?[n]That just gave me shivers...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#20:0019",
    "speaker": "",
    "jp": "え、えと…耳は大丈夫…だよ…。",
-   "en": ""
+   "en": "U-um... my ears are... fine...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#21:0005",
    "speaker": "",
    "jp": "！？[n]な、なんでそこばかり…。",
-   "en": ""
+   "en": "!?[n]Wh-why only there...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#21:0012",
    "speaker": "",
    "jp": "…っ！？[n]くすぐったいってば…。",
-   "en": ""
+   "en": "...!?[n]I said it tickles...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#21:0019",
    "speaker": "",
    "jp": "んっ…。くすぐったいよ…。[n]やめて…。",
-   "en": ""
+   "en": "Nn... That tickles...[n]Don't...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#21:0026",
    "speaker": "",
    "jp": "み、耳は関係ないってば…！",
-   "en": ""
+   "en": "M-my ears have nothing to do with it...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#24:0005",
    "speaker": "",
    "jp": "ボクの服が気になるの…？",
-   "en": ""
+   "en": "Are you curious about my clothes...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#24:0012",
    "speaker": "",
    "jp": "あっ…。どうかした…？[n]そこには、なにもないけど…。",
-   "en": ""
+   "en": "Ah... What's wrong...?[n]There's nothing there, though...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#24:0019",
    "speaker": "",
    "jp": "ど、どうしたいの…？",
-   "en": ""
+   "en": "Wh-what do you want to do...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#25:0005",
    "speaker": "",
    "jp": "そんなにボクの服が気になるなら、[n]じっくり見てもいいよ…。",
-   "en": ""
+   "en": "If you're that curious about my clothes,[n]you can take a good long look...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#25:0012",
    "speaker": "",
    "jp": "そういうところにも[n]気がいくなんて、やっぱりすごいや…！",
-   "en": ""
+   "en": "You even notice things like that...[n]You really are amazing...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#25:0019",
    "speaker": "",
    "jp": "ええと、どうしたの？[n]そんなに気になるの…？",
-   "en": ""
+   "en": "Um, what's wrong?[n]Are you that curious...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#28:0005",
    "speaker": "",
    "jp": "え、ええと…[n]手をつっついてどうしたの…？",
-   "en": ""
+   "en": "U-um...[n]Why are you poking my hand...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#28:0012",
    "speaker": "",
    "jp": "ボクの手が気になるの…？[n]でも、つつかれるのは嫌だな…。",
-   "en": ""
+   "en": "Are you curious about my hand...?[n]But I don't like being poked...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#28:0019",
    "speaker": "",
    "jp": "く、くすぐったいよ…。[n]つつかないで……。",
-   "en": ""
+   "en": "Th-that tickles...[n]Don't poke me...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#29:0005",
    "speaker": "",
    "jp": "あったかいな…。[n]杉崎君の手…。",
-   "en": ""
+   "en": "So warm...[n]Your hand, Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#29:0012",
    "speaker": "",
    "jp": "もう少し…。[n]う、うん、なんでもないよ…。",
-   "en": ""
+   "en": "A little longer...[n]U-um, it's nothing...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#29:0019",
    "speaker": "",
    "jp": "んっ…！　あっ…。[n]痛くはないよ、大丈夫。",
-   "en": ""
+   "en": "Nn...! Ah...[n]It doesn't hurt, I'm okay.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#100:0005",
    "speaker": "",
    "jp": "えと…なにを……？",
-   "en": ""
+   "en": "Um... what are you...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#100:0012",
    "speaker": "",
    "jp": "あっ…。い、いや…[n]その…そこはあまり嬉しくない…。",
-   "en": ""
+   "en": "Ah... N-no...[n]Um... I don't really like that spot...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#100:0019",
    "speaker": "",
    "jp": "やめてよ…。[n]うん…。あんまり好きじゃないんだ…。",
-   "en": ""
+   "en": "Stop it...[n]Yeah... I don't really like that...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#101:0005",
    "speaker": "",
    "jp": "や…やめてよ…。[n]そこはダメだよ…。",
-   "en": ""
+   "en": "S-stop it...[n]Not there...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#101:0012",
    "speaker": "",
    "jp": "い、痛いよ…！[n]そ…そういうのはやめて…。",
-   "en": ""
+   "en": "Th-that hurts...![n]P-please don't do that...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#101:0019",
    "speaker": "",
    "jp": "そこは…そこには触らないで…。[n]その…嫌なんだ…。ごめんね…。",
-   "en": ""
+   "en": "There... please don't touch there...[n]I... don't like it... Sorry...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#102:0005",
    "speaker": "",
    "jp": "そんなこと…やめてよ…。[n]その…あんまり…好きじゃないんだ…。",
-   "en": ""
+   "en": "Don't do that... stop it...[n]I... don't really... like it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#102:0012",
    "speaker": "",
    "jp": "うぅ…。[n]そ、そこにはさわらないで…。",
-   "en": ""
+   "en": "Uuu...[n]D-don't touch there...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#102:0019",
    "speaker": "",
    "jp": "酷いよ…。なんでこんなこと…。[n]ボクのこと、嫌いになっちゃったの…？",
-   "en": ""
+   "en": "That's cruel... Why would you do this...[n]Do you... hate me now...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#103:0005",
    "speaker": "",
    "jp": "やめてよ…。[n]どうして…杉崎君…？",
-   "en": ""
+   "en": "Stop it...[n]Why... Sugisaki-kun...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#103:0012",
    "speaker": "",
    "jp": "痛いよ…！[n]どうしてこんなこと…。",
-   "en": ""
+   "en": "That hurts...![n]Why would you do this...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#103:0019",
    "speaker": "",
    "jp": "ボク…なにか悪いことしたかな…？",
-   "en": ""
+   "en": "Did I... do something wrong...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#104:0005",
    "speaker": "",
    "jp": "そんな人だったなんて…。[n]失望だよ…。",
-   "en": ""
+   "en": "I never thought you were like this...[n]I'm disappointed...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#104:0012",
    "speaker": "",
    "jp": "や…やめてよ…。もう…十分だよ…。[n]もう、触らないで…。嫌なんだ…。",
-   "en": ""
+   "en": "S-stop it... That's... enough now...[n]Don't touch me anymore... I don't like it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#104:0019",
    "speaker": "",
    "jp": "そんなこと…。[n]杉崎君のことがよくわからないや…。",
-   "en": ""
+   "en": "You can't...[n]I just don't understand you, Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#104:0026",
    "speaker": "",
    "jp": "人の嫌がることをして[n]楽しいの…？",
-   "en": ""
+   "en": "Is it fun doing things[n]people don't like...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#105:0005",
    "speaker": "",
    "jp": "ええと…もうやめて…くれないかな…？[n]その…嫌なんだ…。",
-   "en": ""
+   "en": "Um... could you... please stop...?[n]I... don't like it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#105:0012",
    "speaker": "",
    "jp": "ええと…なにをしたいの…？",
-   "en": ""
+   "en": "Um... what are you trying to do...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#105:0019",
    "speaker": "",
    "jp": "や、やめてよ…。[n]そういうの好きじゃないんだ…。",
-   "en": ""
+   "en": "S-stop it...[n]I don't like that kind of thing...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#106:0005",
    "speaker": "",
    "jp": "そんな意地悪な人じゃ[n]ないと思ったのになんで…。",
-   "en": ""
+   "en": "I didn't think you were[n]that mean, so why...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#106:0012",
    "speaker": "",
    "jp": "そ、そこはダメだよ…！[n]もう、やめてよ…。",
-   "en": ""
+   "en": "N-not there...![n]Please, stop it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#106:0019",
    "speaker": "",
    "jp": "う、うん…。ごめん…。[n]でも、嫌なんだ…。",
-   "en": ""
+   "en": "Y-yeah... Sorry...[n]But I don't like it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#107:0005",
    "speaker": "",
    "jp": "こんなこと、もうやめてよ…。",
-   "en": ""
+   "en": "Please, stop doing this...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#107:0012",
    "speaker": "",
    "jp": "い、痛いよ…！[n]やめて…やめてよ…。",
-   "en": ""
+   "en": "Th-that hurts...![n]Stop... please stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#107:0019",
    "speaker": "",
    "jp": "お願いだよ…。[n]もうやめて…！",
-   "en": ""
+   "en": "Please...[n]Stop it already...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#108:0005",
    "speaker": "",
    "jp": "す、杉崎君が、こんなこと…。[n]嫌だって言ってるのに…。",
-   "en": ""
+   "en": "F-for you to do this, Sugisaki-kun...[n]even though I said I don't like it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#108:0012",
    "speaker": "",
    "jp": "ボクのこと…きらい…なの…？[n]そうなんだよね…？",
-   "en": ""
+   "en": "Do you... hate... me...?[n]That's it, isn't it...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#108:0019",
    "speaker": "",
    "jp": "もうやめてよ…？[n]その…ボクだって、怒るよ…？",
-   "en": ""
+   "en": "Please stop now, okay...?[n]Um... even I can get angry, you know...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#108:0026",
    "speaker": "",
    "jp": "ねぇ、ボクなにか[n]悪いことしたかな…？",
-   "en": ""
+   "en": "Hey, did I do[n]something wrong...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#109:0005",
    "speaker": "",
    "jp": "ひ…ひどすぎるよ…。[n]もうやめて…。",
-   "en": ""
+   "en": "Th-this is too cruel...[n]Please stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#109:0012",
    "speaker": "",
    "jp": "なんでこんなこと…。[n]もうやめて…杉崎君…。",
-   "en": ""
+   "en": "Why would you do this...[n]Please stop... Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#109:0019",
    "speaker": "",
    "jp": "ボクたち…友達じゃなかったの…？",
-   "en": ""
+   "en": "Weren't we... friends...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#109:0026",
    "speaker": "",
    "jp": "もうイヤだよ…。[n]やめてよ…。",
-   "en": ""
+   "en": "I can't take it anymore...[n]Stop it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#109:0033",
    "speaker": "",
    "jp": "これが友達にすること…なの…？",
-   "en": ""
+   "en": "Is this how you treat... a friend...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#110:0005",
    "speaker": "",
    "jp": "も、もう、やめようよ…。[n]ね？　お願いだから…。",
-   "en": ""
+   "en": "L-let's stop now...[n]Okay? Please...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#110:0012",
    "speaker": "",
    "jp": "そ、そんなことしないでよ…。[n]どうしちゃったの…？",
-   "en": ""
+   "en": "D-don't do that...[n]What's gotten into you...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#110:0019",
    "speaker": "",
    "jp": "えと…ボクのこと嫌いなの…？",
-   "en": ""
+   "en": "Um... do you hate me...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#111:0005",
    "speaker": "",
    "jp": "め、メガネに指紋が…。",
-   "en": ""
+   "en": "Th-there are fingerprints[n]on my glasses...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#111:0012",
    "speaker": "",
    "jp": "えと…メガネが汚れちゃうから[n]やめて…くれないかな…？",
-   "en": ""
+   "en": "Um... you'll smudge my glasses,[n]so could you... please stop...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#111:0019",
    "speaker": "",
    "jp": "そ、そんなふうにしないでよ…。[n]メガネこわれちゃうよ…。",
-   "en": ""
+   "en": "D-don't do that...[n]You'll break my glasses...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#112:0005",
    "speaker": "",
    "jp": "あ、そこは…、[n]痛いからやめてよ…。",
-   "en": ""
+   "en": "Ah, that spot...[n]it hurts, so please stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#112:0012",
    "speaker": "",
    "jp": "い、痛いよ…！　やめて…！[n]お願いだから…！",
-   "en": ""
+   "en": "Th-that hurts...! Stop...![n]Please...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#112:0019",
    "speaker": "",
    "jp": "も、もう…やめて…。嫌だよ…。[n]杉崎君、どうして…。",
-   "en": ""
+   "en": "S-stop it now... I don't like it...[n]Sugisaki-kun, why...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#113:0005",
    "speaker": "",
    "jp": "やめてってお願いしてるのに…。[n]悲しくなっちゃうよ…。",
-   "en": ""
+   "en": "I'm asking you to stop...[n]It's making me sad...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#113:0012",
    "speaker": "",
    "jp": "い、痛いよ…！[n]そこ痛いからもうやめてよ…。",
-   "en": ""
+   "en": "Th-that hurts...![n]That spot hurts, so please stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#113:0019",
    "speaker": "",
    "jp": "優しかった杉崎君は、[n]どこに行っちゃったの…？",
-   "en": ""
+   "en": "Where did the kind[n]Sugisaki-kun go...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#114:0005",
    "speaker": "",
    "jp": "う…ん…。[n]えと…その…やめてほしいな…。",
-   "en": ""
+   "en": "Mm... hm...[n]Um... I'd like you to stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#114:0012",
    "speaker": "",
    "jp": "も、もう…十分だよ。[n]だからこれ以上は…。",
-   "en": ""
+   "en": "Th-that's... enough now.[n]So no more...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#114:0019",
    "speaker": "",
    "jp": "ど、どうして…、[n]やめてくれないの、杉崎君…。",
-   "en": ""
+   "en": "Wh-why...[n]won't you stop, Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#115:0005",
    "speaker": "",
    "jp": "こ、これ以上はホントやめて…。[n]ね…、お願いだから…。",
-   "en": ""
+   "en": "P-please, really, no more...[n]Okay...? Please...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#115:0012",
    "speaker": "",
    "jp": "こ、こんなことされるなんて…[n]杉崎君のことが分からないよ…。",
-   "en": ""
+   "en": "F-for you to do this to me...[n]I don't understand you, Sugisaki-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#115:0019",
    "speaker": "",
    "jp": "信じていたのに…。[n]どうしてこんなこと…。",
-   "en": ""
+   "en": "I trusted you...[n]Why would you do this...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#116:0005",
    "speaker": "",
    "jp": "ええと…それ以上はやめて…。[n]でないと、失望しちゃうよ…。",
-   "en": ""
+   "en": "Um... please stop there...[n]Or else I'll be disappointed...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#116:0012",
    "speaker": "",
    "jp": "色々な意味ですごい人だね…。[n]こんな人とは思わなかったよ…。",
-   "en": ""
+   "en": "You're amazing in all kinds of ways...[n]I didn't think you were like this...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#116:0019",
    "speaker": "",
    "jp": "やめて！[n]やめてってお願いしてるのに…。",
-   "en": ""
+   "en": "Stop it![n]I'm asking you to stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#116:0026",
    "speaker": "",
    "jp": "痛いよ！　やめて…！[n]もうやめて…。悲しいよ…。",
-   "en": ""
+   "en": "That hurts! Stop...![n]Please stop... It makes me sad...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#117:0005",
    "speaker": "",
    "jp": "な、なんでそこばっかり…。[n]やめてよ…。",
-   "en": ""
+   "en": "Wh-why only there...[n]Stop it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#117:0012",
    "speaker": "",
    "jp": "ボ、ボクの知ってる杉崎君じゃ[n]ないみたいだよ…。",
-   "en": ""
+   "en": "Y-you don't seem like[n]the Sugisaki-kun I know...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#117:0019",
    "speaker": "",
    "jp": "おへそばかり…。[n]もう…やめてほしいな…。",
-   "en": ""
+   "en": "Always my belly button...[n]I'd like you to... stop now...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#118:0005",
    "speaker": "",
    "jp": "そんなところ、[n]つつかないでよ…。",
-   "en": ""
+   "en": "Don't poke me[n]in places like that...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#118:0012",
    "speaker": "",
    "jp": "ええと…。[n]……ううん、なんでもないよ…。",
-   "en": ""
+   "en": "Um...[n]...No, it's nothing...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#118:0019",
    "speaker": "",
    "jp": "こんなことして楽しいの…？[n]どうして…？",
-   "en": ""
+   "en": "Is this fun for you...?[n]Why...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#119:0005",
    "speaker": "",
    "jp": "ええと…こ、これ以上はもう…。[n]や、やめてほしいな…。",
-   "en": ""
+   "en": "Um... n-no more than this...[n]I-I'd like you to stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#119:0012",
    "speaker": "",
    "jp": "少し哀れに感じてきたよ…。[n]どうしてやめてくれないの…。",
-   "en": ""
+   "en": "I'm starting to feel a little sorry for you...[n]Why won't you stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#119:0019",
    "speaker": "",
    "jp": "ボク、すごく悲しいよ…。[n]こんなことするなんて…。",
-   "en": ""
+   "en": "I'm really sad...[n]That you'd do something like this...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#120:0005",
    "speaker": "",
    "jp": "えと…楽しいのかなぁ…？[n]ボクにはその気持ちがわからないよ…。",
-   "en": ""
+   "en": "Um... is it fun, I wonder...?[n]I just don't get how you feel...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#120:0012",
    "speaker": "",
    "jp": "うーん…。[n]そろそろやめてほしい…かな…。",
-   "en": ""
+   "en": "Hmm...[n]I'd kind of like you to stop now...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#120:0019",
    "speaker": "",
    "jp": "ダメだよ…。もうやめて！[n]ひどいよ…。",
-   "en": ""
+   "en": "Don't... Stop it now![n]That's cruel...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#121:0005",
    "speaker": "",
    "jp": "ど、どうしてそんなこと…。[n]やめようよ…。",
-   "en": ""
+   "en": "Wh-why would you do that...[n]Let's stop...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#121:0012",
    "speaker": "",
    "jp": "なんでだろう…。[n]なんだか、悲しくなってきたよ…。",
-   "en": ""
+   "en": "I wonder why...[n]I'm starting to feel kind of sad...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#121:0019",
    "speaker": "",
    "jp": "ねぇ、楽しいの？[n]ボクは全然楽しくないよ…？",
-   "en": ""
+   "en": "Hey, is this fun?[n]It's not fun for me at all, you know...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#124:0005",
    "speaker": "",
    "jp": "あんまり[n]つっつかないでほしいな…。",
-   "en": ""
+   "en": "I'd rather you didn't[n]poke me so much...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#124:0012",
    "speaker": "",
    "jp": "ええと…なにがしたいのか[n]全然わからないよ…。",
-   "en": ""
+   "en": "Um... I have no idea[n]what you're trying to do...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#124:0019",
    "speaker": "",
    "jp": "な、なにをしたいの…？[n]なんだかよくわからないよ…。",
-   "en": ""
+   "en": "Wh-what are you trying to do...?[n]I don't really get it...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#124:0026",
    "speaker": "",
    "jp": "ええと…楽しい…？",
-   "en": ""
+   "en": "Um... is this fun...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#125:0005",
    "speaker": "",
    "jp": "服を引っ張るのはやめて。",
-   "en": ""
+   "en": "Please stop pulling my clothes.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#125:0012",
    "speaker": "",
    "jp": "服が伸びちゃうよ…。",
-   "en": ""
+   "en": "You'll stretch my clothes out...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#125:0019",
    "speaker": "",
    "jp": "そ、そんなに[n]引っ張っちゃダメだよ…。",
-   "en": ""
+   "en": "Y-you shouldn't[n]pull on them so hard...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0002.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0002",
    "speaker": "中目黒善樹",
    "jp": "……くん……。",
-   "en": ""
+   "en": "...-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0005",
    "speaker": "杉崎鍵",
    "jp": "（この声は……）",
-   "en": ""
+   "en": "(That voice...)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0008.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0008",
    "speaker": "中目黒善樹",
    "jp": "……杉崎、くん……。",
-   "en": ""
+   "en": "...Sugisaki... -kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0011",
    "speaker": "杉崎鍵",
    "jp": "（聞き覚えのある、[n]　優しい声……）",
-   "en": ""
+   "en": "(A familiar,[n]gentle voice...)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0016",
    "speaker": "杉崎鍵",
    "jp": "（ぬおっ、中目黒！！）",
-   "en": ""
+   "en": "(Gwah, Nakameguro!!)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0019",
    "speaker": "中目黒善樹",
    "jp": "杉崎君……頼むね。",
-   "en": ""
+   "en": "Sugisaki-kun... I'm counting on you.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0022",
    "speaker": "杉崎鍵",
    "jp": "（ナニをだよ！[n]　……って、あれ？）",
-   "en": ""
+   "en": "(Counting on me for WHAT!?[n]...Huh?)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0025",
    "speaker": "杉崎鍵",
    "jp": "（くっ、声が出ない！[n]　手が、手が勝手に……！[n]　待て、早まるな、俺の手よ！）",
-   "en": ""
+   "en": "(Kh, I can't speak![n]My hands, my hands are moving on their own...![n]Wait, don't be hasty, my hands!)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0028",
    "speaker": "杉崎鍵",
    "jp": "（ぬおおおおぉぉぉ～！）",
-   "en": ""
+   "en": "(Nuoooooooh~!)",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#700:0033",
    "speaker": "中目黒善樹",
    "jp": "ボク…君とこんなふうになるのを[n]ずっと待ってたんだ…。",
-   "en": ""
+   "en": "I've... been waiting so long[n]for us to be like this...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0007",
    "speaker": "",
    "jp": "はぁ…んっ…。[n]な、なんでも…ないよ…！",
-   "en": ""
+   "en": "Hah... nn...[n]I-it's... nothing...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0015",
    "speaker": "",
    "jp": "んんっ…！[n]なんで…こんな…！",
-   "en": ""
+   "en": "Nnh...![n]Why... like this...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0024",
    "speaker": "",
    "jp": "はぁはぁ……。[n]ボ、ボク…もう…。",
-   "en": ""
+   "en": "*pant*... *pant*...[n]I-I... can't...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0032",
    "speaker": "",
    "jp": "あっ……！　杉崎……君、[n]なにを考えてるの？",
-   "en": ""
+   "en": "Ah...! Sugisaki... -kun,[n]what are you thinking?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0040",
    "speaker": "",
    "jp": "あぁっ！　もう、やめてよ？",
-   "en": ""
+   "en": "Aah! Please, stop it, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0053",
    "speaker": "",
    "jp": "はぁはぁ……。[n]もう終わりにしようよ？",
-   "en": ""
+   "en": "*pant*... *pant*...[n]Can we finish now?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0061",
    "speaker": "",
    "jp": "はぁ…んっ…。[n]も、もう…あぁ…！",
-   "en": ""
+   "en": "Hah... nn...[n]I-I can't... aah...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0069",
    "speaker": "",
    "jp": "はぁはぁ……。[n]なにがしたいのかわからないよ……。",
-   "en": ""
+   "en": "*pant*... *pant*...[n]I don't know what you're trying to do...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0082",
    "speaker": "",
    "jp": "う……あ……、[n]なんか……ひどくない？",
-   "en": ""
+   "en": "Uh... ah...[n]isn't this... kind of cruel?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0090",
    "speaker": "",
    "jp": "はぁ…。[n]なんで…こんな…。",
-   "en": ""
+   "en": "Hah...[n]Why... like this...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0098",
    "speaker": "",
    "jp": "も…もう…！[n]す…杉崎…君っ…？",
-   "en": ""
+   "en": "G-geez...![n]S-Sugisaki... -kun...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#890:0111",
    "speaker": "",
    "jp": "はぁはぁ……。[n]だからもうやめようって……。",
-   "en": ""
+   "en": "*pant*... *pant*...[n]I said let's stop already...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#900:0005",
    "speaker": "",
    "jp": "優しくして…。[n]その…すごくつらいよ…。",
-   "en": ""
+   "en": "Be gentle...[n]Um... this is really hard...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#900:0012",
    "speaker": "",
    "jp": "や…やめてよ…。[n]なんでこんなこと…。",
-   "en": ""
+   "en": "S-stop it...[n]Why would you do this...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#900:0019",
    "speaker": "",
    "jp": "ダメだよ！　そ、そこは嫌だよ…。[n]だから、お願い…！",
-   "en": ""
+   "en": "Don't! I-I don't like that spot...[n]So please...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#901:0005",
    "speaker": "",
    "jp": "ダメだよ…！　やめて…！[n]そういうのは、もうやめて…。",
-   "en": ""
+   "en": "Don't...! Stop...![n]No more of that, please...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#901:0012",
    "speaker": "",
    "jp": "も、もう…やめて…。[n]そういうこと、イヤだよ…。",
-   "en": ""
+   "en": "S-stop it now...[n]I don't like that kind of thing...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#901:0019",
    "speaker": "",
    "jp": "杉崎君はそんな人じゃなかったよね？[n]なのに、なんで……。",
-   "en": ""
+   "en": "You weren't that kind of person,[n]were you, Sugisaki-kun? So why...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#995:0005",
    "speaker": "",
    "jp": "ボクのこと…[n]おいていかないでね…。",
-   "en": ""
+   "en": "Please don't...[n]leave me behind...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#995:0012",
    "speaker": "",
    "jp": "お願いだよ…。[n]ボクのこと…キライにならないで…。",
-   "en": ""
+   "en": "Please...[n]Don't... start hating me...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#995:0019",
    "speaker": "",
    "jp": "なんでだろう…。杉崎君を待っている[n]時間がこんなにも楽しいだなんて…。",
-   "en": ""
+   "en": "I wonder why... Waiting for you,[n]Sugisaki-kun, is so much fun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#998:0005",
    "speaker": "",
    "jp": "優しくしてって言ったのに…。[n]酷いです…。",
-   "en": ""
+   "en": "I asked you to be gentle...[n]That's cruel...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript20#999:0006",
    "speaker": "",
    "jp": "こんなふうに触れ合うことができて[n]嬉しいよ…。",
-   "en": ""
+   "en": "I'm so happy we could[n]touch like this...",
+   "status": "done"
   }
  ]
 }

@@ -5,871 +5,1016 @@
    "id": "Trial/PackScript09#0:0005",
    "speaker": "",
    "jp": "キー君、意外とマッサージ、[n]上手なのね？",
-   "en": ""
+   "en": "Key-kun, you're surprisingly[n]good at massages, aren't you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#0:0012",
    "speaker": "",
    "jp": "そんなんじゃダメよ。[n]ちゃんとマッサージして。",
-   "en": ""
+   "en": "That won't do.[n]Massage me properly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#0:0019",
    "speaker": "",
    "jp": "悪くないわね。ふふ。この調子で[n]マッサージしてちょうだい。",
-   "en": ""
+   "en": "Not bad. Fufu. Keep massaging[n]me just like that, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#0:0026",
    "speaker": "",
    "jp": "大胆ね？　でも、まだまだね。[n]しっかりやってちょうだい。",
-   "en": ""
+   "en": "Bold, aren't you? But not good enough.[n]Do it properly, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#1:0005",
    "speaker": "",
    "jp": "でも、まだまだよ。[n]しっかりお願いね。",
-   "en": ""
+   "en": "But you've still got a long way to go.[n]Do it properly, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#1:0012",
    "speaker": "",
    "jp": "なかなか上手よ……。[n]マッサージ、続けて。",
-   "en": ""
+   "en": "You're quite good......[n]Keep up the massage.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#1:0019",
    "speaker": "",
    "jp": "なんでもないわ…。[n]そのまま続けていいわよ。",
-   "en": ""
+   "en": "It's nothing...[n]You can keep going like that.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#1:0026",
    "speaker": "",
    "jp": "そこはもういいわ。[n]別のとこにして。",
-   "en": ""
+   "en": "That spot's done now.[n]Do somewhere else.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#1:0033",
    "speaker": "",
    "jp": "こら！　そこはもう終わり。",
-   "en": ""
+   "en": "Hey! That spot is finished.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#2:0005",
    "speaker": "",
    "jp": "！？　もう…キー君、そういうのは[n]ダメよ。ふふ…いい子ね…。",
-   "en": ""
+   "en": "!? Honestly... Key-kun, none of that.[n]Fufu... good boy...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#2:0012",
    "speaker": "",
    "jp": "…っ！？　もう、いけない子ね…。[n]キー君、あとでお仕置きよ…？",
-   "en": ""
+   "en": "...!? Honestly, you naughty boy...[n]Key-kun, you'll be punished later...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#2:0019",
    "speaker": "",
    "jp": "！？　そこはもういいわ。[n]他をマッサージして。",
-   "en": ""
+   "en": "!? That spot's done now.[n]Massage somewhere else.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#2:0026",
    "speaker": "",
    "jp": "……っ！？　ちょっと強いわ。[n]もう少し弱くして。",
-   "en": ""
+   "en": "......!? That's a little strong.[n]Go a bit softer.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#3:0005",
    "speaker": "",
    "jp": "うふふ。いい感じね。[n]そのまま続けてちょうだい。",
-   "en": ""
+   "en": "Ufufu. That feels nice.[n]Keep going just like that, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#3:0012",
    "speaker": "",
    "jp": "なーに？　まさかもう疲れた？[n]そんなことないわよね……？",
-   "en": ""
+   "en": "What is it? Tired already?[n]Surely not...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#3:0019",
    "speaker": "",
    "jp": "ふふ、いいわよ。すごくいい。[n]キー君、腕をあげたわね。",
-   "en": ""
+   "en": "Fufu, that's good. Very good.[n]You've improved, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#3:0026",
    "speaker": "",
    "jp": "手をとめちゃダメよ。[n]マッサージ、続けて？",
-   "en": ""
+   "en": "Don't stop your hands now.[n]Keep the massage going, won't you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#4:0005",
    "speaker": "",
    "jp": "上手よ……。そのまま続けて。[n]なかなか上手よ。",
-   "en": ""
+   "en": "That's good... Keep going like that.[n]You're quite good at this.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#4:0012",
    "speaker": "",
    "jp": "いい子ね…。その調子で[n]私を癒してちょうだいね。",
-   "en": ""
+   "en": "Good boy... Just like that,[n]soothe me, won't you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#4:0019",
    "speaker": "",
    "jp": "キー君にこんな才能が[n]あったとは思わなかったわ…。",
-   "en": ""
+   "en": "I never imagined Key-kun[n]had a talent like this...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#4:0026",
    "speaker": "",
    "jp": "それ以上強くしちゃダメ…。[n]そのぐらいがちょうどいいわ…。",
-   "en": ""
+   "en": "Don't press any harder...[n]That's just right...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#5:0005",
    "speaker": "",
    "jp": "いい感じよ……。[n]そのペースでマッサージして。",
-   "en": ""
+   "en": "That feels nice...[n]Keep massaging at that pace.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#5:0012",
    "speaker": "",
    "jp": "……！？　キー君、[n]いきなり場所を変えないで。",
-   "en": ""
+   "en": "...!? Key-kun, don't move[n]somewhere else so suddenly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#5:0019",
    "speaker": "",
    "jp": "上手よ……。ええ、とても…。[n]マッサージの才能があるのね……。",
-   "en": ""
+   "en": "You're good... Yes, very...[n]You have a gift for massage...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#6:0005",
    "speaker": "",
    "jp": "うふふ。なにかしら？[n]さぁ、早く続けてちょうだい。",
-   "en": ""
+   "en": "Ufufu. What is it?[n]Come now, hurry and carry on.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#6:0012",
    "speaker": "",
    "jp": "ほーら。髪をいじらないの。[n]早くマッサージを続けて。",
-   "en": ""
+   "en": "Now, now. Hands off my hair.[n]Hurry and get on with the massage.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#6:0019",
    "speaker": "",
    "jp": "なーに？　髪はいいわよ。[n]そこは疲れてないもの。",
-   "en": ""
+   "en": "What is it? Leave my hair be.[n]That part isn't tired.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#7:0005",
    "speaker": "",
    "jp": "うふふ。髪のマッサージ？[n]ふぅん…。変わっているのね。",
-   "en": ""
+   "en": "Ufufu. A hair massage?[n]Hmm... How unusual.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#7:0012",
    "speaker": "",
    "jp": "あら、髪も意外と[n]落ち着くのね。知らなかったわ。",
-   "en": ""
+   "en": "Oh, having my hair done is[n]rather soothing. I never knew.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#7:0019",
    "speaker": "",
    "jp": "あらあら。髪まで労わってくれるのね。[n]その気遣い、いいわね。ふふ…。",
-   "en": ""
+   "en": "My, my. Pampering even my hair?[n]I like that thoughtfulness. Fufu...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#8:0005",
    "speaker": "",
    "jp": "なにか言いたいことがあるなら、[n]しっかりと、相手の目を見なさい。",
-   "en": ""
+   "en": "If you have something to say,[n]look the other person in the eye.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#8:0012",
    "speaker": "",
    "jp": "うふふ。見てないで、[n]マッサージ始めてちょうだい……。",
-   "en": ""
+   "en": "Ufufu. Stop staring[n]and start the massage...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#8:0019",
    "speaker": "",
    "jp": "なぁに？[n]なにか言いたいことでもあるの？",
-   "en": ""
+   "en": "What is it?[n]Is there something you want to say?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#9:0005",
    "speaker": "",
    "jp": "あらあら。そんな目をしたって、[n]私は癒されないわよ？",
-   "en": ""
+   "en": "My, my. Making eyes like that[n]won't soothe me, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#9:0012",
    "speaker": "",
    "jp": "目のマッサージ？[n]悪くないわね……。",
-   "en": ""
+   "en": "An eye massage?[n]Not bad...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#9:0019",
    "speaker": "",
    "jp": "…！？　目も疲れてたみたいね。[n]意外と落ち着くわ……。",
-   "en": ""
+   "en": "...!? My eyes were tired too, it seems.[n]It's surprisingly soothing...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#9:0026",
    "speaker": "",
    "jp": "ふふ、いいわよ。[n]その目…すごくいい…。",
-   "en": ""
+   "en": "Fufu, that's good.[n]Those eyes... very good...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#10:0005",
    "speaker": "",
    "jp": "なーに？　顔のマッサージかしら…？",
-   "en": ""
+   "en": "What is it? A face massage, perhaps...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#10:0012",
    "speaker": "",
    "jp": "っ！？　いきなり顔に触れてくる[n]なんて…。驚いたわ。",
-   "en": ""
+   "en": "Ah!? Touching my face[n]so suddenly... You startled me.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#10:0019",
    "speaker": "",
    "jp": "うふふ。顔のマッサージ？[n]キー君にできるのかしら？",
-   "en": ""
+   "en": "Ufufu. A face massage?[n]Can Key-kun manage that, I wonder?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#11:0005",
    "speaker": "",
    "jp": "あらあら。顔に触れていいって、[n]私、言ったかしら…？",
-   "en": ""
+   "en": "My, my. Did I ever say[n]you could touch my face...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#11:0012",
    "speaker": "",
    "jp": "うふふ。なにをしているのかしら？[n]顔のマッサージ？　ふーん……。",
-   "en": ""
+   "en": "Ufufu. What are you doing, I wonder?[n]A face massage? Hmm...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#11:0019",
    "speaker": "",
    "jp": "んっ…。[n]顔のマッサージも意外といいものね。",
-   "en": ""
+   "en": "Nn...[n]A face massage is surprisingly nice.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#12:0005",
    "speaker": "",
    "jp": "手のマッサージ？　上手ね…。[n]とてもいいわ…。",
-   "en": ""
+   "en": "A hand massage? You're good...[n]That's very nice...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#12:0012",
    "speaker": "",
    "jp": "なかなかいい感じよ。",
-   "en": ""
+   "en": "That feels rather nice.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#12:0019",
    "speaker": "",
    "jp": "キー君が手のツボを[n]知ってるなんて意外だわ……。",
-   "en": ""
+   "en": "I'm surprised Key-kun knows[n]the pressure points of the hand...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#13:0005",
    "speaker": "",
    "jp": "悪くないわね。そのままお願い。[n]強くしちゃダメよ？",
-   "en": ""
+   "en": "Not bad. Keep going, please.[n]Don't press too hard, though?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#13:0012",
    "speaker": "",
    "jp": "今のは、なかなかよかったわ。[n]その調子よ……。",
-   "en": ""
+   "en": "That one was rather good.[n]Just like that...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#13:0019",
    "speaker": "",
    "jp": "手だけじゃなくて、[n]他もマッサージをお願いね。",
-   "en": ""
+   "en": "Not just my hands --[n]massage the rest of me too, please.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#14:0005",
    "speaker": "",
    "jp": "ふふふ…。靴をどうしたいの？[n]でも、まだダメ。おあずけよ。",
-   "en": ""
+   "en": "Fufufu... What do you want with[n]my shoes? Not yet, though. Stay.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#14:0012",
    "speaker": "",
    "jp": "靴は履いたままでは、[n]マッサージは無理よ？",
-   "en": ""
+   "en": "You can't massage me[n]with my shoes still on, can you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#14:0019",
    "speaker": "",
    "jp": "うふふ。靴をなでたい、なんて[n]言わないわよね？　ふふふ…。",
-   "en": ""
+   "en": "Ufufu. You won't tell me you want[n]to stroke my shoes, will you? Fufufu...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#14:0026",
    "speaker": "",
    "jp": "足のマッサージは、[n]また今度にしてね……。",
-   "en": ""
+   "en": "Save the foot massage[n]for another time...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#15:0005",
    "speaker": "",
    "jp": "いい子ね…。ふふ…。私に服従を[n]誓っているだけのことはあるわね。",
-   "en": ""
+   "en": "Good boy... Fufu... Just what I'd expect[n]of one who swore obedience to me.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#15:0012",
    "speaker": "",
    "jp": "ふふふ…。[n]足のマッサージはまた今度、ね？",
-   "en": ""
+   "en": "Fufufu...[n]The foot massage is for next time, okay?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#15:0019",
    "speaker": "",
    "jp": "うふふ。いい格好ね。[n]それで、次はどうするのかしら？",
-   "en": ""
+   "en": "Ufufu. What a fine pose.[n]And what will you do next, I wonder?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#15:0026",
    "speaker": "",
    "jp": "なーに？　跪いて[n]なにがしたいのかしら？　ふふ…。",
-   "en": ""
+   "en": "What is it? Down on your knees...[n]what are you hoping for? Fufu...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#16:0005",
    "speaker": "",
    "jp": "うふふ。[n]なにか言ってほしいのかしら？",
-   "en": ""
+   "en": "Ufufu.[n]Do you want me to say something?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#16:0012",
    "speaker": "",
    "jp": "あら。口のマッサージ？[n]それはさすがに遠慮するわ。ふふ…。",
-   "en": ""
+   "en": "Oh my. A mouth massage?[n]That I really must decline. Fufu...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#16:0019",
    "speaker": "",
    "jp": "んっ？[n]そこはマッサージと関係ないわよ？",
-   "en": ""
+   "en": "Hm?[n]That has nothing to do with a massage.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#100:0005",
    "speaker": "",
    "jp": "…あまり調子に乗っていると…[n]わかってるわね？　キー君。",
-   "en": ""
+   "en": "...If you get too carried away...[n]You understand, don't you, Key-kun?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#100:0012",
    "speaker": "",
    "jp": "ダメよ。もう終わりにしましょう。[n]わかっているかしら？",
-   "en": ""
+   "en": "No. Let's end this now.[n]Do you understand?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#100:0019",
    "speaker": "",
    "jp": "もういいかしら？　飽きちゃったの。[n]同じところばかりなんですもの。",
-   "en": ""
+   "en": "Are we done? I'm bored of this.[n]It's the same spot every time.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#101:0005",
    "speaker": "",
    "jp": "……はぁ。疲れてきたのかしら？[n]マッサージが雑よ。",
-   "en": ""
+   "en": "...Sigh. Are you getting tired?[n]Your massage is sloppy.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#101:0012",
    "speaker": "",
    "jp": "…キー君、さっきっから、[n]ずっと同じところばかりよ。",
-   "en": ""
+   "en": "...Key-kun, for a while now it's[n]been the same spot over and over.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#101:0019",
    "speaker": "",
    "jp": "サイテー。マッサージもちゃんと[n]できないのかしら？",
-   "en": ""
+   "en": "Pathetic. Can't you even[n]give a proper massage?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#101:0026",
    "speaker": "",
    "jp": "主人に逆らった犬がどうなるか、[n]教えてあげる必要があるわね？",
-   "en": ""
+   "en": "It seems I must teach you what[n]happens to a dog that defies its master.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#102:0005",
    "speaker": "",
    "jp": "ダメよ。全然ダメ。ダメすぎるわ。[n]もっと、丁寧にやりなさい。",
-   "en": ""
+   "en": "No. No good at all. Utterly no good.[n]Be more careful about it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#102:0012",
    "speaker": "",
    "jp": "……はぁ。マッサージは強くすれば[n]いいってものじゃないわよ……？",
-   "en": ""
+   "en": "...Sigh. A massage isn't just about[n]pressing harder, you know...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#102:0019",
    "speaker": "",
    "jp": "残念だわ。キー君が、この程度[n]しかできない子だなんて……。",
-   "en": ""
+   "en": "How disappointing. To think Key-kun[n]is only capable of this much...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#102:0026",
    "speaker": "",
    "jp": "調子に乗らない！[n]もちろん、わかってるわよね？",
-   "en": ""
+   "en": "Don't get cocky![n]You do understand, of course?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#103:0005",
    "speaker": "",
    "jp": "キー君……、ガッカリよ。[n]マッサージもちゃんとできないなんて。",
-   "en": ""
+   "en": "Key-kun... I'm disappointed.[n]You can't even give a proper massage.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#103:0012",
    "speaker": "",
    "jp": "…退屈よ。[n]もう少し、楽しませてちょうだい。",
-   "en": ""
+   "en": "...I'm bored.[n]Entertain me a little more.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#103:0019",
    "speaker": "",
    "jp": "怒らせたいの？　調子に乗るのは[n]空気を読んでからにしなさい。",
-   "en": ""
+   "en": "Do you want to make me angry? Read[n]the room before you get cocky.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#104:0005",
    "speaker": "",
    "jp": "……ガッカリね。[n]この程度で私が癒されたとでも？",
-   "en": ""
+   "en": "...Disappointing.[n]You think this is enough to soothe me?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#104:0012",
    "speaker": "",
    "jp": "……キー君、[n]マッサージが雑になってきているわ。",
-   "en": ""
+   "en": "...Key-kun, your massage[n]is getting sloppy.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#104:0019",
    "speaker": "",
    "jp": "……はぁ。どんどん下手になってるわ。[n]私の見込み違いね。",
-   "en": ""
+   "en": "...Sigh. You keep getting worse.[n]I misjudged you.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#104:0026",
    "speaker": "",
    "jp": "キー君、なにやってるの？[n]真面目にやらないなら終わりよ？",
-   "en": ""
+   "en": "Key-kun, what are you doing?[n]If you won't be serious, we're done.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#105:0005",
    "speaker": "",
    "jp": "やめて！　もういいわ。[n]見損なったわ、キー君……。",
-   "en": ""
+   "en": "Stop! That's enough.[n]I'm disappointed in you, Key-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#105:0012",
    "speaker": "",
    "jp": "ダメよ。そんなんじゃ全然ダメ。[n]マッサージも出来ないのかしら……。",
-   "en": ""
+   "en": "No. That's no good at all.[n]Can't you even give a massage...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#105:0019",
    "speaker": "",
    "jp": "調子に乗るのも大概にしなさい。[n]お仕置きされたいのかしら？",
-   "en": ""
+   "en": "Don't push your luck too far.[n]Do you want to be punished?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#105:0026",
    "speaker": "",
    "jp": "残念だわ。キー君が、[n]私の言うことを聞かないなんて…。",
-   "en": ""
+   "en": "How disappointing. To think Key-kun[n]wouldn't do as I say...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#106:0005",
    "speaker": "",
    "jp": "くっ…！　痛いわ。[n]髪をひっぱらないっ！",
-   "en": ""
+   "en": "Kh...! That hurts.[n]Don't pull my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#106:0012",
    "speaker": "",
    "jp": "こらっ！　髪は関係ないでしょ？[n]早くマッサージしなさい！",
-   "en": ""
+   "en": "Hey! Leave my hair out of this![n]Hurry up and massage me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#106:0019",
    "speaker": "",
    "jp": "なんで髪を触ろうとするの？[n]勘違いしてるんじゃない？",
-   "en": ""
+   "en": "Why are you trying to touch my hair?[n]Aren't you getting the wrong idea?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#107:0005",
    "speaker": "",
    "jp": "……はぁ。[n]いつまで髪をいじっている気？",
-   "en": ""
+   "en": "...Sigh.[n]How long will you play with my hair?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#107:0012",
    "speaker": "",
    "jp": "……はぁ。[n]マッサージしたくないのかしら？",
-   "en": ""
+   "en": "...Sigh.[n]Don't you want to give me a massage?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#107:0019",
    "speaker": "",
    "jp": "キー君？[n]髪なんてお願いしてないわよ？",
-   "en": ""
+   "en": "Key-kun?[n]I never asked you to do my hair.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#107:0026",
    "speaker": "",
    "jp": "髪をいじると私が喜ぶとでも……？[n]いいかげんにしなさい、キー君。",
-   "en": ""
+   "en": "Did you think fiddling with my hair[n]would please me...? Enough, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#108:0005",
    "speaker": "",
    "jp": "……なにしてるの？[n]目の周りはやめてよ。",
-   "en": ""
+   "en": "...What are you doing?[n]Keep away from my eyes.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#108:0012",
    "speaker": "",
    "jp": "……いつまで見ているの？[n]早くマッサージしてちょうだい。",
-   "en": ""
+   "en": "...How long will you keep staring?[n]Hurry up and massage me.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#108:0019",
    "speaker": "",
    "jp": "痛いわ、キー君。あとで、私に痛みを[n]与えたこと、後悔させてあげるわ。",
-   "en": ""
+   "en": "That hurts, Key-kun. Later, I'll make[n]you regret causing me pain.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#109:0005",
    "speaker": "",
    "jp": "……はぁ。それで？　私の目を見て、[n]なにを期待しているのかしら？",
-   "en": ""
+   "en": "...Sigh. And? Looking into my eyes,[n]what are you hoping for?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#109:0012",
    "speaker": "",
    "jp": "ダメよ。[n]期待した目で見られても、ダメ。",
-   "en": ""
+   "en": "No.[n]Those hopeful eyes won't work on me.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#109:0019",
    "speaker": "",
    "jp": "そういうふうに見られるの、[n]好きじゃないの。ごめんなさいね。",
-   "en": ""
+   "en": "I don't like being looked at[n]that way. I'm sorry.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#112:0005",
    "speaker": "",
    "jp": "嫌よ。もう指一本触れないで。",
-   "en": ""
+   "en": "No. Don't lay another finger on me.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#112:0012",
    "speaker": "",
    "jp": "マッサージじゃなくて[n]手を握りたいだけじゃないの？",
-   "en": ""
+   "en": "You don't want to massage me, you[n]just want to hold my hand, don't you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#112:0019",
    "speaker": "",
    "jp": "いつまで遊んでいるつもりかしら？[n]本気でやりなさい。",
-   "en": ""
+   "en": "How long do you mean to play around?[n]Do it properly.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#113:0005",
    "speaker": "",
    "jp": "……はぁ。それで、いつまで続ける気？[n]いい加減、飽きてきたわ…。",
-   "en": ""
+   "en": "...Sigh. How long will this go on?[n]I'm getting quite bored...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#113:0012",
    "speaker": "",
    "jp": "いつまで遊んでいるつもり…？[n]いい加減、怒るわよ？",
-   "en": ""
+   "en": "How long will you keep playing...?[n]I'm going to get angry, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#113:0019",
    "speaker": "",
    "jp": "これがキー君の誠意？　残念だわ。[n]マッサージひとつできないなんて。",
-   "en": ""
+   "en": "Is this your sincerity, Key-kun? Sad.[n]You can't manage even one massage.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#114:0005",
    "speaker": "",
    "jp": "……はぁ。ジャマよ。",
-   "en": ""
+   "en": "...Sigh. You're in the way.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#114:0012",
    "speaker": "",
    "jp": "やめてくれるかしら？[n]もちろん、やめてくれるわよね？",
-   "en": ""
+   "en": "Would you stop that?[n]Of course you'll stop, won't you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#114:0019",
    "speaker": "",
    "jp": "キー君は、聞き分けのいい子だと[n]思っていたのに…。",
-   "en": ""
+   "en": "And I thought Key-kun[n]was such an obedient boy...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#115:0005",
    "speaker": "",
    "jp": "……ガッカリね。私を楽しませて[n]くれるんじゃなかったのかしら？",
-   "en": ""
+   "en": "...Disappointing. Weren't you going[n]to entertain me?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#115:0012",
    "speaker": "",
    "jp": "……しつこいわね。[n]いつまでやっているつもりかしら？",
-   "en": ""
+   "en": "...How persistent.[n]How long do you plan to keep this up?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#115:0019",
    "speaker": "",
    "jp": "……呆れたわね。靴履いたまま[n]マッサージする気なの？",
-   "en": ""
+   "en": "...Unbelievable. You mean to massage[n]me with my shoes still on?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#700:0000",
    "speaker": "杉崎鍵",
    "jp": "それではご主人様、[n]私が全身マッサージをしてまいります。",
-   "en": ""
+   "en": "Well then, Master, I shall now[n]give you a full-body massage.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#700:0003",
    "speaker": "紅葉知弦",
    "jp": "ええ、任せるわ。[n]でも……。",
-   "en": ""
+   "en": "Yes, I leave it to you.[n]But...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#700:0006",
    "speaker": "杉崎鍵",
    "jp": "でも……？",
-   "en": ""
+   "en": "But...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#700:0009",
    "speaker": "紅葉知弦",
    "jp": "もしも、キー君のマッサージに[n]私が満足できなかったら……。",
-   "en": ""
+   "en": "If your massage, Key-kun,[n]should fail to satisfy me...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#700:0012",
    "speaker": "紅葉知弦",
    "jp": "わかっているわね……？",
-   "en": ""
+   "en": "You know what happens...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#700:0017",
    "speaker": "杉崎鍵",
    "jp": "か、かしこまりました……！",
-   "en": ""
+   "en": "A-as you wish...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#700:0022",
    "speaker": "紅葉知弦",
    "jp": "私を満足させられるかしら？[n]楽しみだわ。",
-   "en": ""
+   "en": "Can you satisfy me, I wonder?[n]I'm looking forward to it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0007",
    "speaker": "",
    "jp": "んっ！[n]私に逆らう気かしら？",
-   "en": ""
+   "en": "Nn![n]Are you defying me?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0015",
    "speaker": "",
    "jp": "だ、ダメよ。[n]お仕置きされたいようね？",
-   "en": ""
+   "en": "N-no.[n]It seems you want to be punished?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0024",
    "speaker": "",
    "jp": "ああっ。[n]いいかげんにしなさい！",
-   "en": ""
+   "en": "Ahh.[n]That's quite enough!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0032",
    "speaker": "",
    "jp": "んっ！[n]ちゃんと探してるの？",
-   "en": ""
+   "en": "Nn![n]Are you even searching properly?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0040",
    "speaker": "",
    "jp": "だ、ダメよ。[n]いつまでやってるの？",
-   "en": ""
+   "en": "N-no.[n]How long will you keep this up?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0053",
    "speaker": "",
    "jp": "ああっ。[n]そんなこと頼んでないわよ？",
-   "en": ""
+   "en": "Ahh.[n]I didn't ask for that, did I?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0061",
    "speaker": "",
    "jp": "んっ！[n]なにを考えてるのかしら？",
-   "en": ""
+   "en": "Nn![n]What are you thinking, I wonder?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0069",
    "speaker": "",
    "jp": "だ、ダメよ。[n]自分の立場をわかってるの？",
-   "en": ""
+   "en": "N-no.[n]Do you understand your place?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0082",
    "speaker": "",
    "jp": "ああっ。[n]どうなるか分かってるの？",
-   "en": ""
+   "en": "Ahh.[n]Do you know what happens now?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0090",
    "speaker": "",
    "jp": "んっ！[n]ダメよ？",
-   "en": ""
+   "en": "Nn![n]That's not allowed, all right?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0098",
    "speaker": "",
    "jp": "ああっ。[n]もう許さないわよ？",
-   "en": ""
+   "en": "Ahh.[n]I won't forgive you now, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#890:0111",
    "speaker": "",
    "jp": "だ、ダメよ。[n]なにを考えているのかしら？",
-   "en": ""
+   "en": "N-no.[n]What are you plotting, I wonder?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#900:0005",
    "speaker": "",
    "jp": "こらっ！　なに考えてるの？[n]私を怒らせたいの？",
-   "en": ""
+   "en": "Hey! What are you thinking?[n]Do you want to make me angry?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#900:0012",
    "speaker": "",
    "jp": "サイテー。マッサージの意味を[n]教育する必要がありそうね？",
-   "en": ""
+   "en": "Pathetic. It seems I'll have to teach[n]you what a massage means.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#900:0019",
    "speaker": "",
    "jp": "キー君、一度、悪夢を見てみる覚悟は[n]あるかしら？　あるわよね？",
-   "en": ""
+   "en": "Key-kun, are you prepared to see[n]a nightmare? You are, aren't you?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#901:0005",
    "speaker": "",
    "jp": "ふーん……。どうも本気で[n]私を怒らせたいようね？",
-   "en": ""
+   "en": "Hmm... It seems you truly[n]want to make me angry.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#901:0012",
    "speaker": "",
    "jp": "キー君……、私が油断してると[n]でも思ったの？　許さないわよ……。",
-   "en": ""
+   "en": "Key-kun... Did you think I'd let[n]my guard down? I won't forgive this...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#901:0019",
    "speaker": "",
    "jp": "考えが甘いにも程があるわ。[n]なにを調子に乗ってるかしら？",
-   "en": ""
+   "en": "Your naivety knows no bounds.[n]What are you getting so cocky about?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#902:0005",
    "speaker": "",
    "jp": "ダメよ。全然ダメ。ダメすぎるわ。[n]もっと、丁寧にやりなさい。",
-   "en": ""
+   "en": "No. No good at all. Utterly no good.[n]Be more careful about it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#902:0012",
    "speaker": "",
    "jp": "……はぁ。マッサージは強くすれば[n]いいってものじゃないわよ……？",
-   "en": ""
+   "en": "...Sigh. A massage isn't just about[n]pressing harder, you know...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#902:0019",
    "speaker": "",
    "jp": "残念だわ。キー君が、この程度[n]しかできない子だなんて……。",
-   "en": ""
+   "en": "How disappointing. To think Key-kun[n]is only capable of this much...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#902:0026",
    "speaker": "",
    "jp": "調子に乗らない！[n]もちろん、わかってるわよね？",
-   "en": ""
+   "en": "Don't get cocky![n]You do understand, of course?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#903:0005",
    "speaker": "",
    "jp": "やめて！　もういいわ。[n]見損なったわ、キー君……。",
-   "en": ""
+   "en": "Stop! That's enough.[n]I'm disappointed in you, Key-kun...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#903:0012",
    "speaker": "",
    "jp": "ダメよ。そんなんじゃ全然ダメ。[n]マッサージも出来ないのかしら……。",
-   "en": ""
+   "en": "No. That's no good at all.[n]Can't you even give a massage...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#903:0019",
    "speaker": "",
    "jp": "調子に乗るのも大概にしなさい。[n]お仕置きされたいのかしら？",
-   "en": ""
+   "en": "Don't push your luck too far.[n]Do you want to be punished?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#903:0026",
    "speaker": "",
    "jp": "残念だわ。キー君が、[n]私の言うことを聞かないなんて…。",
-   "en": ""
+   "en": "How disappointing. To think Key-kun[n]wouldn't do as I say...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#995:0005",
    "speaker": "",
    "jp": "もうお終いかしら？[n]私はまだ満足していないわ？",
-   "en": ""
+   "en": "Finished already?[n]I'm not satisfied yet, you know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#995:0012",
    "speaker": "",
    "jp": "どうしたの？　私を[n]満足させてくれるんじゃなかったの？",
-   "en": ""
+   "en": "What's wrong? Weren't you going[n]to satisfy me?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#995:0019",
    "speaker": "",
    "jp": "はやくしなさい？[n]いつまで私を待たせるつもり？",
-   "en": ""
+   "en": "Hurry up, won't you?[n]How long will you keep me waiting?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#998:0005",
    "speaker": "",
    "jp": "ホント、使えない子ね……。[n]お仕置きしてあげるから、反省なさい！",
-   "en": ""
+   "en": "Honestly, what a useless boy...[n]Time for your punishment. Repent!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript09#999:0006",
    "speaker": "",
    "jp": "ふふふ、とってもよかったわ……。[n]いい子には、ご褒美をあげないとね？",
-   "en": ""
+   "en": "Fufufu, that was wonderful...[n]Good boys deserve a reward, don't they?",
+   "status": "done"
   }
  ]
 }

@@ -5,307 +5,358 @@
    "id": "Theme/000/099:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Okay, time to write the minutes.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0023",
    "speaker": "杉崎鍵",
    "jp": "最初、なんも思いつかないから[n]適当なこと言ったんだよな。[n]なんだっけ……。",
-   "en": ""
+   "en": "At first I couldn't think of anything,[n]so I just said whatever.[n]What was it again...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0026",
    "speaker": "杉崎鍵",
    "jp": "パっと出てこないとは、[n]俺も相当キテいたんだな……。",
-   "en": ""
+   "en": "If I can't even remember it,[n]I must've been pretty far gone...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0029.c0",
    "kind": "choice",
    "jp": "制服を水着に変更",
-   "en": ""
+   "en": "Swimsuits as uniforms",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0029.c1",
    "kind": "choice",
    "jp": "身体検査を敢行する",
-   "en": ""
+   "en": "Hold body inspections",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0029.c2",
    "kind": "choice",
    "jp": "女子生徒は全員メルアドを申告",
-   "en": ""
+   "en": "Girls report their emails",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0037",
    "speaker": "杉崎鍵",
    "jp": "こっちにしておけば良かったかな……。[n]って、普通に、ありえないな。",
-   "en": ""
+   "en": "Maybe I should've gone with this one...[n]Nah, that's just plain impossible.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0048",
    "speaker": "杉崎鍵",
    "jp": "こっちにしておけば良かったかな……。",
-   "en": ""
+   "en": "Maybe I should've gone with this one...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0051",
    "speaker": "杉崎鍵",
    "jp": "……って、言っても、[n]俺が検査するわけじゃないし……。",
-   "en": ""
+   "en": "...Then again,[n]I wouldn't be the one doing the inspecting...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0056",
    "speaker": "杉崎鍵",
    "jp": "なぜ却下されたんだろう……。",
-   "en": ""
+   "en": "Why'd it get rejected...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0064",
    "speaker": "杉崎鍵",
    "jp": "さて、次はっと……。",
-   "en": ""
+   "en": "Okay, what's next...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0067",
    "speaker": "杉崎鍵",
    "jp": "知弦さんや深夏があんなに[n]怒るなんて……。",
-   "en": ""
+   "en": "I can't believe Chizuru-san and[n]Minatsu got that mad...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0070",
    "speaker": "杉崎鍵",
    "jp": "ノコギリ出してくるところあたり、[n]本気すぎて怖いな……。",
-   "en": ""
+   "en": "Pulling out a saw is way too serious.[n]That's scary...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0073",
    "speaker": "杉崎鍵",
    "jp": "夜道には気をつけるか……。[n]さてと、どう書こうかな。",
-   "en": ""
+   "en": "I'd better watch my back at night...[n]Now then, how should I write this?",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0076.c0",
    "kind": "choice",
    "jp": "怖いけどありのままを書く",
-   "en": ""
+   "en": "Scary, but write it as it was",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0076.c1",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0076.c2",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Smooth it over",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0081",
    "speaker": "杉崎鍵",
    "jp": "……大丈夫……だよな……？",
-   "en": ""
+   "en": "...It'll be... fine... right...?",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0086",
    "speaker": "杉崎鍵",
    "jp": "適当でいいよな、適当で。[n]適当最高ー。",
-   "en": ""
+   "en": "Whatever's fine. Just whatever.[n]Whatever is the best~.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0094",
    "speaker": "杉崎鍵",
    "jp": "さすがに生徒会が普段から[n]こんなことばかりしていると思われたら[n]イヤだし、うまいこと書いておくか。",
-   "en": ""
+   "en": "I'd hate for people to think the council[n]does stuff like this all the time,[n]so I'll write it up nicely.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0104",
    "speaker": "杉崎鍵",
    "jp": "こんな感じでいいかな。[n]さて、次、次。",
-   "en": ""
+   "en": "That should do it.[n]Okay, next, next.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0107",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんに[n]アイコンタクトしたはいいものの……[n]ＢＬ開眼を要求されるとは……。",
-   "en": ""
+   "en": "I made eye contact with[n]Mafuyu-chan, sure... but I didn't think[n]she'd demand a BL awakening...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0110",
    "speaker": "杉崎鍵",
    "jp": "俺も真冬ちゃんの今後も含め、[n]さすがにこれは書きにくいな……。[n]どうしよう……。",
-   "en": ""
+   "en": "For my sake and for Mafuyu-chan's[n]future, this is pretty hard to write...[n]What to do...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0113.c0",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0113.c1",
    "kind": "choice",
    "jp": "正直にありのままを書く",
-   "en": ""
+   "en": "Write it honestly, as it was",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0113.c2",
    "kind": "choice",
    "jp": "捏造する",
-   "en": ""
+   "en": "Make it up",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0115",
    "speaker": "杉崎鍵",
    "jp": "適当でいいか。[n]そこまで大した内容でもないし。",
-   "en": ""
+   "en": "Whatever's fine, I guess.[n]It wasn't that big a deal anyway.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0121",
    "speaker": "杉崎鍵",
    "jp": "………そうじゃないと、[n]議事録の意味がないしな……。あれ……[n]なんでだろう、目から汗が……。",
-   "en": ""
+   "en": ".........Otherwise there's no point[n]in the minutes... Huh... Why is[n]there sweat coming out of my eyes...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0129",
    "speaker": "杉崎鍵",
    "jp": "全部なかったことにして、真冬ちゃんが[n]俺に求愛してきたってことに[n]しておこう。",
-   "en": ""
+   "en": "I'll pretend none of it happened and[n]write that Mafuyu-chan was[n]courting me instead.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0132",
    "speaker": "杉崎鍵",
    "jp": "おぉ、なんとハッピーな日常。[n]生徒会も毎日、こんな感じだったら[n]いいのにな。",
-   "en": ""
+   "en": "Ooh, what a happy everyday life.[n]Wish the council was like this[n]every single day.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0135",
    "speaker": "杉崎鍵",
    "jp": "そのためには、[n]ハーレム王を目指さねば！",
-   "en": ""
+   "en": "And for that,[n]I must aim to be the Harem King!",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0144",
    "speaker": "杉崎鍵",
    "jp": "まぁ、こんなもんだろ。[n]えーっと、次は……。",
-   "en": ""
+   "en": "Well, that'll do.[n]Um, next up...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0147",
    "speaker": "杉崎鍵",
    "jp": "それにしても今日の会議、[n]色々とやっちまったな。",
-   "en": ""
+   "en": "Man, I really messed up[n]a lot in today's meeting.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0150",
    "speaker": "杉崎鍵",
    "jp": "まったく無駄な時間だったって、[n]会長には、言われるし、",
-   "en": ""
+   "en": "The President called it[n]a total waste of time,",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0153",
    "speaker": "杉崎鍵",
    "jp": "マトモな提案じゃないと[n]二度と話にのらない、なんて[n]知弦さんにも言われるし……。",
-   "en": ""
+   "en": "and Chizuru-san said they'll never[n]hear me out again if I don't[n]make a decent proposal...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0156",
    "speaker": "杉崎鍵",
    "jp": "提案するのって、結構大変だな。[n]さて、この無駄にしてしまった時間を[n]どういう風に書こうか……。",
-   "en": ""
+   "en": "Making proposals is harder than it looks.[n]Now, how should I write up[n]all that wasted time...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0159.c0",
    "kind": "choice",
    "jp": "自己保身に走る",
-   "en": ""
+   "en": "Protect myself",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0159.c1",
    "kind": "choice",
    "jp": "華麗に捏造する！",
-   "en": ""
+   "en": "Fabricate it brilliantly!",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0159.c2",
    "kind": "choice",
    "jp": "反省の意味を込めて事実を書く",
-   "en": ""
+   "en": "Write the truth, to reflect",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0165",
    "speaker": "杉崎鍵",
    "jp": "色々と怖いし、[n]ここは自分自身の身を守るためにも、[n]うまいこと書いておくか。",
-   "en": ""
+   "en": "It's all kinda scary, so to protect[n]myself, I'll just write it up[n]nicely.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0171",
    "speaker": "杉崎鍵",
    "jp": "無駄だったとは言わせない！[n]この無駄な時間こそ、俺がハーレムを[n]作るのに、必要なことだった！",
-   "en": ""
+   "en": "I won't let them call it a waste![n]This \"wasted\" time was exactly[n]what I needed to build my harem!",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0174",
    "speaker": "杉崎鍵",
    "jp": "そう……今日は、生徒会役員同士の[n]コミュニケーションを図ったということ[n]にしておけば、問題ない！",
-   "en": ""
+   "en": "Yes... If I say today was about[n]fostering communication between[n]council members, no problem!",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0177",
    "speaker": "杉崎鍵",
    "jp": "これだ！　これこそが[n]今日の議題の隠された真の目的！",
-   "en": ""
+   "en": "That's it! THAT was the hidden,[n]true purpose of today's topic!",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0180",
    "speaker": "杉崎鍵",
    "jp": "なんだろう……[n]太陽がもっと俺に輝けと[n]言っているような気がするな。",
-   "en": ""
+   "en": "What is this...[n]It's like the sun is telling me[n]to shine even brighter.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0183",
    "speaker": "杉崎鍵",
    "jp": "よし！　全力で行くぜ！",
-   "en": ""
+   "en": "All right! Full power ahead!",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0190",
    "speaker": "杉崎鍵",
    "jp": "自分への戒めってことで、[n]書いておくか……。[n]次からは気をつけよう……。",
-   "en": ""
+   "en": "I'll write it down as[n]a warning to myself...[n]I'll be more careful next time...",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0200",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to my part-time job.",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0205",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から夏休みか！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, summer vacation starts next week![n]Things'll get pretty busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0212",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から修学旅行か！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, the school trip starts next week![n]Things'll get pretty busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0217.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Theme/000/099:0217.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

@@ -5,691 +5,806 @@
    "id": "Trial/PackScript12#0:0005",
    "speaker": "",
    "jp": "こ、こら！[n]髪なんか狙って、どういうつもりだ？",
-   "en": ""
+   "en": "H-hey![n]Goin' for my hair? What's the idea?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#0:0012",
    "speaker": "",
    "jp": "わあっ！？[n]そう簡単には触れさせねーぜ！",
-   "en": ""
+   "en": "Whoa!?[n]I ain't lettin' you touch me that easy!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#1:0005",
    "speaker": "",
    "jp": "お、おい！？[n]なんで、髪を触ってるんだよ！？",
-   "en": ""
+   "en": "H-hey!?[n]Why're you touchin' my hair!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#1:0012",
    "speaker": "",
    "jp": "わあっ！？[n]な、なにが狙いだ……？",
-   "en": ""
+   "en": "Whoa!?[n]Wh-what're you after...?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#2:0005",
    "speaker": "",
    "jp": "あうっ！[n]……よ、避けられねぇ！？",
-   "en": ""
+   "en": "Ah![n]...I-I can't dodge it!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#2:0012",
    "speaker": "",
    "jp": "やるじゃねーか！[n]相手にとって不足はねーぜ！",
-   "en": ""
+   "en": "Not bad![n]You're a worthy opponent!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#3:0005",
    "speaker": "",
    "jp": "へ、変なとこ突くなよ！[n]ち、ちくしょう！",
-   "en": ""
+   "en": "D-don't strike weird spots![n]D-dammit!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#3:0012",
    "speaker": "",
    "jp": "くぅ……振りほどけねぇだと！？",
-   "en": ""
+   "en": "Kh... I can't shake him off!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#4:0005",
    "speaker": "",
    "jp": "や、やめろよ……。[n]そ、そんなに見たって手加減しねーぞ？",
-   "en": ""
+   "en": "C-cut it out...[n]Starin' won't make me go easy on ya!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#4:0012",
    "speaker": "",
    "jp": "そ、そんなに見るなよ……。[n]くっ……やりずれぇな……。",
-   "en": ""
+   "en": "D-don't look at me so much...[n]Kh... this is awkward...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#4:0019",
    "speaker": "",
    "jp": "こ、こら……ジロジロ見んなよ……。",
-   "en": ""
+   "en": "H-hey... quit oglin' me...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#5:0005",
    "speaker": "",
    "jp": "くっ！[n]ま、また変な秘孔を……！",
-   "en": ""
+   "en": "Kh![n]A-another weird pressure point...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#5:0012",
    "speaker": "",
    "jp": "軽く触られてるだけなのに……[n]か、体が……あぅ！",
-   "en": ""
+   "en": "He's barely touchin' me...[n]but m-my body... ah!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#6:0005",
    "speaker": "",
    "jp": "あうっ……。[n]ま、また、変なとこを……！",
-   "en": ""
+   "en": "Ah...[n]A-another weird spot...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#6:0012",
    "speaker": "",
    "jp": "んっ……。[n]ち、力が入らねぇ……あぅ！",
-   "en": ""
+   "en": "Nn...[n]I-I can't put any strength in... ah!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#7:0005",
    "speaker": "",
    "jp": "こ、攻撃は見えているのに……[n]なんで避けられねぇーんだ！？",
-   "en": ""
+   "en": "I-I can see the attacks...[n]so why can't I dodge 'em!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#7:0012",
    "speaker": "",
    "jp": "くっ……また避けられなかった……！",
-   "en": ""
+   "en": "Kh... couldn't dodge again...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#8:0005",
    "speaker": "",
    "jp": "んっ……はぅ！[n]な、なんで……あぅ……。",
-   "en": ""
+   "en": "Nn... hau![n]Wh-why... ah...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#8:0012",
    "speaker": "",
    "jp": "くぅ……妙な秘孔を突きやがって……。[n]はぁ……、はぁ……。",
-   "en": ""
+   "en": "Kh... hittin' weird pressure points...[n]Haah... haah...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#9:0005",
    "speaker": "",
    "jp": "あ……くっ！[n]は、早え！",
-   "en": ""
+   "en": "Ah... kh![n]H-he's fast!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#9:0012",
    "speaker": "",
    "jp": "んっ……。[n]か、軽く突かれただけなのに……。",
-   "en": ""
+   "en": "Nn...[n]H-he barely poked me, and...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#9:0019",
    "speaker": "",
    "jp": "あうっ！[n]鍵の攻撃は避けねーとダメか！",
-   "en": ""
+   "en": "Ah![n]Guess I gotta dodge Ken's attacks!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#10:0005",
    "speaker": "",
    "jp": "あたしの拳を受け止めただと！？[n]鍵……恐るべき男よ……！",
-   "en": ""
+   "en": "You caught my fist!?[n]Ken... what a fearsome man...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#10:0012",
    "speaker": "",
    "jp": "やるじゃねーか！[n]それでこそ、あたしのライバルだ！",
-   "en": ""
+   "en": "Not bad![n]That's my rival for ya!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#10:0019",
    "speaker": "",
    "jp": "へへっ、続けるならどちらかが死ぬな。[n]……あたしはかまわねーけどな！",
-   "en": ""
+   "en": "Heh, if we keep goin', one of us dies.[n]...Fine by me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#13:0005",
    "speaker": "",
    "jp": "こ、こら！[n]そこは秘孔じゃねーだろ！？",
-   "en": ""
+   "en": "H-hey![n]That ain't a pressure point!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#13:0012",
    "speaker": "",
    "jp": "わあっ！？[n]く、くそっ、避けられねぇ……。",
-   "en": ""
+   "en": "Whoa!?[n]D-dammit, I can't dodge...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#13:0019",
    "speaker": "",
    "jp": "あうっ！[n]まだだ……まだやれる！",
-   "en": ""
+   "en": "Ah![n]Not yet... I can still fight!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#14:0005",
    "speaker": "",
    "jp": "んっ……ひ、秘孔のせいで……[n]ち、力が……あぅ……。",
-   "en": ""
+   "en": "Nn... th-that pressure point...[n]m-my strength... ah...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#14:0012",
    "speaker": "",
    "jp": "さ、避けられねー……。[n]あ……くっ！",
-   "en": ""
+   "en": "C-can't dodge...[n]Ah... kh!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#14:0019",
    "speaker": "",
    "jp": "や、やめろよ！[n]く、くすぐってぇー！",
-   "en": ""
+   "en": "C-cut it out![n]Th-that tickles!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#15:0005",
    "speaker": "",
    "jp": "あうっ！[n]くぅ……、力が入らねー……。",
-   "en": ""
+   "en": "Ah![n]Kh... my strength's gone...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#15:0012",
    "speaker": "",
    "jp": "あうっ！[n]……ボディが甘いってか？",
-   "en": ""
+   "en": "Ah![n]...Body's my weak spot, huh?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#16:0005",
    "speaker": "",
    "jp": "はぅ……ま、まだまだぁ！",
-   "en": ""
+   "en": "Hau... n-not done yet!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#16:0012",
    "speaker": "",
    "jp": "あっ……くぅ……。[n]はぁ……、はぁ……。",
-   "en": ""
+   "en": "Ah... kh...[n]Haah... haah...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#17:0005",
    "speaker": "",
    "jp": "ぐっ！　蹴り足を……。",
-   "en": ""
+   "en": "Guh! My kickin' leg...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#17:0012",
    "speaker": "",
    "jp": "あうっ！[n]こ、これが鍵の実力か……！",
-   "en": ""
+   "en": "Ah![n]S-so this is Ken's true power...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#18:0005",
    "speaker": "",
    "jp": "あうっ！[n]こ、これ以上はやらせ……くっ！",
-   "en": ""
+   "en": "Ah![n]I-I won't let you go any fur-- kh!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#18:0012",
    "speaker": "",
    "jp": "突きの威力は大したことねーのに……[n]なんで、こんなに……くっ！",
-   "en": ""
+   "en": "His strikes ain't even that strong...[n]so why's it... kh!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#19:0005",
    "speaker": "",
    "jp": "ん……ああっ！[n]くぅ……、また秘孔か！？",
-   "en": ""
+   "en": "Nn... ahh![n]Kh... another pressure point!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#19:0012",
    "speaker": "",
    "jp": "こ、こうも簡単に当てられるとは。[n]……くそっ！",
-   "en": ""
+   "en": "He's landin' 'em so easily...[n]...Dammit!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#20:0005",
    "speaker": "",
    "jp": "あ、あたしの……[n]蹴りを、止めた……だと！？",
-   "en": ""
+   "en": "H-he... stopped...[n]my kick!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#20:0012",
    "speaker": "",
    "jp": "やるじゃねーか！[n]あたしの蹴りを止められるとはな！",
-   "en": ""
+   "en": "Not bad![n]Didn't think you could stop my kick!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#100:0005",
    "speaker": "",
    "jp": "トドメはいつでも刺せるってか？[n]……バカにしやがって！",
-   "en": ""
+   "en": "Think you can finish me any time, huh?[n]...Don't mock me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#100:0012",
    "speaker": "",
    "jp": "舐めてるのか！？[n]余裕じゃねぇか、この野郎！",
-   "en": ""
+   "en": "You takin' me lightly!?[n]Awful cocky, you jerk!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#101:0005",
    "speaker": "",
    "jp": "ちっ！[n]あたしの髪をひっぱるんじゃねー！",
-   "en": ""
+   "en": "Tch![n]Don't pull my hair!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#101:0012",
    "speaker": "",
    "jp": "見損なったぜっ！[n]髪は関係ねーだろ！？",
-   "en": ""
+   "en": "I'm disappointed in you![n]My hair's got nothin' to do with this!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#102:0005",
    "speaker": "",
    "jp": "リボン取ってどうしたいんだ？[n]取らせねーけどな！",
-   "en": ""
+   "en": "What're you gonna do with my ribbon?[n]Not that I'll let you take it!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#102:0012",
    "speaker": "",
    "jp": "ちっ！[n]そう簡単に取らせるかよ！",
-   "en": ""
+   "en": "Tch![n]Like I'd let you take it that easy!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#103:0005",
    "speaker": "",
    "jp": "おい……。[n]そう簡単に取れるとおもうなよ？",
-   "en": ""
+   "en": "Hey...[n]Don't think it comes off that easy.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#103:0012",
    "speaker": "",
    "jp": "ちっ！[n]こんなとこまで狙ってきやがる……。",
-   "en": ""
+   "en": "Tch![n]He's even goin' after that...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#104:0005",
    "speaker": "",
    "jp": "ちっ！　躊躇なく目を狙うのかよ！[n]間違っちゃいねーが、むかつくぜ！",
-   "en": ""
+   "en": "Tch! Goin' for the eyes, no hesitation![n]Not wrong, but it ticks me off!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#104:0012",
    "speaker": "",
    "jp": "ちっ！[n]今のは危なかったぜ……。",
-   "en": ""
+   "en": "Tch![n]That was close...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#105:0005",
    "speaker": "",
    "jp": "おっと危ねぇ。[n]おまえの拳など見切れてるぜ？",
-   "en": ""
+   "en": "Whoa, close one.[n]I can read your fists, y'know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#105:0012",
    "speaker": "",
    "jp": "おい……来ないのか？[n]だったら、こっちから行くぜ？",
-   "en": ""
+   "en": "Hey... ain't you comin'?[n]Then I'll come to you!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#105:0019",
    "speaker": "",
    "jp": "なに見てんだよ。[n]……手を抜いたら許さないからな？",
-   "en": ""
+   "en": "Whaddaya lookin' at?[n]...Don't you dare hold back, got it?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#108:0005",
    "speaker": "",
    "jp": "それで気を散らそうってか？[n]くだらねぇ！",
-   "en": ""
+   "en": "Tryin' to distract me with that?[n]Pathetic!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#108:0012",
    "speaker": "",
    "jp": "情けないやつ……。[n]まともに戦えねーのか、てめーは！",
-   "en": ""
+   "en": "What a wimp...[n]Can't you fight for real, you jerk!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#109:0005",
    "speaker": "",
    "jp": "卑怯者め！[n]正面から戦えっ！",
-   "en": ""
+   "en": "Coward![n]Fight me head-on!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#109:0012",
    "speaker": "",
    "jp": "情けないヤツ……。[n]真剣勝負で後ろからか？",
-   "en": ""
+   "en": "What a wimp...[n]From behind, in a serious match?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#112:0005",
    "speaker": "",
    "jp": "ちっ！[n]余裕かましやがって！",
-   "en": ""
+   "en": "Tch![n]Showin' off, huh!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#112:0012",
    "speaker": "",
    "jp": "ちっ！[n]調子にのりやがって……！",
-   "en": ""
+   "en": "Tch![n]Gettin' cocky...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#113:0005",
    "speaker": "",
    "jp": "おい……。[n]油断してっと、後悔するぜ？",
-   "en": ""
+   "en": "Hey...[n]Let your guard down and you'll regret it.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#113:0012",
    "speaker": "",
    "jp": "ちっ、なめやがって……。",
-   "en": ""
+   "en": "Tch, mockin' me...",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#114:0005",
    "speaker": "",
    "jp": "こ、こんな時でも、[n]あいつの性根は変わんねーのかよ！",
-   "en": ""
+   "en": "E-even at a time like this,[n]that guy's nature don't change!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#114:0012",
    "speaker": "",
    "jp": "ちっ！[n]はしゃぎすぎだぜ……鍵！",
-   "en": ""
+   "en": "Tch![n]You're gettin' carried away... Ken!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#115:0005",
    "speaker": "",
    "jp": "いつまで調子に乗ってやがる！[n]いい加減にしろよ！",
-   "en": ""
+   "en": "How long you gonna keep gettin' cocky![n]Knock it off!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#115:0012",
    "speaker": "",
    "jp": "しつこいぞ！[n]いい加減、手を離せ！",
-   "en": ""
+   "en": "You're persistent![n]Let go already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#116:0005",
    "speaker": "",
    "jp": "ちっ、あんまり調子にのるなよ？[n]次はあたしの番だ！",
-   "en": ""
+   "en": "Tch, don't get too cocky, got it?[n]Now it's my turn!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#116:0012",
    "speaker": "",
    "jp": "やれやれだぜ……。[n]次の一撃で沈めてやる！",
-   "en": ""
+   "en": "Good grief...[n]I'll sink you with the next hit!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#117:0005",
    "speaker": "",
    "jp": "おい……。[n]あたしを怒らせたこと後悔させてやる！",
-   "en": ""
+   "en": "Hey...[n]I'll make you regret makin' me mad!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#117:0012",
    "speaker": "",
    "jp": "今度はあたしの番だぜ……！",
-   "en": ""
+   "en": "Now it's my turn...!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#118:0005",
    "speaker": "",
    "jp": "ちっ！[n]真剣勝負だってのに、ふざけやがって！",
-   "en": ""
+   "en": "Tch! This is a real fight,[n]and you're clownin' around!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#118:0012",
    "speaker": "",
    "jp": "ふざけた事ばっかしやがって……[n]もう許さねぇ！",
-   "en": ""
+   "en": "Nothin' but stupid stunts...[n]I ain't forgivin' you now!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#119:0005",
    "speaker": "",
    "jp": "いい加減にしろよ？[n]あたしを馬鹿にしてんだな！？",
-   "en": ""
+   "en": "Knock it off, would ya?[n]You're makin' fun of me, huh!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#119:0012",
    "speaker": "",
    "jp": "死ぬしかないな……鍵。",
-   "en": ""
+   "en": "Guess you'll just have to die... Ken.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#700:0000",
    "speaker": "杉崎鍵",
    "jp": "ついにおまえと戦う日が来たか、深夏。",
-   "en": ""
+   "en": "So the day has finally come for us[n]to fight, Minatsu.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#700:0003",
    "speaker": "椎名深夏",
    "jp": "この日を待ってたぜ、ケン。",
-   "en": ""
+   "en": "I've been waitin' for this day... KEN.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#700:0006",
    "speaker": "杉崎鍵",
    "jp": "なぜカタカナ！？",
-   "en": ""
+   "en": "Why in all caps!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#700:0009",
    "speaker": "椎名深夏",
    "jp": "細かいことを気にすんなよな！[n]それよりもさっさと始めよーぜ？",
-   "en": ""
+   "en": "Don't sweat the details![n]C'mon, let's get started already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#700:0012",
    "speaker": "杉崎鍵",
    "jp": "そっちがその気なら…いくぞ、深夏！！",
-   "en": ""
+   "en": "If that's how you want it...[n]here I come, Minatsu!!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#700:0017",
    "speaker": "椎名深夏",
    "jp": "誰が最強かわからねーみてーだな……。[n]かかってきな、一秒で星にしてやるぜ！",
-   "en": ""
+   "en": "Guess you don't know who's strongest...[n]Bring it on! I'll knock you into[n]orbit in one second flat!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0007",
    "speaker": "",
    "jp": "だ、ダメだって。[n]や、やめろよ！",
-   "en": ""
+   "en": "N-no, don't.[n]C-cut it out!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0015",
    "speaker": "",
    "jp": "んっ！[n]おい、変なこと考えてねえか？",
-   "en": ""
+   "en": "Nn![n]Hey, you ain't thinkin' somethin' weird?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0024",
    "speaker": "",
    "jp": "んっ！[n]そこは違うだろっ？",
-   "en": ""
+   "en": "Nn![n]That's the wrong spot, ain't it!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0032",
    "speaker": "",
    "jp": "ま、待って。[n]ちょい待ち！　ストップ！",
-   "en": ""
+   "en": "W-wait.[n]Hold up! Stop!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0040",
    "speaker": "",
    "jp": "だ、ダメだって。[n]なに考えてんだおまえ！",
-   "en": ""
+   "en": "N-no, don't.[n]What're you thinkin'!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0053",
    "speaker": "",
    "jp": "ああっ！[n]おい、やめやがれっ！",
-   "en": ""
+   "en": "Ahh![n]Hey, knock it off!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0061",
    "speaker": "",
    "jp": "ま、待って。[n]おい、ちょっと待てって！",
-   "en": ""
+   "en": "W-wait.[n]Hey, hold on a sec!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0069",
    "speaker": "",
    "jp": "だ、ダメだって。[n]いい加減にしろよっ！",
-   "en": ""
+   "en": "N-no, don't.[n]Cut it out already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0082",
    "speaker": "",
    "jp": "ああっ！[n]なにがしてえんだ？",
-   "en": ""
+   "en": "Ahh![n]What're you tryin' to do?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0090",
    "speaker": "",
    "jp": "ああっ！[n]悪だくみしてねえか？",
-   "en": ""
+   "en": "Ahh![n]You ain't plottin' somethin'?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0098",
    "speaker": "",
    "jp": "んっ！[n]もう終わりにしとけって！",
-   "en": ""
+   "en": "Nn![n]Quit it already!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#890:0111",
    "speaker": "",
    "jp": "んっ！[n]そろそろ怒るぞ？",
-   "en": ""
+   "en": "Nn![n]I'm gonna get mad soon, y'know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#891:0017",
    "speaker": "",
    "jp": "ちっ！　殺す！",
-   "en": ""
+   "en": "Tch! You're dead!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#891:0023",
    "speaker": "",
    "jp": "おい……。[n]あたしを怒らせたこと後悔させてやる！",
-   "en": ""
+   "en": "Hey...[n]I'll make you regret makin' me mad!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#891:0029",
    "speaker": "",
    "jp": "やめろよ！[n]この外道が！　あの世で後悔しやがれ！",
-   "en": ""
+   "en": "Cut it out![n]You lowlife! Regret it in the afterlife!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#900:0005",
    "speaker": "",
    "jp": "お、おい！？[n]わ、わざとじゃねーだろうな！？",
-   "en": ""
+   "en": "H-hey!?[n]Th-that wasn't on purpose, was it!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#900:0012",
    "speaker": "",
    "jp": "こ、この！[n]わ、わざとだったら許さねーからな！",
-   "en": ""
+   "en": "Wh-why you![n]I-if that was on purpose, you're dead!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#901:0005",
    "speaker": "",
    "jp": "て、てめぇー、絶対許さねーぞっ！",
-   "en": ""
+   "en": "Y-you jerk, I'll never forgive you!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#901:0012",
    "speaker": "",
    "jp": "こ、こんなところに秘孔が？[n]嘘をつけ、この野郎っ！！",
-   "en": ""
+   "en": "A p-pressure point, there?[n]Liar, you jerk!!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#902:0005",
    "speaker": "",
    "jp": "見損なったぜ……！[n]そんな手でくるとはなっ！",
-   "en": ""
+   "en": "I'm disappointed in you...![n]Usin' a dirty trick like that!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#902:0012",
    "speaker": "",
    "jp": "いい加減にしろよ？[n]絶対わざとだろ！　許せねー。",
-   "en": ""
+   "en": "Knock it off, would ya?[n]That was on purpose! Unforgivable.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#902:0019",
    "speaker": "",
    "jp": "ちっ！[n]そう何度もやらせると思うなよ！",
-   "en": ""
+   "en": "Tch![n]Don't think I'll let you do that again!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#903:0005",
    "speaker": "",
    "jp": "そこは秘孔じゃねぇ！[n]舐めやがって！",
-   "en": ""
+   "en": "That ain't a pressure point![n]You're mockin' me!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#903:0012",
    "speaker": "",
    "jp": "見損なったぜ……。[n]このゲスが！",
-   "en": ""
+   "en": "I'm disappointed in you...[n]You scum!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#903:0019",
    "speaker": "",
    "jp": "ちくしょー、あたしのガードを[n]かいくぐりやがるっ！",
-   "en": ""
+   "en": "Dammit, he's slippin' right[n]past my guard!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#904:0005",
    "speaker": "",
    "jp": "おい……。[n]いい加減に……しやがれ！",
-   "en": ""
+   "en": "Hey...[n]Knock... it... off!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#904:0012",
    "speaker": "",
    "jp": "なにしやがる！[n]くだらねぇことしてんじゃねぇ！",
-   "en": ""
+   "en": "Whaddaya think you're doin'![n]Cut out the stupid stuff!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#905:0005",
    "speaker": "",
    "jp": "卑怯者め！[n]正面から戦えねーのかっ！",
-   "en": ""
+   "en": "Coward![n]Can't you fight me head-on!?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#905:0012",
    "speaker": "",
    "jp": "えーいっ！[n]この野郎、許せねぇ！！",
-   "en": ""
+   "en": "Raaah![n]You jerk, I won't forgive this!!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#995:0005",
    "speaker": "",
    "jp": "なんだ、もうおしまいか？[n]伝説の暗殺拳も大したことねーな！",
-   "en": ""
+   "en": "What, done already?[n]Some legendary assassin fist that is!",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#995:0012",
    "speaker": "",
    "jp": "ん……どうした？[n]いつでもかかってきていいんだぜ？",
-   "en": ""
+   "en": "Mm... what's wrong?[n]You can come at me any time, y'know?",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#998:0005",
    "speaker": "",
    "jp": "てめーの敗因はたったひとつだぜ。[n]……てめーはあたしを怒らせた。",
-   "en": ""
+   "en": "There's only one reason you lost.[n]...You made me angry.",
+   "status": "done"
   },
   {
    "id": "Trial/PackScript12#999:0006",
    "speaker": "",
    "jp": "わ、我が生涯に一遍の悔い無し！[n]……がくっ。",
-   "en": ""
+   "en": "I-I have... no regrets in this life![n]...*slump*",
+   "status": "done"
   }
  ]
 }
