@@ -1,7 +1,8 @@
 -- Warp from a cold boot to a scene in tools/debug/scenes.tsv (RAM map: docs/re/state.md).
 --   emu.py ROM --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='week_005'" --frames 900 --sheet
 -- Optional: --var "SCENES=[[C:/abs/scenes.tsv]]" (default: found by walking up from OUT), --var MASH_TEXT=20
--- (press A every N frames after landing, to page through the text), --var SETTLE=60, --var PROOF=N (warp.png that
+-- (press A every N frames after landing, to page through the text; with --var SHOT_TEXT=1 also shoot t<frame>.png
+-- 2 frames before each press, when the line has had the longest to draw: tools/tour.py), --var SETTLE=60, --var PROOF=N (warp.png that
 -- many frames after landing; default 800 for scripts, 240 for screens), --var "AFTER='300 -;8 x;120 -'" (a route
 -- run once the scene has landed; don't combine with --route, whose presses would queue ahead of the warp's own), --var EXIT_AFTER=1 (end the run right after warp.png; tools/debug/warp_all.py uses it).
 -- Log lines: "WARP <scene> ..." when the scene's values are applied, "WARP_LANDED f<n>" when the game consumed them
@@ -228,7 +229,15 @@ L.on_frame(function(f)
         memory.writeword(0x0400106C, 0)
       end
     end
-    if MASH_TEXT and (f - landed_at) % MASH_TEXT == 0 then L.press("a", 6) end
+    if MASH_TEXT then
+      -- next press MASH_TEXT frames after the last; with tools/lua/textlog.lua loaded, also not before the current
+      -- message has had time to type out (about 2 frames per byte, measured 2026-12-10): an A press while a line
+      -- types skips it unseen
+      local due = (WARP_LAST_PRESS or landed_at) + MASH_TEXT
+      if TL_MSG_AT then due = math.max(due, TL_MSG_AT + 30 + math.floor(2.2 * TL_MSG_LEN)) end
+      if SHOT_TEXT and f == due - 2 then L.shot(string.format("t%06d.png", f)) end
+      if f >= due then L.press("a", 6); WARP_LAST_PRESS = f end
+    end
     if f - landed_at == proof then L.shot("warp.png"); L.log("WARP_SHOT f" .. f) end
     if EXIT_AFTER and f - landed_at >= proof then L.log("final frame " .. f); L.finish(0) end
   end
