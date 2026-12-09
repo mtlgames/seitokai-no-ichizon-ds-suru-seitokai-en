@@ -62,6 +62,9 @@ def apply_edits(rom: ndspy.rom.NintendoDSRom, marker: bool = False, qa=None, rul
         insert.write_marker_ids(ROOT / "work" / "marker_ids.tsv")
         text_for = insert.marker_text()
     insert.apply(rom, text_for, qa=qa, log=print)
+    if not (marker or ruler):
+        import gfx
+        gfx.apply(rom, log=print)
     if insert.ARM9_RELOCATED:
         print(f"arm9: {len(insert.ARM9_RELOCATED)} strings relocated to a new autoload block")
 
@@ -70,8 +73,9 @@ def allowed_files():
     """NitroFS files the build may change: the fonts and every file the text comes from."""
     import datafiles
     import font
+    import gfx
     import insert
-    return (set(font.FONTS) | set(datafiles.FILES) | {insert.BANNER_FILE}
+    return (set(font.FONTS) | set(datafiles.FILES) | {insert.BANNER_FILE} | gfx.files()
             | {s for s, _ in insert.load_docs() if s.startswith("_Data/")})
 
 
