@@ -2,13 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: next (phase 7 done 2026-12-10: `build.py` green with all English in, 56 arm9
-  strings relocated, the build's ROM check passes (romdiff on arm9 with the write log, appended blocks, NitroFS file
-  set, `jp_left.py` over pointer-reached arm9 text: 0 runs). `check.py --slow` passes (44 tests, lint 0, 20337 entries,
-  0 problems, incl. `script/keep_jp.txt`); `boxes.py` 0 problems; no Japanese in any English; smoke ok).
-  **Phase 8 start:** `warp_all.py --rom build/seitokai_en.nds --states` on the English build. The 2026-12-10 run at
-  `-j 6` was stopped by Claude Code for low system memory after 91/263 scenes (all 91 landed, none failed: book, chara,
-  menus, maps; `work/qa/warp_all_en/`). Use `-j 3`. Then tours and visual QA per the skill. Graphics text is still
+- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10, review fixes 0642f97).
+  **Phase 8 so far (2026-12-10):** `warp_all.py --rom build/seitokai_en.nds --states -j 3` on the English build
+  (sha1 6f1036ef): 265/265 scenes land (room_1002_99 timed out under load at -j 3, ok alone:
+  `work/qa/warp_all_en_retry/`); proofs and sheets `work/qa/warp_all_en/`, states `work/states/`. The proof sheets
+  are not reviewed yet.
+  Dialogue tour tool done and tested (room_0402_00: 76/79 strings, every line shot fully typed):
+  `python -X utf8 tools/tour.py [-j 3] [--only REGEX]` -> `work/qa/tour/<scene>/sheet*.png` (message box crops, 40 a
+  page) + `log.txt` TEXT keys + `summary.tsv`; ~45 s per scene, so all 193 script scenes take ~1 h at -j 3. It writes
+  `build/strings.tsv` (`tools/strings.py`: 19187 script strings keyed by a hash of the built bytes; `textlog.lua`
+  logs the same hash from Msg/MsgEx/Choice execute, RE in the lua header). A press while a line types skips it
+  unseen, so warp.lua's MASH_TEXT now waits ~2.2 frames per byte of the current message (TL_MSG_AT from textlog).
+  **Next:** (1) run the tour on the English build in the background; (2) `qa_gate.py init work/qa/tour/manifest.tsv
+  work/qa/tour --build build/seitokai_en.nds`, copy `$SKILL/assets/visual-qa-brief.md` to `docs/` with this game's
+  standing non-bugs (メモ button and other graphics-text rows of docs/re/graphics_survey.tsv until redrawn; the
+  first tile of a scene may be a fade), `qa_gate.py todo` chunks, review agents per D8 (`review_agent.py`, up to 4);
+  (3) `textcover.py work/qa/tour build/strings.tsv`: add choice-branch runs (A takes the default option) and
+  waivers for the rest; (4) graphics redraws (pilot group first, `references/graphics.md`); (5) inkbox on choice and
+  centred menu boxes; stress saves; menus/screens sheets from warp_all into the gate. Graphics text is still
   Japanese: status screen (PocketBook_*), the 20 nickname cards and emblems (Title_*), menu labels, Book tabs
   (docs/re/graphics.md, phase 8 redraws). The arm9 epithets (One-Way Street...) were not seen on screen yet: find where
   they draw. Mottos draw in the load-screen ticker (seen, relocated, ok).
