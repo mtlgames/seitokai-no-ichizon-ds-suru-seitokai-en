@@ -10,7 +10,7 @@ Survey corrections: row 179's card is `Event_00_540` (not 541: 541 is a blank pa
 |---|---|---|---|---|
 | chapter_cards (pilot) | `EventMain/Event_00_370..610` (3x0, 540) | 25 week titles 「〜する生徒会」 | 8bpp linear 128x256, vertical (rotate 90), pink fill, light outline | **done** 2026-12-10 (seen in game: week_000 card) |
 | week_card | `Week/Week_01.NCBR`, `Week_02.NCBR` | 生徒会の一存 banner, 月 / 週 digits card ("4月1週") | cells; the date is composed from digit sprites: keep the digits, redraw 月/週 as "Mo."/"Wk." or a layout that reads "April, Week 1" (check the cell layout first) | todo |
-| menu | `Menu/Menu.NCBR` | メニュー セーブ ロード 二つ名 オプション ハーレムビジョン (normal + highlighted rows) | 4bpp linear 256x256, 4 palettes by 64x64 block; labels shown centred on screen (width table in code?) | todo |
+| menu | `Menu/Menu.NCBR` | メニュー セーブ ロード 二つ名 オプション ハーレムビジョン (normal + highlighted rows) | 4bpp linear 256x256, 4 palettes by 64x64 block; labels shown centred on screen (width table in code?) | **done** 2026-12-10 (cut by `Menu.dat` rects; each label centred in its rect; seen in game centred: `work/qa/gfx_menu`) |
 | status | `Compo/PocketBook/PocketBook_MainBG.NCGR`, `PocketBook_Info.NCGR` | ステータス 生徒会 副会長 杉崎 鍵 日付 現在位置 自称; 新たなる二つ名を手に入れた / 新しい議題を入手しました | screen labels, banner | todo |
 | locations | `Compo/PocketBook/PocketBook_Pos_00..35`, `AdvMove/Image/AdvMove_place_m` | 36 location names | small plates; glossary place names | todo |
 | emblems | `Compo/PocketBook/PocketBook_Emblem_00..19` | 20 four-kanji nicknames (small) | same English as the arm9 epithet strings (script/arm9 json) | todo |

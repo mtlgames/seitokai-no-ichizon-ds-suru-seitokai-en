@@ -19,6 +19,8 @@ LOGS = ROOT / "work/gfx_logs"
 sys.path.insert(0, str(ROOT / "tools"))
 from skill import SKILL  # noqa: E402
 
+SKILL = str(SKILL).replace("\\", "/")   # Git Bash eats backslashes in the agents' commands
+
 
 def claude_cmd(prompt, model, groups):
     """Writes only to the group's own files; Bash only for the offline drawing and checking tools."""
