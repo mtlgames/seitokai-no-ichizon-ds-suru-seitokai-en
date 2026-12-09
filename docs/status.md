@@ -16,7 +16,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   chapter (`docs/` has no story brief yet: use `$SKILL/assets/story-reviewer-brief.md`).
   Run 1 (2026-12-09) ended early: Claude Code killed `tl_run.py` for low system memory (6 translator + 3 reviewer
   `claude -p` sessions at once on a 16 GB machine). State at the stop: 91/137 batches pass check (work/tl, local);
-  reviewed and merged into `script/`: b001-b047 except b041, plus b052 b054 b058 b059 b062 (56 batches);
+  reviewed and merged into `script/`: b001-b047 except b007 (not passing) and b041 (passing, not reviewed), plus b052 b054 b058 b059 b062 (56 batches);
   b048-b051 review fix failed (b051 no longer passes check: re-run `tl_run.py --only b051`, then
   `review_run.py --only b048,b049,b050,b051` after deleting their row in `work/qa/review/state.tsv`).
   Next session: `tl_run.py -j 3` (redoes only non-passing batches; lower parallelism for memory), then
