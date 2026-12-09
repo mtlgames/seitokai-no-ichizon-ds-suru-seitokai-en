@@ -5,127 +5,148 @@
    "id": "Other/Room/0904_99:0014",
    "speaker": "杉崎鍵",
    "jp": "議事録、議事録っと。[n]今日はサクっと終わりそうだな。",
-   "en": ""
+   "en": "Minutes, minutes...[n]Looks like today'll be quick.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0023",
    "speaker": "杉崎鍵",
    "jp": "会長と知弦さんのクラスの[n]出しものは……。",
-   "en": ""
+   "en": "The President and Chizuru-san's[n]class is doing...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0026.c0",
    "kind": "choice",
    "jp": "お化け屋敷",
-   "en": ""
+   "en": "Haunted house",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0026.c1",
    "kind": "choice",
    "jp": "人生相談",
-   "en": ""
+   "en": "Life counseling",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0026.c2",
    "kind": "choice",
    "jp": "執事喫茶",
-   "en": ""
+   "en": "Butler cafe",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0029",
    "speaker": "杉崎鍵",
    "jp": "確か……うん。[n]……アレ？",
-   "en": ""
+   "en": "It was... yeah.[n]...Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0037",
    "speaker": "杉崎鍵",
    "jp": "知弦さんはわかるけど……[n]会長じゃ……。",
-   "en": ""
+   "en": "Chizuru-san, I get, but...[n]the President doing that...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0043",
    "speaker": "杉崎鍵",
    "jp": "確か……うん。[n]……アレ？",
-   "en": ""
+   "en": "It was... yeah.[n]...Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0051",
    "speaker": "杉崎鍵",
    "jp": "よし。次は……。",
-   "en": ""
+   "en": "Right. Next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0054",
    "speaker": "杉崎鍵",
    "jp": "うちのクラスの出しものは確か……。",
-   "en": ""
+   "en": "Our class is doing...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0057.c0",
    "kind": "choice",
    "jp": "メイド喫茶",
-   "en": ""
+   "en": "Maid cafe",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0057.c1",
    "kind": "choice",
    "jp": "執事喫茶",
-   "en": ""
+   "en": "Butler cafe",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0057.c2",
    "kind": "choice",
    "jp": "女装喫茶",
-   "en": ""
+   "en": "Cross-dressing cafe",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0060",
    "speaker": "杉崎鍵",
    "jp": "みんなメイドの格好が[n]似合いそうだなぁ……。",
-   "en": ""
+   "en": "Everyone would look great[n]as maids...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0066",
    "speaker": "杉崎鍵",
    "jp": "深夏の執事姿、楽しみだな……。",
-   "en": ""
+   "en": "Can't wait to see Minatsu[n]dressed as a butler...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0073",
    "speaker": "杉崎鍵",
    "jp": "……中目黒なら似合いそうだな。[n]って、俺、なに言ってんだ……。",
-   "en": ""
+   "en": "...Nakameguro would probably suit it.[n]Wait, what am I saying...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0076",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんに聞かれた日には……。[n]ああ……恐ろしい……。恐ろしい……。",
-   "en": ""
+   "en": "If Mafuyu-chan ever heard that...[n]Ugh... Terrifying... Terrifying...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0086",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Time to head to my part-time job.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0092",
    "speaker": "杉崎鍵",
    "jp": "あ、来週は学園祭か！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, the festival's next week![n]Things will get pretty busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0095.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_99:0095.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

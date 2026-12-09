@@ -5,511 +5,596 @@
    "id": "Other/Week/013:0007",
    "speaker": "杉崎鍵",
    "jp": "（では、さっそく知弦さんのクラスに[n]　行ってみますか！）",
-   "en": ""
+   "en": "(Okay, let's head straight[n]to Chizuru-san's class!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0019",
    "speaker": "杉崎鍵",
    "jp": "（お、ここだな。[n]　３年Ａ組『人生相談コーナー』）",
-   "en": ""
+   "en": "(Oh, here it is.[n]Class 3-A, \"Life Advice Corner.\")",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0022",
    "speaker": "杉崎鍵",
    "jp": "（知弦さんは、『衣装がこってる』って[n]　言ってたけど、人生相談に衣装……。[n]　どういう関係があるんだ？）",
-   "en": ""
+   "en": "(Chizuru-san said \"the costumes are[n]elaborate,\" but costumes for life advice...[n]How does that even connect?)",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0025",
    "speaker": "杉崎鍵",
    "jp": "（ま、いいか。中に入ってみれば、[n]　わかるだろうし）",
-   "en": ""
+   "en": "(Oh well. I'll figure it out[n]once I go inside.)",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0045",
    "speaker": "紅葉知弦",
    "jp": "いらっしゃい、キー君。",
-   "en": ""
+   "en": "Welcome, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0049",
    "speaker": "杉崎鍵",
    "jp": "え？　知弦さん？　あれ？",
-   "en": ""
+   "en": "Huh? Chizuru-san? What?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0053",
    "speaker": "紅葉知弦",
    "jp": "どうしたの、キー君。",
-   "en": ""
+   "en": "What's the matter, Key-kun?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0056",
    "speaker": "杉崎鍵",
    "jp": "どうしたのって……。[n]知弦さんが着てるの、制服ですよね？",
-   "en": ""
+   "en": "\"What's the matter\"...? Chizuru-san,[n]that's your school uniform, isn't it?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0059",
    "speaker": "紅葉知弦",
    "jp": "そうね。",
-   "en": ""
+   "en": "I am.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0062",
    "speaker": "杉崎鍵",
    "jp": "衣装がこってるって、[n]聞いた気がしたんですけど……？",
-   "en": ""
+   "en": "I thought I heard[n]the costumes were elaborate...?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0066",
    "speaker": "紅葉知弦",
    "jp": "ふふふ……それは人生相談をしてみれば[n]わかるわよ。",
-   "en": ""
+   "en": "Ufufu... You'll see once you've[n]had a consultation.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0069",
    "speaker": "杉崎鍵",
    "jp": "はぁ……？[n]でも珍しいですね、クラスの出し物が[n]『人生相談』だなんて。",
-   "en": ""
+   "en": "Um... okay?[n]But it's unusual, a class doing[n]\"life advice\" for the festival.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0074",
    "speaker": "紅葉知弦",
    "jp": "そうね。[n]でも、みんなで考えに考えた結果なの。",
-   "en": ""
+   "en": "It is.[n]But we thought long and hard about it.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0079",
    "speaker": "紅葉知弦",
    "jp": "私たち、学園の最高学年でしょう？[n]卒業する前に、他の学年の生徒たちの[n]役に立つことがしたかったのよ。",
-   "en": ""
+   "en": "We're the oldest students here, right?[n]Before we graduate, we wanted to do[n]something useful for the other years.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0082",
    "speaker": "杉崎鍵",
    "jp": "役に立つこと？",
-   "en": ""
+   "en": "Something useful?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0086",
    "speaker": "紅葉知弦",
    "jp": "とは言っても、とても些細なことよ。[n]購買ではどのパンがオススメだとか、[n]ノートのまとめ方、選択授業の取り方。",
-   "en": ""
+   "en": "Small things, really. Which bread to get[n]at the school store, how to organise[n]notes, how to pick elective classes.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0090",
    "speaker": "紅葉知弦",
    "jp": "生徒ならではの視点で、学園のよりよい[n]過ごし方を後輩に伝えられたら……。[n]とてもいいなと思ったのよ。",
-   "en": ""
+   "en": "If we could pass on to underclassmen,[n]from a student's view, how to make the[n]most of school... that'd be lovely.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0093",
    "speaker": "杉崎鍵",
    "jp": "……なるほど。[n]それは確かに三年生にしかできない[n]出し物ですね。",
-   "en": ""
+   "en": "...I see.[n]That really is something only[n]third-years could put on.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0096",
    "speaker": "杉崎鍵",
    "jp": "おかげで、この教室が生徒たちで[n]賑わっている理由がわかりましたよ。",
-   "en": ""
+   "en": "Now I get why this classroom[n]is packed with students.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0100",
    "speaker": "紅葉知弦",
    "jp": "ちなみに、普通の相談は無料だけど、[n]中間・期末テストの過去問コピーには[n]それなりの見返りを請求しているわ。",
-   "en": ""
+   "en": "By the way, normal advice is free, but[n]copies of past midterms and finals[n]come at a suitable price.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0104",
    "speaker": "杉崎鍵",
    "jp": "えぇ！？　それはまずいですよ！！[n]学園の先輩として、それはまずいです！",
-   "en": ""
+   "en": "Whaa!? That's bad!![n]As senpai at this school, that's really bad!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0108",
    "speaker": "紅葉知弦",
    "jp": "安心して。相談を受けるにあたっては、[n]プライバシーの保護は保障します。",
-   "en": ""
+   "en": "Rest assured. Everyone who comes[n]to us is guaranteed privacy.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0111",
    "speaker": "杉崎鍵",
    "jp": "それって共謀ですよねっ！？",
-   "en": ""
+   "en": "So that makes you accomplices!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0114",
    "speaker": "紅葉知弦",
    "jp": "相談者のリストは[n]全て私が管理しています。",
-   "en": ""
+   "en": "I personally manage the list[n]of everyone who consults us.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0117",
    "speaker": "杉崎鍵",
    "jp": "全然プライバシー保護してねぇ！！",
-   "en": ""
+   "en": "That's not protecting anyone's privacy!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0120",
    "speaker": "紅葉知弦",
    "jp": "ハイリスクハイリターンは世界共通語。[n]それを教えておこうという、[n]先輩から後輩への愛よ。",
-   "en": ""
+   "en": "\"High risk, high return\" is a universal[n]language. Teaching that is a senpai's[n]love for her juniors.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0123",
    "speaker": "杉崎鍵",
    "jp": "そんな愛、いらない！！",
-   "en": ""
+   "en": "I don't need that kind of love!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0128",
    "speaker": "紅葉知弦",
    "jp": "キー君……。[n]私からの愛がほしくないの？",
-   "en": ""
+   "en": "Key-kun...[n]You don't want my love?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0132",
    "speaker": "杉崎鍵",
    "jp": "うっ……。[n]そ、そんな潤んだ瞳で見つめられても、[n]俺はま……負けませんよ……！！",
-   "en": ""
+   "en": "Urk...[n]E-even if you look at me with teary[n]eyes like that, I w-won't give in...!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0135",
    "speaker": "紅葉知弦",
    "jp": "さぁ、強情な悩める子羊さん。[n]悩みをお聞かせください。",
-   "en": ""
+   "en": "Now, my stubborn little lost lamb.[n]Tell me your troubles.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0138",
    "speaker": "杉崎鍵",
    "jp": "あとで恐喝されるとわかってて、[n]相談なんて、できないですよ！",
-   "en": ""
+   "en": "How can I ask for advice when I know[n]you'll blackmail me later!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0143",
    "speaker": "紅葉知弦",
    "jp": "あら、いいの？[n]人生相談を受けた人じゃないと、[n]あの衣装は見せられないのよね。",
-   "en": ""
+   "en": "Oh my, are you sure? We can only show[n]that costume to people who've had[n]a consultation.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0147",
    "speaker": "杉崎鍵",
    "jp": "うわっ、ここで衣装の話を持ち出すとは[n]卑怯だっ！！",
-   "en": ""
+   "en": "Gah, bringing up the costume now[n]is dirty pool!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0150",
    "speaker": "杉崎鍵",
    "jp": "でも、卑怯だとわかっているのに、[n]相談したくなってる俺は……俺は……。",
-   "en": ""
+   "en": "But even knowing it's dirty, I still want[n]a consultation... I'm... I'm...",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0153",
    "speaker": "杉崎鍵",
    "jp": "なんて、欲望に忠実なんだっっ！！",
-   "en": ""
+   "en": "...so true to my desires!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0156",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、俺の悩みを聞いてください！",
-   "en": ""
+   "en": "Chizuru-san, please hear my troubles!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0161",
    "speaker": "紅葉知弦",
    "jp": "喜んで。[n]じゃあ、こっちの相談ルームにどうぞ。",
-   "en": ""
+   "en": "With pleasure.[n]This way to the consultation room.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0165",
    "speaker": "杉崎鍵",
    "jp": "相談ルームって……この……暗幕で[n]仕切られている、ここですか？",
-   "en": ""
+   "en": "The consultation room... this spot[n]curtained off with blackout cloth?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0169",
    "speaker": "紅葉知弦",
    "jp": "そう。プライバシーは保護するって[n]言ったでしょう？",
-   "en": ""
+   "en": "Yes. I did say we protect privacy,[n]didn't I?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0181",
    "speaker": "杉崎鍵",
    "jp": "それで、悩みってどんなジャンルのを[n]聞いてもらえるんですか？",
-   "en": ""
+   "en": "So, what kinds of troubles[n]can you give advice on?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0189",
    "speaker": "紅葉知弦",
    "jp": "どんなことでも。[n]私たちが真剣にアドバイスするわ。",
-   "en": ""
+   "en": "Anything at all.[n]We'll give you serious advice.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0192",
    "speaker": "杉崎鍵",
    "jp": "そうですか……。それじゃあ……。",
-   "en": ""
+   "en": "I see... Well then...",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0195",
    "speaker": "杉崎鍵",
    "jp": "俺の一番の悩みを聞いてもらえますか？",
-   "en": ""
+   "en": "Will you hear my biggest trouble?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0200",
    "speaker": "紅葉知弦",
    "jp": "キー君の一番の悩み……。",
-   "en": ""
+   "en": "Your biggest trouble, Key-kun...",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0204",
    "speaker": "杉崎鍵",
    "jp": "はい。俺にとって、すごく大事なこと。[n]とても悩んでいることなんです。",
-   "en": ""
+   "en": "Yes. Something really important to me.[n]Something I'm truly agonising over.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0207",
    "speaker": "紅葉知弦",
    "jp": "わかったわ。[n]話してもらえるかしら？",
-   "en": ""
+   "en": "All right.[n]Will you tell me about it?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0210",
    "speaker": "杉崎鍵",
    "jp": "はい……。[n]知弦さん、俺……。",
-   "en": ""
+   "en": "Yes...[n]Chizuru-san, I...",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0214",
    "speaker": "紅葉知弦",
    "jp": "ええ。",
-   "en": ""
+   "en": "Yes.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0218",
    "speaker": "杉崎鍵",
    "jp": "俺、杉崎鍵は……どうしても……、[n]どうしても、みんなと……！！",
-   "en": ""
+   "en": "I, Ken Sugisaki... no matter what...[n]no matter what, I want to, with everyone...!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0221",
    "speaker": "杉崎鍵",
    "jp": "ハーレムエンドを実現したいんです！！",
-   "en": ""
+   "en": "...make the harem ending come true!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0225",
    "speaker": "紅葉知弦",
    "jp": "無理ね。",
-   "en": ""
+   "en": "Impossible.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0228",
    "speaker": "杉崎鍵",
    "jp": "早っ！！[n]そんなに簡単に答えちゃダメですよ！！[n]仮にも、人生相談なんだから！！",
-   "en": ""
+   "en": "That was fast!![n]You can't answer that easily!![n]This is supposed to be life advice!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0232",
    "speaker": "紅葉知弦",
    "jp": "でも、無理なものは無理なんですもの。",
-   "en": ""
+   "en": "But what's impossible is impossible.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0235",
    "speaker": "杉崎鍵",
    "jp": "どうして無理って決めるんですか！！[n]俺たち若者の可能性は無限大ですよ！！",
-   "en": ""
+   "en": "Who decided it's impossible!?[n]We young people have infinite potential!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0238",
    "speaker": "杉崎鍵",
    "jp": "その無限大の可能性を否定することは[n]たとえ知弦さんでも出来ません！！",
-   "en": ""
+   "en": "Not even you can deny[n]that infinite potential, Chizuru-san!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0241",
    "speaker": "紅葉知弦",
    "jp": "そんなに自信たっぷりに語って、[n]本当に悩んでいるの？",
-   "en": ""
+   "en": "For someone talking so confidently,[n]are you really troubled?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0244",
    "speaker": "杉崎鍵",
    "jp": "悩んでます！！",
-   "en": ""
+   "en": "I am!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0247",
    "speaker": "杉崎鍵",
    "jp": "ハーレムエンドの実現は信じていますが[n]どうすれば実現出来るかが……。",
-   "en": ""
+   "en": "I believe the harem ending can happen,[n]but how to make it happen...",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0250",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、悩める子羊に愛の手を！！",
-   "en": ""
+   "en": "Chizuru-san, lend this lost lamb[n]a loving hand!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0255",
    "speaker": "紅葉知弦",
    "jp": "……そうね。[n]愛の手は必要かもしれないわ。",
-   "en": ""
+   "en": "...I see.[n]Perhaps a loving hand is in order.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0259",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、何かいいアドバイスが[n]あるんですね！？",
-   "en": ""
+   "en": "Chizuru-san, you've got[n]some good advice for me!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0263",
    "speaker": "紅葉知弦",
    "jp": "あるわ。[n]最適と思える方法がひとつだけ。",
-   "en": ""
+   "en": "I do.[n]Exactly one method I'd call optimal.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0266",
    "speaker": "杉崎鍵",
    "jp": "教えてください、知弦さん！！",
-   "en": ""
+   "en": "Please tell me, Chizuru-san!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0269",
    "speaker": "紅葉知弦",
    "jp": "でもそれは、とても大変な道のりよ。",
-   "en": ""
+   "en": "But it's a very hard road.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0272",
    "speaker": "杉崎鍵",
    "jp": "ハーレムエンドのためなら、耐えます！",
-   "en": ""
+   "en": "For the harem ending, I'll endure it!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0275",
    "speaker": "紅葉知弦",
    "jp": "ハーレムエンドを目指したことを[n]後悔する日が来るわよ？",
-   "en": ""
+   "en": "The day will come when you regret[n]aiming for the harem ending, you know?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0278",
    "speaker": "杉崎鍵",
    "jp": "絶対後悔なんてしません！！",
-   "en": ""
+   "en": "I will never, ever regret it!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0281",
    "speaker": "紅葉知弦",
    "jp": "……決意は固いようね。",
-   "en": ""
+   "en": "...You seem quite determined.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0284",
    "speaker": "杉崎鍵",
    "jp": "俺の決意はダイヤモンド級です！！",
-   "en": ""
+   "en": "My resolve is diamond-grade!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0287",
    "speaker": "紅葉知弦",
    "jp": "わかったわ。[n]それじゃあ……。",
-   "en": ""
+   "en": "Very well.[n]Then...",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0302",
    "speaker": "紅葉知弦",
    "jp": "さあ、制服を脱いで……。[n]背中をこちらに向けなさい。",
-   "en": ""
+   "en": "Now, take off your uniform...[n]and turn your back to me.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0306",
    "speaker": "杉崎鍵",
    "jp": "え？[n]ええええええええええええええええ！？",
-   "en": ""
+   "en": "Huh?[n]Whaaaaaaaaaaaaaaaaat!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0309",
    "speaker": "杉崎鍵",
    "jp": "ちょ、ま、ええ！？[n]ち、知弦さん！？",
-   "en": ""
+   "en": "Wai-- hold on, what!?[n]Ch-Chizuru-san!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0313",
    "speaker": "紅葉知弦",
    "jp": "違うわよ、キー君。[n]私のことは女王様と呼びなさい。",
-   "en": ""
+   "en": "Wrong, Key-kun.[n]You will address me as \"my Queen.\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0317",
    "speaker": "杉崎鍵",
    "jp": "女王様！？[n]な、なんでそうなるんですか！？",
-   "en": ""
+   "en": "\"My Queen\"!?[n]H-how did it come to this!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0320",
    "speaker": "紅葉知弦",
    "jp": "これが、ハーレムエンドへと向かう、[n]最適な方法なのよ。",
-   "en": ""
+   "en": "This is the optimal method[n]for reaching the harem ending.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0323",
    "speaker": "杉崎鍵",
    "jp": "どこが！？",
-   "en": ""
+   "en": "How!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0326",
    "speaker": "紅葉知弦",
    "jp": "今から貴方を調教します。[n]そして、全く新しいキー君を創るの。",
-   "en": ""
+   "en": "I am going to train you now.[n]And create a brand-new Key-kun.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0329",
    "speaker": "紅葉知弦",
    "jp": "新しいキー君なら、もしかしたら……[n]ハーレムまではいかなくても、普通の[n]恋人ぐらいは作れるかもしれないわ。",
-   "en": ""
+   "en": "A new Key-kun might just... well, not[n]get a harem, but he might manage[n]an ordinary girlfriend.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0332",
    "speaker": "杉崎鍵",
    "jp": "今の俺、全否定！？",
-   "en": ""
+   "en": "So the current me is a total write-off!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0336",
    "speaker": "紅葉知弦",
    "jp": "さあ、生まれ変わりなさい。",
-   "en": ""
+   "en": "Now, be reborn.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0340",
    "speaker": "杉崎鍵",
    "jp": "イタッ、イタタッ！！[n]ちょ、ちょちょちょ、タイム！！",
-   "en": ""
+   "en": "Ow, ow-ow!![n]Wh-wh-wh-wait, time out!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0345",
    "speaker": "紅葉知弦",
    "jp": "キー君、だらしないわよ。[n]ハーレムエンドへの苦難の道。[n]しっかりと進みなさい。",
-   "en": ""
+   "en": "Key-kun, how pathetic.[n]This is the hard road to the harem[n]ending. Walk it properly.",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0349",
    "speaker": "杉崎鍵",
    "jp": "うぎゃーーーーっ！！",
-   "en": ""
+   "en": "GYAAAAAAAAH!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/013:0359",
    "speaker": "紅葉知弦",
    "jp": "おーほっほっほっ！！",
-   "en": ""
+   "en": "Ohohohoho!!",
+   "status": "done"
   }
  ]
 }

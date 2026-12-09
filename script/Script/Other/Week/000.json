@@ -5,1915 +5,2234 @@
    "id": "Other/Week/000:0025",
    "speaker": "",
    "jp": "プロローグを飛ばしますか？",
-   "en": ""
+   "en": "Skip the prologue?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0028.c0",
    "kind": "choice",
    "jp": "飛ばす",
-   "en": ""
+   "en": "Skip",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0028.c1",
    "kind": "choice",
    "jp": "飛ばさない",
-   "en": ""
+   "en": "Don't skip",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0059",
    "speaker": "桜野くりむ",
    "jp": "メディアの違いを理解せよ！",
-   "en": ""
+   "en": "Understand the differences between media!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0062",
    "speaker": "",
    "jp": "会長がいつものように小さな胸を張って[n]なにかの本の受け売りを語っていた。",
-   "en": ""
+   "en": "As usual, the President puffed out her[n]flat little chest and recited[n]something she'd read in a book.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0075",
    "speaker": "椎名深夏",
    "jp": "っていうか、本当にゲーム化なんか[n]するのかよ？[n]『生徒会の一存』だぞ？",
-   "en": ""
+   "en": "Wait, are they seriously making a game[n]out of us? \"The Student Council's[n]Discretion\"?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0086",
    "speaker": "紅葉知弦",
    "jp": "そうね、アニメ化されただけでも、[n]なにかの間違いじゃないかという声が[n]大きかったわね。",
-   "en": ""
+   "en": "True. Plenty of people thought even[n]the anime was some kind of mistake.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0098",
    "speaker": "椎名真冬",
    "jp": "密林さんのコメントにも、どの話数も[n]内容が同じだとか、相変わらず話は[n]進んでないだとか……。",
-   "en": ""
+   "en": "The reviews on Jungle-san say every[n]episode is the same, and that the[n]story still never goes anywhere...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0112",
    "speaker": "桜野くりむ",
    "jp": "自虐ネタやめーーーっ！[n]とにかくゲームよ、ゲーム！",
-   "en": ""
+   "en": "Stop with the self-roasting![n]Anyway, it's a game! A GAME!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0117",
    "speaker": "桜野くりむ",
    "jp": "アニメを足がかりとして始まった[n]メディアミックス展開。それがついに[n]ゲーム化にまでこぎつけたのよ！",
-   "en": ""
+   "en": "The media mix that kicked off with[n]the anime has finally made it all[n]the way to a game!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0120",
    "speaker": "杉崎鍵",
    "jp": "どうせキャラゲーの域を超えない[n]クソゲーだのなんだの言われて[n]叩かれるんでしょうねぇ。",
-   "en": ""
+   "en": "Bet it'll get trashed as just another[n]cash-in character game.[n]A kusoge, they'll say.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0125",
    "speaker": "桜野くりむ",
    "jp": "待ちなさいよっ！　それって、せっかく[n]楽しみにしてくれているお客さんに[n]果てしなく失礼でしょ！？",
-   "en": ""
+   "en": "Hold it right there! That's super[n]rude to all the customers who've[n]been looking forward to it!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0130",
    "speaker": "椎名深夏",
    "jp": "楽しみにしてる人なんているのか？[n]つーか、本当に売れるのか？",
-   "en": ""
+   "en": "Is anybody even looking forward to it?[n]Like, is it actually gonna sell?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0141",
    "speaker": "椎名真冬",
    "jp": "ハードディスクを圧迫するだけの[n]ゴミ扱いだったりして……。",
-   "en": ""
+   "en": "Maybe they'll treat it as garbage[n]that just hogs hard drive space...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0144",
    "speaker": "杉崎鍵",
    "jp": "いや、コンシューマのゲームだからね？[n]ハードディスク云々はさすがに……。",
-   "en": ""
+   "en": "Um, it's a console game, you know?[n]I don't think hard drives come[n]into it...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0156",
    "speaker": "紅葉知弦",
    "jp": "キー君、それ以上は危険よ？",
-   "en": ""
+   "en": "Key-kun, any further and it gets[n]dangerous.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0159",
    "speaker": "杉崎鍵",
    "jp": "……ですね。",
-   "en": ""
+   "en": "...Right.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0164",
    "speaker": "桜野くりむ",
    "jp": "んもう、なにワケのわかんない話[n]してるのよぅ？",
-   "en": ""
+   "en": "Geez, what are you two even[n]talking abouuut?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0167",
    "speaker": "杉崎鍵",
    "jp": "いえ。[n]どうぞ、続けてください。",
-   "en": ""
+   "en": "Nothing.[n]Please, go on.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0172",
    "speaker": "桜野くりむ",
    "jp": "……じゃあ、改めて。",
-   "en": ""
+   "en": "...All right, once more.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0177",
    "speaker": "桜野くりむ",
    "jp": "アニメの第一話でも言ったけど、[n]メディアミックスを展開して[n]ざっくざっく儲けるには……。",
-   "en": ""
+   "en": "Like I said in the first episode of[n]the anime, to roll out a media mix[n]and rake in tons of money...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0182",
    "speaker": "桜野くりむ",
    "jp": "すなわち、メディアの違いを理解した[n]展開が必要ということなの。",
-   "en": ""
+   "en": "...you need to roll it out with an[n]understanding of the differences[n]between media!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0187",
    "speaker": "椎名深夏",
    "jp": "つまり、ゲームはゲームなりの[n]見せ方をした方がいいと？",
-   "en": ""
+   "en": "So you mean a game should show things[n]in its own game-like way?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0198",
    "speaker": "椎名真冬",
    "jp": "それって、原作クラッシャー……？",
-   "en": ""
+   "en": "Isn't that a source-material crusher...?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0210",
    "speaker": "桜野くりむ",
    "jp": "アレンジ！[n]とにかく、部屋の中で駄弁るだけで[n]成立するゲームなんてありえないわ。",
-   "en": ""
+   "en": "It's an ARRANGEMENT![n]Anyway, a game where people just chat[n]in a room could never work.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0215",
    "speaker": "紅葉知弦",
    "jp": "むしろそれで成立するなら、[n]低予算で助かるわよね。",
-   "en": ""
+   "en": "If it did work, though, the low budget[n]would be a real help, wouldn't it?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0226",
    "speaker": "椎名真冬",
    "jp": "そうですね。立ち絵が数キャラ分と、[n]表情バリエーションが数パターン、[n]あとは背景が２～３枚ってとこですね。",
-   "en": ""
+   "en": "True. A few characters' portraits,[n]a few expression variants, and[n]two or three backgrounds, I'd say.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0238",
    "speaker": "椎名深夏",
    "jp": "うっわ、地味すぎるだろそれ。",
-   "en": ""
+   "en": "Ugh, that's way too plain.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0243",
    "speaker": "桜野くりむ",
    "jp": "そう、地味すぎるのよ！[n]だからこそのゲーム、[n]だからこそのマルチシナリオなの！",
-   "en": ""
+   "en": "Exactly, it's WAY too plain![n]That's why it's a game! That's why[n]it has multiple scenarios!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0247",
    "speaker": "桜野くりむ",
    "jp": "原作やアニメでは考えられない[n]展開も可能！",
-   "en": ""
+   "en": "Plot twists you'd never see in the[n]novels or the anime are possible!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0252",
    "speaker": "椎名深夏",
    "jp": "ってことは、展開によっては[n]３Ｄ格闘ゲームになることも！？",
-   "en": ""
+   "en": "So, depending on the route, it could[n]turn into a 3D fighting game!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0255",
    "speaker": "杉崎鍵",
    "jp": "ない、ない。",
-   "en": ""
+   "en": "No, no.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0260",
    "speaker": "椎名深夏",
    "jp": "えー？[n]なんだよ、せっかくコロシの波動に[n]目覚めたってのによー。",
-   "en": ""
+   "en": "Aww, come on! And I finally awakened[n]the Surge of Murder, too!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0271",
    "speaker": "桜野くりむ",
    "jp": "あっ、それ！[n]私も最近覚醒したみたいなの、[n]杉崎見ていたら。",
-   "en": ""
+   "en": "Oh, that! I think I awakened it[n]recently too, watching Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0276",
    "speaker": "紅葉知弦",
    "jp": "アカちゃんのは、単なる殺意でしょ？",
-   "en": ""
+   "en": "Aka-chan, yours is just plain old[n]murderous intent, isn't it?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0281",
    "speaker": "椎名真冬",
    "jp": "そ、それなら真冬も、たまに！",
-   "en": ""
+   "en": "Th-Then Mafuyu has it too,[n]sometimes!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0284",
    "speaker": "杉崎鍵",
    "jp": "ちょ、ちょっと！[n]みんなは俺をどうしたいんですか！？",
-   "en": ""
+   "en": "H-Hey, wait![n]What do you all want to do to me!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0296",
    "speaker": "桜野くりむ",
    "jp": "言うまでもないわね。",
-   "en": ""
+   "en": "Do I even need to say it?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0301",
    "speaker": "椎名深夏",
    "jp": "会長さんに同じ。",
-   "en": ""
+   "en": "Same as Prez.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0312",
    "speaker": "椎名真冬",
    "jp": "真冬もです。",
-   "en": ""
+   "en": "Mafuyu too.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0315",
    "speaker": "杉崎鍵",
    "jp": "あ、あはは、は……あ、ええと……[n]知弦さんも？",
-   "en": ""
+   "en": "Ah, ahaha, ha... Ah, um...[n]You too, Chizuru-san?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0327",
    "speaker": "紅葉知弦",
    "jp": "私はちょっと違うかな。[n]どちらかというと、愛でる方向かも。",
-   "en": ""
+   "en": "I'm a little different.[n]If anything, I lean toward doting.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0330",
    "speaker": "杉崎鍵",
    "jp": "なんか背筋が冷たいんですけど。",
-   "en": ""
+   "en": "Why do I feel a chill down my spine?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0335",
    "speaker": "紅葉知弦",
    "jp": "フフッ、違うわよ。[n]大事に、丁寧に育てるの……[n]ねぇ、アカちゃん。",
-   "en": ""
+   "en": "Ufufu, not like that. I'd raise him[n]with care, ever so gently...[n]Right, Aka-chan?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0346",
    "speaker": "紅葉知弦",
    "jp": "ゲームに育成要素を入れてみるのは[n]どうかしら？",
-   "en": ""
+   "en": "How about adding a raising-sim[n]element to the game?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0351",
    "speaker": "桜野くりむ",
    "jp": "育成？　そうねぇ……[n]アイデアによってはメーカーに[n]掛け合ってみてもいいわね。",
-   "en": ""
+   "en": "A raising sim? Hmm... Depending on[n]the idea, I could take it up with[n]the developer.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0361",
    "speaker": "桜野くりむ",
    "jp": "でも、なにを育てるのよ？",
-   "en": ""
+   "en": "But what would we raise?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0364",
    "speaker": "杉崎鍵",
    "jp": "そんなの、会長に決まってるじゃ[n]ないですか。",
-   "en": ""
+   "en": "Why, you, of course, President.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0369",
    "speaker": "桜野くりむ",
    "jp": "へ？[n]なんで私？",
-   "en": ""
+   "en": "Huh?[n]Why me?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0372",
    "speaker": "杉崎鍵",
    "jp": "それこそ言うまでもありませんよ。[n]美少女を自分好みに育成するのは、[n]もはや定番のジャンルです。",
-   "en": ""
+   "en": "That really goes without saying.[n]Raising a cute girl to your own taste[n]is a classic genre by now.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0383",
    "speaker": "椎名深夏",
    "jp": "鍵が言うと、どうしてそう[n]犯罪の匂いがするんだろうな。",
-   "en": ""
+   "en": "Why does it always smell like a crime[n]when you say stuff, Ken?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0393",
    "speaker": "桜野くりむ",
    "jp": "そうよ。ただでさえ叩かれやすい[n]ご時世なんだから、特に杉崎は[n]言葉に気をつけなさいよ。",
-   "en": ""
+   "en": "Exactly. People get bashed so easily[n]these days, so you of all people need[n]to watch your words, Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0396",
    "speaker": "杉崎鍵",
    "jp": "なにを言ってるんですか！[n]こんなの、平安時代には既に[n]成立しているジャンルですよ？",
-   "en": ""
+   "en": "What are you talking about![n]This genre was already established[n]back in the Heian period!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0399",
    "speaker": "杉崎鍵",
    "jp": "光源氏も言っています。[n]好みの女の子がいないなら、[n]好みに育てればいいじゃない、と！",
-   "en": ""
+   "en": "As Hikaru Genji once said: if there's[n]no girl to your taste, why not raise[n]one to your taste!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0404",
    "speaker": "桜野くりむ",
    "jp": "それ、絶対ウソだよね！？",
-   "en": ""
+   "en": "That's a total lie, isn't it!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0407",
    "speaker": "杉崎鍵",
    "jp": "ですが、『紫の上』は育成対象の[n]メインヒロインですよ？",
-   "en": ""
+   "en": "But Murasaki no Ue is the main[n]heroine, and she gets raised, right?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0412",
    "speaker": "桜野くりむ",
    "jp": "そうなの？",
-   "en": ""
+   "en": "She is?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0415",
    "speaker": "杉崎鍵",
    "jp": "しかも幼女！",
-   "en": ""
+   "en": "And she's a little girl!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0420",
    "speaker": "桜野くりむ",
    "jp": "私、関係ないよね。",
-   "en": ""
+   "en": "That has nothing to do with me.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0431",
    "speaker": "椎名真冬",
    "jp": "最初に見初められたのは、[n]たしか１０歳未満……[n]８歳くらいという説もあります。",
-   "en": ""
+   "en": "When he first took a fancy to her,[n]she was under ten, I believe...[n]Some say she was about eight.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0441",
    "speaker": "桜野くりむ",
    "jp": "け、けどさすがに結婚したのは[n]もっと後でしょ？",
-   "en": ""
+   "en": "B-But they surely got married[n]a lot later, right?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0444",
    "speaker": "杉崎鍵",
    "jp": "それにしたって今の会長より[n]３つ４つは下の年齢です。[n]たしか１４歳くらいだったかと。",
-   "en": ""
+   "en": "Even so, she was three or four years[n]younger than you are now, President.[n]About fourteen, I think.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0449",
    "speaker": "桜野くりむ",
    "jp": "む……。",
-   "en": ""
+   "en": "Mm...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0452",
    "speaker": "杉崎鍵",
    "jp": "そういうわけで会長、[n]俺が貴女を立派に育て上げますから[n]いつでもこの胸に飛び込んで下さい。",
-   "en": ""
+   "en": "So, President, I'll raise you into[n]a fine lady, so feel free to leap[n]into my arms anytime.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0455",
    "speaker": "杉崎鍵",
    "jp": "いや、むしろ会長は今のままでいい！[n]さぁ、どうぞ！",
-   "en": ""
+   "en": "No, actually, President, you're fine[n]just the way you are! Come on, go ahead!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0460",
    "speaker": "桜野くりむ",
    "jp": "どうぞ、じゃないっ！",
-   "en": ""
+   "en": "Don't \"go ahead\" me!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0463",
    "speaker": "杉崎鍵",
    "jp": "手遅れになっても知らんぞーっ！",
-   "en": ""
+   "en": "Don't come crying to me when[n]it's too late!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0468",
    "speaker": "桜野くりむ",
    "jp": "なるかぁーーっ！",
-   "en": ""
+   "en": "As if that'll happeeen!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0473",
    "speaker": "桜野くりむ",
    "jp": "はぁ、はぁ……もうだめ、[n]知弦、ちょっと交代。",
-   "en": ""
+   "en": "Huff, huff... I can't anymore.[n]Chizuru, tag in for a sec.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0486",
    "speaker": "紅葉知弦",
    "jp": "はいはい……もうキー君たら、[n]あんまりアカちゃんいじめちゃダメよ？",
-   "en": ""
+   "en": "Yes, yes... Really now, Key-kun.[n]Don't tease Aka-chan too much, okay?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0489",
    "speaker": "杉崎鍵",
    "jp": "いえいえ、これぞまさに[n]愛でるという行為じゃないですか。[n]会長が素直じゃないだけです。",
-   "en": ""
+   "en": "No, no, this is exactly what doting[n]is all about. The President's just[n]not being honest with herself.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0493",
    "speaker": "紅葉知弦",
    "jp": "そうねぇ……じゃあキー君は[n]素直に愛でられてくれるかしら？",
-   "en": ""
+   "en": "I see... Then will you honestly let[n]yourself be doted on, Key-kun?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0496",
    "speaker": "杉崎鍵",
    "jp": "知弦さんにですか？",
-   "en": ""
+   "en": "By you, Chizuru-san?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0501",
    "speaker": "紅葉知弦",
    "jp": "もちろん。",
-   "en": ""
+   "en": "Of course.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0504",
    "speaker": "杉崎鍵",
    "jp": "そんなの、喜んで……あ、いや……[n]やっぱやめときます。",
-   "en": ""
+   "en": "Why, I'd be delighted... Ah, no...[n]Actually, I'll pass.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0509",
    "speaker": "紅葉知弦",
    "jp": "あら、どうして？",
-   "en": ""
+   "en": "Oh my, why?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0512",
    "speaker": "杉崎鍵",
    "jp": "いえ、どうも知弦さんと俺との間で、[n]言葉の解釈に違いがあるような気が。",
-   "en": ""
+   "en": "It's just, I get the feeling you and I,[n]Chizuru-san, interpret that word[n]differently.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0517",
    "speaker": "紅葉知弦",
    "jp": "そうかしら？[n]たっぷり愛でるわよ？",
-   "en": ""
+   "en": "Do we?[n]I'd dote on you plenty.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0520",
    "speaker": "杉崎鍵",
    "jp": "鞭とか手錠とか鎖とか[n]使いますよね？",
-   "en": ""
+   "en": "You'd use whips and handcuffs[n]and chains, right?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0525",
    "speaker": "紅葉知弦",
    "jp": "もちろん♪",
-   "en": ""
+   "en": "Of course ♪",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0528",
    "speaker": "杉崎鍵",
    "jp": "俺が俺じゃなくなりそうな[n]気がするのですが。",
-   "en": ""
+   "en": "I feel like I'd stop being me.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0532",
    "speaker": "紅葉知弦",
    "jp": "私色に染めてあ・げ・る♪",
-   "en": ""
+   "en": "I'll dye you in my co-lo-urs ♪",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0535",
    "speaker": "杉崎鍵",
    "jp": "それ、もはや育成じゃありませんから。[n]そういうゲーム出せませんから。",
-   "en": ""
+   "en": "That's not raising anymore.[n]They can't release a game like that.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0540",
    "speaker": "紅葉知弦",
    "jp": "そう？[n]ざーんねん。",
-   "en": ""
+   "en": "Really?[n]What a shaaame.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0543",
    "speaker": "杉崎鍵",
    "jp": "ちっともそうは思ってませんよねぇ？",
-   "en": ""
+   "en": "You don't think that at all, do you?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0548",
    "speaker": "紅葉知弦",
    "jp": "フフッ。",
-   "en": ""
+   "en": "Ufufu.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0553",
    "speaker": "椎名真冬",
    "jp": "じゃ、じゃあ真冬が杉崎先輩を[n]真冬色に染めますっ！",
-   "en": ""
+   "en": "Th-Then Mafuyu will dye Sugisaki-senpai[n]in Mafuyu's colours!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0556",
    "speaker": "杉崎鍵",
    "jp": "うん、それは受け入れられないから。",
-   "en": ""
+   "en": "Yeah, I can't accept that one.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0561",
    "speaker": "椎名真冬",
    "jp": "ひ、ひどいですぅ。[n]真冬、まだなんにも言ってないのに。",
-   "en": ""
+   "en": "Th-That's so meeean.[n]Mafuyu hasn't even said anything yet.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0572",
    "speaker": "椎名深夏",
    "jp": "そうだぞ鍵。[n]話くらい聞いてやってくれても[n]いいじゃねぇか。",
-   "en": ""
+   "en": "Yeah, Ken. You could at least[n]hear her out, couldn't you?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0577",
    "speaker": "椎名真冬",
    "jp": "お、お姉ちゃん……ううっ。",
-   "en": ""
+   "en": "B-Big Sis... sniff.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0597",
    "speaker": "杉崎鍵",
    "jp": "いやいやいや、深夏だって[n]真冬ちゃんが言いそうなことくらい[n]分かってるだろ？",
-   "en": ""
+   "en": "No, no, no. Minatsu, you know what[n]Mafuyu-chan's going to say too, right?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0604",
    "speaker": "椎名深夏",
    "jp": "なんだよ、[n]器のちいせぇ男だなぁ！",
-   "en": ""
+   "en": "What, are you that small a man!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0607",
    "speaker": "杉崎鍵",
    "jp": "器の大小の問題じゃないって。[n]俺はあくまでストレートに[n]女子の方が好きだし。",
-   "en": ""
+   "en": "It's not about being big or small.[n]I'm straight, and I like girls,[n]period.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0610",
    "speaker": "杉崎鍵",
    "jp": "無理矢理嗜好を同性に向けさせるのは[n]絶対間違ってるって。",
-   "en": ""
+   "en": "Forcing someone's tastes toward[n]their own sex is totally wrong.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0622",
    "speaker": "椎名真冬",
    "jp": "……と、そんな台詞とは裏腹に、[n]脳裏にはあの日の少年の面影が[n]鮮やかに蘇るのだった……と。",
-   "en": ""
+   "en": "...But belying those words, the face[n]of that boy from that day came vividly[n]back to his mind... there.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0627",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん！[n]なに書いてるの！？",
-   "en": ""
+   "en": "Mafuyu-chan![n]What are you writing!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0636",
    "speaker": "椎名真冬",
    "jp": "あっ、邪魔しないで下さい！[n]いいフレーズが浮かんでいたのに[n]飛んじゃったじゃないですか！",
-   "en": ""
+   "en": "Ah, don't interrupt! A great phrase[n]was coming to me and now it's[n]completely gone!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0639",
    "speaker": "杉崎鍵",
    "jp": "なんのフレーズ！？",
-   "en": ""
+   "en": "What phrase!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0644",
    "speaker": "椎名真冬",
    "jp": "先輩がクラスメイトの男の子に[n]心の中で懺悔しつつ、[n]あふれる愛に目覚める瞬間です。",
-   "en": ""
+   "en": "The moment Senpai awakens to an[n]overflowing love, while silently[n]repenting to a boy in his class.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0648",
    "speaker": "杉崎鍵",
    "jp": "なんですとー！",
-   "en": ""
+   "en": "Whaaat!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0653",
    "speaker": "椎名真冬",
    "jp": "ああもう、こんな調子で[n]夏に間に合うかなぁ……？",
-   "en": ""
+   "en": "Oh, geez, at this rate, will Mafuyu[n]make it in time for summer...?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0656",
    "speaker": "杉崎鍵",
    "jp": "夏ってなに？[n]もしかしてアレ？[n]あのイベントで売っちゃうワケ？",
-   "en": ""
+   "en": "Summer? Wait, you mean THAT?[n]You're going to sell it at[n]that event?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0661",
    "speaker": "椎名真冬",
    "jp": "なにか問題でも？",
-   "en": ""
+   "en": "Is there a problem?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0664",
    "speaker": "杉崎鍵",
    "jp": "だって、真冬ちゃんが書くなら、[n]少なくともこの生徒会の[n]準公式コンテンツ扱いになるよね？",
-   "en": ""
+   "en": "I mean, if Mafuyu-chan writes it, it'd[n]count as at least semi-official content[n]from this student council, right?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0669",
    "speaker": "椎名真冬",
    "jp": "はい。",
-   "en": ""
+   "en": "Yes.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0672",
    "speaker": "杉崎鍵",
    "jp": "俺のキャラ、絶対誤解されるよね？",
-   "en": ""
+   "en": "People would totally get the wrong[n]idea about my character, right?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0677",
    "speaker": "椎名真冬",
    "jp": "はい、大丈夫です。[n]既成事実を作っちゃいましょう！",
-   "en": ""
+   "en": "Yes, it'll be fine.[n]Let's just go all the way and[n]make it a fact!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0680",
    "speaker": "杉崎鍵",
    "jp": "ああ、その言葉、[n]別のニュアンスで聞きたいなぁ！",
-   "en": ""
+   "en": "Ah, I'd love to hear \"go all the way\"[n]in a different context!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0685",
    "speaker": "椎名真冬",
    "jp": "ウソから出たマコトという[n]ことわざもあります。[n]素直になりましょうよ、ね？",
-   "en": ""
+   "en": "There's a saying: many a true word[n]is spoken in jest. Let's be honest[n]with ourselves, okay?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0688",
    "speaker": "杉崎鍵",
    "jp": "素直になったら余計ムリだって！",
-   "en": ""
+   "en": "Being honest makes it even MORE[n]impossible!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0693",
    "speaker": "椎名真冬",
    "jp": "ちっ。",
-   "en": ""
+   "en": "Tch.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0696",
    "speaker": "杉崎鍵",
    "jp": "こわっ！！",
-   "en": ""
+   "en": "Scary!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0701",
    "speaker": "椎名真冬",
    "jp": "もーいいです。[n]真冬のことは、ほっといて下さい。",
-   "en": ""
+   "en": "Fine, whatever.[n]Just leave Mafuyu alone.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0704",
    "speaker": "杉崎鍵",
    "jp": "ほっとけるかぁーーーっ！",
-   "en": ""
+   "en": "Like I can leave you aloooone!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0709",
    "speaker": "杉崎鍵",
    "jp": "はぁ、はぁ……。",
-   "en": ""
+   "en": "Huff, huff...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0714",
    "speaker": "紅葉知弦",
    "jp": "あら、返り討ち？",
-   "en": ""
+   "en": "Oh my, beaten back?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0717",
    "speaker": "杉崎鍵",
    "jp": "返り討ちって……元はといえば[n]知弦さんが育成ゲームとか[n]言い出すからじゃないですか。",
-   "en": ""
+   "en": "Beaten back... This all started[n]because you brought up a raising[n]sim, Chizuru-san.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0722",
    "speaker": "紅葉知弦",
    "jp": "そうだったかしら？[n]まぁでも、予算やスケジュール的に[n]そういうのはムリそうよね。",
-   "en": ""
+   "en": "Did it? Well, budget- and[n]schedule-wise, something like that[n]looks impossible anyway.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0725",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、もしかして[n]このゲームの開発に噛んでたりします？",
-   "en": ""
+   "en": "Chizuru-san, are you by any chance[n]involved in this game's development?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0729",
    "speaker": "紅葉知弦",
    "jp": "噛んでるだなんて、[n]そこまでじゃないわよ。",
-   "en": ""
+   "en": "Involved? Oh, it's nothing[n]that grand.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0734",
    "speaker": "紅葉知弦",
    "jp": "最近、経営コンサルタントの[n]幅をちょっとばかり広げてね。",
-   "en": ""
+   "en": "I've just expanded my business[n]consulting a little lately.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0737",
    "speaker": "杉崎鍵",
    "jp": "……俺、やっぱり貴女がわかりません。",
-   "en": ""
+   "en": "...I really don't get you.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0744",
    "speaker": "紅葉知弦",
    "jp": "……あら、[n]噂をすればメールが来たわよ。",
-   "en": ""
+   "en": "...Oh my, speak of the devil.[n]An email just came in.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0749",
    "speaker": "紅葉知弦",
    "jp": "へぇ……結局、オーソドックスな[n]テキスト中心のマルチシナリオ[n]アドベンチャーに決定ですって。",
-   "en": ""
+   "en": "Hmm... In the end, they've settled on[n]an orthodox, text-based adventure[n]with multiple scenarios.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0754",
    "speaker": "紅葉知弦",
    "jp": "……アカちゃん、聞いてる？",
-   "en": ""
+   "en": "...Aka-chan, are you listening?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0765",
    "speaker": "桜野くりむ",
    "jp": "……ほふぇっ？",
-   "en": ""
+   "en": "...Mmfweh?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0768",
    "speaker": "杉崎鍵",
    "jp": "マシュマロかじって[n]とろけてましたよね、今。",
-   "en": ""
+   "en": "You were just melting over[n]a marshmallow, weren't you?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0772",
    "speaker": "桜野くりむ",
    "jp": "だっておいしいんだもん……[n]ま、それはおいといて。",
-   "en": ""
+   "en": "But it's so yummy...[n]Anyway, never mind that.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0777",
    "speaker": "桜野くりむ",
    "jp": "そっかー。[n]アドベンチャーゲームに決定かぁ。",
-   "en": ""
+   "en": "I seeee.[n]So it's going to be an adventure game.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0782",
    "speaker": "桜野くりむ",
    "jp": "ということは、やっぱりアレだよね。[n]選択肢を選んだりして、思いもよらない[n]展開になったりするんだよね、きっと。",
-   "en": ""
+   "en": "Which means it's THAT, right? You pick[n]choices, and the story goes in ways[n]you'd never expect, I bet.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0787",
    "speaker": "紅葉知弦",
    "jp": "あらアカちゃん、[n]ずいぶんゲームに詳しいのね？",
-   "en": ""
+   "en": "Oh my, Aka-chan, you know[n]a lot about games, don't you?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0791",
    "speaker": "桜野くりむ",
    "jp": "真冬ちゃんに教えてもらったの。",
-   "en": ""
+   "en": "Mafuyu-chan taught me.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0803",
    "speaker": "椎名深夏",
    "jp": "ふーむ……ということはついに[n]校内一武道会が開催されたりも？",
-   "en": ""
+   "en": "Hmm... So that means we'll finally[n]get a Strongest in the School[n]martial arts tournament?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0806",
    "speaker": "杉崎鍵",
    "jp": "アドベンチャーゲームだって[n]言ってたよね、今！",
-   "en": ""
+   "en": "She JUST said it's an adventure game!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0811",
    "speaker": "椎名深夏",
    "jp": "そうは言うけどな、この学校[n]けっこうな猛者がゴロゴロしてるぞ？",
-   "en": ""
+   "en": "Say what you want, but this school's[n]crawling with some serious fighters.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0814",
    "speaker": "杉崎鍵",
    "jp": "だから！？",
-   "en": ""
+   "en": "So!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0819",
    "speaker": "椎名深夏",
    "jp": "下手すっと、手からビームとか[n]簡単に撃っちまうヤツが[n]いるかもしれん。",
-   "en": ""
+   "en": "For all we know, there might be[n]somebody who can fire beams out[n]of their hands, no sweat.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0822",
    "speaker": "杉崎鍵",
    "jp": "いてたまるか！",
-   "en": ""
+   "en": "Like hell there is!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0827",
    "speaker": "椎名深夏",
    "jp": "ったく、[n]小さい上に夢のねぇヤツだな！",
-   "en": ""
+   "en": "Geez, you're small AND you've got[n]no dreams!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0830",
    "speaker": "杉崎鍵",
    "jp": "深夏は頭悪くないくせに[n]夢が詰まりすぎだ！",
-   "en": ""
+   "en": "And you're not dumb, Minatsu, but[n]you're way too packed with dreams!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0841",
    "speaker": "桜野くりむ",
    "jp": "でも、アドベンチャーゲームだったら[n]アクションできないんだよね？",
-   "en": ""
+   "en": "But if it's an adventure game,[n]there's no action, right?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0846",
    "speaker": "椎名深夏",
    "jp": "会長さん、わかってないよ。[n]テキストとコマンド選択だけで進める[n]サッカーゲームだってあるんだぜ？",
-   "en": ""
+   "en": "Prez, you don't get it. There are even[n]soccer games you play with nothing[n]but text and picking commands!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0851",
    "speaker": "桜野くりむ",
    "jp": "ああ、あれね？",
-   "en": ""
+   "en": "Oh, that one?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0854",
    "speaker": "杉崎鍵",
    "jp": "会長も深夏も、そこまでゲームに[n]詳しかったっけか？",
-   "en": ""
+   "en": "Since when were you and Minatsu so[n]into games, President?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0858",
    "speaker": "桜野くりむ",
    "jp": "ううん、たまたま。",
-   "en": ""
+   "en": "I'm not. Just a coincidence.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0863",
    "speaker": "椎名深夏",
    "jp": "あたしも。",
-   "en": ""
+   "en": "Same here.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0866",
    "speaker": "杉崎鍵",
    "jp": "ご都合主義だ…。",
-   "en": ""
+   "en": "How convenient for the plot...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0871",
    "speaker": "椎名深夏",
    "jp": "ったく、小さくて夢がない上に、[n]こまけえヤツときたもんだ！",
-   "en": ""
+   "en": "Geez, small, no dreams, AND[n]nitpicky on top of that!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0874",
    "speaker": "杉崎鍵",
    "jp": "なぁ、さっきから俺の株[n]下げっぱなしじゃないか？[n]そろそろストップ安じゃないか？",
-   "en": ""
+   "en": "Hey, hasn't my stock been dropping[n]this whole time? Isn't it about[n]to hit the daily limit?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0886",
    "speaker": "紅葉知弦",
    "jp": "ちょっとキー君、縁起でもないこと[n]言わないで。",
-   "en": ""
+   "en": "Key-kun, honestly, don't say[n]such ominous things.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0891",
    "speaker": "紅葉知弦",
    "jp": "今が大事なトコなんだから……っと。[n]ふぅ、なんとか間に合ったわね……。",
-   "en": ""
+   "en": "This is the crucial moment... There.[n]Phew, I just made it in time...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0898",
    "speaker": "杉崎鍵",
    "jp": "貴女こそ、なにやってんですか？",
-   "en": ""
+   "en": "What are YOU doing, anyway?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0903",
    "speaker": "紅葉知弦",
    "jp": "えー？[n]ちょっとしたゲームよ、ゲーム。",
-   "en": ""
+   "en": "Hm? Just a little game.[n]A game, that's all.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0906",
    "speaker": "杉崎鍵",
    "jp": "リアルにマネーが動いてませんか？[n]しかもばく大な？",
-   "en": ""
+   "en": "Isn't real money changing hands?[n]A huge amount, too?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0911",
    "speaker": "紅葉知弦",
    "jp": "禁則事項です♪",
-   "en": ""
+   "en": "That's classified information ♪",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0914",
    "speaker": "杉崎鍵",
    "jp": "ごまかせてませんよ、それ。",
-   "en": ""
+   "en": "That's not fooling anyone.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0919",
    "speaker": "紅葉知弦",
    "jp": "それより、そっちのゲームの話は？[n]キー君が私の下僕になる展開は[n]当然あるとして……。",
-   "en": ""
+   "en": "More importantly, what about the game?[n]A route where Key-kun becomes my[n]servant is a given, of course...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0922",
    "speaker": "杉崎鍵",
    "jp": "当然って……[n]いや、ありえる……のか？",
-   "en": ""
+   "en": "A given... Wait, is that actually[n]possible...?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0926",
    "speaker": "紅葉知弦",
    "jp": "マルチシナリオなら、エンディングも[n]それなりに種類があるでしょう？",
-   "en": ""
+   "en": "If it has multiple scenarios, there[n]should be a fair number of endings.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0931",
    "speaker": "紅葉知弦",
    "jp": "そんなグッドエンディングが[n]ひとつくらいはあるわよ、きっと。",
-   "en": ""
+   "en": "I'm sure there's at least one[n]good ending like that.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0934",
    "speaker": "杉崎鍵",
    "jp": "しかもグッドなんだ！",
-   "en": ""
+   "en": "And it's a GOOD one!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0945",
    "speaker": "椎名真冬",
    "jp": "あとは全て即死エンドですよ、きっと。",
-   "en": ""
+   "en": "And the rest are all instant-death[n]endings, I bet.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0950",
    "speaker": "紅葉知弦",
    "jp": "そうね、それくらいじゃないと[n]つり合いがとれないものね。",
-   "en": ""
+   "en": "True. Anything less and[n]it wouldn't be balanced.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0953",
    "speaker": "杉崎鍵",
    "jp": "どんだけハードなゲームなんですか！[n]そんなのありえませんよ！",
-   "en": ""
+   "en": "How hardcore is this game supposed[n]to be!? That's not happening!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0956",
    "speaker": "杉崎鍵",
    "jp": "そもそもプレイヤーがなにを求めて[n]このゲームを買うか！？[n]ズバリ、ハーレムの実現でしょう！？",
-   "en": ""
+   "en": "What do players buy this game for[n]in the first place!? Simple:[n]to build a harem, right!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0959",
    "speaker": "杉崎鍵",
    "jp": "ゲームでも実生活でも、[n]必ずハーレムエンドに辿り着くと、[n]俺は信じていますから！",
-   "en": ""
+   "en": "In games and in real life, I believe[n]I'll reach the harem ending,[n]no matter what!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0966",
    "speaker": "みんな",
    "jp": "…………。",
-   "en": ""
+   "en": ".........",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0969",
    "speaker": "杉崎鍵",
    "jp": "……あ、アレ？",
-   "en": ""
+   "en": "...Huh? Uh?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0978",
    "speaker": "桜野くりむ",
    "jp": "杉崎……少し、頭冷やそうか。",
-   "en": ""
+   "en": "Sugisaki... let's cool your head[n]a little, shall we?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0983",
    "speaker": "桜野くりむ",
    "jp": "そういうわけで、ちょっと休憩！",
-   "en": ""
+   "en": "And so, we're taking a short break!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:0999",
    "speaker": "",
    "jp": "私立碧陽学園生徒会。",
-   "en": ""
+   "en": "The Private Hekiyou Academy[n]Student Council.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1002",
    "speaker": "",
    "jp": "その役員は、生徒の人気投票によって[n]選ばれる。",
-   "en": ""
+   "en": "Its officers are chosen by[n]popularity vote among the students.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1005",
    "speaker": "",
    "jp": "純然たる人気投票ゆえ、その実態は[n]ミスコンに近いものではあるが……。",
-   "en": ""
+   "en": "Being a pure popularity vote, it's[n]closer to a beauty pageant, really...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1008",
    "speaker": "",
    "jp": "そのように選ばれるからこそ、[n]生徒達からの支持率は高い。[n]要はカリスマさえあればいいのだ。",
-   "en": ""
+   "en": "But precisely because they're chosen[n]that way, students rate them highly.[n]All you need is charisma.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1020",
    "speaker": "桜野くりむ",
    "jp": "あっ、杉崎！[n]ジュース買いに行くなら[n]ついでに私のもいい？",
-   "en": ""
+   "en": "Ah, Sugisaki! If you're going to buy[n]juice, could you get me one too?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1023",
    "speaker": "杉崎鍵",
    "jp": "はいはい。[n]オレンジでいいですか？",
-   "en": ""
+   "en": "Yes, yes.[n]Is orange okay?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1027",
    "speaker": "桜野くりむ",
    "jp": "うん！[n]ちょっと待って、お金、お金……。",
-   "en": ""
+   "en": "Yeah![n]Hang on, my money, my money...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1036",
    "speaker": "",
    "jp": "会長、すなわち人気投票で[n]最も支持を集めたのは、[n]この一見ロリ幼女……もとい。",
-   "en": ""
+   "en": "The President, which is to say the one[n]with the most votes, is this little[n]loli kid at first glance... I mean.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1039",
    "speaker": "",
    "jp": "一見高校生らしからぬ容姿の美少女、[n]桜野くりむ会長。[n]これでも高校３年生。",
-   "en": ""
+   "en": "A beauty who hardly looks like a high[n]schooler: President Kurimu Sakurano.[n]Believe it or not, a third-year.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1049",
    "speaker": "桜野くりむ",
    "jp": "あっ！",
-   "en": ""
+   "en": "Ah!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1059",
    "speaker": "",
    "jp": "中身も見た目そのままで、[n]そして、お約束のようにドジッ子だ。",
-   "en": ""
+   "en": "She's just as she looks on the inside,[n]too, and, as is customary, a klutz.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1068",
    "speaker": "桜野くりむ",
    "jp": "うう……。",
-   "en": ""
+   "en": "Uuu...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1087",
    "speaker": "杉崎鍵",
    "jp": "もう、仕方ありませんね会長は。",
-   "en": ""
+   "en": "Geez, you're hopeless, President.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1094",
    "speaker": "桜野くりむ",
    "jp": "ちがうもん！　小銭の方が、[n]勝手に飛び出したんだもん！",
-   "en": ""
+   "en": "Am not! The coins jumped out[n]all on their own!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1097",
    "speaker": "杉崎鍵",
    "jp": "はいはい……っと。[n]ほら、これで全部ですね。",
-   "en": ""
+   "en": "Yes, yes... There.[n]Okay, that's all of it.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1100",
    "speaker": "杉崎鍵",
    "jp": "それじゃ、ジュース代だけ[n]頂きますよ。",
-   "en": ""
+   "en": "Then I'll just take enough[n]for the juice.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1105",
    "speaker": "桜野くりむ",
    "jp": "うん、お願いね！",
-   "en": ""
+   "en": "Mm, thank you!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1111",
    "speaker": "杉崎鍵",
    "jp": "（……っと、そういえば荷物[n]　教室に置きっぱなしだった。[n]　ついでに取ってくるか）",
-   "en": ""
+   "en": "(...Oh, right, I left my stuff in the[n]classroom. I'll grab it while I'm[n]at it.)",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1129",
    "speaker": "椎名深夏",
    "jp": "あれ？[n]なんだ鍵、忘れ物か？",
-   "en": ""
+   "en": "Huh?[n]What's up, Ken? Forget something?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1132",
    "speaker": "杉崎鍵",
    "jp": "ああ、ちょっとな。[n]そっちこそ……真冬ちゃんまで。",
-   "en": ""
+   "en": "Yeah, kind of.[n]What about you... Mafuyu-chan too?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1143",
    "speaker": "椎名真冬",
    "jp": "宿題で漢和辞典が必要になって、[n]真冬、まだ買ってなかったから、[n]お姉ちゃんのを借りに来たんです。",
-   "en": ""
+   "en": "Mafuyu needs a kanji dictionary for[n]homework, but Mafuyu hasn't bought one[n]yet, so I came to borrow Big Sis's.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1147",
    "speaker": "",
    "jp": "椎名姉妹も、人気投票によって選ばれた[n]我が生徒会の役員だ。",
-   "en": ""
+   "en": "The Shiina sisters are also members of[n]our student council, chosen by[n]popularity vote.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1150",
    "speaker": "",
    "jp": "姉の深夏は副会長で、[n]俺のクラスメイトでもある。",
-   "en": ""
+   "en": "The older one, Minatsu, is vice[n]president, and also my classmate.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1153",
    "speaker": "",
    "jp": "スポーツ万能の熱血少女で、[n]運動部の助っ人として[n]いつも引っ張りだこだ。",
-   "en": ""
+   "en": "An all-round sporty, hot-blooded girl,[n]she's always in demand as a ringer[n]for the athletic clubs.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1166",
    "speaker": "椎名深夏",
    "jp": "……っと、あったあった。[n]ほらよ。",
-   "en": ""
+   "en": "...There, found it.[n]Here you go.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1172",
    "speaker": "椎名真冬",
    "jp": "ありがとう、お姉ちゃん。",
-   "en": ""
+   "en": "Thank you, Big Sis.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1176",
    "speaker": "",
    "jp": "一方の真冬ちゃんは、深夏とは対極で、[n]儚げという言葉がよく似合う[n]みんなの妹のような存在だ。",
-   "en": ""
+   "en": "Mafuyu-chan, meanwhile, is Minatsu's[n]polar opposite: the delicate type,[n]like everyone's little sister.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1179",
    "speaker": "",
    "jp": "男性恐怖症で、言葉を交わすことすら[n]ままならないというが……[n]なぜか俺だけは平気のようだ。",
-   "en": ""
+   "en": "She's supposedly so scared of men she[n]can barely talk to them... but for some[n]reason, I seem to be fine.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1182",
    "speaker": "",
    "jp": "俺と同じインドア趣味でもあり、[n]つまり、俺にとって一番攻略しやすい[n]対象なハズなんだけど……。",
-   "en": ""
+   "en": "She's into indoor hobbies like me, so[n]she ought to be the easiest one for me[n]to win over, but...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1185",
    "speaker": "",
    "jp": "まぁ、その話はおいおい。[n]ああそうそう、真冬ちゃんは[n]生徒会では会計を務めている。",
-   "en": ""
+   "en": "Well, more on that later. Oh, right:[n]on the student council, Mafuyu-chan[n]serves as treasurer.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1199",
    "speaker": "椎名深夏",
    "jp": "じゃ、先に生徒会室戻ってるから。",
-   "en": ""
+   "en": "Well, I'm heading back to the[n]student council room.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1203",
    "speaker": "椎名真冬",
    "jp": "そろそろ休憩終わりですよ？",
-   "en": ""
+   "en": "Break's almost over, you know?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1206",
    "speaker": "杉崎鍵",
    "jp": "わかった、すぐ戻る。",
-   "en": ""
+   "en": "Got it, I'll be right back.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1219",
    "speaker": "杉崎鍵",
    "jp": "おっと、知弦さんもジュース買うなら[n]俺がついでに買いに走っても[n]よかったんですよ？",
-   "en": ""
+   "en": "Oh, Chizuru-san, if you wanted juice[n]too, I could've run and bought it[n]for you.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1227",
    "speaker": "紅葉知弦",
    "jp": "フフッ、いい心がけよキー君。",
-   "en": ""
+   "en": "Ufufu, that's the spirit, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1233",
    "speaker": "",
    "jp": "生徒会で書記を務める紅葉知弦さんは、[n]会長のクラスメイトでもある。",
-   "en": ""
+   "en": "Chizuru Akaba, the student council[n]secretary, is also the President's[n]classmate.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1236",
    "speaker": "",
    "jp": "見た目どおり真性の女王様気質で、[n]その手の嗜好の男子生徒には[n]たまらない存在だ。",
-   "en": ""
+   "en": "She's a true-born queen, just as she[n]looks, and irresistible to boys[n]with that kind of taste.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1239",
    "speaker": "",
    "jp": "妖艶な大人の雰囲気もあいまって、[n]人気投票でも熱烈な支持を受け、[n]連続で当選を果たしている。",
-   "en": ""
+   "en": "Add her bewitching, grown-up air, and[n]she's won ardent support in the vote,[n]getting elected again and again.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1250",
    "speaker": "紅葉知弦",
    "jp": "アカちゃんのおつかい？",
-   "en": ""
+   "en": "Running an errand for Aka-chan?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1253",
    "speaker": "杉崎鍵",
    "jp": "ええ、まぁ。",
-   "en": ""
+   "en": "Yeah, sort of.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1259",
    "speaker": "",
    "jp": "この『アカちゃん』というのは[n]知弦さんしか使わない[n]会長のニックネームで……。",
-   "en": ""
+   "en": "This \"Aka-chan\" is a nickname for the[n]President that only Chizuru-san uses...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1262",
    "speaker": "",
    "jp": "くりむから連想したとか、他にも[n]いろいろ理由はあるらしいけど……[n]正直、ちょっと突飛じゃないか？",
-   "en": ""
+   "en": "Supposedly it comes from \"Kurimu,\"[n]among other reasons... but honestly,[n]isn't that a bit of a stretch?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1265",
    "speaker": "",
    "jp": "ちなみに俺を『キー君』と呼ぶのも[n]知弦さんだけだ。",
-   "en": ""
+   "en": "By the way, Chizuru-san's also the[n]only one who calls me \"Key-kun.\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1274",
    "speaker": "紅葉知弦",
    "jp": "べつに、私が好きで呼んでるだけだし、[n]いいじゃない。",
-   "en": ""
+   "en": "I just call you that because I like to.[n]What's wrong with that?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1277",
    "speaker": "杉崎鍵",
    "jp": "うぉっ！[n]ナレーションにまで[n]ツッコミ入れますか、貴女は！",
-   "en": ""
+   "en": "Whoa! You're talking back to[n]the narration now!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1282",
    "speaker": "紅葉知弦",
    "jp": "フフッ。[n]先に戻ってるわね。",
-   "en": ""
+   "en": "Ufufu.[n]I'll head back first.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1288",
    "speaker": "",
    "jp": "やっぱりただ者じゃないよな……うん。",
-   "en": ""
+   "en": "She really is something else... yeah.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1308",
    "speaker": "桜野くりむ",
    "jp": "……そもそもこのゲーム、[n]杉崎が主人公って[n]決まってるのかしら？",
-   "en": ""
+   "en": "...Is it even decided that Sugisaki's[n]the main character of this game?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1311",
    "speaker": "杉崎鍵",
    "jp": "えっ？　そ、それって[n]『生徒会の一存』の大原則では？",
-   "en": ""
+   "en": "Huh? B-But isn't that the golden rule[n]of \"The Student Council's Discretion\"?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1316",
    "speaker": "桜野くりむ",
    "jp": "わかんないわよ、そんなの。",
-   "en": ""
+   "en": "How should I know?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1321",
    "speaker": "桜野くりむ",
    "jp": "杉崎が主人公で、私たちを攻略していく[n]ギャルゲなんて、[n]ちょっとありきたりすぎない？",
-   "en": ""
+   "en": "A dating sim where Sugisaki's the hero[n]and wins us over... Isn't that[n]a little too cliche?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1326",
    "speaker": "紅葉知弦",
    "jp": "発想が安易よね。",
-   "en": ""
+   "en": "It's a lazy idea, isn't it?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1337",
    "speaker": "椎名深夏",
    "jp": "ああ、ゾッとしねぇな。",
-   "en": ""
+   "en": "Yeah, that's not exactly thrilling.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1349",
    "speaker": "椎名真冬",
    "jp": "いくらゲームだからって、[n]ありえない展開ばかりじゃ、[n]やはり原作クラッシャーですよね。",
-   "en": ""
+   "en": "Game or not, if it's nothing but[n]impossible developments, it's still[n]a source-material crusher.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1363",
    "speaker": "紅葉知弦",
    "jp": "それに、キー君が主人公じゃ、[n]サービスシーンも不可能よ。",
-   "en": ""
+   "en": "Besides, with Key-kun as the hero,[n]fan service scenes are impossible.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1374",
    "speaker": "椎名深夏",
    "jp": "確かに。",
-   "en": ""
+   "en": "True.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1379",
    "speaker": "椎名真冬",
    "jp": "とても残念なゲームに[n]なってしまいます。",
-   "en": ""
+   "en": "It would become a very[n]disappointing game.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1382",
    "speaker": "杉崎鍵",
    "jp": "不憫すぎるよ、俺！",
-   "en": ""
+   "en": "Poor, poor me!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1395",
    "speaker": "桜野くりむ",
    "jp": "あっ、ちょっと待って！[n]少し逆に考えてみない？",
-   "en": ""
+   "en": "Ah, wait a sec![n]Why don't we flip it around?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1406",
    "speaker": "紅葉知弦",
    "jp": "逆って？",
-   "en": ""
+   "en": "Flip it how?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1411",
    "speaker": "桜野くりむ",
    "jp": "うんとね、やっぱり杉崎を主人公に[n]据えておくんだけど……。",
-   "en": ""
+   "en": "Well, so, we still keep Sugisaki[n]as the main character...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1416",
    "speaker": "桜野くりむ",
    "jp": "ベストエンドにはあ・え・て、[n]ハーレムエンドを設定するのよ。",
-   "en": ""
+   "en": "But we de-li-be-rate-ly make the[n]harem ending the best ending.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1428",
    "speaker": "椎名深夏",
    "jp": "ということは……。",
-   "en": ""
+   "en": "Which means...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1439",
    "speaker": "椎名真冬",
    "jp": "つまり……。",
-   "en": ""
+   "en": "In other words...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1451",
    "speaker": "紅葉知弦",
    "jp": "……フフッ、なるほどね。[n]それが実現したら、きっと[n]ゲーム史に名前が刻めるわね。",
-   "en": ""
+   "en": "...Ufufu, I see. If that ever got[n]cleared, it'd surely go down in[n]gaming history.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1456",
    "speaker": "桜野くりむ",
    "jp": "そう！　かつてない難易度を誇る[n]最難関ギャルゲとして[n]未来永劫語り継がれるのよ！",
-   "en": ""
+   "en": "Exactly! It'll be told for all eternity[n]as the hardest dating sim ever, with[n]unprecedented difficulty!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1459",
    "speaker": "杉崎鍵",
    "jp": "それってクリアできないんじゃ……。",
-   "en": ""
+   "en": "Doesn't that mean it can't be beaten...?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1464",
    "speaker": "桜野くりむ",
    "jp": "知弦、さっそく連絡しておいて。[n]生徒会としてはこのラインで[n]お願いしますって。",
-   "en": ""
+   "en": "Chizuru, get in touch with them right[n]away. Tell them the student council[n]wants it this way.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1475",
    "speaker": "紅葉知弦",
    "jp": "わかったわ。",
-   "en": ""
+   "en": "All right.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1487",
    "speaker": "椎名深夏",
    "jp": "あっ、ついでに[n]あたしが巨悪をブッ潰す話も[n]盛り込むよう言ってほしいな。",
-   "en": ""
+   "en": "Oh, while you're at it, tell 'em to[n]throw in a story where I smash[n]some great evil!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1498",
    "speaker": "椎名真冬",
    "jp": "ＢＬ展開も必須で！",
-   "en": ""
+   "en": "A BL route is a must, too!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1510",
    "speaker": "紅葉知弦",
    "jp": "一応、伝えておくわね。",
-   "en": ""
+   "en": "I'll pass it along, for what it's worth.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1521",
    "speaker": "桜野くりむ",
    "jp": "なんなら、ここにギャルゲの[n]エキスパートもいるから[n]いくらでもお手伝いしますって。",
-   "en": ""
+   "en": "And tell them we've even got a[n]dating sim expert here who'll help[n]out as much as they need.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1524",
    "speaker": "杉崎鍵",
    "jp": "あ、俺ですか？",
-   "en": ""
+   "en": "Oh, you mean me?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1534",
    "speaker": "桜野くりむ",
    "jp": "他に誰がいるの？",
-   "en": ""
+   "en": "Who else is there?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1537",
    "speaker": "杉崎鍵",
    "jp": "……わっかりました！[n]そのかわり、ハーレムエンドは[n]絶対実装して下さいよ？",
-   "en": ""
+   "en": "...You got it![n]But in exchange, you'd better[n]put in the harem ending for sure!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1542",
    "speaker": "桜野くりむ",
    "jp": "いいんじゃない？[n]よほどのことがない限り[n]攻略不可能でしょうけど。",
-   "en": ""
+   "en": "Sure, why not?[n]Not that anyone could ever clear it,[n]barring a miracle.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1545",
    "speaker": "杉崎鍵",
    "jp": "俺は諦めませんから！[n]可能性が残っている限り、[n]二次元も、三次元も！",
-   "en": ""
+   "en": "I'm not giving up! As long as there's[n]a chance, in 2D or in 3D!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1550",
    "speaker": "桜野くりむ",
    "jp": "ホント、諦めが悪いわね……。",
-   "en": ""
+   "en": "You really don't know when to quit...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1553",
    "speaker": "杉崎鍵",
    "jp": "初志貫徹と言って下さい！",
-   "en": ""
+   "en": "Please, call it sticking to my[n]original resolve!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1557",
    "speaker": "桜野くりむ",
    "jp": "初志貫徹……ああ、アレね。",
-   "en": ""
+   "en": "Your original resolve... Oh, THAT.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1562",
    "speaker": "紅葉知弦",
    "jp": "『好きです』",
-   "en": ""
+   "en": "\"I love you.\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1567",
    "speaker": "椎名深夏",
    "jp": "『超好きです』",
-   "en": ""
+   "en": "\"I really, really love you.\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1572",
    "speaker": "椎名真冬",
    "jp": "『みんな付き合って』",
-   "en": ""
+   "en": "\"Go out with me, all of you.\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1577",
    "speaker": "桜野くりむ",
    "jp": "『絶対、幸せにしてみせるから……』",
-   "en": ""
+   "en": "\"I swear I'll make you happy...\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1580",
    "speaker": "杉崎鍵",
    "jp": "覚えていてくれたんですね！",
-   "en": ""
+   "en": "You remembered!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1585",
    "speaker": "桜野くりむ",
    "jp": "悪い意味でね！",
-   "en": ""
+   "en": "In a BAD way!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1589",
    "speaker": "桜野くりむ",
    "jp": "会って早々、『ハーレムを作る』なんて[n]堂々と宣言する人間が[n]どこにいるっていうのよ。",
-   "en": ""
+   "en": "Who on earth proudly declares \"I'm[n]going to build a harem\" right after[n]meeting people!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1594",
    "speaker": "椎名深夏",
    "jp": "やっぱ、『優良枠』なんてもの自体が[n]そもそも間違いだったんだよ。",
-   "en": ""
+   "en": "Like I said, the whole \"Honour Student[n]Seat\" thing was a mistake to begin with.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1597",
    "speaker": "杉崎鍵",
    "jp": "何を言う。[n]優良枠は全校生徒に与えられた[n]正当な権利だぞ！",
-   "en": ""
+   "en": "What are you saying? The Honour[n]Student Seat is a rightful privilege[n]granted to every student!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1602",
    "speaker": "紅葉知弦",
    "jp": "まあね。生徒の人気投票で選ばれた[n]四人の他に……。",
-   "en": ""
+   "en": "Well, yes. Besides the four chosen[n]by the students' popularity vote...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1606",
    "speaker": "紅葉知弦",
    "jp": "学年末試験で一番だった生徒一人が[n]希望すれば『優良枠』として、[n]翌年の生徒会に参加出来る……。",
-   "en": ""
+   "en": "...the one student who places first[n]in the year-end exams can join next[n]year's council, if they wish.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1617",
    "speaker": "椎名真冬",
    "jp": "そのシステムは[n]理解できますけどね……。",
-   "en": ""
+   "en": "Mafuyu understands the system,[n]but...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1629",
    "speaker": "桜野くりむ",
    "jp": "でも、こんなのが一位になるなんて、[n]学校側だって考えてなかったでしょ？",
-   "en": ""
+   "en": "But even the school never imagined[n]something like THIS would come first!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1632",
    "speaker": "杉崎鍵",
    "jp": "こんなのとは何ですかっ！？[n]全員美少女のコミュニティに[n]入るために、努力に努力を重ねて！",
-   "en": ""
+   "en": "What do you mean, \"THIS\"!? I worked[n]and worked to get into a community[n]of nothing but beautiful girls!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1635",
    "speaker": "杉崎鍵",
    "jp": "わずかな期間で最下位だった成績を[n]一位まであげたんです！[n]どうです！　凄いでしょ！？",
-   "en": ""
+   "en": "In no time, I took my grades from[n]dead last all the way to first![n]How about that! Amazing, right!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1640",
    "speaker": "紅葉知弦",
    "jp": "確かに凄いは凄いんだけど……。",
-   "en": ""
+   "en": "It is amazing, sure, but...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1651",
    "speaker": "椎名深夏",
    "jp": "言いようのないガッカリ感があるのは[n]なぜだ……。",
-   "en": ""
+   "en": "Why do I feel this indescribable[n]letdown...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1663",
    "speaker": "椎名真冬",
    "jp": "まるで新ハードの初期にありがちな、[n]スペックだけ使いきった[n]ゲームソフトのようです……。",
-   "en": ""
+   "en": "It's like those early games on new[n]hardware that push the specs and[n]nothing else...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1668",
    "speaker": "桜野くりむ",
    "jp": "あっ、そうよ。[n]杉崎の話なんてどうでもいいのよ。[n]ゲームの話よ、ゲーム。",
-   "en": ""
+   "en": "Oh, right. Who cares about Sugisaki?[n]We're talking about the game![n]The GAME.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1671",
    "speaker": "杉崎鍵",
    "jp": "その件なら既に、ほぼ片付いたのでは？",
-   "en": ""
+   "en": "Isn't that pretty much settled already?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1676",
    "speaker": "桜野くりむ",
    "jp": "なにを言ってるのよ。[n]まだベストエンドの話しか[n]してないでしょ？",
-   "en": ""
+   "en": "What are you talking about?[n]So far we've only talked about[n]the best ending!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1679",
    "speaker": "杉崎鍵",
    "jp": "そうでしたっけ？",
-   "en": ""
+   "en": "Have we?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1684",
    "speaker": "桜野くりむ",
    "jp": "ありえないベストがあるということは、[n]すなわち、ありえないほど悲惨な[n]バッドエンドも用意すべきよ！",
-   "en": ""
+   "en": "If there's an impossible best ending,[n]then we need an impossibly miserable[n]bad ending to go with it!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1687",
    "speaker": "杉崎鍵",
    "jp": "えっ……えええっ！？",
-   "en": ""
+   "en": "Wha... Whaaat!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1692",
    "speaker": "椎名深夏",
    "jp": "ま、当然だよな。",
-   "en": ""
+   "en": "Well, obviously.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1703",
    "speaker": "椎名真冬",
    "jp": "ゲームバランスは大切です。",
-   "en": ""
+   "en": "Game balance is important.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1715",
    "speaker": "紅葉知弦",
    "jp": "そうよね、やっぱりなにごとも[n]飴と鞭だもの。",
-   "en": ""
+   "en": "Right. In all things, you need[n]the carrot and the whip.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1728",
    "speaker": "桜野くりむ",
    "jp": "というわけで、[n]バッドエンドのいいアイデア、[n]誰かない？",
-   "en": ""
+   "en": "So, does anybody have any good[n]ideas for bad endings?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1733",
    "speaker": "椎名深夏",
    "jp": "おう、さっそくいくつか浮かんだぜ！",
-   "en": ""
+   "en": "Yeah, I've already got a few!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1744",
    "speaker": "椎名真冬",
    "jp": "ま、真冬も！",
-   "en": ""
+   "en": "M-Mafuyu too!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1756",
    "speaker": "紅葉知弦",
    "jp": "ちょっと待ってね、記録するから。",
-   "en": ""
+   "en": "Hold on, let me take notes.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1761",
    "speaker": "紅葉知弦",
    "jp": "あら、私のアイデアだけでも[n]ハードディスクの容量が[n]足りなくなりそうね。",
-   "en": ""
+   "en": "Oh my, my ideas alone might be[n]too much for the hard drive.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1765",
    "speaker": "杉崎鍵",
    "jp": "どんだけ！？",
-   "en": ""
+   "en": "How many!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1782",
    "speaker": "",
    "jp": "それからの数時間は、みんなの口から[n]ありとあらゆる悲惨な[n]シチュエーションが語られ……クッ。",
-   "en": ""
+   "en": "For the next few hours, everyone[n]described every miserable situation[n]imaginable... Ngh.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1785",
    "speaker": "",
    "jp": "クソッ、思い出しただけで、[n]なんか涙目になってきたぞ……。",
-   "en": ""
+   "en": "Dammit, just remembering it is[n]making me tear up...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1788",
    "speaker": "",
    "jp": "ま、まぁともあれ、このように[n]『生徒会の一存』ゲーム化の企画が[n]練られ、そして……。",
-   "en": ""
+   "en": "W-Well, anyway, that's how the plan[n]to make \"The Student Council's[n]Discretion\" a game came together...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1791",
    "speaker": "",
    "jp": "今、こうして諸君の手元に[n]製品版が届いている、というわけだ。",
-   "en": ""
+   "en": "...and now the finished product[n]is right here in your hands.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1801",
    "speaker": "",
    "jp": "しかし諸君、ここで朗報だ！[n]俺が四人の目を盗んで秘密裏に……。",
-   "en": ""
+   "en": "But everyone, I have good news![n]Behind the four girls' backs,[n]I secretly...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1804",
    "speaker": "",
    "jp": "１２月のクリスマスパーティーで[n]夢のハーレムエンドが迎えられるよう、[n]調整しておいたぞ！",
-   "en": ""
+   "en": "...tweaked things so you can reach the[n]dream harem ending at the Christmas[n]party in December!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1807",
    "speaker": "",
    "jp": "バッドエンドも……まぁ、あるけどな。",
-   "en": ""
+   "en": "There are bad endings too... well,[n]yeah.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1810",
    "speaker": "",
    "jp": "では諸君、存分に楽しんでくれ！",
-   "en": ""
+   "en": "So, everyone, enjoy yourselves[n]to the fullest!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1814",
    "speaker": "真儀瑠紗鳥",
    "jp": "ちょっと待て。",
-   "en": ""
+   "en": "Hold it.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1817",
    "speaker": "杉崎鍵",
    "jp": "はい？[n]あ、真儀瑠先生……。",
-   "en": ""
+   "en": "Yes?[n]Ah, Magiru-sensei...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1826",
    "speaker": "真儀瑠紗鳥",
    "jp": "生徒会顧問のこの私の紹介がないとは[n]どういう了見だ？",
-   "en": ""
+   "en": "What's the idea, skipping the intro[n]for me, the student council's adviser?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1830",
    "speaker": "真儀瑠紗鳥",
    "jp": "今、このままプロローグを[n]終えるつもりだっただろう？",
-   "en": ""
+   "en": "You were about to wrap up the[n]prologue just like that, weren't you?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1833",
    "speaker": "杉崎鍵",
    "jp": "あっ、す、すいませんでした……。[n]けど先生、今までどちらに？",
-   "en": ""
+   "en": "Ah, s-sorry about that...[n]But Sensei, where have you been?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1837",
    "speaker": "真儀瑠紗鳥",
    "jp": "職員会議だ……って、[n]それは私の台詞だ。[n]おまえこそ、なんでこんなとこにいる？",
-   "en": ""
+   "en": "Staff meeting... Wait, that's my line.[n]What are YOU doing here?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1840",
    "speaker": "杉崎鍵",
    "jp": "あ、いえ……[n]ちょっとイロイロありまして。",
-   "en": ""
+   "en": "Ah, well...[n]Stuff happened, is all.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1845",
    "speaker": "真儀瑠紗鳥",
    "jp": "泣いてたのか？",
-   "en": ""
+   "en": "Were you crying?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1848",
    "speaker": "杉崎鍵",
    "jp": "まさか。[n]ただ……。",
-   "en": ""
+   "en": "No way.[n]It's just...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1851",
    "speaker": "杉崎鍵",
    "jp": "今後、ほんのちょっとの選択肢のミスで[n]訪れるだろう悲惨な結末を思って、[n]憂鬱になっていただけです。",
-   "en": ""
+   "en": "I was feeling down, thinking about[n]the miserable endings waiting for me[n]if I pick even slightly wrong.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1856",
    "speaker": "真儀瑠紗鳥",
    "jp": "……あー、そうだそうだ。[n]おまえらが出した年間行事の[n]予算のことだけどな……。",
-   "en": ""
+   "en": "...Ah, right, right.[n]About the budget for the annual[n]events you lot submitted...",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1859",
    "speaker": "杉崎鍵",
    "jp": "あ、流した。",
-   "en": ""
+   "en": "Oh, she brushed it off.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1864",
    "speaker": "真儀瑠紗鳥",
    "jp": "要求どおり全部通してきたからな、[n]感謝しろ。",
-   "en": ""
+   "en": "I got every last bit approved, just[n]like you asked. Be grateful.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1867",
    "speaker": "杉崎鍵",
    "jp": "ありがとうございます。",
-   "en": ""
+   "en": "Thank you very much.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1872",
    "speaker": "真儀瑠紗鳥",
    "jp": "ま、ほとんど例年通りって[n]感じだがな……[n]あとはおまえらのウデ次第だ。",
-   "en": ""
+   "en": "Mind you, it's pretty much the same as[n]every year... The rest comes down[n]to your skills.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1877",
    "speaker": "真儀瑠紗鳥",
    "jp": "せいぜい盛り上げてみせろ。",
-   "en": ""
+   "en": "Try to make it a hit, at least.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1880",
    "speaker": "杉崎鍵",
    "jp": "わかりました！",
-   "en": ""
+   "en": "Understood!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1885",
    "speaker": "真儀瑠紗鳥",
    "jp": "では、私は帰る……[n]どうせまた、おまえひとり居残って[n]雑務片付けていくんだろ？",
-   "en": ""
+   "en": "I'm off home, then... You're staying[n]behind alone to clean up the odd jobs[n]again anyway, right?",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1888",
    "speaker": "杉崎鍵",
    "jp": "ええ、まぁ。[n]俺の仕事ですから。",
-   "en": ""
+   "en": "Yeah, well.[n]It's my job.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1892",
    "speaker": "真儀瑠紗鳥",
    "jp": "全員でやった方が早いだろうに……。",
-   "en": ""
+   "en": "It'd go faster with everyone pitching in.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1895",
    "speaker": "杉崎鍵",
    "jp": "最初に言っちゃいましたからね。[n]好きです。[n]絶対、幸せにしてみせるって。",
-   "en": ""
+   "en": "Well, I said it right at the start.[n]\"I love you.\"[n]\"I swear I'll make you happy.\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1899",
    "speaker": "真儀瑠紗鳥",
    "jp": "……戸締りだけは気をつけろよ。",
-   "en": ""
+   "en": "...Just make sure you lock up.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1902",
    "speaker": "杉崎鍵",
    "jp": "了解です。",
-   "en": ""
+   "en": "Roger that.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1908",
    "speaker": "杉崎鍵",
    "jp": "さて、と……仕事するか！",
-   "en": ""
+   "en": "Right then... time to get to work!",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1912",
    "speaker": "",
    "jp": "私立碧陽学園生徒会。",
-   "en": ""
+   "en": "The Private Hekiyou Academy[n]Student Council.",
+   "status": "done"
   },
   {
    "id": "Other/Week/000:1915",
    "speaker": "",
    "jp": "そこでは、毎日つまらない人間たちが、[n]楽しい会話を繰り広げている……。",
-   "en": ""
+   "en": "There, every day, boring people[n]have the most fun conversations...",
+   "status": "done"
   }
  ]
 }

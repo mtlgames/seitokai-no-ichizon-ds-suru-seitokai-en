@@ -320,127 +320,148 @@
    "id": "Other/Room/0903_00:0248",
    "speaker": "杉崎鍵",
    "jp": "（俺か？　でも俺は、[n]　ギャルゲが専門だし）",
-   "en": ""
+   "en": "(Me? But dating sims are my[n]specialty.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0252",
    "speaker": "椎名深夏",
    "jp": "（………………）",
-   "en": ""
+   "en": "(..................)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0255",
    "speaker": "杉崎鍵",
    "jp": "（うわっ、超冷たい目で見られてる！[n]　なんだよ、ギャルゲを[n]　馬鹿にすると痛い目みるぞ！！）",
-   "en": ""
+   "en": "(Whoa, she's giving me the iciest look![n]What? Mock dating sims and you're[n]gonna get hurt!!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0259",
    "speaker": "椎名深夏",
    "jp": "（……人間って、むなしいな）",
-   "en": ""
+   "en": "(...People sure are pitiful.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0262",
    "speaker": "杉崎鍵",
    "jp": "（うわっ、今度は超憐憫のまなざしで[n]　見つめられた！！[n]　心がすげー痛い！！）",
-   "en": ""
+   "en": "(Whoa, now she's looking at me with[n]the deepest pity!![n]My heart really hurts!!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0266",
    "speaker": "椎名深夏",
    "jp": "（鍵、健康に気をつけて、[n]　…………早死にしてくれ）",
-   "en": ""
+   "en": "(Ken, take care of your health,[n]and............ die young.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0269",
    "speaker": "杉崎鍵",
    "jp": "（どういう慰め方だよ！！）",
-   "en": ""
+   "en": "(What kind of comfort is that!!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0281",
    "speaker": "杉崎鍵",
    "jp": "（……よし。[n]　ここは、別の議題を提案してみるのも[n]　ありかもしれないな）",
-   "en": ""
+   "en": "(...Okay.[n]Maybe this is a good time to try[n]proposing a different topic.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0286.c0",
    "kind": "choice",
    "jp": "議題を提案してみる",
-   "en": ""
+   "en": "Propose a topic",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0286.c1",
    "kind": "choice",
    "jp": "もう少し様子を探る",
-   "en": ""
+   "en": "Watch a bit longer",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0286.c2",
    "kind": "choice",
    "jp": "流れに身を任せる",
-   "en": ""
+   "en": "Go with the flow",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0288.c0",
    "kind": "choice",
    "jp": "議題を提案してみる",
-   "en": ""
+   "en": "Propose a topic",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0288.c1",
    "kind": "choice",
    "jp": "流れに身を任せる",
-   "en": ""
+   "en": "Go with the flow",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0293",
    "speaker": "杉崎鍵",
    "jp": "（……よし、これでいくか）",
-   "en": ""
+   "en": "(...Right, let's go with this.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0296",
    "speaker": "杉崎鍵",
    "jp": "会長、そんなことより[n]緊急に話し合うべき議題があります！",
-   "en": ""
+   "en": "President, never mind that, there's[n]an urgent topic we need to discuss!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0304",
    "speaker": "桜野くりむ",
    "jp": "え？　そうなの？[n]杉崎、言ってみなさい。",
-   "en": ""
+   "en": "Huh? There is?[n]Go on, Sugisaki, say it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0315",
    "speaker": "杉崎鍵",
    "jp": "（……やっぱりやめとこう。[n]　ピンとくるような議題がない）",
-   "en": ""
+   "en": "(...Actually, let's not.[n]I don't have a topic that clicks.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0318",
    "speaker": "杉崎鍵",
    "jp": "（とりあえず様子を見てみよう）",
-   "en": ""
+   "en": "(For now, let's just see how it goes.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0323",
    "speaker": "杉崎鍵",
    "jp": "（……と思ったけど、ダメだ。[n]　提案できるような議題がないぞ）",
-   "en": ""
+   "en": "(...Or so I thought, but no good.[n]I don't have a topic to propose.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0326",
    "speaker": "杉崎鍵",
    "jp": "（仕方ない、流れに身を任せよう……）",
-   "en": ""
+   "en": "(Oh well, I'll go with the flow...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_00:0333",
    "speaker": "杉崎鍵",
    "jp": "（いや、やっぱりここは、[n]　少し様子を見てみることにしよう）",
-   "en": ""
+   "en": "(No, actually, I'll watch how things[n]go a bit longer.)",
+   "status": "done"
   }
  ]
 }

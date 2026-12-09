@@ -5,241 +5,281 @@
    "id": "Other/Room/1004_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。[n]今日は、どう書こうか。",
-   "en": ""
+   "en": "Okay, gotta write the minutes.[n]How should I write today?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0023",
    "speaker": "杉崎鍵",
    "jp": "それにしても、知弦さんの言い出した[n]誠意の伝え方って……。[n]知弦さん以外は誰も思いつかないよっ！",
-   "en": ""
+   "en": "Still, that way of showing sincerity[n]Chizuru-san came up with... Nobody[n]but Chizuru-san would think of that!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0026",
    "speaker": "杉崎鍵",
    "jp": "みんなは助けてくれないし……。",
-   "en": ""
+   "en": "And nobody helped me...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0029",
    "speaker": "杉崎鍵",
    "jp": "さて、これはどう書こうか……。[n]いや、そもそも書いていいものなのか？",
-   "en": ""
+   "en": "Now, how do I write this...[n]No, should I even be writing it[n]at all?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0032.c0",
    "kind": "choice",
    "jp": "事実を書く",
-   "en": ""
+   "en": "Write the facts",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0032.c1",
    "kind": "choice",
    "jp": "命が惜しいので、書かない",
-   "en": ""
+   "en": "Skip it, I like living",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0032.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0036",
    "speaker": "杉崎鍵",
    "jp": "事実を事実として書くからこそ、[n]議事録といえよう。",
-   "en": ""
+   "en": "Minutes are only minutes if they[n]record the facts as facts.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0043",
    "speaker": "杉崎鍵",
    "jp": "俺、この議事録書き終わったら、[n]ハーレムエンドを目指すんだ……。",
-   "en": ""
+   "en": "When I finish writing these minutes,[n]I'm going for the harem ending...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0046",
    "speaker": "杉崎鍵",
    "jp": "……って、なに自分で死亡フラグ[n]立ててんだよ、俺！",
-   "en": ""
+   "en": "...Wait, why am I raising my own[n]death flag!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0049",
    "speaker": "杉崎鍵",
    "jp": "ハーレムエンドを迎えるまでは[n]死ねない！　否！　迎えても死なん！",
-   "en": ""
+   "en": "I can't die until I reach the harem[n]ending! No! I won't die even then!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0052",
    "speaker": "杉崎鍵",
    "jp": "そういうわけだから、[n]ここは書かないでおこう。",
-   "en": ""
+   "en": "So with that,[n]I'll leave this part out.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0057",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "Winging it once in a while[n]won't hurt anybody.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0065",
    "speaker": "杉崎鍵",
    "jp": "よし、こんなもんだろ。[n]次はっと……。",
-   "en": ""
+   "en": "Okay, that'll do.[n]Next up...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0068",
    "speaker": "杉崎鍵",
    "jp": "『いつになったら中目黒先輩に告白した[n]　セリフを教えてくれるんですか？』",
-   "en": ""
+   "en": "\"When are you going to tell Mafuyu[n]what you said when you confessed[n]to Nakameguro-senpai?\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0071",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん……。[n]妄想と現実がそろそろごっちゃに[n]なってないか！？",
-   "en": ""
+   "en": "Mafuyu-chan...[n]Aren't your daydreams and reality[n]starting to blur together!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0074",
    "speaker": "杉崎鍵",
    "jp": "いや、それよりも、[n]この件をどう書くか……だな。[n]俺としては書きたくないんだが……。",
-   "en": ""
+   "en": "No, more importantly,[n]how do I write this one...[n]Personally, I'd rather not...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0077",
    "speaker": "杉崎鍵",
    "jp": "はぁ……。どうしたものか……。",
-   "en": ""
+   "en": "Sigh... What to do...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0080.c0",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0080.c1",
    "kind": "choice",
    "jp": "書かないのが一番！",
-   "en": ""
+   "en": "Best not to write it!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0080.c2",
    "kind": "choice",
    "jp": "涙をのんで事実を書く",
-   "en": ""
+   "en": "Grit teeth, write facts",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0083",
    "speaker": "杉崎鍵",
    "jp": "このくらいのものだったら、[n]適当に書いておいたほうがいいな。",
-   "en": ""
+   "en": "For something like this,[n]it's better to just wing it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0086",
    "speaker": "杉崎鍵",
    "jp": "おっと、適当といっても[n]真冬ちゃんの妄想を[n]かくわけじゃないからな！",
-   "en": ""
+   "en": "Whoa, winging it doesn't mean[n]I'm writing up Mafuyu-chan's[n]daydreams, okay!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0094",
    "speaker": "杉崎鍵",
    "jp": "みんなが幸せになれる道だよな。[n]これが一番いいに決まっているよな。",
-   "en": ""
+   "en": "It's the path where everyone[n]gets to be happy. This is[n]obviously the best way.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0100",
    "speaker": "杉崎鍵",
    "jp": "事実を書くといっても、俺が中目黒に[n]告白したなんてのは事実無根だからな？",
-   "en": ""
+   "en": "Writing the facts, sure, but me confessing[n]to Nakameguro is totally baseless,[n]got it?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0103",
    "speaker": "杉崎鍵",
    "jp": "ありのままを書くんだ。[n]ただ、それだけだからな！",
-   "en": ""
+   "en": "I'm writing it as it was.[n]That's all, okay!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0106",
    "speaker": "杉崎鍵",
    "jp": "って、必死に否定すればするほど[n]怪しまれるんだよな……。[n]どうすればいい、俺！",
-   "en": ""
+   "en": "...But the harder I deny it,[n]the more suspicious it looks...[n]What do I do!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0114",
    "speaker": "杉崎鍵",
    "jp": "さて、次、次。",
-   "en": ""
+   "en": "Okay, next, next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0117",
    "speaker": "杉崎鍵",
    "jp": "会長が、現場に行くことを[n]言い出したのって、単に書類を[n]読みたくなかっただけだよな。",
-   "en": ""
+   "en": "The only reason the President said[n]we should go to the scene was that[n]she didn't want to read paperwork.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0120",
    "speaker": "杉崎鍵",
    "jp": "それは会長職として[n]いいものなのか……？[n]いや、よくないだろうな。",
-   "en": ""
+   "en": "Is that okay for a president...?[n]No, probably not.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0123",
    "speaker": "杉崎鍵",
    "jp": "うーん……どう書くかな。",
-   "en": ""
+   "en": "Hmm... How should I write this?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0126.c0",
    "kind": "choice",
    "jp": "あえて伏せておくか",
-   "en": ""
+   "en": "Better keep it quiet",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0126.c1",
    "kind": "choice",
    "jp": "ここは事実を書いてこそだな",
-   "en": ""
+   "en": "Facts are what count here",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0126.c2",
    "kind": "choice",
    "jp": "一応、フォローしておくか",
-   "en": ""
+   "en": "Smooth it over, I guess",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0130",
    "speaker": "杉崎鍵",
    "jp": "あえて伏せておいたほうが、[n]会長のためだよな。",
-   "en": ""
+   "en": "Keeping it quiet is better[n]for the President.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0133",
    "speaker": "杉崎鍵",
    "jp": "生徒たちに会長がこんなことを[n]言っていたなんて、知られたら、[n]生徒会も危ういことになりそうだし。",
-   "en": ""
+   "en": "If the students found out the President[n]said this, the student council itself[n]might end up in trouble.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0140",
    "speaker": "杉崎鍵",
    "jp": "事実を書かずして、なにが議事録だ！[n]ということで、書いておこう。[n]結構、いいオチっぽいし。",
-   "en": ""
+   "en": "What are minutes without the facts![n]So, I'll write it down.[n]Makes a pretty good punchline, too.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0147",
    "speaker": "杉崎鍵",
    "jp": "『会長は、投書よりも現場の生の声を[n]　聞くことに意味があると考え、[n]　今回の提案に至ったようだ』",
-   "en": ""
+   "en": "\"The President apparently felt hearing[n]real voices on the ground meant more[n]than letters, hence today's proposal.\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0150",
    "speaker": "杉崎鍵",
    "jp": "これくらいでいいだろう。",
-   "en": ""
+   "en": "That should do it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1004_99:0161",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]もうこんな時間か。[n]急がないと、バイトに遅れちまう。",
-   "en": ""
+   "en": "Okay. Done![n]Already this late?[n]Gotta hurry or I'll be late for work.",
+   "status": "done"
   }
  ]
 }

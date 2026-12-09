@@ -5,121 +5,141 @@
    "id": "Other/Room/0703_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。[n]今日はサクサク進めよう。",
-   "en": ""
+   "en": "Now, I need to write the minutes.[n]Let's breeze through it today.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0023",
    "speaker": "杉崎鍵",
    "jp": "あさってから始まるのは……。",
-   "en": ""
+   "en": "What starts the day after tomorrow is...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0026.c0",
    "kind": "choice",
    "jp": "夏休み",
-   "en": ""
+   "en": "Summer vacation",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0026.c1",
    "kind": "choice",
    "jp": "冬休み",
-   "en": ""
+   "en": "Winter vacation",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0026.c2",
    "kind": "choice",
    "jp": "春休み",
-   "en": ""
+   "en": "Spring vacation",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0032",
    "speaker": "杉崎鍵",
    "jp": "俺のハーレムメンバーと[n]会えなくなるなんて……。うぅ……。",
-   "en": ""
+   "en": "To think I won't get to see[n]my harem members... Sniff...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0043",
    "speaker": "杉崎鍵",
    "jp": "さすがにこれは捏造し過ぎだろ……。",
-   "en": ""
+   "en": "That's way too much fabrication,[n]even for me...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0054",
    "speaker": "杉崎鍵",
    "jp": "さすがにこれは捏造し過ぎだろ……。",
-   "en": ""
+   "en": "That's way too much fabrication,[n]even for me...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0062",
    "speaker": "杉崎鍵",
    "jp": "さて、次、次っと。",
-   "en": ""
+   "en": "Okay, next, next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0065",
    "speaker": "杉崎鍵",
    "jp": "えーと、生徒会からのお知らせは……。",
-   "en": ""
+   "en": "Let's see, the council's announcement...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0068.c0",
    "kind": "choice",
    "jp": "ゲームをしろ！",
-   "en": ""
+   "en": "Play games!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0068.c1",
    "kind": "choice",
    "jp": "計画的に…",
-   "en": ""
+   "en": "Plan ahead...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0068.c2",
    "kind": "choice",
    "jp": "戦え！　そして体を鍛えろ！",
-   "en": ""
+   "en": "Fight! And train your body!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0072",
    "speaker": "杉崎鍵",
    "jp": "その中でも、特にギャルゲを[n]生徒会は推進する！！[n]これでよしっと……。",
-   "en": ""
+   "en": "And above all, the council[n]endorses dating sims!![n]There, that'll do...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0079",
    "speaker": "杉崎鍵",
    "jp": "『計画的によく遊び、よく食べよう』[n]だったな。俺も計画的に[n]ハーレムエンドを目指していくぜ！",
-   "en": ""
+   "en": "It was \"Plan ahead: play hard, eat[n]well.\" I'll plan my way[n]to the harem ending too!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0086",
    "speaker": "杉崎鍵",
    "jp": "体を鍛えないことには、[n]なにも始まらない！[n]確か深夏もそんなことを言ってたし。",
-   "en": ""
+   "en": "Without training your body,[n]nothing ever begins![n]I'm pretty sure Minatsu said so, too.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0096",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to my part-time job.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0099",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から夏休みか！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, summer vacation starts next week![n]Things'll get pretty busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0102.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Other/Room/0703_99:0102.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

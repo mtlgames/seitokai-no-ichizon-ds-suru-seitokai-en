@@ -443,901 +443,1051 @@
    "id": "Theme/001/000:0360",
    "speaker": "椎名深夏",
    "jp": "よしよし、[n]今日はずっとそれでやっとけよ。",
-   "en": ""
+   "en": "Good, good.[n]Keep that up for the rest of the day.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0363",
    "speaker": "杉崎鍵",
    "jp": "マジカ……。",
-   "en": ""
+   "en": "SERIOUSLY...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0367",
    "speaker": "椎名真冬",
    "jp": "あ、メール来ましたよ。[n]……先ほどの杉崎死ね！　さんです。",
-   "en": ""
+   "en": "Oh, we got an email.[n]...It's from Die Sugisaki!-san again.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0370",
    "speaker": "杉崎鍵",
    "jp": "聴イテンノカヨ！",
-   "en": ""
+   "en": "ARE YOU EVEN LISTENING?!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0374",
    "speaker": "椎名深夏",
    "jp": "どれどれ……[n]『くりねえ、杉崎をのぞく[n]　生徒会の皆さん、こんばっぱー』",
-   "en": ""
+   "en": "Let's see...[n]\"Kuri-nee, and everyone on the council[n]except Sugisaki: Konbappa!\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0397",
    "speaker": "みんな",
    "jp": "こんばっぱー。",
-   "en": ""
+   "en": "Konbappa!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0401",
    "speaker": "杉崎鍵",
    "jp": "イチイチ細カイヤツダナァ！",
-   "en": ""
+   "en": "YOU PICKY LITTLE JERK!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0413",
    "speaker": "椎名深夏",
    "jp": "『ヘリウムガスを使っても[n]　杉崎の声はよけいにムカつくので[n]　もう普通にしてていいです』",
-   "en": ""
+   "en": "\"Even on helium, Sugisaki's voice[n]is just more annoying, so he can[n]go back to normal now.\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0416",
    "speaker": "椎名深夏",
    "jp": "『録音してるので、後で編集して[n]　杉崎だけカットすることにします』",
-   "en": ""
+   "en": "\"I'm recording the show, so later[n]I'll edit it and cut out only Sugisaki.\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0419",
    "speaker": "杉崎鍵",
    "jp": "陰湿スギルダロ！",
-   "en": ""
+   "en": "THAT'S WAY TOO NASTY!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0422",
    "speaker": "椎名深夏",
    "jp": "『では皆さん、放送頑張って下さい、[n]　杉崎以外』",
-   "en": ""
+   "en": "\"Good luck with the broadcast,[n]everyone. Except Sugisaki.\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0425",
    "speaker": "杉崎鍵",
    "jp": "最後マデシツコイ！",
-   "en": ""
+   "en": "RELENTLESS RIGHT TO THE END!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0429",
    "speaker": "桜野くりむ",
    "jp": "杉崎、リスナーにまで[n]気を遣わせちゃダメじゃない。",
-   "en": ""
+   "en": "Sugisaki, don't make the listeners[n]go out of their way for you!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0432",
    "speaker": "杉崎鍵",
    "jp": "ドコガ気遣イデスカ！[n]モハヤ公開イジメデス！",
-   "en": ""
+   "en": "HOW IS THAT CONSIDERATE?![n]THIS IS PUBLIC BULLYING NOW!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0436",
    "speaker": "紅葉知弦",
    "jp": "もうガス吸わなくていいみたいよ？[n]カットされてるみたいだし。",
-   "en": ""
+   "en": "Looks like you don't need the gas[n]anymore. You're getting cut anyway.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0439",
    "speaker": "杉崎鍵",
    "jp": "イエ、ナカナカ元ニ戻ラナいだけで……[n]あ、やっと戻った。",
-   "en": ""
+   "en": "NO, IT JUST WON'T WEAR OFF[n]that easily... Oh, finally, it's back.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0442",
    "speaker": "杉崎鍵",
    "jp": "おい、ラジオネーム、杉崎死ね！！",
-   "en": ""
+   "en": "Hey, listener Die Sugisaki!!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0446",
    "speaker": "桜野くりむ",
    "jp": "自分で言ってて空しくないのかしら。",
-   "en": ""
+   "en": "Doesn't it feel kind of empty,[n]saying that about yourself?",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0449",
    "speaker": "杉崎鍵",
    "jp": "貴様にも俺のサイン入りステッカー、[n]大量に送りつけてやるからな！",
-   "en": ""
+   "en": "I'm sending you a huge pile[n]of my autographed stickers too!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0453",
    "speaker": "椎名真冬",
    "jp": "ものすごい嫌がらせですね。",
-   "en": ""
+   "en": "That's truly vicious harassment.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0456",
    "speaker": "杉崎鍵",
    "jp": "さて！　気を取り直して[n]さっそく次のお便り！[n]えー、ラジオネーム…………くっ。",
-   "en": ""
+   "en": "Right! Let's shake it off and go[n]straight to the next letter![n]Ahem, from listener... Ngh.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0460",
    "speaker": "紅葉知弦",
    "jp": "どれ？[n]……ラジオネーム、杉崎殺す！　さん。",
-   "en": ""
+   "en": "Which one?[n]...From listener I'll Kill Sugisaki!-san.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0464",
    "speaker": "杉崎鍵",
    "jp": "もうお便りコーナー終わり！！[n]おまえら金輪際送ってくるなー！！",
-   "en": ""
+   "en": "The mailbag corner is OVER!![n]Don't any of you ever write in again!!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0468",
    "speaker": "桜野くりむ",
    "jp": "……えー、[n]パーソナリティが混乱中なので、[n]いったんＣＭでーす。",
-   "en": ""
+   "en": "...Um, our host is a little[n]confused at the moment, so let's[n]go to a commercial!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0484",
    "speaker": "杉崎鍵",
    "jp": "……ではここで、[n]前番組でも好評だったあのコーナー！",
-   "en": ""
+   "en": "...And now, the corner that was[n]a hit on our previous show too!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0487",
    "speaker": "桜野くりむ",
    "jp": "すっかり打ち切ったわね！",
-   "en": ""
+   "en": "You totally axed that one!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0497",
    "speaker": "杉崎鍵",
    "jp": "全国の同志諸君、お待たせしました！[n]『椎名姉妹の、姉妹でユリユリ♪』",
-   "en": ""
+   "en": "Comrades across the nation, the wait[n]is over! \"The Shiina Sisters'[n]Sisterly Yuri-Yuri♪\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0505",
    "speaker": "椎名深夏",
    "jp": "ふざけるなー！",
-   "en": ""
+   "en": "Screw that!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0509",
    "speaker": "椎名真冬",
    "jp": "もうカンベンしてください。",
-   "en": ""
+   "en": "Please, give us a break already.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0512",
    "speaker": "杉崎鍵",
    "jp": "いやいやいや！[n]見てよこのお便りの山！",
-   "en": ""
+   "en": "No no no![n]Look at this mountain of letters!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0516",
    "speaker": "桜野くりむ",
    "jp": "どれどれ……[n]『先日の放送の、[n]　おふたりの柔軟体操、最高でした！』",
-   "en": ""
+   "en": "Let's see...[n]\"You two doing stretches together[n]on the last show was the best!\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0520",
    "speaker": "椎名深夏",
    "jp": "それって、後付けじゃなかったか？",
-   "en": ""
+   "en": "Wasn't that made up after the fact?",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0524",
    "speaker": "紅葉知弦",
    "jp": "『次はぜひ、ふたりであやとりを！』[n]『耳かきしてるとこ、お願いします！』[n]……みんなマニアックねぇ。",
-   "en": ""
+   "en": "\"Next, do cat's cradle together!\"[n]\"Show us you cleaning each other's ears!\"[n]...What particular tastes they all have.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0527",
    "speaker": "杉崎鍵",
    "jp": "まったく、リスナーのみんなは[n]欲望に忠実だなぁ！",
-   "en": ""
+   "en": "Honestly, our listeners are[n]so true to their desires!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0530",
    "speaker": "杉崎鍵",
    "jp": "えー、一応説明しときますと、[n]このコーナーはリスナーから投稿された[n]百合っぽい脚本を……。",
-   "en": ""
+   "en": "Ahem, just to explain: in this corner,[n]yuri-flavored scripts sent in[n]by our listeners...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0533",
    "speaker": "杉崎鍵",
    "jp": "椎名姉妹が情感豊かに[n]演じるという超人気コーナーです。",
-   "en": ""
+   "en": "...are performed with heartfelt[n]emotion by the Shiina sisters.[n]It's a super popular corner!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0536",
    "speaker": "杉崎鍵",
    "jp": "そんな珠玉の投稿作品の中から[n]今回お届けするのはこちら！",
-   "en": ""
+   "en": "And from those gem-like submissions,[n]today we bring you this one!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0539",
    "speaker": "杉崎鍵",
    "jp": "太陽系にお住まいの、えーと[n]プルートおまえモカさんの作品……[n]ちょっと間違えてますね。",
-   "en": ""
+   "en": "From, um, a resident of the solar[n]system: Et Tu, Pluto-san...[n]They've got it a little wrong.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0542",
    "speaker": "杉崎鍵",
    "jp": "題して『スイーツでユリユリ♪』",
-   "en": ""
+   "en": "It's titled \"Yuri-Yuri with Sweets♪\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0546",
    "speaker": "椎名深夏",
    "jp": "ちょ、マジでやるのか！？",
-   "en": ""
+   "en": "Wait, you're seriously doing this?!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0549",
    "speaker": "杉崎鍵",
    "jp": "では、はりきってどうぞ！",
-   "en": ""
+   "en": "Okay, give it everything you've got!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0553",
    "speaker": "椎名真冬",
    "jp": "うぅ……。",
-   "en": ""
+   "en": "Uuu...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0588",
    "speaker": "椎名深夏",
    "jp": "『ま、真冬……おまえのモンブラン[n]　なんて甘いんだ……』",
-   "en": ""
+   "en": "\"M-Mafuyu... your Mont Blanc...[n]it's so sweet...\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0594",
    "speaker": "椎名真冬",
    "jp": "『お姉ちゃんのアップルパイだって[n]　大きいよぉ……』",
-   "en": ""
+   "en": "\"B-but Onee-chan, your apple pie[n]is so big, too...\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0600",
    "speaker": "椎名深夏",
    "jp": "『だ、だめだ真冬……[n]　ミルクレープを一枚ずつ[n]　はがすんじゃない……っ！』",
-   "en": ""
+   "en": "\"N-no, Mafuyu...[n]don't peel the mille crepe[n]one layer at a time...!\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0606",
    "speaker": "椎名真冬",
    "jp": "『お、お姉ちゃんこそ[n]　ピーチタルトから[n]　コンデンスミルクがぁ……っ』",
-   "en": ""
+   "en": "\"O-Onee-chan, your peach tart...[n]the condensed milk is[n]dripping out...!\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0611",
    "speaker": "椎名深夏",
    "jp": "『真冬……あ、あたしはもう[n]　ガトーショコラ……っ！』",
-   "en": ""
+   "en": "\"Mafuyu... I-I'm already[n]gateau au chocolat...!\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0617",
    "speaker": "椎名真冬",
    "jp": "『ま、真冬も[n]　マンゴープリ……ンンッ！』",
-   "en": ""
+   "en": "\"M-Mafuyu too...[n]mango pudd... Nnngh!\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0634",
    "speaker": "杉崎鍵",
    "jp": "……ふぅ。",
-   "en": ""
+   "en": "...Phew.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0642",
    "speaker": "杉崎鍵",
    "jp": "いやぁ、素晴らしき姉妹愛！[n]つくづく、フルボイスじゃないのが[n]悔やまれますねぇ！",
-   "en": ""
+   "en": "Ah, what beautiful sisterly love![n]It's a real shame this game[n]isn't fully voiced!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0645",
    "speaker": "杉崎鍵",
    "jp": "プルートおまえモカさんには[n]番組からの記念品として[n]世界史の参考書をお送りします！",
-   "en": ""
+   "en": "As a souvenir from the show,[n]Et Tu, Pluto-san will receive[n]a world history study guide!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0653",
    "speaker": "桜野くりむ",
    "jp": "ちょーっと待ったぁ！[n]ぜんっぜん意味わかんないっ！",
-   "en": ""
+   "en": "Hold it riiight there![n]That made zero sense!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0656",
    "speaker": "杉崎鍵",
    "jp": "考えちゃダメです！[n]感じるんです！",
-   "en": ""
+   "en": "Don't think![n]Feel!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0660",
    "speaker": "桜野くりむ",
    "jp": "食欲ばかり感じるわよ！",
-   "en": ""
+   "en": "All I feel is hungry!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0664",
    "speaker": "椎名深夏",
    "jp": "鍵、今さら言うのもなんだが、[n]投稿してきてる連中って[n]いったいどんなヤツらなんだよ？",
-   "en": ""
+   "en": "Ken, kinda late to ask, but[n]what kind of people are sending[n]this stuff in, anyway?",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0667",
    "speaker": "杉崎鍵",
    "jp": "いや、今のは中でもかなりの猛者だ。[n]俺にはわかる。[n]そして俺でもかなわん。",
-   "en": ""
+   "en": "That one's a true veteran, even[n]by their standards. I can tell.[n]Even I'm no match for them.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0672",
    "speaker": "紅葉知弦",
    "jp": "レーティング大丈夫かしら？",
-   "en": ""
+   "en": "I wonder if our age rating is safe.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0676",
    "speaker": "杉崎鍵",
    "jp": "なにを言っているんです！[n]姉妹が仲良くスイーツを[n]むさぼり食ってるだけですよ？",
-   "en": ""
+   "en": "What are you talking about?![n]It's just two sisters happily[n]devouring some sweets!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0681",
    "speaker": "椎名深夏",
    "jp": "むさぼるとか言うな！",
-   "en": ""
+   "en": "Don't say \"devouring\"!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0686",
    "speaker": "椎名真冬",
    "jp": "真冬、もうお嫁にいけません……。",
-   "en": ""
+   "en": "Mafuyu can never get married now...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0689",
    "speaker": "杉崎鍵",
    "jp": "大丈夫！[n]真冬ちゃんの嫁ぎ先はココ！[n]俺のとこだけだから！",
-   "en": ""
+   "en": "It's okay![n]Mafuyu-chan's marrying right here![n]Into my family, and mine only!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0694",
    "speaker": "椎名真冬",
    "jp": "はぁ……言い返す気力もありません。[n]真冬、ちょっと休憩します。",
-   "en": ""
+   "en": "Sigh... I don't even have the[n]energy to argue. Mafuyu is[n]going to take a little break.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0699",
    "speaker": "椎名深夏",
    "jp": "あたしも。",
-   "en": ""
+   "en": "Me too.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0707",
    "speaker": "杉崎鍵",
    "jp": "ああっ、本番中なのに……！",
-   "en": ""
+   "en": "Ahh, but we're on the air...!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0710",
    "speaker": "杉崎鍵",
    "jp": "（クソッ、この後は俺の渾身の傑作[n]　『スケートでユリユリ♪』[n]　だったのに！）",
-   "en": ""
+   "en": "(Dammit, and next up was my own[n]masterpiece, \"Yuri-Yuri on Ice♪\"!)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0713",
    "speaker": "杉崎鍵",
    "jp": "（こうなったら……）",
-   "en": ""
+   "en": "(If it's come to this...)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0722",
    "speaker": "杉崎鍵",
    "jp": "（会長、お願いします！[n]　ここは知弦さんとユリユリ……）",
-   "en": ""
+   "en": "(President, please![n]Do some yuri-yuri with Chizuru-san...)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0726",
    "speaker": "桜野くりむ",
    "jp": "（無理！）",
-   "en": ""
+   "en": "(No way!)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0729",
    "speaker": "杉崎鍵",
    "jp": "（くりねえ～！）",
-   "en": ""
+   "en": "(Kuri-neeee!)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0733",
    "speaker": "桜野くりむ",
    "jp": "（別のことなら……[n]　コーナーひとつ任せてくれるなら[n]　なんかやってもいいけど？）",
-   "en": ""
+   "en": "(I could do something else...[n]if you let me run a whole[n]corner by myself, that is.)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0736",
    "speaker": "杉崎鍵",
    "jp": "（どうしようかなぁ……）",
-   "en": ""
+   "en": "(What should I do...)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0745",
    "speaker": "杉崎鍵",
    "jp": "（知弦さん！[n]　ここは会長とふたりでユリユリ……）",
-   "en": ""
+   "en": "(Chizuru-san![n]Do some yuri-yuri with the President...)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0749",
    "speaker": "紅葉知弦",
    "jp": "（いやよ、めんどくさいわ）",
-   "en": ""
+   "en": "(No thanks. Too much bother.)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0752",
    "speaker": "杉崎鍵",
    "jp": "（生放送中ですよ！）",
-   "en": ""
+   "en": "(We're live on the air!)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0756",
    "speaker": "紅葉知弦",
    "jp": "（そうねぇ……別のことなら[n]　してあげてもいいわよ？）",
-   "en": ""
+   "en": "(Hmm... I suppose I could[n]do something else for you.)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0759",
    "speaker": "杉崎鍵",
    "jp": "（えっ？　なんです？）",
-   "en": ""
+   "en": "(Huh? Like what?)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0763",
    "speaker": "紅葉知弦",
    "jp": "（フフッ……）",
-   "en": ""
+   "en": "(Ufufu...)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0779",
    "speaker": "杉崎鍵",
    "jp": "……えー、というわけで、[n]次のコーナー………………。",
-   "en": ""
+   "en": "...Ahem, so, without further ado,[n]our next corner.........",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0782",
    "speaker": "桜野くりむ",
    "jp": "なに黙ってるのよ。[n]ラジオなんだから[n]放送事故になっちゃうわよ？",
-   "en": ""
+   "en": "Why'd you go quiet?[n]This is radio, you know.[n]Dead air is a broadcast accident!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0785",
    "speaker": "杉崎鍵",
    "jp": "はい……では。",
-   "en": ""
+   "en": "Yes... Here goes.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0796",
    "speaker": "杉崎鍵",
    "jp": "『ちづねえの、[n]　シバくなら杉崎をシバけ！』[n]……はぁ。",
-   "en": ""
+   "en": "\"Chizu-nee's If You're Gonna[n]Whip Someone, Whip Sugisaki!\"[n]...Sigh.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0804",
    "speaker": "桜野くりむ",
    "jp": "ほら、ため息つかない！",
-   "en": ""
+   "en": "Hey, no sighing!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0808",
    "speaker": "杉崎鍵",
    "jp": "ですが……いえ、そうですね。[n]はい、このコーナーは、みなさんの[n]普段溜め込んだうっぷんを……。",
-   "en": ""
+   "en": "But... No, you're right.[n]Okay, this corner is where all[n]the frustration you've bottled up...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0811",
    "speaker": "杉崎鍵",
    "jp": "ちづねえこと知弦さんに、[n]杉崎をシバいてもらうことで[n]晴らそうというコーナーです……。",
-   "en": ""
+   "en": "...gets vented by having Chizu-nee,[n]a.k.a. Chizuru-san, whip Sugisaki.[n]That's the corner...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0816",
    "speaker": "紅葉知弦",
    "jp": "どんどんシバくわよ～。",
-   "en": ""
+   "en": "I'll be whipping away~.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0824",
    "speaker": "杉崎鍵",
    "jp": "うわぁ、鞭がビュンビュン[n]言ってるよぉ……。",
-   "en": ""
+   "en": "Whoa, that whip is going[n]whoosh, whoosh...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0828",
    "speaker": "桜野くりむ",
    "jp": "ほら、さっそくメール来てるわよ。",
-   "en": ""
+   "en": "Look, the emails are already coming in.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0831",
    "speaker": "杉崎鍵",
    "jp": "ええ、はい……ラジオネーム、[n]ゲームの中の中の人さん。",
-   "en": ""
+   "en": "Yes, okay... From listener[n]Person Inside the Person Inside the Game.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0835",
    "speaker": "紅葉知弦",
    "jp": "……ここもつっこんだら負けよね。",
-   "en": ""
+   "en": "...Here too, we lose if we comment.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0838",
    "speaker": "杉崎鍵",
    "jp": "『ちづねえ、こんばっぱー』",
-   "en": ""
+   "en": "\"Chizu-nee, konbappa!\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0843",
    "speaker": "紅葉知弦",
    "jp": "はい、こんばっぱー。",
-   "en": ""
+   "en": "Yes, konbappa.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0847",
    "speaker": "杉崎鍵",
    "jp": "…………はぁ～。[n]俺、これ以上読みたくないです。",
-   "en": ""
+   "en": ".........Haaah.[n]I don't want to read any more of this.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0851",
    "speaker": "桜野くりむ",
    "jp": "ウン？　どれどれ……。",
-   "en": ""
+   "en": "Hm? Let's see...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0855",
    "speaker": "桜野くりむ",
    "jp": "『今、仕事中なのですが[n]　どうにも筆が進まないのは[n]　たぶん杉崎のせいだと思うんです』",
-   "en": ""
+   "en": "\"I'm at work right now, but[n]my brush just won't move, and[n]I think it's Sugisaki's fault.\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0859",
    "speaker": "桜野くりむ",
    "jp": "筆って、書道家の人かな？",
-   "en": ""
+   "en": "A brush? Are they a calligrapher?",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0863",
    "speaker": "紅葉知弦",
    "jp": "どうかしらね。",
-   "en": ""
+   "en": "Who knows.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0867",
    "speaker": "桜野くりむ",
    "jp": "ええと……。[n]『なのでちづねえ、とりあえず杉崎を[n]　シバきたおしてやってください』",
-   "en": ""
+   "en": "Um...[n]\"So, Chizu-nee, please just[n]whip Sugisaki to a pulp.\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0870",
    "speaker": "杉崎鍵",
    "jp": "全然俺のせいじゃねーから！[n]なにが『なので』だ！[n]貴様の発想が貧困なだけじゃー！",
-   "en": ""
+   "en": "It's got nothing to do with me![n]What do you mean, \"so\"?![n]Your imagination's just pathetic!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0875",
    "speaker": "杉崎鍵",
    "jp": "ぐあっ！",
-   "en": ""
+   "en": "Gwah!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0879",
    "speaker": "桜野くりむ",
    "jp": "一発だけ？[n]シバきたおして、って書いてるわよ？",
-   "en": ""
+   "en": "Just one lash?[n]It says \"whip to a pulp,\" you know.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0884",
    "speaker": "紅葉知弦",
    "jp": "贅沢言う口があるなら、[n]とっとと仕事なさい。",
-   "en": ""
+   "en": "If you have the mouth to ask[n]for more, hurry up and work.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0889",
    "speaker": "桜野くりむ",
    "jp": "さすが知弦、[n]見ず知らずの人にも容赦ないわねぇ。",
-   "en": ""
+   "en": "That's Chizuru for you. No mercy[n]even for a total stranger.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0894",
    "speaker": "杉崎鍵",
    "jp": "ちょうど深夏たちも帰ってきたし[n]こんなのもう、ヤメヤメ！",
-   "en": ""
+   "en": "Minatsu and Mafuyu-chan are back[n]anyway, so enough of this!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0897",
    "speaker": "杉崎鍵",
    "jp": "以上、ちづねえの[n]調教部屋のコーナーでした！",
-   "en": ""
+   "en": "That was Chizu-nee's[n]Training Dungeon corner!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0901",
    "speaker": "桜野くりむ",
    "jp": "コーナー名変わってるし！",
-   "en": ""
+   "en": "You changed the corner's name!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0920",
    "speaker": "桜野くりむ",
    "jp": "というわけで次のコーナー！[n]『くりねえのお悩み相談！』",
-   "en": ""
+   "en": "And so, our next corner![n]\"Kuri-nee's Advice Booth!\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0923",
    "speaker": "杉崎鍵",
    "jp": "勝手に始めてるし！",
-   "en": ""
+   "en": "You just started it on your own!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0928",
    "speaker": "桜野くりむ",
    "jp": "なに言ってるの杉崎！[n]ラジオなんだから、少しでも黙ったら[n]放送事故になっちゃうわよ？",
-   "en": ""
+   "en": "What are you saying, Sugisaki?![n]This is radio! If we go quiet even[n]for a second, it's a broadcast accident!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0932",
    "speaker": "杉崎鍵",
    "jp": "それもそうですね……[n]ではお願いします。",
-   "en": ""
+   "en": "I guess that's true...[n]Go ahead, then.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0936",
    "speaker": "桜野くりむ",
    "jp": "では、さっそく相談のメール！",
-   "en": ""
+   "en": "Okay, right to our first advice email!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0939",
    "speaker": "杉崎鍵",
    "jp": "来てるんだ？",
-   "en": ""
+   "en": "We actually got one?",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0943",
    "speaker": "桜野くりむ",
    "jp": "えー、地球上にお住まいの[n]ゲームの中の中の人さん。",
-   "en": ""
+   "en": "Um, from a resident of planet Earth:[n]Person Inside the Person[n]Inside the Game.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0946",
    "speaker": "杉崎鍵",
    "jp": "体内細菌とか、そういうネタ？",
-   "en": ""
+   "en": "What, like gut bacteria or something?",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0950",
    "speaker": "桜野くりむ",
    "jp": "『くりねえ、こんばっぱー』[n]はいこんばっぱー。",
-   "en": ""
+   "en": "\"Kuri-nee, konbappa!\"[n]Yes, konbappa!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0955",
    "speaker": "桜野くりむ",
    "jp": "『突然ですが、くりねえ助けて！[n]　明日仕事の〆切なんですが、[n]　ネット閲覧がやめられません！』",
-   "en": ""
+   "en": "\"Sorry to ask, but help me, Kuri-nee![n]My work deadline is tomorrow, but[n]I can't stop browsing the internet!\"",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0958",
    "speaker": "杉崎鍵",
    "jp": "仕事しろ！",
-   "en": ""
+   "en": "Do your work!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0963",
    "speaker": "紅葉知弦",
    "jp": "仕事なさい！",
-   "en": ""
+   "en": "Do your work!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0968",
    "speaker": "桜野くりむ",
    "jp": "うん、仕事したら？[n]……あ、相談終わっちゃったわね。",
-   "en": ""
+   "en": "Yeah, how about doing your work?[n]...Oh, that's the end of the advice.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0973",
    "speaker": "杉崎鍵",
    "jp": "深夏たちも帰ってきたから[n]ちょうどよかったです。",
-   "en": ""
+   "en": "Minatsu and Mafuyu-chan are back,[n]so that worked out perfectly.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0976",
    "speaker": "杉崎鍵",
    "jp": "以上、くりねえの[n]説教部屋のコーナーでした！",
-   "en": ""
+   "en": "That was Kuri-nee's[n]Lecture Room corner!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0980",
    "speaker": "桜野くりむ",
    "jp": "コーナー名違うし！",
-   "en": ""
+   "en": "That's not the corner's name!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0988",
    "speaker": "椎名深夏",
    "jp": "なんだ、まだやってたのか？",
-   "en": ""
+   "en": "What, you're still at it?",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0994",
    "speaker": "椎名真冬",
    "jp": "そろそろ終わったかと思って[n]戻ってきたのにな……。",
-   "en": ""
+   "en": "And here Mafuyu came back[n]thinking it'd be over by now...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:0998",
    "speaker": "杉崎鍵",
    "jp": "ひ、ひどい……。",
-   "en": ""
+   "en": "H-how cruel...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1002",
    "speaker": "桜野くりむ",
    "jp": "んー、でもそろそろ、[n]放送時間も終わりなんじゃない？",
-   "en": ""
+   "en": "Hmm, but isn't our airtime[n]about to run out?",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1005",
    "speaker": "杉崎鍵",
    "jp": "……ですね。というわけで、[n]３日間にわたってお送りしてきました[n]この番組、そろそろお別れの時間です。",
-   "en": ""
+   "en": "...It is. And so, this show we've[n]brought you over three days[n]is nearly at its farewell.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1008",
    "speaker": "杉崎鍵",
    "jp": "…………ほら、ツッコミ入れて！",
-   "en": ""
+   "en": ".........Come on, somebody retort!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1012",
    "speaker": "椎名深夏",
    "jp": "いいから早く終われよ。",
-   "en": ""
+   "en": "Just hurry up and wrap it.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1016",
    "speaker": "桜野くりむ",
    "jp": "じゃ、先に帰ってるわね。[n]知弦、帰ろー。",
-   "en": ""
+   "en": "We'll head home first, then.[n]Chizuru, let's go~.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1020",
    "speaker": "紅葉知弦",
    "jp": "そうね、じゃあお先に。",
-   "en": ""
+   "en": "Yes, let's. Excuse us.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1028",
    "speaker": "杉崎鍵",
    "jp": "あああっ、本当に帰ったし！",
-   "en": ""
+   "en": "Ahhh, they really went home!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1036",
    "speaker": "椎名深夏",
    "jp": "じゃ、あたしらも……。",
-   "en": ""
+   "en": "Then we'll be...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1039",
    "speaker": "杉崎鍵",
    "jp": "待った待った！[n]最後に誰かがシメなきゃ[n]ダメだって！",
-   "en": ""
+   "en": "Wait, wait![n]Somebody has to close[n]out the show!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1043",
    "speaker": "椎名真冬",
    "jp": "ええ～！？",
-   "en": ""
+   "en": "Ehhh?!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1047",
    "speaker": "椎名深夏",
    "jp": "そんなの鍵がやれよ！",
-   "en": ""
+   "en": "Then do it yourself, Ken!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1050",
    "speaker": "杉崎鍵",
    "jp": "モメてる時間ないから！",
-   "en": ""
+   "en": "No time to argue!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1056",
    "speaker": "杉崎鍵",
    "jp": "（ど、どっちに任せよう……）",
-   "en": ""
+   "en": "(Wh-which one should I pick...)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1064",
    "speaker": "杉崎鍵",
    "jp": "（深夏、頼む！）",
-   "en": ""
+   "en": "(Minatsu, please!)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1068",
    "speaker": "椎名深夏",
    "jp": "（マジかよ！？）",
-   "en": ""
+   "en": "(Seriously?!)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1073",
    "speaker": "杉崎鍵",
    "jp": "えー、シメは碧陽学園生徒会副会長、[n]椎名深夏です。[n]ではみなさん、さよならー。",
-   "en": ""
+   "en": "Ahem, closing us out is Minatsu Shiina,[n]Hekiyou Academy student council vice[n]president. Goodbye, everyone!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1077",
    "speaker": "椎名深夏",
    "jp": "げっ、マイク切りやがった！[n]なんだよ、あたしのしか[n]入ってねーのかよ！",
-   "en": ""
+   "en": "Ack, he cut his mic![n]What, so only mine's on?![n]Come on!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1081",
    "speaker": "椎名深夏",
    "jp": "ったく、仕方ねーな……[n]じゃあ、昨今の週刊少年マンガ誌[n]について、少し話そうか。",
-   "en": ""
+   "en": "Geez, fine, whatever...[n]Then let's talk a bit about today's[n]weekly shonen manga magazines.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1086",
    "speaker": "椎名深夏",
    "jp": "あたしはこれでも毎週、[n]必ず全てのマンガ誌に目を……。",
-   "en": ""
+   "en": "Believe it or not, every week[n]I make sure to read every single[n]manga magazine...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1097",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃん、シメて！）",
-   "en": ""
+   "en": "(Mafuyu-chan, close us out!)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1101",
    "speaker": "椎名真冬",
    "jp": "（……仕方ありませんね）",
-   "en": ""
+   "en": "(...I suppose there's no choice.)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1104",
    "speaker": "杉崎鍵",
    "jp": "（ホッ……ありがとう！）",
-   "en": ""
+   "en": "(Phew... Thank you!)",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1109",
    "speaker": "杉崎鍵",
    "jp": "えー、シメは碧陽学園生徒会会計、[n]椎名真冬です。[n]ではみなさん、さよならー。",
-   "en": ""
+   "en": "Ahem, closing us out is Mafuyu Shiina,[n]Hekiyou Academy student council[n]treasurer. Goodbye, everyone!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1113",
    "speaker": "椎名真冬",
    "jp": "……はい、ではあと少しの間、[n]真冬とお付き合い下さいね。",
-   "en": ""
+   "en": "...Okay, then, please stay[n]with Mafuyu for just a little longer.",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1118",
    "speaker": "椎名真冬",
    "jp": "ここで爆弾発言！[n]杉崎先輩は、実は女の子よりも[n]男の子のほうが……。",
-   "en": ""
+   "en": "Time for a bombshell![n]Sugisaki-senpai actually prefers[n]boys over girls...",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1122",
    "speaker": "杉崎鍵",
    "jp": "うわぁぁぁぁぁぁぁぁぁ！[n]なに言い出すのぉぉぉぉぉぉぉ！！",
-   "en": ""
+   "en": "Waaaaaaaaaah![n]What are you sayiiiiiiing!!",
+   "status": "done"
   },
   {
    "id": "Theme/001/000:1135",

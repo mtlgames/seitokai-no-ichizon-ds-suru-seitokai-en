@@ -5,49 +5,57 @@
    "id": "Other/Room/0702_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Well, gotta write up the minutes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0023",
    "speaker": "杉崎鍵",
    "jp": "そもそも、どうして会長は今日の[n]格言に至ったんだっけ？",
-   "en": ""
+   "en": "How did the President even land on[n]today's saying in the first place?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0026.c0",
    "kind": "choice",
    "jp": "眠いから",
-   "en": ""
+   "en": "Because she was sleepy",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0026.c1",
    "kind": "choice",
    "jp": "暑いから",
-   "en": ""
+   "en": "Because it was hot",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0026.c2",
    "kind": "choice",
    "jp": "お腹がすいたから",
-   "en": ""
+   "en": "Because she was hungry",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0031",
    "speaker": "杉崎鍵",
    "jp": "つまりいつもの会長……？",
-   "en": ""
+   "en": "So, the usual President...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0037",
    "speaker": "杉崎鍵",
    "jp": "こんなときにクーラー壊れるなんてな。[n]会長じゃなくても暑いぜ……。",
-   "en": ""
+   "en": "Of all times for the AC to break.[n]Even someone who isn't the President[n]would be hot...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0045",
    "speaker": "杉崎鍵",
    "jp": "つまりいつもの会長……？",
-   "en": ""
+   "en": "So, the usual President...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0053",

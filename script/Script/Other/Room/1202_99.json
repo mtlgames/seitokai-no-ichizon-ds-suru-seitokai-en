@@ -5,259 +5,302 @@
    "id": "Other/Room/1202_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Now, I need to write up the minutes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0023",
    "speaker": "杉崎鍵",
    "jp": "話がそれたのって、深夏がヘンな妄想を[n]言い出したのが、キッカケだったな。[n]うーん、どう書こうか……。",
-   "en": ""
+   "en": "We got sidetracked because Minatsu[n]started in on some weird daydream.[n]Hmm, how should I write it...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0026.c0",
    "kind": "choice",
    "jp": "面白く改変",
-   "en": ""
+   "en": "Make it funny",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0026.c1",
    "kind": "choice",
    "jp": "真面目に書く",
-   "en": ""
+   "en": "Write it straight",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0026.c2",
    "kind": "choice",
    "jp": "熱く改変",
-   "en": ""
+   "en": "Make it hot-blooded",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0031",
    "speaker": "杉崎鍵",
    "jp": "ここは面白おかしく書いておくか。[n]そっちのほうが、読み返したとき、[n]楽しいだろうしな。",
-   "en": ""
+   "en": "I'll write it up all funny. It'll be[n]more fun to read back later that way.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0036",
    "speaker": "杉崎鍵",
    "jp": "こういうところを真面目に書かないと[n]生徒会副会長の立場としては、[n]立つものも立たないよな？",
-   "en": ""
+   "en": "If I don't write stuff like this[n]seriously, as vice president,[n]nothing's ever going to get raised.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0039",
    "speaker": "杉崎鍵",
    "jp": "……言っておくが、[n]フラグの話だからな？",
-   "en": ""
+   "en": "...For the record,[n]I'm talking about flags.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0046",
    "speaker": "杉崎鍵",
    "jp": "折角だし、ここは深夏の好きそうな[n]感じで書いておくか。",
-   "en": ""
+   "en": "While I'm at it, I'll write it[n]the way Minatsu would like.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0054",
    "speaker": "杉崎鍵",
    "jp": "さて、次は……。",
-   "en": ""
+   "en": "Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0057",
    "speaker": "杉崎鍵",
    "jp": "そういえば、真冬ちゃん、[n]そうまでして俺をＢＬへの道へ[n]誘いたいのかなあ……。",
-   "en": ""
+   "en": "Come to think of it, does Mafuyu-chan[n]really want to lure me down the path[n]of BL that badly...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0060",
    "speaker": "杉崎鍵",
    "jp": "………マジな目だったし、[n]本気なんだろうなあ……。[n]ああ……どう書こうか……。",
-   "en": ""
+   "en": "...Her eyes were dead serious,[n]so she must mean it...[n]Ugh... how should I write this...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0063.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0063.c1",
    "kind": "choice",
    "jp": "サービスしておく",
-   "en": ""
+   "en": "Give her some fan service",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0063.c2",
    "kind": "choice",
    "jp": "記憶からも議事録からも抹消",
-   "en": ""
+   "en": "Erase it from mind and minutes",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0065",
    "speaker": "杉崎鍵",
    "jp": "一応、俺も抵抗しているし、[n]ここはありのままを書いたほうが[n]効果的だよな。",
-   "en": ""
+   "en": "I did put up a fight, so writing it[n]as it happened will be more effective.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0068",
    "speaker": "杉崎鍵",
    "jp": "ちなみに、誰に効果的なんだ？",
-   "en": ""
+   "en": "Effective for whom, though?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0075",
    "speaker": "杉崎鍵",
    "jp": "せっかくだし、[n]真冬ちゃんにサービスしておくか。",
-   "en": ""
+   "en": "While I'm at it,[n]I'll throw Mafuyu-chan some fan service.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0078",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんの心からの説得もあり、[n]俺は、ＢＬへの道へと関心を抱き……",
-   "en": ""
+   "en": "Moved by Mafuyu-chan's heartfelt[n]persuasion, I found myself drawn[n]toward the path of BL...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0081",
    "speaker": "杉崎鍵",
    "jp": "あれ、なんでかな…目から汗が……。[n]くっ……！",
-   "en": ""
+   "en": "Huh, why is that... my eyes[n]are sweating... Ngh...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0089",
    "speaker": "杉崎鍵",
    "jp": "………任務完了。",
-   "en": ""
+   "en": "......Mission complete.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0097",
    "speaker": "杉崎鍵",
    "jp": "こんなもんでいいかな。[n]さて、次。",
-   "en": ""
+   "en": "That should do it.[n]Now, next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0100",
    "speaker": "杉崎鍵",
    "jp": "知弦さんの言っていた[n]もみの木の伝説、[n]いつ頃できたものなんだっけ？",
-   "en": ""
+   "en": "That legend of the fir tree Chizuru-san[n]mentioned... when did it start again?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0103.c0",
    "kind": "choice",
    "jp": "１５年前",
-   "en": ""
+   "en": "15 years ago",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0103.c1",
    "kind": "choice",
    "jp": "２００年前",
-   "en": ""
+   "en": "200 years ago",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0103.c2",
    "kind": "choice",
    "jp": "１万年と２千年前から",
-   "en": ""
+   "en": "Since 12,000 years ago",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0106",
    "speaker": "杉崎鍵",
    "jp": "１５年前……俺は２歳か。[n]ずいぶん昔からの伝説なんだな。",
-   "en": ""
+   "en": "15 years ago... I was two.[n]So it's a pretty old legend.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0112",
    "speaker": "杉崎鍵",
    "jp": "２００年前……１９世紀か！[n]ずいぶん昔からの伝説なんだな。",
-   "en": ""
+   "en": "200 years ago... the 19th century![n]So it's a pretty old legend.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0120",
    "speaker": "杉崎鍵",
    "jp": "愛してる……って、これは危ないから！",
-   "en": ""
+   "en": "...I've loved you! Wait, no,[n]that one's dangerous!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0128",
    "speaker": "杉崎鍵",
    "jp": "さて、次は……。",
-   "en": ""
+   "en": "Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0131",
    "speaker": "杉崎鍵",
    "jp": "ケーキ、たくさん食べてもいい？[n]なんて、会長かわいかったなぁ……。",
-   "en": ""
+   "en": "\"Can I eat lots of cake?\"[n]Man, the President was so cute...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0134",
    "speaker": "杉崎鍵",
    "jp": "しかし、なんとかなってよかった……。",
-   "en": ""
+   "en": "Still, glad I managed to pull it off...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0137",
    "speaker": "杉崎鍵",
    "jp": "さて、この件、どうやって書こうかな。[n]さすがに会長を誘導したことを[n]ここに書くわけにはいかないし……。",
-   "en": ""
+   "en": "Now, how should I write this one?[n]I can't exactly put down that I[n]steered the President here...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0140.c0",
    "kind": "choice",
    "jp": "真意は心の中に",
-   "en": ""
+   "en": "Keep my intent to myself",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0140.c1",
    "kind": "choice",
    "jp": "事実を書く",
-   "en": ""
+   "en": "Write the facts",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0140.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0144",
    "speaker": "杉崎鍵",
    "jp": "会長に知られるのは、ちょっとな……。[n]俺の心の中に、大事にしまっておこう。",
-   "en": ""
+   "en": "I'd rather the President didn't find[n]out... I'll keep it safe in my heart.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0151",
    "speaker": "杉崎鍵",
    "jp": "うーん、でも、[n]嘘を書くのは良心が痛むな……。[n]仕方ない、事実を書くか。",
-   "en": ""
+   "en": "Hmm, but writing a lie would weigh[n]on my conscience... Can't be helped.[n]I'll write the facts.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0156",
    "speaker": "杉崎鍵",
    "jp": "みんなも気付いていたし、[n]これくらいは適当でいいよな。",
-   "en": ""
+   "en": "Everyone else noticed anyway, so[n]I can be a bit loose with this one.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0166",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！　う……。[n]指がかなり冷たくなってるな……。[n]さて、それよりも、バイト、バイト。",
-   "en": ""
+   "en": "Okay. Done! Ugh...[n]My fingers are freezing...[n]Anyway, more importantly: work, work.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0169",
    "speaker": "杉崎鍵",
    "jp": "あ、来週はクリスマスパーティーか！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, next week's the Christmas party![n]Things'll get pretty busy, so...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0172.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Other/Room/1202_99:0172.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

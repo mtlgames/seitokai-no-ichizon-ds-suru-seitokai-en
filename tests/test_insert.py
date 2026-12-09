@@ -34,7 +34,8 @@ def test_no_english_changes_nothing(docs):
 def test_qa_override_hits_its_string_only(docs):
     rom = extract.load_rom()
     orig = sc.parse_file(WEEK0, rom.getFileByName(WEEK0))
-    insert.apply(rom, insert.en_text, qa={"Other/Week/000:0059": "Hello there[n]line two"}, docs=docs)
+    blank = [(s, [{**e, "en": ""} for e in es]) for s, es in docs]  # so the repo's English can't change other strings
+    insert.apply(rom, insert.en_text, qa={"Other/Week/000:0059": "Hello there[n]line two"}, docs=blank)
     new = sc.parse_file(WEEK0, rom.getFileByName(WEEK0))
     diffs = [(n, a, b) for n, ((_, a), (_, b)) in enumerate(zip(orig[0][1].cmds, new[0][1].cmds)) if a != b]
     assert len(diffs) == 1 and diffs[0][0] == 59

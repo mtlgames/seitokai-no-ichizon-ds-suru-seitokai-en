@@ -5,805 +5,939 @@
    "id": "Other/Room/1003_02:0013",
    "speaker": "桜野くりむ",
    "jp": "杉崎、はーやーくー！",
-   "en": ""
+   "en": "Sugisaki, hurry uuup!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0018",
    "speaker": "杉崎鍵",
    "jp": "うおおおおおおお！",
-   "en": ""
+   "en": "Raaaaaaaaah!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0022",
    "speaker": "杉崎鍵",
    "jp": "鍵、いきまーすっ！！",
-   "en": ""
+   "en": "Ken, launching!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0026",
    "speaker": "椎名真冬",
    "jp": "ああっ！[n]杉崎先輩が発進しますっ！",
-   "en": ""
+   "en": "Ah![n]Sugisaki-senpai is launching!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0031",
    "speaker": "桜野くりむ",
    "jp": "あ～んΩ",
-   "en": ""
+   "en": "Say aah~ Ω",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0034",
    "speaker": "杉崎鍵",
    "jp": "あ～んΩ",
-   "en": ""
+   "en": "Aah~ Ω",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0037",
    "speaker": "杉崎鍵",
    "jp": "ぱくっ！",
-   "en": ""
+   "en": "*Chomp!*",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0040",
    "speaker": "杉崎鍵",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0043",
    "speaker": "杉崎鍵",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0046",
    "speaker": "杉崎鍵",
    "jp": "こ……！",
-   "en": ""
+   "en": "Th-this...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0055",
    "speaker": "杉崎鍵",
    "jp": "これはっ！",
-   "en": ""
+   "en": "This is...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0058",
    "speaker": "みんな",
    "jp": "ど、どう？",
-   "en": ""
+   "en": "H-how is it?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0062",
    "speaker": "杉崎鍵",
    "jp": "うまい！！！！",
-   "en": ""
+   "en": "Delicious!!!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0066",
    "speaker": "みんな",
    "jp": "ええええええ！",
-   "en": ""
+   "en": "Whaaaaat!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0070",
    "speaker": "桜野くりむ",
    "jp": "やったっΩ",
-   "en": ""
+   "en": "Yay Ω",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0073",
    "speaker": "杉崎鍵",
    "jp": "口の中いっぱいに広がる、[n]甘じょっぱい煮汁……！[n]醤油とみりんと砂糖の加減が絶妙だ！",
-   "en": ""
+   "en": "Sweet-and-salty broth floods my[n]mouth...! The balance of soy sauce,[n]mirin and sugar is exquisite!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0076",
    "speaker": "杉崎鍵",
    "jp": "柔らかく煮込まれたサトイモと[n]トロトロの長ネギが、口の中で[n]優しく激しく絡み合う！",
-   "en": ""
+   "en": "Tender simmered taro and melting[n]leeks intertwine in my mouth,[n]gently yet fiercely!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0079",
    "speaker": "杉崎鍵",
    "jp": "日本人で良かった……。[n]俺はいま、心からそう思う！[n]この煮物には日本の心があるッ！",
-   "en": ""
+   "en": "I'm glad I was born Japanese...[n]I mean that from the heart![n]This stew has the soul of Japan!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0082",
    "speaker": "杉崎鍵",
    "jp": "会長、あんた天才だ！[n]いますぐ嫁に来い！",
-   "en": ""
+   "en": "President, you're a genius![n]Marry me right now!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0087",
    "speaker": "椎名深夏",
    "jp": "う、うそだ。[n]そんなまさか……！",
-   "en": ""
+   "en": "N-no way.[n]That can't be...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0093",
    "speaker": "椎名真冬",
    "jp": "お姉ちゃん、[n]真冬が見ているのは現実だよね？[n]これ、本当？",
-   "en": ""
+   "en": "Big Sis, what Mafuyu's seeing[n]is real, right?[n]This is really happening?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0098",
    "speaker": "桜野くりむ",
    "jp": "はい、じゃあもうひと口。[n]あーんΩ",
-   "en": ""
+   "en": "Okay, one more bite, then.[n]Say aah~ Ω",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0101",
    "speaker": "杉崎鍵",
    "jp": "あー……。[n]ん、んん？[n]ちょっと待ってください。",
-   "en": ""
+   "en": "Aah...[n]Hm, hmm?[n]Wait a second.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0106",
    "speaker": "桜野くりむ",
    "jp": "杉崎？",
-   "en": ""
+   "en": "Sugisaki?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0111",
    "speaker": "紅葉知弦",
    "jp": "フッ。",
-   "en": ""
+   "en": "Heh.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0114",
    "speaker": "杉崎鍵",
    "jp": "あれ？[n]あ、あ、あああ……。",
-   "en": ""
+   "en": "Huh?[n]Ah, ah, aaah...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0120",
    "speaker": "杉崎鍵",
    "jp": "ぐぎゃあああああああ[n]あああああああああ！",
-   "en": ""
+   "en": "GWAAAAAAAAAAAAAAH[n]AAAAAAAAAAAAAAAH!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0125",
    "speaker": "椎名深夏",
    "jp": "真冬、見るな！！",
-   "en": ""
+   "en": "Mafuyu, don't look!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0135",
    "speaker": "椎名真冬",
    "jp": "み、見ちゃったよ、お姉ちゃん！[n]人間ってこんな形相に[n]なるものなんだね……。",
-   "en": ""
+   "en": "I-I saw it, Big Sis![n]So a human face can[n]turn into something like that...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0142",
    "speaker": "杉崎鍵",
    "jp": "うおおおおおおお！[n]ああああああああ！！[n]辛いいいいいいいい！！！",
-   "en": ""
+   "en": "RAAAAAAAAAAH![n]AAAAAAAAAAAH!![n]HOOOOOOOOOOT!!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0152",
    "speaker": "椎名深夏",
    "jp": "大丈夫か！？[n]なにが起きている、鍵！",
-   "en": ""
+   "en": "You okay!?[n]What's happening, Ken!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0156",
    "speaker": "杉崎鍵",
    "jp": "最初は確かに美味かったのに……！[n]飲みこんだあとに、強烈な辛味が！",
-   "en": ""
+   "en": "It really was good at first...![n]But after I swallowed, this brutal[n]heat hit me!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0161",
    "speaker": "紅葉知弦",
    "jp": "ああ、ごめんなさい。[n]その煮物、私が作ったものだったわ。",
-   "en": ""
+   "en": "Oh, I'm sorry.[n]That stew was the one I made.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0166",
    "speaker": "杉崎鍵",
    "jp": "あんたかー！！",
-   "en": ""
+   "en": "It was YOU!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0177",
    "speaker": "桜野くりむ",
    "jp": "あ、そうだったっけ？[n]でも、さっき食べたときは[n]美味しかったよね？",
-   "en": ""
+   "en": "Oh, was it?[n]But it was tasty when we[n]tried it earlier, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0181",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、忘れたの？[n]煮物ロシアンルーレットを[n]やろうってことになったじゃない。",
-   "en": ""
+   "en": "Did you forget, Aka-chan?[n]We agreed to play[n]stew Russian roulette.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0185",
    "speaker": "桜野くりむ",
    "jp": "あ、そうだったね！[n]実習のときの試食では[n]誰にも当たらなかったんだよね！",
-   "en": ""
+   "en": "Oh, that's right![n]When we taste-tested in class,[n]nobody got the hit!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0188",
    "speaker": "杉崎鍵",
    "jp": "なにしてるんですか、あんたらは！",
-   "en": ""
+   "en": "What are you people doing!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0192",
    "speaker": "紅葉知弦",
    "jp": "もう、おおげさねぇ、キー君。",
-   "en": ""
+   "en": "Goodness, you're so dramatic,[n]Key-kun.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0196",
    "speaker": "紅葉知弦",
    "jp": "５００％濃縮ハバネロを[n]サトイモの中に仕込んだだけじゃない。",
-   "en": ""
+   "en": "All I did was hide some 500%[n]concentrated habanero in the taro.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0200",
    "speaker": "杉崎鍵",
    "jp": "死ぬわっ！！",
-   "en": ""
+   "en": "That'll kill me!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0205",
    "speaker": "紅葉知弦",
    "jp": "最近の男子は味覚まで[n]ヤワになっていて困るわ。",
-   "en": ""
+   "en": "Boys these days have gone soft,[n]even their taste buds.[n]How troublesome.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0208",
    "speaker": "杉崎鍵",
    "jp": "侍だって泣きますよ！",
-   "en": ""
+   "en": "Even a samurai would cry!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0218",
    "speaker": "桜野くりむ",
    "jp": "ごめんね、杉崎。[n]いまのは事故だから。[n]はい、次！",
-   "en": ""
+   "en": "Sorry, Sugisaki.[n]That was an accident.[n]Okay, next!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0221",
    "speaker": "杉崎鍵",
    "jp": "ごめんなさい、お願いします、[n]もう許してください。",
-   "en": ""
+   "en": "I'm sorry, I'm begging you,[n]please forgive me already.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0224",
    "speaker": "桜野くりむ",
    "jp": "だって、さっきのは知弦の料理で[n]私の作ったものじゃないし。[n]このハンバーグは私のだから。",
-   "en": ""
+   "en": "But that one was Chizuru's cooking,[n]not mine. This hamburger steak[n]is mine.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0229",
    "speaker": "桜野くりむ",
    "jp": "味の保証はバッチリ☆",
-   "en": ""
+   "en": "Taste guaranteed ☆",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0233",
    "speaker": "杉崎鍵",
    "jp": "余計に怖い！",
-   "en": ""
+   "en": "That's even scarier!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0236",
    "speaker": "桜野くりむ",
    "jp": "はい、あ～んΩ",
-   "en": ""
+   "en": "Here, say aah~ Ω",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0239",
    "speaker": "杉崎鍵",
    "jp": "かわいいっ！[n]く、口が勝手に……！",
-   "en": ""
+   "en": "So cute![n]M-my mouth is moving on its own...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0242",
    "speaker": "杉崎鍵",
    "jp": "あ～んΩ",
-   "en": ""
+   "en": "Aah~ Ω",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0246",
    "speaker": "杉崎鍵",
    "jp": "ぐふっ！",
-   "en": ""
+   "en": "Gurk!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0251",
    "speaker": "杉崎鍵",
    "jp": "まっっっずぅぅぅぅぅぅ！！",
-   "en": ""
+   "en": "Disguuuuuustiiiiing!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0257",
    "speaker": "桜野くりむ",
    "jp": "そんなわけないじゃん。[n]杉崎もツンデレねぇ。",
-   "en": ""
+   "en": "No way it is.[n]You're such a tsundere, Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0260",
    "speaker": "杉崎鍵",
    "jp": "１００％本気ですから！[n]苦い！　甘い！[n]あっ、なんか口の中で弾けてる！",
-   "en": ""
+   "en": "I mean that 100%![n]Bitter! Sweet![n]Ah, something's popping in my mouth!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0263",
    "speaker": "杉崎鍵",
    "jp": "こんなハンバーグ初めてっ！！",
-   "en": ""
+   "en": "I've never had a hamburger like this!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0267",
    "speaker": "桜野くりむ",
    "jp": "美味しいでしょ？[n]隠し味はパチパチだよ☆",
-   "en": ""
+   "en": "Tasty, right?[n]The secret ingredient is popping candy ☆",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0270",
    "speaker": "杉崎鍵",
    "jp": "どうして？[n]ねぇ、なんでその隠し味？",
-   "en": ""
+   "en": "Why?[n]Seriously, why THAT secret ingredient?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0273",
    "speaker": "桜野くりむ",
    "jp": "次は、ポテトサラダいこうかぁ！[n]白い色同士で相性がいいと思って、[n]練乳をまぜまぜしてみたよ☆",
-   "en": ""
+   "en": "Next, let's do the potato salad![n]I figured white goes with white,[n]so I mixed in condensed milk ☆",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0276",
    "speaker": "杉崎鍵",
    "jp": "甘けりゃウマイと思ってるでしょ！？",
-   "en": ""
+   "en": "You think anything sweet tastes[n]good, don't you!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0279",
    "speaker": "桜野くりむ",
    "jp": "料理にも個性って必要だと思うの。[n]大丈夫、自信作だから☆",
-   "en": ""
+   "en": "I think food needs personality too.[n]Don't worry, I'm really proud of it ☆",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0282",
    "speaker": "桜野くりむ",
    "jp": "あ、ブリの照り焼きはチョコレートで[n]照りを出した自信作！[n]卵焼きは殻ごと入って歯応え抜群！",
-   "en": ""
+   "en": "Oh, and the teriyaki yellowtail gets its[n]glaze from chocolate! The omelet has[n]the shells in, for extra crunch!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0285",
    "speaker": "杉崎鍵",
    "jp": "もう助けて！[n]許してっ！",
-   "en": ""
+   "en": "Somebody save me![n]Have mercy!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0288",
    "speaker": "桜野くりむ",
    "jp": "はい、あ～んΩ",
-   "en": ""
+   "en": "Here, say aah~ Ω",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0291",
    "speaker": "杉崎鍵",
    "jp": "あ～んΩ",
-   "en": ""
+   "en": "Aah~ Ω",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0295",
    "speaker": "杉崎鍵",
    "jp": "がはっ……！！",
-   "en": ""
+   "en": "Gahh...!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0300",
    "speaker": "桜野くりむ",
    "jp": "おいしい？[n]ねぇ、おいしい？",
-   "en": ""
+   "en": "Is it good?[n]Hey, is it good?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0303",
    "speaker": "杉崎鍵",
    "jp": "（ああ……、聞こえる）",
-   "en": ""
+   "en": "(Ah... I can hear it.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0306",
    "speaker": "杉崎鍵",
    "jp": "（俺の体のパーツ同士が[n]　争っている声が……！）",
-   "en": ""
+   "en": "(The voices of my body parts,[n]fighting each other...!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0323",
    "speaker": "鍵の舌",
    "jp": "（もう無理だ、限界だ！[n]　こんな拷問耐えられない！）",
-   "en": ""
+   "en": "(I can't take it anymore! I'm at my[n]limit! I can't endure this torture!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0326",
    "speaker": "鍵の脳",
    "jp": "（頑張れ、負けるな、俺の舌！）",
-   "en": ""
+   "en": "(Hang in there, don't give up,[n]my tongue!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0329",
    "speaker": "鍵の脳",
    "jp": "（……いや、むしろおまえが機能停止[n]　してしまえばいいんじゃないか？）",
-   "en": ""
+   "en": "(...No, actually, wouldn't it be better[n]if you just shut down?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0332",
    "speaker": "鍵の脳",
    "jp": "（おまえが味を感じるほど、[n]　他の器官が辛い思いをするんだ。[n]　頼む、ここは犠牲になってくれ！）",
-   "en": ""
+   "en": "(The more you taste, the more the[n]other organs suffer. I'm begging you,[n]sacrifice yourself here!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0335",
    "speaker": "鍵の舌",
    "jp": "（くうっ……見捨てるというのか……[n]　ひとりで死んでなるものか！）",
-   "en": ""
+   "en": "(Ngh... So you'd abandon me...?[n]I refuse to die alone!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0338",
    "speaker": "鍵の脳",
    "jp": "（うわっ、なにをする、やめろ！[n]　味覚を全開フルパワーにするな！）",
-   "en": ""
+   "en": "(Whoa, what are you doing? Stop![n]Don't crank the taste up to full power!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0341",
    "speaker": "鍵の脳",
    "jp": "（そんなことをしたら……！[n]　やられる、死んでしまう……）",
-   "en": ""
+   "en": "(If you do that...![n]It'll get me... I'll die...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0344",
    "speaker": "鍵の手足",
    "jp": "（ああっ！[n]　脳が大変なことになっているぞ！[n]　くうっ……体が痙攣するっ！）",
-   "en": ""
+   "en": "(Ahh![n]The brain's in serious trouble![n]Ngh... The body's convulsing!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0362",
    "speaker": "椎名真冬",
    "jp": "先輩が真っ青になって[n]痙攣しています！[n]ああ、体のあちこちから悲鳴が！",
-   "en": ""
+   "en": "Senpai's gone pale and he's[n]convulsing! Oh, screams are coming[n]from all over his body!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0365",
    "speaker": "杉崎鍵",
    "jp": "はぁ……[n]はぁ………[n]はぁ…………。",
-   "en": ""
+   "en": "Hah...[n]Hah......[n]Hah.........",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0370",
    "speaker": "椎名深夏",
    "jp": "鍵。[n]生きてるか？",
-   "en": ""
+   "en": "Ken.[n]You alive?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0374",
    "speaker": "杉崎鍵",
    "jp": "わ、わからない……[n]俺は生きているのか……？",
-   "en": ""
+   "en": "I-I don't know...[n]Am I alive...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0384",
    "speaker": "椎名真冬",
    "jp": "びっくりしてください、[n]傷は深いです！",
-   "en": ""
+   "en": "Panic, Senpai![n]It's way more than a scratch!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0387",
    "speaker": "杉崎鍵",
    "jp": "うわぁ、びっくりだぁ～……。",
-   "en": ""
+   "en": "Wow, I'm panicking~...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0391",
    "speaker": "椎名真冬",
    "jp": "先輩っ……。",
-   "en": ""
+   "en": "Senpai...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0403",
    "speaker": "桜野くりむ",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0414",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、元気出して。[n]料理は個性よ。[n]自分でそう言ったじゃない。",
-   "en": ""
+   "en": "Cheer up, Aka-chan.[n]Food is all about personality.[n]You said so yourself.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0418",
    "speaker": "桜野くりむ",
    "jp": "おいしくないのかなぁ……。",
-   "en": ""
+   "en": "Is it not tasty...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0422",
    "speaker": "桜野くりむ",
    "jp": "実習の試食のときから[n]気になってたんだけど……。",
-   "en": ""
+   "en": "It's been bugging me since the[n]taste test in class...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0425",
    "speaker": "桜野くりむ",
    "jp": "もしかして、私の料理ばっかり[n]残っているのって…。",
-   "en": ""
+   "en": "Could it be the reason only[n]my dishes were left over...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0428",
    "speaker": "桜野くりむ",
    "jp": "まずいってわかってて、[n]班のみんなが食べなかったせい……？",
-   "en": ""
+   "en": "is that everyone in my group knew[n]they were gross and didn't eat them...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0432",
    "speaker": "紅葉知弦",
    "jp": "そんなことないわ。[n]キー君はほとんど[n]食べてくれたじゃない。",
-   "en": ""
+   "en": "That's not true.[n]Key-kun ate nearly all of it[n]for you, didn't he?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0436",
    "speaker": "桜野くりむ",
    "jp": "でも、殺虫剤を食らった[n]Ｇみたいに悶えてるよっ！？",
-   "en": ""
+   "en": "But he's writhing like a roach[n]hit with bug spray!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0439",
    "speaker": "杉崎鍵",
    "jp": "まだ、まだだ……。",
-   "en": ""
+   "en": "Not yet... not yet...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0444",
    "speaker": "桜野くりむ",
    "jp": "杉崎？",
-   "en": ""
+   "en": "Sugisaki?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0448",
    "speaker": "杉崎鍵",
    "jp": "まだ、その漬物が残ってるぞ……。",
-   "en": ""
+   "en": "There's still those pickles left...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0452",
    "speaker": "桜野くりむ",
    "jp": "いいよ、もういいよ！[n]私の料理がまずいのは[n]よくわかったよ！",
-   "en": ""
+   "en": "It's fine, that's enough![n]I get it, okay?[n]My cooking is gross!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0455",
    "speaker": "杉崎鍵",
    "jp": "早く……[n]そのぬか漬を……！",
-   "en": ""
+   "en": "Hurry...[n]those bran pickles...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0458",
    "speaker": "桜野くりむ",
    "jp": "でもっ！",
-   "en": ""
+   "en": "But...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0462",
    "speaker": "紅葉知弦",
    "jp": "いいじゃない、アカちゃん。[n]食べさせてあげなさいよ。",
-   "en": ""
+   "en": "Come on, Aka-chan.[n]Let him have some.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0466",
    "speaker": "桜野くりむ",
    "jp": "……うん。",
-   "en": ""
+   "en": "...Okay.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0470",
    "speaker": "桜野くりむ",
    "jp": "あ～ん……。",
-   "en": ""
+   "en": "Say aah~...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0473",
    "speaker": "杉崎鍵",
    "jp": "あ～んΩ",
-   "en": ""
+   "en": "Aah~ Ω",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0476",
    "speaker": "杉崎鍵",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0481",
    "speaker": "桜野くりむ",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0484",
    "speaker": "みんな",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0489",
    "speaker": "杉崎鍵",
    "jp": "……うまい。",
-   "en": ""
+   "en": "...It's good.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0495",
    "speaker": "桜野くりむ",
    "jp": "えっ！",
-   "en": ""
+   "en": "Huh!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0499",
    "speaker": "杉崎鍵",
    "jp": "あ、うまい。[n]うまいですよ、会長。[n]この漬物。",
-   "en": ""
+   "en": "Yeah, it's good.[n]It's really good, President.[n]These pickles.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0502",
    "speaker": "桜野くりむ",
    "jp": "本当？",
-   "en": ""
+   "en": "Really?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0506",
    "speaker": "杉崎鍵",
    "jp": "はい、本当です。",
-   "en": ""
+   "en": "Yes, really.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0511",
    "speaker": "紅葉知弦",
    "jp": "やったわね、アカちゃん。[n]お家からわざわざ[n]ぬか床を持ってきた甲斐あったわね。",
-   "en": ""
+   "en": "You did it, Aka-chan.[n]Bringing your bran bed all the way[n]from home paid off, didn't it?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0516",
    "speaker": "桜野くりむ",
    "jp": "うんっ！",
-   "en": ""
+   "en": "Yeah!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0527",
    "speaker": "椎名深夏",
    "jp": "奇跡だ……。[n]サヨナラ満塁ホームランだ。[n]すげぇ、熱いぜ会長さんっ！",
-   "en": ""
+   "en": "It's a miracle...[n]A walk-off grand slam![n]Awesome! That was clutch, Prez!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0537",
    "speaker": "椎名真冬",
    "jp": "おめでとうございます、[n]会長さんっ！[n]真冬、涙が出てきました……！",
-   "en": ""
+   "en": "Congratulations,[n]President![n]Mafuyu's tearing up...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0548",
    "speaker": "桜野くりむ",
    "jp": "ありがとう！[n]ありがとう、みんなー！",
-   "en": ""
+   "en": "Thank you![n]Thank you, everyone!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0552",
    "speaker": "椎名深夏",
    "jp": "ああ、空っぽの弁当箱って[n]こんなに気持ちがいいんだな。",
-   "en": ""
+   "en": "Man, who knew an empty lunch box[n]could feel this good?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0556",
    "speaker": "椎名真冬",
    "jp": "本当に。[n]青空にも似た清々しさがありますねっ。[n]冷静に見ればただの油汚れですけど。",
-   "en": ""
+   "en": "Truly. It's as refreshing as a[n]blue sky. Though if you look calmly,[n]it's just grease stains.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0561",
    "speaker": "桜野くりむ",
    "jp": "えっへんっ！",
-   "en": ""
+   "en": "Ahem!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0565",
    "speaker": "杉崎鍵",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0570",
    "speaker": "紅葉知弦",
    "jp": "はい、キー君。[n]お茶。",
-   "en": ""
+   "en": "Here, Key-kun.[n]Some tea.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0574",
    "speaker": "杉崎鍵",
    "jp": "知弦さん。",
-   "en": ""
+   "en": "Chizuru-san.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0577",
    "speaker": "紅葉知弦",
    "jp": "ご苦労さま。",
-   "en": ""
+   "en": "Good work.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0580",
    "speaker": "杉崎鍵",
    "jp": "なにがですか？[n]俺はただ食べてただけですけど？",
-   "en": ""
+   "en": "For what?[n]All I did was eat, you know?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0585",
    "speaker": "紅葉知弦",
    "jp": "それもそうね。[n]フフフ。",
-   "en": ""
+   "en": "I suppose that's true.[n]Ufufu.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0590",
    "speaker": "紅葉知弦",
    "jp": "で、結局のところ、[n]お漬物の味はどうだったの？",
-   "en": ""
+   "en": "So, in the end,[n]how did the pickles taste?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0593",
    "speaker": "杉崎鍵",
    "jp": "う、うまかったですよ？[n]げふっ。",
-   "en": ""
+   "en": "Th-they were good, you know?[n]*Urp*",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0596",
    "speaker": "紅葉知弦",
    "jp": "そう？[n]それならいいけど。",
-   "en": ""
+   "en": "Really?[n]Well, if you say so.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0600",
    "speaker": "紅葉知弦",
    "jp": "ありがとね、キー君。",
-   "en": ""
+   "en": "Thank you, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0603",
    "speaker": "杉崎鍵",
    "jp": "知弦さん……。",
-   "en": ""
+   "en": "Chizuru-san...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0607",
    "speaker": "桜野くりむ",
    "jp": "はい、みんな、ちゅうもーくっ！！",
-   "en": ""
+   "en": "Okay, everyone, eyes on meee!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0610",
    "speaker": "桜野くりむ",
    "jp": "食欲の秋はこれからよ！[n]生徒会はこれより、放課後の[n]調理実習を必修とします！",
-   "en": ""
+   "en": "Autumn is the season of appetite![n]From now on, after-school cooking[n]class is mandatory for the council!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0613",
    "speaker": "会長以外",
    "jp": "！！！！",
-   "en": ""
+   "en": "!!!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0616",
    "speaker": "桜野くりむ",
    "jp": "どんどん作って、[n]どんどん食べよう！",
-   "en": ""
+   "en": "We'll cook lots[n]and eat lots!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_02:0619",
    "speaker": "会長以外",
    "jp": "それは却下っ！！！！",
-   "en": ""
+   "en": "REJECTED!!!!",
+   "status": "done"
   }
  ]
 }

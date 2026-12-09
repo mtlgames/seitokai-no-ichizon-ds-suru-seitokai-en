@@ -5,751 +5,876 @@
    "id": "Other/Week/002:0018",
    "speaker": "桜野くりむ",
    "jp": "……というわけで。",
-   "en": ""
+   "en": "...And so.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0031",
    "speaker": "桜野くりむ",
    "jp": "生徒会チーム、[n]いよいよ決戦の時よ！",
-   "en": ""
+   "en": "Student council team,[n]the decisive battle is upon us!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0036",
    "speaker": "椎名深夏",
    "jp": "よっしゃー！[n]気合い入ってきたぜー！",
-   "en": ""
+   "en": "Hell yeah![n]I'm getting fired up!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0042",
    "speaker": "紅葉知弦",
    "jp": "あら、朝から連戦連勝の深夏が[n]なにを言ってるの？",
-   "en": ""
+   "en": "My, what are you saying, Minatsu?[n]You've won every event since morning.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0047",
    "speaker": "紅葉知弦",
    "jp": "おかげで私たちのチームは[n]予想通りの大苦戦中なのに。",
-   "en": ""
+   "en": "Thanks to you, our team is struggling[n]exactly as predicted.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0051",
    "speaker": "椎名深夏",
    "jp": "いやいや、知弦さんとこだって[n]すげぇ健闘してるじゃねーか。",
-   "en": ""
+   "en": "Nah, nah, your team's putting up[n]a heck of a fight too, Chizuru-san.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0054",
    "speaker": "椎名深夏",
    "jp": "午後の種目で逆転の目だって、[n]まだまだ残されてんだし。",
-   "en": ""
+   "en": "You've still got plenty of chances[n]to turn it around in the afternoon.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0060",
    "speaker": "桜野くりむ",
    "jp": "もー、今はその話ヤメー！[n]それより我が生徒会が出る[n]リレーに専念してよー！",
-   "en": ""
+   "en": "Geez, stop talking about that![n]Focus on the relay our student[n]council is running in!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0066",
    "speaker": "椎名深夏",
    "jp": "ああ、すまん会長さん。[n]もちろんそのつもりだ。",
-   "en": ""
+   "en": "Ah, sorry, Prez.[n]That's the plan, obviously.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0071",
    "speaker": "紅葉知弦",
    "jp": "大丈夫よアカちゃん。[n]事前工作はすでに完璧……。",
-   "en": ""
+   "en": "Don't worry, Aka-chan.[n]The groundwork is already perfect...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0075",
    "speaker": "紅葉知弦",
    "jp": "一番の脅威だった陸上部は[n]情報の行き違いで大混乱中。[n]さっき正式に棄権するって。",
-   "en": ""
+   "en": "The track team, our biggest threat,[n]is in chaos over a miscommunication.[n]They just officially withdrew.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0080",
    "speaker": "椎名真冬",
    "jp": "ネット上で活動し続けた[n]甲斐がありましたぁ。",
-   "en": ""
+   "en": "All that time Mafuyu spent[n]working online paid off~.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0084",
    "speaker": "杉崎鍵",
    "jp": "ええっ、そんなことまで[n]やってたの？",
-   "en": ""
+   "en": "Whoa, you even did that?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0088",
    "speaker": "椎名真冬",
    "jp": "ハイ！[n]あっ、でもたいしたことじゃ[n]ないんですよ。",
-   "en": ""
+   "en": "Yes![n]Oh, but it was nothing big.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0092",
    "speaker": "椎名真冬",
    "jp": "陸上部の裏掲示板を[n]ちょっと拝見したところ……。",
-   "en": ""
+   "en": "Mafuyu just took a little peek at[n]the track team's secret message board...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0095",
    "speaker": "椎名真冬",
    "jp": "どうも部長と副部長が[n]マネージャーの奪い合いで[n]三角関係らしくて……。",
-   "en": ""
+   "en": "and it seems the captain and the[n]vice-captain are in a love triangle,[n]fighting over the manager...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0099",
    "speaker": "紅葉知弦",
    "jp": "そこをね、ほんの少し[n]つついてあげただけよ。",
-   "en": ""
+   "en": "And we simply gave it[n]the tiniest little poke.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0102",
    "speaker": "杉崎鍵",
    "jp": "大丈夫なんですか、それ？[n]後に禍根が残ったりは……。",
-   "en": ""
+   "en": "Is that really okay?[n]Won't it leave bad blood later...?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0106",
    "speaker": "紅葉知弦",
    "jp": "今ごろ、三角関係にも決着がついて、[n]スッキリしてるころね。",
-   "en": ""
+   "en": "By now the love triangle should be[n]settled, and everyone feeling refreshed.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0111",
    "speaker": "椎名真冬",
    "jp": "バラバラだった陸上部も、きっとこれで[n]再びまとまるでしょう。[n]真冬、良いことをしたと思います！",
-   "en": ""
+   "en": "The track team was falling apart, but[n]now they'll surely pull together again.[n]Mafuyu thinks she did a good deed!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0117",
    "speaker": "紅葉知弦",
    "jp": "まぁ、今日のリレーには[n]間に合わなかったけれどね、フフッ。",
-   "en": ""
+   "en": "Well, not in time for today's relay,[n]though. Ufufu.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0121",
    "speaker": "杉崎鍵",
    "jp": "……ホントにいいことなのかなぁ。",
-   "en": ""
+   "en": "...Was it really a good deed, though?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0125",
    "speaker": "椎名真冬",
    "jp": "その他の運動部も、軒並み棄権……[n]完璧ですぅ。",
-   "en": ""
+   "en": "The other sports clubs all withdrew[n]too... Just perfect~.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0129",
    "speaker": "椎名深夏",
    "jp": "なぁ、それって……[n]ちょっと卑怯じゃねぇか？",
-   "en": ""
+   "en": "Hey, isn't that...[n]kinda dirty?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0133",
    "speaker": "紅葉知弦",
    "jp": "それぞれの部が抱えていた問題を[n]ここで一気に解消してあげてるのよ？[n]むしろ感謝されてもいいんじゃない？",
-   "en": ""
+   "en": "We're solving every club's problems[n]all at once, you know?[n]If anything, they should thank us.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0137",
    "speaker": "椎名真冬",
    "jp": "そうだよお姉ちゃん。[n]試合で勝つだけが部活じゃないって[n]真冬は思うよ？",
-   "en": ""
+   "en": "That's right, Big Sis. Mafuyu thinks[n]club activities aren't just about[n]winning matches.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0142",
    "speaker": "椎名深夏",
    "jp": "ま、まぁ……そりゃそうなんだが。",
-   "en": ""
+   "en": "W-well... I guess that's true, but...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0147",
    "speaker": "桜野くりむ",
    "jp": "た・ま・た・ま、このタイミングで[n]抱えてた問題が、明るみに出て、[n]そして解決されたの！",
-   "en": ""
+   "en": "By pure co-in-ci-dence, the problems[n]they had came to light right now[n]and got solved!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0152",
    "speaker": "桜野くりむ",
    "jp": "むしろ今後の躍進に期待できるわ！[n]うん、そう思うことにしましょ。[n]みんなよくやったわ！",
-   "en": ""
+   "en": "If anything, now they'll go on to great[n]things! Yes, let's think of it that way.[n]Good job, everyone!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0157",
    "speaker": "紅葉知弦",
    "jp": "あら、一番えげつないことをしたのは[n]アカちゃんじゃないかしら？",
-   "en": ""
+   "en": "Oh my, but wasn't the dirtiest trick[n]of all pulled by you, Aka-chan?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0162",
    "speaker": "桜野くりむ",
    "jp": "ええっ？　わ、私？",
-   "en": ""
+   "en": "Whaaat? M-me?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0167",
    "speaker": "椎名真冬",
    "jp": "そういえば、真冬と紅葉先輩が[n]どうしても陥落できなかった[n]バスケ部と野球部も棄権してますね。",
-   "en": ""
+   "en": "Come to think of it, the basketball and[n]baseball teams that Mafuyu and Akaba-[n]senpai couldn't crack withdrew too.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0171",
    "speaker": "紅葉知弦",
    "jp": "だって、アカちゃん、[n]泣きながらお願いしに行ったもの。[n]『棄権してぇ～』って。",
-   "en": ""
+   "en": "Because Aka-chan went to beg them[n]in tears. \"Pleeease withdraaaw~\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0176",
    "speaker": "桜野くりむ",
    "jp": "ちょ、知弦！",
-   "en": ""
+   "en": "H-hey, Chizuru!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0180",
    "speaker": "杉崎鍵",
    "jp": "うわぁ～、なんのひねりもない[n]直球ど真ん中だ！",
-   "en": ""
+   "en": "Whoa, no tricks at all--[n]just a fastball right down the middle!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0184",
    "speaker": "桜野くりむ",
    "jp": "え～、でもでも、みんなあっさり[n]『いいよ』って言ってくれたよ？",
-   "en": ""
+   "en": "B-but everyone said \"sure\"[n]right away, you know?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0189",
    "speaker": "椎名深夏",
    "jp": "それで棄権させたのかよ……[n]会長さん恐るべし。",
-   "en": ""
+   "en": "So that's how you got 'em to quit...[n]Prez, you're terrifying.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0194",
    "speaker": "椎名真冬",
    "jp": "これで相手は[n]文化部だけになりましたね。",
-   "en": ""
+   "en": "That leaves only the culture clubs[n]as rivals.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0198",
    "speaker": "桜野くりむ",
    "jp": "も、もう、その話はいいじゃない！[n]それよりみんな、[n]競技の段取りは大丈夫？",
-   "en": ""
+   "en": "G-geez, enough about that![n]More importantly, everyone,[n]do you all know the plan for the race?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0203",
    "speaker": "紅葉知弦",
    "jp": "一応、再確認しておきましょうか。[n]まず……。",
-   "en": ""
+   "en": "Let's go over it once more,[n]just in case. First...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0207",
    "speaker": "紅葉知弦",
    "jp": "第一走者、私たちの場合はキー君ね。[n]スタートしてすぐ、仮装のお題の[n]くじを引いてもらうわ。",
-   "en": ""
+   "en": "The first runner, in our case Key-kun.[n]Right after the start, you draw a lot[n]for the costume theme.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0210",
    "speaker": "紅葉知弦",
    "jp": "私たち第二～第四走者は[n]所定の位置で集合して待機。",
-   "en": ""
+   "en": "We, the second to fourth runners,[n]gather at our spots and wait.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0213",
    "speaker": "紅葉知弦",
    "jp": "第二走者はアカちゃん、[n]第三走者が私で、第四走者は深夏ね。",
-   "en": ""
+   "en": "Aka-chan runs second, I run third,[n]and Minatsu runs fourth.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0216",
    "speaker": "紅葉知弦",
    "jp": "お題を聞いたら、[n]コース上に置かれた衣装の山から[n]各自衣装を確保して更衣室へ。",
-   "en": ""
+   "en": "Once we hear the theme, we each grab[n]a costume from the pile on the track[n]and head to the changing rooms.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0219",
    "speaker": "紅葉知弦",
    "jp": "更衣室に当てられた教室では[n]真冬ちゃんが待機してるから[n]すみやかに着替えて……。",
-   "en": ""
+   "en": "Mafuyu-chan is waiting in the classroom[n]we're using as a changing room, so we[n]change quickly...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0222",
    "speaker": "紅葉知弦",
    "jp": "あとはバトンを受け取る[n]各自のポジションへ散る、と……。",
-   "en": ""
+   "en": "and then scatter to our positions[n]to receive the baton.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0226",
    "speaker": "桜野くりむ",
    "jp": "そういえば、[n]杉崎が着替える場所って？",
-   "en": ""
+   "en": "Come to think of it,[n]where's Sugisaki changing?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0230",
    "speaker": "椎名真冬",
    "jp": "更衣室はもちろん男女別ですが、[n]杉崎先輩のほうには[n]助っ人を頼んでおきました。",
-   "en": ""
+   "en": "The changing rooms are separate for boys[n]and girls, of course, but Mafuyu asked[n]a helper to wait on Sugisaki-senpai's side.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0233",
    "speaker": "杉崎鍵",
    "jp": "誰？",
-   "en": ""
+   "en": "Who?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0238",
    "speaker": "椎名真冬",
    "jp": "行ってみてのお楽しみですぅ♪",
-   "en": ""
+   "en": "That's a surprise for when you get there♪",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0242",
    "speaker": "杉崎鍵",
    "jp": "うん、真冬ちゃんのその様子から[n]もう誰がいるのか予想ついちゃったよ！",
-   "en": ""
+   "en": "Yeah, judging by your face, Mafuyu-chan,[n]I can already guess who it is!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0253",
    "speaker": "椎名深夏",
    "jp": "よーし、[n]それじゃ円陣組んで[n]気合い入れとこうか！",
-   "en": ""
+   "en": "All right,[n]let's huddle up[n]and get pumped!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0257",
    "speaker": "椎名深夏",
    "jp": "生徒会チーム、やるぞー！",
-   "en": ""
+   "en": "Student council team, let's do this!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0261.name",
    "kind": "name",
    "jp": "みんな",
-   "en": ""
+   "en": "Everyone",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0261",
    "speaker": "深夏以外",
    "jp": "おー！！",
-   "en": ""
+   "en": "Yeahhh!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0278",
    "speaker": "アナウンス",
    "jp": "次の種目は[n]『クラブ対抗仮装リレー』です。[n]出場するみなさんは……。",
-   "en": ""
+   "en": "The next event is the[n]Inter-Club Costume Relay.[n]All participants, please...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0281",
    "speaker": "杉崎鍵",
    "jp": "（よし、やるぞ！[n]　みんなのために……なにより[n]　会長と知弦さんのために！）",
-   "en": ""
+   "en": "(All right, let's do this![n]For everyone... and most of all,[n]for the President and Chizuru-san!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0284",
    "speaker": "スターター",
    "jp": "位置について、用意……。",
-   "en": ""
+   "en": "On your marks, get set...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0297",
    "speaker": "杉崎鍵",
    "jp": "（まずは……仮装衣装のくじ！[n]　着替えやすいのが[n]　当たりますように……！！）",
-   "en": ""
+   "en": "(First up... the costume lottery![n]Please let it be something[n]easy to change into...!!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0302",
    "speaker": "杉崎鍵",
    "jp": "（ん……こっ、これは……！[n]　ある意味嬉しいような……[n]　しっ、しかしっ……！）",
-   "en": ""
+   "en": "(Hm... Wh-whoa, this is...![n]Kind of a dream come true, but...[n]b-but still...!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0305",
    "speaker": "桜野くりむ",
    "jp": "すぎさきー！　はやくー！",
-   "en": ""
+   "en": "Sugisakiii! Hurry uuup!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0308",
    "speaker": "杉崎鍵",
    "jp": "（ええい、考えてるヒマはない！[n]　とにかくみんなのとこへ！）",
-   "en": ""
+   "en": "(Argh, no time to think![n]Just get to everyone!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0318",
    "speaker": "桜野くりむ",
    "jp": "お題はなに？",
-   "en": ""
+   "en": "What's the theme?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0322",
    "speaker": "椎名深夏",
    "jp": "……げっ！",
-   "en": ""
+   "en": "...Ugh!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0327",
    "speaker": "紅葉知弦",
    "jp": "文句言っても仕方ないわ。[n]……キー君、あとでお仕置きね。",
-   "en": ""
+   "en": "No use complaining.[n]...Key-kun, you're getting punished later.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0331",
    "speaker": "杉崎鍵",
    "jp": "マジですか…。",
-   "en": ""
+   "en": "Seriously...?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0335",
    "speaker": "桜野くりむ",
    "jp": "じゃ杉崎、またあとで！",
-   "en": ""
+   "en": "Okay, Sugisaki, see you later!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0357.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0357",
    "speaker": "中目黒善樹",
    "jp": "あっ、杉崎くーん！[n]こっちこっち！",
-   "en": ""
+   "en": "Ah, Sugisaki-kuuun![n]Over here, over here!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0373",
    "speaker": "杉崎鍵",
    "jp": "ハァ、ハァ……[n]助っ人って、やっぱりおまえか[n]中目黒！",
-   "en": ""
+   "en": "Huff, huff...[n]So the helper's you after all,[n]Nakameguro!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0378",
    "speaker": "中目黒善樹",
    "jp": "ええっ？[n]ボ、ボク、なんで怒鳴られてるの？",
-   "en": ""
+   "en": "Huh?[n]Wh-why are you yelling at me?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0382",
    "speaker": "杉崎鍵",
    "jp": "なんでもない、こっちの話だ。[n]着替える！　手伝ってくれ！",
-   "en": ""
+   "en": "Nothing, never mind.[n]I'm changing! Help me out!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0386",
    "speaker": "中目黒善樹",
    "jp": "うん、衣装は……うわぁ！",
-   "en": ""
+   "en": "Okay, the costume is... whoa!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0410",
    "speaker": "杉崎鍵",
    "jp": "みなまで言うな！[n]着る俺の身にもなってみろ！",
-   "en": ""
+   "en": "Don't say it![n]Think how I feel having to wear it!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0416",
    "speaker": "中目黒善樹",
    "jp": "でもこれ……普通に着たら[n]パンツはみ出ちゃうよね……。",
-   "en": ""
+   "en": "But if you wear this normally...[n]your underwear's gonna stick out...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0419",
    "speaker": "杉崎鍵",
    "jp": "……クッ！[n]仕方ない、無理矢理Ｔバック！[n]アンドＴフロントだっ！",
-   "en": ""
+   "en": "...Ngh![n]No choice--forced T-back![n]AND T-front!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0427",
    "speaker": "中目黒善樹",
    "jp": "うわぁ！[n]もしかするとゲーム史に残る[n]とんでもない光景だよ、コレ！",
-   "en": ""
+   "en": "Whoa![n]This might be one of the craziest[n]sights in gaming history!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0432",
    "speaker": "杉崎鍵",
    "jp": "プレイヤーは俺視点だったことに[n]感謝するんだな！[n]後ろ、ファスナー上げてくれ！",
-   "en": ""
+   "en": "Be grateful the player sees through[n]my eyes! Zip up the back for me!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0438",
    "speaker": "中目黒善樹",
    "jp": "……よし、いいよ！[n]頑張って！",
-   "en": ""
+   "en": "...Okay, done![n]Good luck!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0441",
    "speaker": "杉崎鍵",
    "jp": "ああ、サンキュ中目黒！",
-   "en": ""
+   "en": "Yeah, thanks, Nakameguro!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0459",
    "speaker": "杉崎鍵",
    "jp": "はぁ……はぁ……[n]か、会長は……いたっ！",
-   "en": ""
+   "en": "Huff... huff...[n]Wh-where's the President... there!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0462",
    "speaker": "桜野くりむ",
    "jp": "すぎさきー！[n]こっちこっちー！",
-   "en": ""
+   "en": "Sugisakiii![n]Over heeere!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0465",
    "speaker": "杉崎鍵",
    "jp": "（うぉぉぉ！[n]　なんたるアンバランス！[n]　ロリバニー、いいっ！）",
-   "en": ""
+   "en": "(Whoooa![n]What an imbalance![n]Loli bunny, YES!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0469",
    "speaker": "桜野くりむ",
    "jp": "うわぁ、杉崎キモい！",
-   "en": ""
+   "en": "Ew, Sugisaki, you're gross!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0473",
    "speaker": "杉崎鍵",
    "jp": "気にしたら負けです！[n]……お願いします！",
-   "en": ""
+   "en": "If you let it bother you, you lose![n]...Over to you!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0477",
    "speaker": "桜野くりむ",
    "jp": "ウン！",
-   "en": ""
+   "en": "Okay!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0482",
    "speaker": "杉崎鍵",
    "jp": "（ふぅ……しかし……）",
-   "en": ""
+   "en": "(Phew... but still...)",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0495",
    "speaker": "桜野くりむ",
    "jp": "はぁ、はぁ……。",
-   "en": ""
+   "en": "Huff, huff...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0498",
    "speaker": "杉崎鍵",
    "jp": "（なんたる眼福！）",
-   "en": ""
+   "en": "(What a feast for the eyes!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0501",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、ここよー！",
-   "en": ""
+   "en": "Aka-chan, over here!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0504",
    "speaker": "桜野くりむ",
    "jp": "あっ……！",
-   "en": ""
+   "en": "Ah...!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0509",
    "speaker": "杉崎鍵",
    "jp": "（うわぁ、コケた！[n]　あまりにお約束っ！）",
-   "en": ""
+   "en": "(Whoa, she tripped![n]That's SO by the book!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0512",
    "speaker": "椎名真冬",
    "jp": "かっ、会長さーん！[n]早く、起きてーっ！",
-   "en": ""
+   "en": "P-President![n]Hurry, get up!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0515",
    "speaker": "杉崎鍵",
    "jp": "泣くなーっ！",
-   "en": ""
+   "en": "Don't cry!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0519",
    "speaker": "桜野くりむ",
    "jp": "ううっ！[n]な、泣かないもんっ！",
-   "en": ""
+   "en": "Nngh![n]I-I'm NOT crying!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0523",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、あと少し！",
-   "en": ""
+   "en": "Aka-chan, almost there!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0526",
    "speaker": "桜野くりむ",
    "jp": "はぁ、はぁ……知弦！[n]お願いっ！",
-   "en": ""
+   "en": "Huff, huff... Chizuru![n]Take it!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0530",
    "speaker": "紅葉知弦",
    "jp": "任せて！",
-   "en": ""
+   "en": "Leave it to me!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0544",
    "speaker": "",
    "jp": "やがて無事深夏へと渡ったバトンは、[n]最終兵器の名に違わぬスピードで[n]前を行く走者をゴボウ抜きし……。",
-   "en": ""
+   "en": "The baton made it safely to Minatsu,[n]who, true to her title of Ultimate Weapon,[n]overtook runner after runner...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0547",
    "speaker": "",
    "jp": "まぁ、着ぐるみなんかに比べれば[n]はるかに走りやすい方ではあるよな。[n]そんなくじ運の良さも手伝って……。",
-   "en": ""
+   "en": "Well, compared to some mascot suit, it's[n]way easier to run in. And with that luck[n]of the draw helping out...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0550",
    "speaker": "",
    "jp": "もう一度言う。[n]『くじ運の良さも手伝って』、[n]我々生徒会チームは見事優勝した！！",
-   "en": ""
+   "en": "I'll say it again. \"With the luck of[n]the draw helping out,\" our student[n]council team won it all!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0566",
    "speaker": "",
    "jp": "深夏のバニー姿が見えないって？[n]大人の都合だ、諦めろ。[n]この目にはシッカリ焼き付けたけどな。",
-   "en": ""
+   "en": "Can't see Minatsu in her bunny suit?[n]Grown-up reasons. Give it up.[n]I burned it into my eyes, though.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0582",
    "speaker": "椎名真冬",
    "jp": "あっ、先輩おつかれさまです。[n]もう着替えてきたんですか？",
-   "en": ""
+   "en": "Oh, good work out there, Senpai.[n]Did you change already?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0585",
    "speaker": "杉崎鍵",
    "jp": "そりゃそうだよ……[n]うぉっ、今ごろになって[n]恥ずかしくなってきた！",
-   "en": ""
+   "en": "Well, obviously...[n]Whoa, now it's finally hitting me[n]how embarrassing that was!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0588",
    "speaker": "椎名真冬",
    "jp": "話題独占って感じでしたよ。[n]今日のＭＶＰ候補とか。",
-   "en": ""
+   "en": "You were all anyone talked about.[n]Some say you're up for today's MVP.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0591",
    "speaker": "杉崎鍵",
    "jp": "やめてくれー！[n]これ以上いじらないでくれー！",
-   "en": ""
+   "en": "Stop iiit![n]Don't tease me any more!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0597",
    "speaker": "椎名真冬",
    "jp": "中目黒先輩とも[n]うまくやれたみたいですね♪",
-   "en": ""
+   "en": "Looks like you and Nakameguro-senpai[n]got along great♪",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0601",
    "speaker": "杉崎鍵",
    "jp": "……ああ、まぁ。",
-   "en": ""
+   "en": "...Yeah, well.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0606",
    "speaker": "椎名真冬",
    "jp": "ふだん見れない先輩の姿を、[n]きっと中目黒先輩も[n]焼きつけてくれましたよね♪",
-   "en": ""
+   "en": "Mafuyu's sure Nakameguro-senpai[n]burned that rare sight of you[n]into his memory too♪",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0610",
    "speaker": "杉崎鍵",
    "jp": "……真冬ちゃん、[n]これ以上追い討ちやめない？",
-   "en": ""
+   "en": "...Mafuyu-chan, could you[n]stop rubbing it in?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0613",
    "speaker": "椎名真冬",
    "jp": "なにを言ってるんですか。[n]イベントを通して関係が深まるのは[n]もはやお約束ですから♪",
-   "en": ""
+   "en": "What are you saying? Growing closer[n]through events is a standard trope[n]by now♪",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0618",
    "speaker": "椎名真冬",
    "jp": "午後も頑張って下さいね。[n]杉崎先輩と中目黒先輩が手をとりあえば[n]優勝だって夢じゃありません♪",
-   "en": ""
+   "en": "Do your best this afternoon too. If you[n]and Nakameguro-senpai join hands, even[n]winning it all isn't just a dream♪",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0622",
    "speaker": "杉崎鍵",
    "jp": "……そ、そう。",
-   "en": ""
+   "en": "...R-right.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0626",
    "speaker": "椎名真冬",
    "jp": "じゃ、お昼ごはん行ってきますね。",
-   "en": ""
+   "en": "Well, Mafuyu's off to get lunch.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0632",
    "speaker": "杉崎鍵",
    "jp": "（なんか……これ以上は[n]　頑張りたくなくなってきたぞ……）",
-   "en": ""
+   "en": "(Somehow... I don't feel like[n]trying any harder now...)",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0642",
    "speaker": "杉崎鍵",
    "jp": "（とか思ってたのに……）",
-   "en": ""
+   "en": "(Or so I thought...)",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0657",
    "speaker": "紅葉知弦",
    "jp": "負けたわ……。[n]残念ね、あと少しで勝てたんだけど。",
-   "en": ""
+   "en": "We lost...[n]Too bad. We were so close to winning.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0662",
    "speaker": "椎名深夏",
    "jp": "ま、こっちとしても[n]手を抜くわけにはいかないんでね。",
-   "en": ""
+   "en": "Well, we couldn't exactly[n]go easy on you either.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0667",
    "speaker": "椎名真冬",
    "jp": "真冬、今、これ以上ないくらいに[n]嬉しくてたまりません！",
-   "en": ""
+   "en": "Mafuyu is so happy right now,[n]she can hardly stand it!",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0670",
    "speaker": "杉崎鍵",
    "jp": "それ、個人の趣味が大半だよね？",
-   "en": ""
+   "en": "That's mostly your personal[n]tastes talking, isn't it?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0675",
    "speaker": "椎名真冬",
    "jp": "だって中目黒先輩が[n]杉崎先輩の着替えの手伝いを……！！[n]はわぁ…。",
-   "en": ""
+   "en": "But Nakameguro-senpai helped[n]Sugisaki-senpai get changed...!![n]Hawaa...",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0679",
    "speaker": "杉崎鍵",
    "jp": "……ハハ。[n]あ……そういえば、会長は？",
-   "en": ""
+   "en": "...Haha.[n]Oh... come to think of it,[n]where's the President?",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0683",
    "speaker": "紅葉知弦",
    "jp": "ああ、ウン。[n]ちょっと泣いちゃったけど、[n]全然平気よ。",
-   "en": ""
+   "en": "Oh, her.[n]She cried a little,[n]but she's totally fine.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0687",
    "speaker": "紅葉知弦",
    "jp": "今、顔洗いに行ってるから……[n]さ、閉会式の準備しましょ。",
-   "en": ""
+   "en": "She's off washing her face...[n]Come on, let's get ready[n]for the closing ceremony.",
+   "status": "done"
   },
   {
    "id": "Other/Week/002:0690",
    "speaker": "杉崎鍵",
    "jp": "はい。",
-   "en": ""
+   "en": "Okay.",
+   "status": "done"
   }
  ]
 }

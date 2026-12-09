@@ -5,55 +5,64 @@
    "id": "Other/Week/004:0012",
    "speaker": "アナウンス",
    "jp": "……続きまして、生徒会長から[n]閉会の挨拶です。",
-   "en": ""
+   "en": "...Next, closing remarks from[n]the student council president.",
+   "status": "done"
   },
   {
    "id": "Other/Week/004:0026",
    "speaker": "桜野くりむ",
    "jp": "ええと……疲れちゃったので[n]ひと言だけ。",
-   "en": ""
+   "en": "Um... I'm tired, so[n]just one thing.",
+   "status": "done"
   },
   {
    "id": "Other/Week/004:0031",
    "speaker": "桜野くりむ",
    "jp": "うちのチーム、負けちゃったけど[n]でもすっごい楽しかったよ！",
-   "en": ""
+   "en": "Our team lost, but[n]it was super fun!",
+   "status": "done"
   },
   {
    "id": "Other/Week/004:0035",
    "speaker": "桜野くりむ",
    "jp": "みんな、おつかれさま！[n]ありがとね！",
-   "en": ""
+   "en": "Good work, everyone![n]Thank you!",
+   "status": "done"
   },
   {
    "id": "Other/Week/004:0049",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、本当に満足そう。",
-   "en": ""
+   "en": "Aka-chan looks so satisfied.",
+   "status": "done"
   },
   {
    "id": "Other/Week/004:0055",
    "speaker": "椎名真冬",
    "jp": "一時はどうなることかと[n]思いましたけどね……。",
-   "en": ""
+   "en": "For a while there, Mafuyu wondered[n]what would happen...",
+   "status": "done"
   },
   {
    "id": "Other/Week/004:0061",
    "speaker": "椎名深夏",
    "jp": "……ま、[n]結果オーライってことじゃねーか？",
-   "en": ""
+   "en": "...Well,[n]all's well that ends well, right?",
+   "status": "done"
   },
   {
    "id": "Other/Week/004:0065",
    "speaker": "杉崎鍵",
    "jp": "ああ、ホントにな。",
-   "en": ""
+   "en": "Yeah, really.",
+   "status": "done"
   },
   {
    "id": "Other/Week/004:0075",
    "speaker": "杉崎鍵",
    "jp": "（……ホント、[n]　みんなお疲れ様でした）",
-   "en": ""
+   "en": "(...Seriously,[n]great work, everyone.)",
+   "status": "done"
   }
  ]
 }

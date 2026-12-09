@@ -5,187 +5,218 @@
    "id": "Other/Room/1101_99:0013",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Okay, time to write the minutes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0022",
    "speaker": "杉崎鍵",
    "jp": "やっぱり日常の中で感じる[n]平凡な幸せって、人それぞれ違うな。",
-   "en": ""
+   "en": "Ordinary happiness in everyday life[n]really is different for everyone.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0025",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんの日常の幸せが、[n]朝、綺麗にリボンが結べることだなんて[n]かわい過ぎるだろっ！",
-   "en": ""
+   "en": "Mafuyu-chan's everyday happiness is[n]tying her ribbon neatly in the morning?[n]That's way too cute!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0028",
    "speaker": "杉崎鍵",
    "jp": "これは是非とも[n]議事録に残しておかないと！",
-   "en": ""
+   "en": "I've absolutely got to[n]put this in the minutes!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0031.c0",
    "kind": "choice",
    "jp": "全力でありのままを書く",
-   "en": ""
+   "en": "Write it as it was, all-out",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0031.c1",
    "kind": "choice",
    "jp": "いいように捏造しまくる",
-   "en": ""
+   "en": "Make stuff up as I like",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0031.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0034",
    "speaker": "杉崎鍵",
    "jp": "杉崎鍵、全力で行くぜ！",
-   "en": ""
+   "en": "Ken Sugisaki, going all-out!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0042",
    "speaker": "杉崎鍵",
    "jp": "ここは、思いっきり真冬ちゃんを[n]かわいくさせておくか！",
-   "en": ""
+   "en": "I'll make Mafuyu-chan[n]as cute as she can possibly be!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0047",
    "speaker": "杉崎鍵",
    "jp": "全力で書くつもりだったけど、[n]まぁ、適当でいいかな。ほかにも、[n]色々と書かなきゃならないし。",
-   "en": ""
+   "en": "I meant to go all-out, but eh,[n]whatever's fine. I've got plenty[n]of other stuff to write too.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0055",
    "speaker": "杉崎鍵",
    "jp": "大体こんなもんだろ。[n]ええと、次は……。",
-   "en": ""
+   "en": "That should about do it.[n]Okay, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0058",
    "speaker": "杉崎鍵",
    "jp": "俺が言うのもなんだけど、[n]深夏も、真面目な話をしているのに、[n]妄想を話すってどうなんだろうな。",
-   "en": ""
+   "en": "I'm not one to talk, but Minatsu[n]spouting daydreams in the middle of a[n]serious discussion... what's up with that?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0061",
    "speaker": "杉崎鍵",
    "jp": "いつものことと言えば、[n]そうかもしれないけど……。[n]どう書こう……。",
-   "en": ""
+   "en": "Then again, that's pretty much[n]business as usual...[n]How should I write it...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0064.c0",
    "kind": "choice",
    "jp": "フォローする",
-   "en": ""
+   "en": "Cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0064.c1",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0064.c2",
    "kind": "choice",
    "jp": "事実を書く",
-   "en": ""
+   "en": "Write the facts",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0068",
    "speaker": "杉崎鍵",
    "jp": "ここは、どうせなら、[n]もっと熱い話にしておきたいよな。[n]よし……！",
-   "en": ""
+   "en": "Since I'm at it, I'd rather make it[n]a more fiery story.[n]Okay...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0073",
    "speaker": "杉崎鍵",
    "jp": "たまには適当でもいいよな。",
-   "en": ""
+   "en": "Writing whatever is fine[n]once in a while.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0080",
    "speaker": "杉崎鍵",
    "jp": "事実を書かずして、[n]議事録とはいえない！[n]ってことで、真面目に書くか。",
-   "en": ""
+   "en": "Minutes that don't record the facts[n]aren't minutes at all![n]So, I'll write it seriously.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0088",
    "speaker": "杉崎鍵",
    "jp": "あぁ、そうだ。[n]これも書いておかないとな。",
-   "en": ""
+   "en": "Oh, right.[n]I need to write this down too.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0091",
    "speaker": "杉崎鍵",
    "jp": "えーっと……真冬ちゃんが最近[n]できるようになったことは……。",
-   "en": ""
+   "en": "Umm... The thing Mafuyu-chan[n]recently learned to do was...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0094.c0",
    "kind": "choice",
    "jp": "ＢＬ本の速読",
-   "en": ""
+   "en": "Speed-reading BL books",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0094.c1",
    "kind": "choice",
    "jp": "跳び箱の３段が飛べた",
-   "en": ""
+   "en": "Vaulting a three-tier box",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0094.c2",
    "kind": "choice",
    "jp": "１００ｍ走を１０秒台で走る",
-   "en": ""
+   "en": "A 10-second 100m dash",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0098",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんの初期能力だよな……。",
-   "en": ""
+   "en": "That's one of Mafuyu-chan's[n]starting abilities...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0103",
    "speaker": "杉崎鍵",
    "jp": "大事なことだから何度でも言おう。[n]かわい過ぎる！！",
-   "en": ""
+   "en": "It's important, so I'll say it[n]as many times as it takes. Too cute!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0112",
    "speaker": "杉崎鍵",
    "jp": "いや、深夏じゃあるまいし……。[n]でも妹だし、潜在能力的には……！？",
-   "en": ""
+   "en": "No, she's not Minatsu...[n]But she IS her sister, so in terms[n]of latent potential...!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0122",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to my part-time job.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0129",
    "speaker": "杉崎鍵",
    "jp": "あ、来週から修学旅行か！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, the school trip's next week![n]Things will get pretty busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0132.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Other/Room/1101_99:0132.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

@@ -117,247 +117,288 @@
    "id": "Other/Room/0502_01:0121",
    "speaker": "杉崎鍵",
    "jp": "（このままリリシアさんのペースで[n]　進めさせるのも[n]　こちらに分が悪いな……）",
-   "en": ""
+   "en": "(Letting Lilicia-san keep setting[n]the pace like this puts us[n]at a disadvantage...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0124",
    "speaker": "杉崎鍵",
    "jp": "（ここは先手を[n]　打つべきか……？）",
-   "en": ""
+   "en": "(Should we make the first move[n]here...?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0133",
    "speaker": "杉崎鍵",
    "jp": "（知弦さん、次お願いします。[n]　こちらに主導権を[n]　取り戻してください！）",
-   "en": ""
+   "en": "(Chizuru-san, you're up next, please.[n]Take the initiative back[n]for our side!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0136",
    "speaker": "紅葉知弦",
    "jp": "（あら、そう？[n]　仕方ないわね……）",
-   "en": ""
+   "en": "(My, is that so?[n]Well, if I must...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0141",
    "speaker": "紅葉知弦",
    "jp": "では、次は私が。",
-   "en": ""
+   "en": "Then I'll go next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0145",
    "speaker": "藤堂リリシア",
    "jp": "……いいですわよ。",
-   "en": ""
+   "en": "...Very well.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0153",
    "speaker": "杉崎鍵",
    "jp": "（深夏！　次はおまえが行け！[n]　主導権を握るんだ！）",
-   "en": ""
+   "en": "(Minatsu! You go next![n]Take control of this thing!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0157",
    "speaker": "椎名深夏",
    "jp": "（よし、任せとけ！）",
-   "en": ""
+   "en": "(Right, leave it to me!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0163",
    "speaker": "椎名深夏",
    "jp": "はい、はーい！[n]次はあたしだ。",
-   "en": ""
+   "en": "Ooh, ooh, me![n]I'm up next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0167",
    "speaker": "藤堂リリシア",
    "jp": "……いいですわよ。",
-   "en": ""
+   "en": "...Very well.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0173",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃん、次行ける？[n]　なんとかこちらに[n]　話の主導権を……）",
-   "en": ""
+   "en": "(Mafuyu-chan, can you go next?[n]Somehow get control of the talk[n]back to our side...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0177",
    "speaker": "椎名真冬",
    "jp": "（そんなの、真冬にはムリですぅ）",
-   "en": ""
+   "en": "(Mafuyu could never do thaaat.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0180",
    "speaker": "杉崎鍵",
    "jp": "（そ、そっか……ごめん）",
-   "en": ""
+   "en": "(R-Right... sorry.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0184",
    "speaker": "椎名真冬",
    "jp": "（いえ……）",
-   "en": ""
+   "en": "(It's okay...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0195",
    "speaker": "杉崎鍵",
    "jp": "（……いや、こちらから動いても[n]　下手にかきまわすだけかもな……）",
-   "en": ""
+   "en": "(...Nah, if we make a move, we might[n]just stir things up badly...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0206",
    "speaker": "藤堂リリシア",
    "jp": "……では、椎名深夏さん、[n]お願いできるかしら？",
-   "en": ""
+   "en": "...Now then, Minatsu Shiina-san,[n]if you would?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0211",
    "speaker": "椎名深夏",
    "jp": "ああ、いいぜ。",
-   "en": ""
+   "en": "Yeah, sure.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0222",
    "speaker": "藤堂リリシア",
    "jp": "えー、ではお次は[n]副会長のこの方ですわ。",
-   "en": ""
+   "en": "Ahem, next up is our[n]vice president here.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0232",
    "speaker": "椎名深夏",
    "jp": "正義を愛する世紀末の救世主……[n]ライジングエアとはあたしのことだぁ！",
-   "en": ""
+   "en": "The justice-loving savior of the[n]post-apocalypse... Rising Air,[n]that's me!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0235",
    "speaker": "藤堂リリシア",
    "jp": "というわけで、椎名深夏さんです。",
-   "en": ""
+   "en": "And so, here is Minatsu Shiina-san.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0239",
    "speaker": "椎名深夏",
    "jp": "あっさり！？",
-   "en": ""
+   "en": "That's it!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0242",
    "speaker": "藤堂リリシア",
    "jp": "深夏さんといえばこの質問、[n]ズバリ、杉崎鍵との結婚予定日は[n]いつですの？",
-   "en": ""
+   "en": "For you, Minatsu-san, the question[n]is obvious: when exactly is your[n]wedding date with Ken Sugisaki?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0246",
    "speaker": "椎名深夏",
    "jp": "な、なんだその話？[n]どこから湧いてきたんだよっ！",
-   "en": ""
+   "en": "Wh-What kind of question is that?[n]Where'd that even come from!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0249",
    "speaker": "藤堂リリシア",
    "jp": "では、杉崎鍵のことは[n]眼中にないと？",
-   "en": ""
+   "en": "So you have no interest[n]in Ken Sugisaki whatsoever?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0253",
    "speaker": "椎名深夏",
    "jp": "ねえよ！[n]アイツと夫婦なんて死んでも嫌だっ！",
-   "en": ""
+   "en": "None![n]Being married to him? I'd rather die!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0260",
    "speaker": "杉崎鍵",
    "jp": "そうなんだ……死んでも嫌なんだ……。",
-   "en": ""
+   "en": "I see... you'd rather die...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0265",
    "speaker": "椎名深夏",
    "jp": "あっ、鍵……。",
-   "en": ""
+   "en": "Ah, Ken...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0269",
    "speaker": "杉崎鍵",
    "jp": "今までごめんね……なっちゃん……。[n]うぅっ…！",
-   "en": ""
+   "en": "Sorry for everything... Nat-chan...[n]*sob*...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0274",
    "speaker": "椎名深夏",
    "jp": "なんだその呼び方？[n]つーか泣いてんじゃねーよっ！",
-   "en": ""
+   "en": "What's with that nickname?[n]And quit cryin', jeez!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0278",
    "speaker": "杉崎鍵",
    "jp": "くぅっ……！",
-   "en": ""
+   "en": "Ngh...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0295",
    "speaker": "杉崎鍵",
    "jp": "（そこまで、嫌われてたなんてっ！）",
-   "en": ""
+   "en": "(I never knew she hated me that much!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0311",
    "speaker": "桜野くりむ",
    "jp": "……で、今まで屋上で泣いていた、と？",
-   "en": ""
+   "en": "...So you've been crying on the[n]roof this whole time?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0315",
    "speaker": "桜野くりむ",
    "jp": "まったく、どこの乙女よ！",
-   "en": ""
+   "en": "Honestly, what are you, a maiden!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0319",
    "speaker": "椎名深夏",
    "jp": "あたしも言いすぎたよ、悪かった。[n]けど、本当のことで落ち込むなよな。",
-   "en": ""
+   "en": "I went too far too. My bad.[n]But don't get all down just 'cause[n]it's the truth.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0322",
    "speaker": "杉崎鍵",
    "jp": "本当なんだ！",
-   "en": ""
+   "en": "So it IS true!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0325",
    "speaker": "杉崎鍵",
    "jp": "……そういえば、[n]リリシアさんは、もう……？",
-   "en": ""
+   "en": "...Come to think of it,[n]is Lilicia-san already...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0329",
    "speaker": "桜野くりむ",
    "jp": "とっくに帰ったわよ。[n]杉崎が戻ってくるの[n]待ってたんだからね。",
-   "en": ""
+   "en": "She left ages ago.[n]We were all waiting for you[n]to come back, Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0332",
    "speaker": "杉崎鍵",
    "jp": "すいません……[n]俺がいなくて大丈夫でしたか？",
-   "en": ""
+   "en": "Sorry...[n]Was everything okay without me?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0335",
    "speaker": "桜野くりむ",
    "jp": "いてもいなくてもよかったわね。[n]あのあとはわりと無難だったし……。",
-   "en": ""
+   "en": "It made no difference either way.[n]Things were pretty uneventful[n]after that...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0339",
    "speaker": "椎名真冬",
    "jp": "ですよね……[n]軽くあしらう紅葉先輩、[n]かっこよかったです！",
-   "en": ""
+   "en": "Right...[n]Akaba-senpai brushing her off so easily[n]was so cool!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0502_01:0350",
    "speaker": "紅葉知弦",
    "jp": "あら、そこまで言われるほどの[n]ことじゃないわよ。",
-   "en": ""
+   "en": "My, it was nothing worth[n]that much praise.",
+   "status": "done"
   }
  ]
 }

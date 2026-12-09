@@ -5,151 +5,176 @@
    "id": "Other/Room/1002_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録、議事録っと……。",
-   "en": ""
+   "en": "Now then, minutes, minutes...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0023",
    "speaker": "杉崎鍵",
    "jp": "まさか、あんなものまで[n]ダンボールに入ってるとはな……。",
-   "en": ""
+   "en": "Who'd have thought even something[n]like that would be in a box...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0026.c0",
    "kind": "choice",
    "jp": "下着",
-   "en": ""
+   "en": "Underwear",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0026.c1",
    "kind": "choice",
    "jp": "鞭",
-   "en": ""
+   "en": "Whip",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0026.c2",
    "kind": "choice",
    "jp": "ナックル",
-   "en": ""
+   "en": "Brass knuckles",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0028",
    "speaker": "杉崎鍵",
    "jp": "さすがにびっくりしたぜ。[n]しかも、誤解されるし……。",
-   "en": ""
+   "en": "That really caught me off guard.[n]And then I got misunderstood...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0035",
    "speaker": "杉崎鍵",
    "jp": "知弦さんの私物じゃ……。[n]いや、言及するのはやめておこう……。",
-   "en": ""
+   "en": "Could that be Chizuru-san's...[n]No, better not go there...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0042",
    "speaker": "杉崎鍵",
    "jp": "そんなの入ってたら、[n]深夏が喜んじまうぜ……。",
-   "en": ""
+   "en": "If something like that turned up,[n]Minatsu would be thrilled...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0050",
    "speaker": "杉崎鍵",
    "jp": "さて、気を取り直して、次。",
-   "en": ""
+   "en": "Okay, pull it together. Next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0053",
    "speaker": "杉崎鍵",
    "jp": "今年の演劇発表は……。",
-   "en": ""
+   "en": "This year's stage performance was...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0056.c0",
    "kind": "choice",
    "jp": "親指姫",
-   "en": ""
+   "en": "Thumbelina",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0056.c1",
    "kind": "choice",
    "jp": "白雪姫",
-   "en": ""
+   "en": "Snow White",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0056.c2",
    "kind": "choice",
    "jp": "赤ずきん",
-   "en": ""
+   "en": "Little Red Riding Hood",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0061",
    "speaker": "杉崎鍵",
    "jp": "会長がやったら、ハマリ役っぽいよな。[n]……今度、提案してみるか？[n]いや、怒られるな。やめておこう。",
-   "en": ""
+   "en": "The President would be perfect for[n]that role. ...Should I suggest it?[n]Nah, she'd get mad. Better not.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0066",
    "speaker": "杉崎鍵",
    "jp": "ハーレムメンバーの姫姿……！[n]これはイイ！！！",
-   "en": ""
+   "en": "My harem members dressed as[n]princesses...! That's GREAT!!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0073",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんなら、似合いそうだな。",
-   "en": ""
+   "en": "That'd look cute on Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0081",
    "speaker": "杉崎鍵",
    "jp": "まぁ、こんなもんだろ。[n]さて、次は……。",
-   "en": ""
+   "en": "Well, that should do it.[n]Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0084",
    "speaker": "杉崎鍵",
    "jp": "あんな校内放送しちゃって、会長……。[n]本当、すごい人だな。[n]さて、どう書こうか。",
-   "en": ""
+   "en": "Making a school-wide announcement[n]like that... The President really is[n]something. Now, how should I write it?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0087.c0",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write it any old way",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0087.c1",
    "kind": "choice",
    "jp": "武勇伝風に改変",
-   "en": ""
+   "en": "Spin it into a legend",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0087.c2",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it happened",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0091",
    "speaker": "杉崎鍵",
    "jp": "まぁ、適当でいいかな。",
-   "en": ""
+   "en": "Eh, any old way should be fine.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0098",
    "speaker": "杉崎鍵",
    "jp": "せっかくだし、壮大な感じで[n]格好よく書いておくか！",
-   "en": ""
+   "en": "While I'm at it, I'll make it[n]sound epic and cool!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0103",
    "speaker": "杉崎鍵",
    "jp": "そうだな……。ここは[n]ストレートに書いておくべきだな。",
-   "en": ""
+   "en": "Yeah... I should write this[n]one straight.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1002_99:0113",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Time to head to my part-time job.",
+   "status": "done"
   }
  ]
 }

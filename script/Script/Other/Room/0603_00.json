@@ -313,199 +313,232 @@
    "id": "Other/Room/0603_00:0235",
    "speaker": "椎名深夏",
    "jp": "（ドレスか……）",
-   "en": ""
+   "en": "(A dress, huh...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0238",
    "speaker": "杉崎鍵",
    "jp": "（おーい、深夏？）",
-   "en": ""
+   "en": "(Hey, Minatsu?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0242",
    "speaker": "椎名深夏",
    "jp": "（お、おわっ、なんだよ、鍵！[n]　なんでこっち見てんだ！）",
-   "en": ""
+   "en": "(Wh-whoa, what, Ken![n]Why're you lookin' at me!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0245",
    "speaker": "杉崎鍵",
    "jp": "（なんでって……。[n]　おまえと議題について……あ）",
-   "en": ""
+   "en": "(Why? To talk about[n]the topic with you... oh.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0249",
    "speaker": "椎名深夏",
    "jp": "（なんだよ？）",
-   "en": ""
+   "en": "(What?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0252",
    "speaker": "杉崎鍵",
    "jp": "（ああ、そうか。そうだよな。[n]　深夏はそうだったよな）",
-   "en": ""
+   "en": "(Oh, I see. Of course.[n]That's how you are, Minatsu.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0256",
    "speaker": "椎名深夏",
    "jp": "（なんだよ、突然。[n]　あたしがどうしたって言うんだよ？）",
-   "en": ""
+   "en": "(What's with you all of a sudden?[n]What about me?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0259",
    "speaker": "杉崎鍵",
    "jp": "（深夏はウェイディングドレス、[n]　着たいんだよな？）",
-   "en": ""
+   "en": "(Minatsu, you want to wear[n]a wedding dress, don't you?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0263",
    "speaker": "椎名深夏",
    "jp": "（ばっ、ばっ、ばっかじゃないの！？[n]　あ、あたしが、あたっ……）",
-   "en": ""
+   "en": "(Wh-wh-what are you, stupid!?[n]L-like I'd ever, I'd-- ow...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0266",
    "speaker": "杉崎鍵",
    "jp": "（深夏？）",
-   "en": ""
+   "en": "(Minatsu?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0270",
    "speaker": "椎名深夏",
    "jp": "（うー、舌かんだ……。[n]　鍵のせいだぞ……）",
-   "en": ""
+   "en": "(Ugh, I bit my tongue...[n]This is your fault, Ken...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0273",
    "speaker": "杉崎鍵",
    "jp": "（か、か、かわいすぎるっっっ！！）",
-   "en": ""
+   "en": "(Sh-sh-she's way too cute!!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0276",
    "speaker": "杉崎鍵",
    "jp": "（そんな涙目で上目遣いは反則だろ！[n]　くっそー、深夏のドレス姿が見てぇ！[n]　結婚してぇぇぇぇぇぇぇぇぇぇ！！）",
-   "en": ""
+   "en": "(Teary eyes and looking up at me?[n]That's cheating! Dammit, I wanna see[n]Minatsu in a dress! Marry meeeee!!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0285",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃんはどう思う？）",
-   "en": ""
+   "en": "(Mafuyu-chan, what do you think?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0289",
    "speaker": "椎名真冬",
    "jp": "（真冬はどちらでもいいです。[n]　今の制服でも満足してますが、[n]　ウェディングドレスでもいいです）",
-   "en": ""
+   "en": "(Mafuyu is fine either way.[n]She's happy with the current uniform,[n]but a wedding dress is fine too.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0293",
    "speaker": "杉崎鍵",
    "jp": "（そ、そうなの？）",
-   "en": ""
+   "en": "(R-really?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0296",
    "speaker": "椎名真冬",
    "jp": "（登校するとき、ちょっと大変かなとは[n]　思いますけど……）",
-   "en": ""
+   "en": "(Mafuyu does think it might be[n]a bit hard to get to school in...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0299",
    "speaker": "杉崎鍵",
    "jp": "（他にもいろいろ大変だと思うよ……）",
-   "en": ""
+   "en": "(I think it'd be hard in a lot[n]of other ways too...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0303",
    "speaker": "椎名真冬",
    "jp": "（あ、でも、ドレスで登校なんて、[n]　まるでゲームみたいですよね！）",
-   "en": ""
+   "en": "(Oh, but going to school in a dress[n]is just like something in a game!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0306",
    "speaker": "杉崎鍵",
    "jp": "（そうですか……）",
-   "en": ""
+   "en": "(If you say so...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0318",
    "speaker": "杉崎鍵",
    "jp": "（うーん、どうするべきか……）",
-   "en": ""
+   "en": "(Hmm, what should I do...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0323.c0",
    "kind": "choice",
    "jp": "議題を提案してみる",
-   "en": ""
+   "en": "Propose a topic",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0323.c1",
    "kind": "choice",
    "jp": "もう少し様子を探る",
-   "en": ""
+   "en": "Watch a little longer",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0323.c2",
    "kind": "choice",
    "jp": "流れに身を任せる",
-   "en": ""
+   "en": "Go with the flow",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0325.c0",
    "kind": "choice",
    "jp": "議題を提案してみる",
-   "en": ""
+   "en": "Propose a topic",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0325.c1",
    "kind": "choice",
    "jp": "流れに身を任せる",
-   "en": ""
+   "en": "Go with the flow",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0330",
    "speaker": "杉崎鍵",
    "jp": "（……よし、これでいこう！）",
-   "en": ""
+   "en": "(...Okay, let's go with this!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0333",
    "speaker": "杉崎鍵",
    "jp": "会長！　そんなことより[n]緊急に話し合うべき議題があります！",
-   "en": ""
+   "en": "President! Never mind that, there's[n]an urgent topic we need to discuss!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0341",
    "speaker": "桜野くりむ",
    "jp": "へっ？[n]な、なによ……？",
-   "en": ""
+   "en": "Huh?[n]Wh-what is it...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0353",
    "speaker": "杉崎鍵",
    "jp": "（……やっぱりやめよう。[n]　ピンとくるような議題がない）",
-   "en": ""
+   "en": "(...Actually, never mind.[n]I can't think of a good topic.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0356",
    "speaker": "杉崎鍵",
    "jp": "（ここは流れに身を任せるか）",
-   "en": ""
+   "en": "(I'll just go with the flow.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0361",
    "speaker": "杉崎鍵",
    "jp": "（……と思ったけど、ダメだ。[n]　提案できるような議題がないぞ）",
-   "en": ""
+   "en": "(...Or so I thought, but no good.[n]I don't have a topic to propose.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_00:0364",
    "speaker": "杉崎鍵",
    "jp": "（仕方ない、流れに身を任せよう……）",
-   "en": ""
+   "en": "(Oh well, I'll go with the flow...)",
+   "status": "done"
   }
  ]
 }

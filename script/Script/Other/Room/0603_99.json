@@ -5,187 +5,218 @@
    "id": "Other/Room/0603_99:0013",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Okay, time to write the minutes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0022",
    "speaker": "杉崎鍵",
    "jp": "ウェディングドレスを制服にしたいだ[n]なんて、会長も結構、乙女だなぁ。",
-   "en": ""
+   "en": "Wanting wedding dresses for uniforms...[n]The President's quite the maiden[n]at heart.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0025",
    "speaker": "杉崎鍵",
    "jp": "いや、それよりも、[n]これは書くべきなのか。",
-   "en": ""
+   "en": "No, more importantly,[n]should I write this down?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0028",
    "speaker": "杉崎鍵",
    "jp": "それとも、俺の胸の中に[n]しまっておくべきなのか？[n]さて、どうしよう……。",
-   "en": ""
+   "en": "Or should I keep it locked away[n]in my heart?[n]Hmm, what to do...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0031.c0",
    "kind": "choice",
    "jp": "気にせず書く",
-   "en": ""
+   "en": "Write it anyway",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0031.c1",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0031.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0034",
    "speaker": "杉崎鍵",
    "jp": "俺だけの秘密にしておきたかったけど、[n]別にそのまま書いても問題はないか。",
-   "en": ""
+   "en": "I wanted to keep it my own secret,[n]but writing it as is shouldn't[n]be a problem.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0037",
    "speaker": "杉崎鍵",
    "jp": "だって、会長にウェディングドレスを[n]着せるのは、この俺だからな！",
-   "en": ""
+   "en": "After all, I'm the one who'll[n]put the President in a wedding dress!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0045",
    "speaker": "杉崎鍵",
    "jp": "ここは、いかに会長がかわいいことを[n]言っていたかを書かねばいけないな。[n]よし……！",
-   "en": ""
+   "en": "I've got to write just how cute[n]the President was being here.[n]Okay...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0050",
    "speaker": "杉崎鍵",
    "jp": "おっと！　今回の『適当』は、[n]いい加減じゃなくて、[n]適切・正当な方の意味だからな？",
-   "en": ""
+   "en": "Whoa! This time \"whatever\" doesn't[n]mean \"any old way.\" It means \"whatever[n]fits best,\" okay?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0053",
    "speaker": "杉崎鍵",
    "jp": "プレイヤーのみんな、[n]くれぐれも勘違いしないでくれよ！",
-   "en": ""
+   "en": "Players, please don't[n]get the wrong idea!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0061",
    "speaker": "杉崎鍵",
    "jp": "大体、こんな感じでいいな。[n]よし、次。",
-   "en": ""
+   "en": "That about does it.[n]Okay, next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0064",
    "speaker": "杉崎鍵",
    "jp": "囚われたお姫様を解放する勇者よりも、[n]ウェディングドレスを着たお姫様を[n]深夏は、やりたがっていたな。",
-   "en": ""
+   "en": "Rather than the hero rescuing[n]captive princesses, Minatsu wanted to[n]be the princess in the wedding dress.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0067",
    "speaker": "杉崎鍵",
    "jp": "そういうところが、[n]かわいいんだよなぁ。[n]さて、どう書こう。",
-   "en": ""
+   "en": "That's what makes her[n]so cute.[n]Now, how should I write it?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0070.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it is",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0070.c1",
    "kind": "choice",
    "jp": "深夏の名誉のために捏造する",
-   "en": ""
+   "en": "Fudge it for Minatsu's honor",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0070.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0074",
    "speaker": "杉崎鍵",
    "jp": "深夏のかわいさが、強調されるところ[n]だし、書かないわけにはいかないよな。[n]よし、張り切って書くぞ！",
-   "en": ""
+   "en": "It really shows off how cute[n]Minatsu is, so I can't leave it out.[n]Okay, let's write it with gusto!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0081",
    "speaker": "杉崎鍵",
    "jp": "ここは、フォローしておいてやるか。[n]決して俺だけの秘密にしたいとか、[n]そういう理由じゃないからな！",
-   "en": ""
+   "en": "I'll cover for her here.[n]And NOT because I want to keep[n]it my own secret or anything!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0086",
    "speaker": "杉崎鍵",
    "jp": "おっと！　今回の『適当』は、[n]いい加減じゃなくて、[n]適切・正当な方の意味だからな？",
-   "en": ""
+   "en": "Whoa! This time \"whatever\" doesn't[n]mean \"any old way.\" It means \"whatever[n]fits best,\" okay?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0089",
    "speaker": "杉崎鍵",
    "jp": "プレイヤーのみんな、[n]くれぐれも勘違いしないでくれよ！",
-   "en": ""
+   "en": "Players, please don't[n]get the wrong idea!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0097",
    "speaker": "杉崎鍵",
    "jp": "よし、次。",
-   "en": ""
+   "en": "Okay, next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0100",
    "speaker": "杉崎鍵",
    "jp": "そういえば……[n]真冬ちゃんが作った国は[n]アレが国是とされているんだよな……。",
-   "en": ""
+   "en": "Come to think of it...[n]in the country Mafuyu-chan founded,[n]that was the national policy...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0103.c0",
    "kind": "choice",
    "jp": "大武闘大会",
-   "en": ""
+   "en": "Grand Fighting Tournament",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0103.c1",
    "kind": "choice",
    "jp": "ＢＬ",
-   "en": ""
+   "en": "BL",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0103.c2",
    "kind": "choice",
    "jp": "ゲーム",
-   "en": ""
+   "en": "Games",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0106",
    "speaker": "杉崎鍵",
    "jp": "深夏なら喜びそうだよな……。",
-   "en": ""
+   "en": "Minatsu would love that...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0112",
    "speaker": "杉崎鍵",
    "jp": "……俺には地獄だ……。",
-   "en": ""
+   "en": "...It'd be hell for me...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0120",
    "speaker": "杉崎鍵",
    "jp": "一部の人には楽園かもしれない……。[n]いや、これがギャルゲなら……[n]うん、悪くない……！",
-   "en": ""
+   "en": "Might be paradise for some people...[n]No, if it were dating sims...[n]Yeah, not bad at all...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_99:0130",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Time to head to my part-time job.",
+   "status": "done"
   }
  ]
 }

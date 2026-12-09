@@ -5,559 +5,652 @@
    "id": "Other/Week/014:0007",
    "speaker": "杉崎鍵",
    "jp": "（よし。それじゃあ、深夏の執事姿を[n]　見に行ってみますか！）",
-   "en": ""
+   "en": "(Okay. Then let's go check out[n]Minatsu in her butler outfit!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0020",
    "speaker": "杉崎鍵",
    "jp": "（ん？　なんだあの人だかり……。[n]　いや、列ができてるのか……？）",
-   "en": ""
+   "en": "(Hm? What's that crowd...?[n]No, is that a line...?)",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0033",
    "speaker": "中目黒善樹",
    "jp": "あ、杉崎君！",
-   "en": ""
+   "en": "Ah, Sugisaki-kun!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0037",
    "speaker": "杉崎鍵",
    "jp": "よう。あれ？　おまえは確か、午前中は[n]クラスの出し物の担当だったよな？[n]こんなところでなにをしてんだ？",
-   "en": ""
+   "en": "Hey. Huh? Weren't you on duty[n]for our class event this morning?[n]What are you doing out here?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0040",
    "speaker": "中目黒善樹",
    "jp": "もちろん今も仕事中だよ。[n]僕は列の整理係なんだ。",
-   "en": ""
+   "en": "I'm still on the job.[n]I'm in charge of managing the line.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0043",
    "speaker": "杉崎鍵",
    "jp": "列の整理係って……。[n]じゃあ、もしかしてあの列って……。",
-   "en": ""
+   "en": "Managing the line...?[n]So that line over there is...",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0047",
    "speaker": "中目黒善樹",
    "jp": "うん、そうだよ。２年Ｂ組の出し物、[n]『執事喫茶』の入場待ち行列。",
-   "en": ""
+   "en": "Yep, that's right. It's the line[n]for 2-B's \"Butler Cafe.\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0050",
    "speaker": "杉崎鍵",
    "jp": "こ、この行列が！？[n]２年Ｂ組の教室からずーーっと、[n]伸びているのか！？",
-   "en": ""
+   "en": "Th-this line!?[n]It stretches aaall the way[n]from the 2-B classroom!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0053",
    "speaker": "中目黒善樹",
    "jp": "すっごい人気なんだよ！[n]最後尾は２時間待ちなんだから。",
-   "en": ""
+   "en": "It's super popular![n]The end of the line is a two-hour wait.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0056",
    "speaker": "杉崎鍵",
    "jp": "２時間！？[n]遊園地のアトラクション並だな！！",
-   "en": ""
+   "en": "Two hours!?[n]That's like a theme park ride!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0059",
    "speaker": "杉崎鍵",
    "jp": "これほど執事喫茶が盛況とは……。[n]俺は絶対、メイド喫茶じゃなきゃ[n]ウケないと思っていたのにな……。",
-   "en": ""
+   "en": "I can't believe the butler cafe's[n]such a hit... I was sure only a maid[n]cafe would go over well...",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0063",
    "speaker": "中目黒善樹",
    "jp": "杉崎君だけは最後まで、[n]執事喫茶に反対してたね。",
-   "en": ""
+   "en": "You were the only one against the[n]butler cafe right to the end, Sugisaki-kun.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0066",
    "speaker": "杉崎鍵",
    "jp": "『反対してたね』じゃねーよ。[n]おまえは執事喫茶で満足か？[n]メイド喫茶に未練はないのか！？",
-   "en": ""
+   "en": "Don't \"you were against it\" me.[n]Are you happy with a butler cafe?[n]Don't you miss the maid cafe at all!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0069",
    "speaker": "中目黒善樹",
    "jp": "うん、元々あまり興味ないし。",
-   "en": ""
+   "en": "Nope, I was never that into it.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0072",
    "speaker": "杉崎鍵",
    "jp": "な、なんですと！？[n]おまえ、それでいいのか！？[n]人生損してないか！？",
-   "en": ""
+   "en": "Wh-what did you say!?[n]Are you okay with that!?[n]Aren't you missing out on life!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0076",
    "speaker": "中目黒善樹",
    "jp": "今のところ、杉崎君と出会えたことで、[n]これまでの僕の人生で損した分は[n]取り戻したと思ってるよ？",
-   "en": ""
+   "en": "Meeting you, Sugisaki-kun, made up for[n]everything I'd missed out on in life[n]so far, I think?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0079",
    "speaker": "杉崎鍵",
    "jp": "……どうしておまえの中での[n]俺の好感度はそんなに高いんだ……。",
-   "en": ""
+   "en": "...Why is my affection rating[n]so high with you...?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0083",
    "speaker": "中目黒善樹",
    "jp": "普通だと思うんだけどな……。",
-   "en": ""
+   "en": "It seems normal to me, though...",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0086",
    "speaker": "杉崎鍵",
    "jp": "よし、仕方ない。[n]ここは俺がおまえにメイド喫茶の[n]すばらしさをトコトン教えてやろう！！",
-   "en": ""
+   "en": "Fine, I've got no choice.[n]I'll teach you every last thing about[n]how wonderful maid cafes are!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0089",
    "speaker": "中目黒善樹",
    "jp": "それはいいけど……。",
-   "en": ""
+   "en": "That's fine, but...",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0092",
    "speaker": "中目黒善樹",
    "jp": "メイド喫茶ってそんなにいい？[n]クラスの出し物を決めるときに、[n]女子が言ってたじゃない？",
-   "en": ""
+   "en": "Are maid cafes really that great?[n]When the class picked its event,[n]didn't the girls say...",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0095",
    "speaker": "中目黒善樹",
    "jp": "『メイド喫茶をやりたいって意見は、[n]　男子生徒の下心が見え見えで、[n]　嫌だ！！』って。",
-   "en": ""
+   "en": "\"Wanting a maid cafe is just the boys'[n]ulterior motives showing, and we[n]hate it!!\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0099",
    "speaker": "中目黒善樹",
    "jp": "嫌がる女子にメイドを強要するのは、[n]僕はどうかと思うけど……。",
-   "en": ""
+   "en": "I don't think it's right to force[n]the girls to be maids when they[n]don't want to...",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0102",
    "speaker": "杉崎鍵",
    "jp": "中目黒、おまえはいいやつだ。[n]女子の気持ちを汲んでやるのは、[n]すごくいいことだと思う。",
-   "en": ""
+   "en": "Nakameguro, you're a good guy.[n]Being considerate of the girls'[n]feelings is a really good thing.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0105",
    "speaker": "杉崎鍵",
    "jp": "だが、しかし！！[n]男子の本音もおまえは汲むべきだ！！",
-   "en": ""
+   "en": "But! However!![n]You should consider the boys' true[n]feelings, too!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0109",
    "speaker": "中目黒善樹",
    "jp": "男子の本音？",
-   "en": ""
+   "en": "The boys' true feelings?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0112",
    "speaker": "杉崎鍵",
    "jp": "いいか、[n]メイド喫茶には下心なんてない。[n]あるのは、男の甲斐性だ！",
-   "en": ""
+   "en": "Listen.[n]There are no ulterior motives in a maid[n]cafe. Only a man's generosity!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0115",
    "speaker": "中目黒善樹",
    "jp": "……はい？",
-   "en": ""
+   "en": "...Come again?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0118",
    "speaker": "杉崎鍵",
    "jp": "いいか？　メイド喫茶を、[n]メイド喫茶たらしめるもの、[n]それはなんだ！？",
-   "en": ""
+   "en": "Listen. What is it that makes[n]a maid cafe a maid cafe!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0121",
    "speaker": "中目黒善樹",
    "jp": "え？　えーっと……、メイドさん？",
-   "en": ""
+   "en": "Huh? Um... the maids?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0124",
    "speaker": "杉崎鍵",
    "jp": "そうだ！　だが学園祭のメイド喫茶に[n]本当のメイドさんが用意できると[n]思うか！？",
-   "en": ""
+   "en": "Correct! But do you think a school[n]festival maid cafe can get[n]real, actual maids!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0127",
    "speaker": "中目黒善樹",
    "jp": "無理だろうね。",
-   "en": ""
+   "en": "Probably not.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0130",
    "speaker": "杉崎鍵",
    "jp": "そうだ、無理なんだ。[n]メイドの道は一日にしてならず！[n]メイドは簡単になれるものではない！",
-   "en": ""
+   "en": "Exactly, it can't. The way of the maid[n]was not built in a day! Becoming a maid[n]is not something done lightly!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0133",
    "speaker": "杉崎鍵",
    "jp": "そして、そのことを俺たち生徒だって[n]十分に理解している！",
-   "en": ""
+   "en": "And we students understand[n]that full well!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0136",
    "speaker": "杉崎鍵",
    "jp": "だがそれでも！[n]俺たちはメイド喫茶をやりたいんだ！",
-   "en": ""
+   "en": "But even so![n]We want to run a maid cafe!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0140",
    "speaker": "中目黒善樹",
    "jp": "どうしてなの、杉崎君！？",
-   "en": ""
+   "en": "But why, Sugisaki-kun!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0143",
    "speaker": "杉崎鍵",
    "jp": "その答えはただひとつ！！[n]女子生徒にメイド服を着せたいんだ！",
-   "en": ""
+   "en": "There is only one answer!![n]We want to put the girls in maid outfits!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0147",
    "speaker": "中目黒善樹",
    "jp": "意味がわからないよ！！",
-   "en": ""
+   "en": "That makes no sense!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0150",
    "speaker": "杉崎鍵",
    "jp": "ここまで言ってわからないとは！[n]ならば、あえて問おう！",
-   "en": ""
+   "en": "You still don't get it after all that![n]Then I'll dare to ask you!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0153",
    "speaker": "杉崎鍵",
    "jp": "中目黒！　おまえは、[n]メイド服を着た乙女を見て、どう思う！",
-   "en": ""
+   "en": "Nakameguro! What do you think when you[n]see a maiden in a maid outfit!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0157",
    "speaker": "中目黒善樹",
    "jp": "普通にかわいいなって、思うよ。",
-   "en": ""
+   "en": "I just think she looks cute.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0160",
    "speaker": "杉崎鍵",
    "jp": "そうだろう！？[n]メイド服を着た乙女はかわいいんだ！",
-   "en": ""
+   "en": "Right!?[n]A maiden in a maid outfit is cute!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0163",
    "speaker": "杉崎鍵",
    "jp": "メイド服の適度なフリフリ感、[n]適切な清潔感と質素感！　それはまさに[n]乙女の魅力を十分に引きだしてくれる！",
-   "en": ""
+   "en": "The maid outfit's measured frilliness,[n]its proper cleanliness and modesty! They[n]draw out a maiden's charms perfectly!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0166",
    "speaker": "杉崎鍵",
    "jp": "世の中の女性が『美』を求めるように！[n]男だって『女性の美』が見たい！",
-   "en": ""
+   "en": "Just as the world's women seek beauty,[n]men want to see \"the beauty of women\"!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0169",
    "speaker": "杉崎鍵",
    "jp": "たとえ自分の財布が泣いたとしても、[n]女がキレイになる手助けをしたい！[n]それが男の甲斐性なんだっっ！！！",
-   "en": ""
+   "en": "Even if my wallet weeps, I want[n]to help women become beautiful![n]That is a man's generosity!!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0173",
    "speaker": "中目黒善樹",
    "jp": "す、すごいね……。[n]もはや高校生男子とは思えない、[n]達観のしかただよ！！",
-   "en": ""
+   "en": "Th-that's amazing...[n]That's an enlightenment way beyond[n]any high school boy's!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0176",
    "speaker": "杉崎鍵",
    "jp": "そんなわけだから、[n]メイド喫茶に男の下心がないことは、[n]わかってもらえたか？",
-   "en": ""
+   "en": "So there you go. Do you understand[n]now that there are no ulterior[n]motives in a maid cafe?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0179",
    "speaker": "中目黒善樹",
    "jp": "う、うん……。[n]なんとなくわかった気がするよ。",
-   "en": ""
+   "en": "Y-yeah...[n]I think I kind of get it.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0182",
    "speaker": "杉崎鍵",
    "jp": "よし！！[n]それじゃあ、俺は列に並ぶから。",
-   "en": ""
+   "en": "Great!![n]Now, I'm getting in line.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0186",
    "speaker": "中目黒善樹",
    "jp": "えぇ！？　並ぶの！？[n]だってこの列は執事喫茶の列だよ？",
-   "en": ""
+   "en": "Whaa!? You're getting in line!?[n]But this is the line for the butler cafe!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0189",
    "speaker": "杉崎鍵",
    "jp": "そうだが、なにか？",
-   "en": ""
+   "en": "So? What of it?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0192",
    "speaker": "中目黒善樹",
    "jp": "なにかって！[n]あんなにメイド喫茶について語ったのに[n]執事喫茶の列に並ぶなんて！！",
-   "en": ""
+   "en": "\"What of it\"?! After all that talk[n]about maid cafes, you're lining up[n]for the butler cafe!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0195",
    "speaker": "杉崎鍵",
    "jp": "そう、執事喫茶だ。だが、しかぁあし！[n]深夏の執事姿はこの目に焼け付けておく[n]価値がある！！",
-   "en": ""
+   "en": "Yes, it's a butler cafe. Buuut!![n]Minatsu in a butler outfit is worth[n]burning into my eyes!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0198",
    "speaker": "杉崎鍵",
    "jp": "美少女はいかなる姿をしていても、[n]美少女だからな！！[n]見逃しはできないのだよ！！",
-   "en": ""
+   "en": "A beautiful girl is a beautiful girl,[n]whatever she's wearing!![n]I can't miss this!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0202",
    "speaker": "中目黒善樹",
    "jp": "杉崎君らしいや。",
-   "en": ""
+   "en": "That's so like you, Sugisaki-kun.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0206.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0206",
    "speaker": "椎名深夏",
    "jp": "おーい、善樹。[n]行列整理の助っ人にきたぞ。",
-   "en": ""
+   "en": "Heeey, Zenki.[n]I came to help with the line.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0210",
    "speaker": "杉崎鍵",
    "jp": "こ、この声は！！",
-   "en": ""
+   "en": "Th-that voice!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0223",
    "speaker": "杉崎鍵",
    "jp": "グッジョーーーーーーブ！！",
-   "en": ""
+   "en": "GOOOOOOD JOOOOB!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0227",
    "speaker": "椎名深夏",
    "jp": "おわっ！[n]なんだよ、鍵。突然叫ぶなよな。",
-   "en": ""
+   "en": "Whoa![n]What the heck, Ken? Don't just yell.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0231",
    "speaker": "杉崎鍵",
    "jp": "深夏、かわいいぞ。[n]これは予想以上のかわいさだ！",
-   "en": ""
+   "en": "Minatsu, you look cute.[n]Way cuter than I expected!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0235",
    "speaker": "椎名深夏",
    "jp": "な、なんだよ急に……。",
-   "en": ""
+   "en": "Wh-what's with you all of a sudden...?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0239",
    "speaker": "杉崎鍵",
    "jp": "かわいいものをかわいいと言って、[n]なにが悪い。",
-   "en": ""
+   "en": "What's wrong with calling[n]something cute cute?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0242",
    "speaker": "椎名深夏",
    "jp": "だ、だからって。[n]……急にそんなこと言われたら……。",
-   "en": ""
+   "en": "B-but still.[n]...If you say that out of nowhere...",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0245",
    "speaker": "杉崎鍵",
    "jp": "これは深夏の給仕が楽しみだ！[n]もはや、この長蛇の列も気にならない！[n]俺は気合いで２時間並んでみせるぜ！",
-   "en": ""
+   "en": "Now I can't wait for Minatsu to serve me![n]This huge line doesn't bother me at all![n]I'll power through two hours of it!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0248",
    "speaker": "椎名深夏",
    "jp": "なんだよ、おまえもこの列に並ぶのか？[n]鍵、もうひとつのほうにしないか。",
-   "en": ""
+   "en": "What, you're getting in this line too?[n]Ken, why not take the other one?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0251",
    "speaker": "杉崎鍵",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0254",
    "speaker": "椎名深夏",
    "jp": "あたし専用に、もうひとつ列を[n]作っていいってことになってな。",
-   "en": ""
+   "en": "They said I could have[n]a second line just for me.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0257",
    "speaker": "椎名深夏",
    "jp": "そっちなら、ガラガラに空いてるから、[n]列に並ばなくていいぞ。",
-   "en": ""
+   "en": "That one's totally empty,[n]so you won't have to wait.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0260",
    "speaker": "杉崎鍵",
    "jp": "え、そうなのか！？[n]じゃあ、そっちにする！",
-   "en": ""
+   "en": "Huh, seriously!?[n]Then I'll take that one!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0263",
    "speaker": "杉崎鍵",
    "jp": "……ん？[n]でも、もうひとつのほうってなんだ？",
-   "en": ""
+   "en": "...Hm?[n]But what's this \"other one\"?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0266",
    "speaker": "椎名深夏",
    "jp": "そんなの、[n]アレに決まってるじゃねーか！",
-   "en": ""
+   "en": "Come on,[n]it's obviously THAT!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0269",
    "speaker": "杉崎鍵",
    "jp": "なんだよ、アレって。",
-   "en": ""
+   "en": "What do you mean, \"that\"?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0272",
    "speaker": "椎名深夏",
    "jp": "執事喫茶なんだから、アレといったら、[n]アレに決まってるだろ。",
-   "en": ""
+   "en": "It's a butler cafe, so when you say[n]\"that,\" it's obviously THAT.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0275",
    "speaker": "杉崎鍵",
    "jp": "は？[n]深夏、ちょっと待ってくれ。[n]なんの話をしてるんだ？",
-   "en": ""
+   "en": "Huh?[n]Minatsu, hold on a sec.[n]What are you talking about?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0278",
    "speaker": "椎名深夏",
    "jp": "だから、執事喫茶のお約束の話だよ。",
-   "en": ""
+   "en": "I'm saying, the butler cafe classic.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0281",
    "speaker": "杉崎鍵",
    "jp": "執事喫茶のお約束？",
-   "en": ""
+   "en": "The butler cafe classic?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0284",
    "speaker": "椎名深夏",
    "jp": "そう。バトルだ。",
-   "en": ""
+   "en": "Yeah. Battle.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0287",
    "speaker": "鍵＆善樹",
    "jp": "バトル？",
-   "en": ""
+   "en": "Battle?",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0290",
    "speaker": "椎名深夏",
    "jp": "執事を英語に訳すと、バトラー。[n]『バトルする人』って意味だ。",
-   "en": ""
+   "en": "\"Butler\" is basically \"battler.\"[n]It means \"someone who battles.\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0293",
    "speaker": "椎名深夏",
    "jp": "つまり、執事喫茶といえば、[n]バトルがお約束なんだ。",
-   "en": ""
+   "en": "So when you say butler cafe,[n]battles are a classic.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0296",
    "speaker": "杉崎鍵",
    "jp": "いやいやいやいや！！[n]それ、間違ってるぞ！！",
-   "en": ""
+   "en": "No no no no!![n]That's wrong!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0299",
    "speaker": "椎名深夏",
    "jp": "今まで、喫茶部門の給仕ばかりで、[n]体がなまってきたんだよ。そろそろ、[n]執事部門をはじめてもいいだろ！",
-   "en": ""
+   "en": "All I've done so far is serve in the cafe[n]division, and I'm getting rusty. Time[n]to open the butler division already!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0302",
    "speaker": "杉崎鍵",
    "jp": "勝手に喫茶部門と執事部門にわけるな！[n]わけるな、危険！！[n]聞いて、深夏！！",
-   "en": ""
+   "en": "Don't go splitting it into cafe and[n]butler divisions! Do not separate![n]Hazardous!! Listen to me, Minatsu!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0305",
    "speaker": "椎名深夏",
    "jp": "鍵はお客様なんだろ？[n]さっそくバトラーの相手になってくれ。",
-   "en": ""
+   "en": "Ken, you're a customer, right?[n]Then be the battler's opponent.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0308",
    "speaker": "杉崎鍵",
    "jp": "ええ！？　なんでそうなるんだ！？[n]俺も喫茶部門を全力で希望する！！",
-   "en": ""
+   "en": "Whaa!? How did it come to this!?[n]I'd like the cafe division, please,[n]with all my heart!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0312",
    "speaker": "椎名深夏",
    "jp": "さっきもうひとつの列にするって、[n]言ったじゃないか。[n]遠慮するなって。",
-   "en": ""
+   "en": "You just said you'd take the[n]other line, didn't you?[n]Don't be shy.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0316",
    "speaker": "杉崎鍵",
    "jp": "遠慮じゃねぇぇ！！[n]つか、中目黒、深夏を止めてくれ！",
-   "en": ""
+   "en": "I'm not being shyyy!![n]Hey, Nakameguro, stop Minatsu!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0319",
    "speaker": "中目黒善樹",
    "jp": "無理。",
-   "en": ""
+   "en": "Can't.",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0322",
    "speaker": "杉崎鍵",
    "jp": "ええ！？　そんな、おい！！",
-   "en": ""
+   "en": "Whaa!? Come on, hey!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0325",
    "speaker": "椎名深夏",
    "jp": "いくぜぇぇぇぇぇぇぇぇぇぇ！！",
-   "en": ""
+   "en": "HERE I COOOOOOOOOOME!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0328",
    "speaker": "杉崎鍵",
    "jp": "ヒィィィィィィィ！！",
-   "en": ""
+   "en": "EEEEEEEEEEK!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/014:0338",
    "speaker": "杉崎鍵",
    "jp": "ぐはぁぁぁぁぁぁぁぁぁぁ…………。",
-   "en": ""
+   "en": "GWAAAAAAAAAAH..........",
+   "status": "done"
   }
  ]
 }

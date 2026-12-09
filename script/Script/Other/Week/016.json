@@ -5,241 +5,281 @@
    "id": "Other/Week/016:0007",
    "speaker": "杉崎鍵",
    "jp": "（ハーレム的学園祭を過ごすためには、[n]　まずはターゲットを選ばないとな）",
-   "en": ""
+   "en": "(If I want a harem-style school festival,[n]I need to pick a target first.)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0010",
    "speaker": "杉崎鍵",
    "jp": "（さて……どうするかな）",
-   "en": ""
+   "en": "(Now... what to do.)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0014.c0",
    "kind": "choice",
    "jp": "やっぱり会長と一緒に回るか",
-   "en": ""
+   "en": "Stick with the President after all",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0014.c1",
    "kind": "choice",
    "jp": "知弦さんの格好が気になるな",
-   "en": ""
+   "en": "Gotta see Chizuru-san's outfit",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0014.c2",
    "kind": "choice",
    "jp": "次へ",
-   "en": ""
+   "en": "Next",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0016.c0",
    "kind": "choice",
    "jp": "深夏の執事喫茶は外せない",
-   "en": ""
+   "en": "Can't miss Minatsu's butler cafe",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0016.c1",
    "kind": "choice",
    "jp": "真冬ちゃんとお化け屋敷だな",
-   "en": ""
+   "en": "Haunted house with Mafuyu-chan",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0016.c2",
    "kind": "choice",
    "jp": "前へ",
-   "en": ""
+   "en": "Back",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0018",
    "speaker": "杉崎鍵",
    "jp": "（あの人を一人で歩かせるのも[n]　どことなく危なっかしいしな）",
-   "en": ""
+   "en": "(Letting her wander around alone[n]feels kind of risky, too.)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0021",
    "speaker": "杉崎鍵",
    "jp": "（よし、まずは会長を探してみるか！）",
-   "en": ""
+   "en": "(Okay, first I'll look for the President!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0026",
    "speaker": "杉崎鍵",
    "jp": "（知弦さん、『衣装が凝ってる』って[n]　言ってたからな）",
-   "en": ""
+   "en": "(Chizuru-san did say \"the costumes[n]are elaborate.\")",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0029",
    "speaker": "杉崎鍵",
    "jp": "（これは見に行かないとダメだろ）",
-   "en": ""
+   "en": "(I'd be a fool not to go see.)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0032",
    "speaker": "杉崎鍵",
    "jp": "（でも、知弦さんのクラスの出し物って[n]　『人生相談』だったよな？）",
-   "en": ""
+   "en": "(But wasn't Chizuru-san's class doing[n]\"life advice\"?)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0035",
    "speaker": "杉崎鍵",
    "jp": "（凝ってる衣装って……？）",
-   "en": ""
+   "en": "(Elaborate costumes...?)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0040",
    "speaker": "杉崎鍵",
    "jp": "（我がクラスの執事喫茶に[n]　行ってみようか。[n]　今なら深夏も接客中のはず……）",
-   "en": ""
+   "en": "(Let's check out our class's[n]butler cafe. Minatsu should be[n]serving customers right now...)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0043",
    "speaker": "杉崎鍵",
    "jp": "（しかし男装というのは……[n]　いや、それはそれで[n]　見逃すわけにはいかん）",
-   "en": ""
+   "en": "(Though a girl dressed as a guy...[n]no, that's a sight in its own right.[n]I can't miss it.)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0048",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃんの行きたい理由はともかく[n]　お化け屋敷は学園祭の基本）",
-   "en": ""
+   "en": "(Whatever Mafuyu-chan's reasons, a[n]haunted house is a school festival staple.)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0051",
    "speaker": "杉崎鍵",
    "jp": "（そして、頼れる男をアピールする[n]　絶好のチャンス！！）",
-   "en": ""
+   "en": "(And the perfect chance to show off[n]what a dependable guy I am!!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0054",
    "speaker": "杉崎鍵",
    "jp": "（待ってて、真冬ちゃん。[n]　頼れる男、杉崎鍵が今行くよ！！）",
-   "en": ""
+   "en": "(Wait for me, Mafuyu-chan.[n]Dependable Ken Sugisaki is on his way!!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0059",
    "speaker": "杉崎鍵",
    "jp": "（よし、行くか！）",
-   "en": ""
+   "en": "(Okay, let's go!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0064",
    "speaker": "杉崎鍵",
    "jp": "[c:14][c:07]（あ、あれ……？）",
-   "en": ""
+   "en": "[c:14][c:07](Wh-what...?)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0070",
    "speaker": "杉崎鍵",
    "jp": "[c:14][c:06]（なんだ……世界が……回る……？）",
-   "en": ""
+   "en": "[c:14][c:06](What's... the world... spinning...?)",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0077.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0077",
    "speaker": "中目黒善樹",
    "jp": "杉崎君！！",
-   "en": ""
+   "en": "Sugisaki-kun!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0081",
    "speaker": "杉崎鍵",
    "jp": "え？　ああ、中目黒……。",
-   "en": ""
+   "en": "Huh? Oh, Nakameguro...",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0091",
    "speaker": "中目黒善樹",
    "jp": "杉崎君、大丈夫！？[n]目の下にすごいクマが出来てるよ！！",
-   "en": ""
+   "en": "Sugisaki-kun, are you okay!?[n]You've got huge bags under your eyes!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0094",
    "speaker": "杉崎鍵",
    "jp": "クマ……？[n]そういや、執事喫茶の準備で[n]連日徹夜だったからな……。",
-   "en": ""
+   "en": "Bags...?[n]Come to think of it, I pulled all-nighters[n]for days prepping the butler cafe...",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0097",
    "speaker": "杉崎鍵",
    "jp": "おっと！",
-   "en": ""
+   "en": "Whoops!",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0103",
    "speaker": "中目黒善樹",
    "jp": "す、杉崎君！！[n]そんなにふらついていちゃ、危ないよ！",
-   "en": ""
+   "en": "S-Sugisaki-kun!![n]It's dangerous to stagger around like that!",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0106",
    "speaker": "中目黒善樹",
    "jp": "少し休んだほうがいいんじゃない？[n]すごく辛そうだよ。",
-   "en": ""
+   "en": "Shouldn't you rest a little?[n]You look like you're really struggling.",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0109",
    "speaker": "杉崎鍵",
    "jp": "平気だよ、これぐらい。[n]大丈夫、大丈夫……。",
-   "en": ""
+   "en": "I'm fine, this is nothing.[n]I'm okay, I'm okay...",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0112",
    "speaker": "杉崎鍵",
    "jp": "[c:14][c:05]ぜ、ぜんぜんだい、じょう。ぶ……。",
-   "en": ""
+   "en": "[c:14][c:05]T-totally o... kay...",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0122",
    "speaker": "中目黒善樹",
    "jp": "杉崎君！？　杉崎君！！",
-   "en": ""
+   "en": "Sugisaki-kun!? Sugisaki-kun!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0126",
    "speaker": "杉崎鍵",
    "jp": "………………ぁ……。",
-   "en": ""
+   "en": "..................ah...",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0129",
    "speaker": "中目黒善樹",
    "jp": "え、なに？　聞こえないよ、杉崎君！",
-   "en": ""
+   "en": "Huh, what? I can't hear you, Sugisaki-kun!",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0132",
    "speaker": "杉崎鍵",
    "jp": "……………………ぐーー……。",
-   "en": ""
+   "en": "......................zzzz...",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0136",
    "speaker": "中目黒善樹",
    "jp": "あ、寝てる。",
-   "en": ""
+   "en": "Oh, he's asleep.",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0149",
    "speaker": "",
    "jp": "次に俺が目を覚ましたのは、[n]学園祭の片付けが始まる時刻だった。",
-   "en": ""
+   "en": "The next time I woke up, the school[n]festival cleanup was already starting.",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0152",
    "speaker": "",
    "jp": "こうして、[n]俺の一生に一度の高校二年生の学園祭は[n]幕を閉じた。",
-   "en": ""
+   "en": "And so, my once-in-a-lifetime[n]second-year school festival[n]came to a close.",
+   "status": "done"
   },
   {
    "id": "Other/Week/016:0155",
    "speaker": "",
    "jp": "ちくしょーーーー！！！",
-   "en": ""
+   "en": "DAMMIIIIIT!!!",
+   "status": "done"
   }
  ]
 }

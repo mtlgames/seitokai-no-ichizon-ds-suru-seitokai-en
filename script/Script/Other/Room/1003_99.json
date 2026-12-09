@@ -5,223 +5,260 @@
    "id": "Other/Room/1003_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。[n]今日はなにがあったっけ……。",
-   "en": ""
+   "en": "Okay, gotta write the minutes.[n]What happened today...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0023",
    "speaker": "杉崎鍵",
    "jp": "口にクリームをつけているなんて、[n]子どもじゃないんだから、会長……。",
-   "en": ""
+   "en": "Cream all over your mouth, like[n]a little kid, President...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0026",
    "speaker": "杉崎鍵",
    "jp": "でも、そういうとこも魅力の一部……。[n]はっ……。いかんいかん。[n]議事録を書かねば！",
-   "en": ""
+   "en": "But that's part of her charm...[n]Ah... No, no.[n]I have to write the minutes!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0029",
    "speaker": "杉崎鍵",
    "jp": "さて、どう書こうかな。",
-   "en": ""
+   "en": "Now, how should I write this?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0032.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0032.c1",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0032.c2",
    "kind": "choice",
    "jp": "更にかわいく改変",
-   "en": ""
+   "en": "Make her even cuter",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0034",
    "speaker": "杉崎鍵",
    "jp": "事実を書いておくことに、[n]間違いはない！",
-   "en": ""
+   "en": "You can't go wrong[n]writing down the facts!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0039",
    "speaker": "杉崎鍵",
    "jp": "たまには適当でもいいよな。",
-   "en": ""
+   "en": "Winging it now and then is fine.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0046",
    "speaker": "杉崎鍵",
    "jp": "口にクリームをつけた会長が、[n]いかにかわいいか、書く必要があるな。",
-   "en": ""
+   "en": "I need to write about how cute[n]the President was with cream[n]on her mouth.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0049",
    "speaker": "杉崎鍵",
    "jp": "これは後世に[n]語り継がれるべきである物語である。[n]あれ？　なんか一気に壮大に……。",
-   "en": ""
+   "en": "This is a tale that must be passed[n]down to future generations.[n]Huh? That got epic real fast...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0057",
    "speaker": "杉崎鍵",
    "jp": "これくらいでいいかな。[n]さて、次はっと……。",
-   "en": ""
+   "en": "That should do it.[n]Now, next up...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0060",
    "speaker": "杉崎鍵",
    "jp": "会長のクラスの調理実習、[n]今回のテーマは……。",
-   "en": ""
+   "en": "The theme of the President's[n]class's cooking practical was...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0063.c0",
    "kind": "choice",
    "jp": "朝食",
-   "en": ""
+   "en": "Breakfast",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0063.c1",
    "kind": "choice",
    "jp": "お弁当",
-   "en": ""
+   "en": "Bento",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0063.c2",
    "kind": "choice",
    "jp": "愛妻弁当",
-   "en": ""
+   "en": "Loving-wife bento",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0069",
    "speaker": "杉崎鍵",
    "jp": "アレが朝食で出てきたら[n]一日終わりだよな……。",
-   "en": ""
+   "en": "If that showed up at breakfast,[n]my whole day would be over...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0076",
    "speaker": "杉崎鍵",
    "jp": "……まぁ、どんな味でも、[n]絶対に食べるけどな。",
-   "en": ""
+   "en": "...Well, whatever it tastes like,[n]I'm definitely eating it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0087",
    "speaker": "杉崎鍵",
    "jp": "そんなぁ、四人分なんて[n]食べられないよっ！",
-   "en": ""
+   "en": "Oh no, I can't eat four[n]girls' worth of lunch!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0095",
    "speaker": "杉崎鍵",
    "jp": "さて、次は……。",
-   "en": ""
+   "en": "Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0098",
    "speaker": "杉崎鍵",
    "jp": "知弦さんは、煮物に[n]５００％濃縮ハバネロを[n]仕込んでたんだよな……。",
-   "en": ""
+   "en": "Chizuru-san slipped 500%[n]concentrated habanero[n]into the stew...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0101",
    "speaker": "杉崎鍵",
    "jp": "どっから仕入れてきたんだ？[n]いや、考えるのはよそう。[n]さて、この一件、どう書こうか……。",
-   "en": ""
+   "en": "Where did she even get it?[n]No, let's not think about it.[n]Now, how do I write this one...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0104.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0104.c1",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0104.c2",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Smooth it over",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0108",
    "speaker": "杉崎鍵",
    "jp": "これは、警告の意味も含めて、[n]書いておくべきだな。よし……。",
-   "en": ""
+   "en": "I should write this down,[n]as a warning if nothing else. Okay...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0113",
    "speaker": "杉崎鍵",
    "jp": "これくらいだったら、[n]適当に書いても問題ないよな。",
-   "en": ""
+   "en": "Something like this,[n]I can just wing it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0120",
    "speaker": "杉崎鍵",
    "jp": "『女の子のかわいいいたずら』[n]という方向で、フォローしておくか。",
-   "en": ""
+   "en": "I'll smooth it over as[n]\"a cute girlish prank.\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0128",
    "speaker": "杉崎鍵",
    "jp": "大体書いたな。[n]あぁ、あとはあれを書いておくか。",
-   "en": ""
+   "en": "That's mostly done.[n]Ah, and I should write that down too.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0131",
    "speaker": "杉崎鍵",
    "jp": "会長が、あそこまで壊滅的に[n]料理が下手だったなんて……。[n]どう書いたらいいんだ、これ……。",
-   "en": ""
+   "en": "Who knew the President's cooking[n]was that catastrophically bad...[n]How am I supposed to write this...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0134.c0",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0134.c1",
    "kind": "choice",
    "jp": "仕方ないのでフォローする",
-   "en": ""
+   "en": "Smooth it over, I guess",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0134.c2",
    "kind": "choice",
    "jp": "事実を書く",
-   "en": ""
+   "en": "Write the facts",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0136",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "Winging it once in a while[n]won't hurt anybody.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0143",
    "speaker": "杉崎鍵",
    "jp": "味はどうであれ、会長が一生懸命作った[n]料理ってことを、強調しておこう。",
-   "en": ""
+   "en": "Whatever it tasted like, I'll stress[n]that the President worked hard on it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0150",
    "speaker": "杉崎鍵",
    "jp": "……会長、すいません……。",
-   "en": ""
+   "en": "...Sorry, President...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1003_99:0160",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Time to head to my part-time job.",
+   "status": "done"
   }
  ]
 }

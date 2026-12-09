@@ -5,331 +5,386 @@
    "id": "Other/Week/010:0008",
    "speaker": "杉崎鍵",
    "jp": "（いや、ちょっと待て）",
-   "en": ""
+   "en": "(No, wait a sec.)",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0011",
    "speaker": "杉崎鍵",
    "jp": "（行動起こすと言っても、今は夏休み。[n]　生徒会室みたく、みんなが揃っている[n]　わけじゃない）",
-   "en": ""
+   "en": "(Making a move is all well and good, but[n]it's summer break. We're not all together[n]like in the student council room.)",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0014",
    "speaker": "杉崎鍵",
    "jp": "（つまり、行動を起こすとなると誰か[n]　一人に的を絞らなくちゃいけない）",
-   "en": ""
+   "en": "(Which means if I'm making a move,[n]I have to narrow it down to one girl.)",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0017",
    "speaker": "杉崎鍵",
    "jp": "（ロリピュアな会長）",
-   "en": ""
+   "en": "(The loli-pure President)",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0020",
    "speaker": "杉崎鍵",
    "jp": "（クールビューティーな知弦さん）",
-   "en": ""
+   "en": "(The cool beauty, Chizuru-san)",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0023",
    "speaker": "杉崎鍵",
    "jp": "（元気印ボーイッシュな深夏）",
-   "en": ""
+   "en": "(The peppy tomboy, Minatsu)",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0026",
    "speaker": "杉崎鍵",
    "jp": "（小動物系キューティーな真冬ちゃん）",
-   "en": ""
+   "en": "(Mafuyu-chan, cute as a little critter)",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0029",
    "speaker": "杉崎鍵",
    "jp": "（無理だ！！　俺の中では誰もが一番！[n]　的を絞るなんて、そんな破廉恥な行為[n]　できるわけがない！！！）",
-   "en": ""
+   "en": "(Impossible!! In my heart, they're all[n]number one! Narrowing it down? I could[n]never do something so shameless!!!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0032",
    "speaker": "杉崎鍵",
    "jp": "あ～～、どーすれば～～。",
-   "en": ""
+   "en": "Ahhh~ What do I dooo~?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0036",
    "speaker": "杉崎鍵",
    "jp": "ん？　誰だ……？",
-   "en": ""
+   "en": "Hm? Who's this...?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0041",
    "speaker": "杉崎鍵",
    "jp": "もしもし？",
-   "en": ""
+   "en": "Hello?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0044.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0044",
    "speaker": "中目黒善樹",
    "jp": "も、もしもし、杉崎君？",
-   "en": ""
+   "en": "H-hello, Sugisaki-kun?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0047",
    "speaker": "杉崎鍵",
    "jp": "ああ、中目黒か。[n]どうしたんだ？",
-   "en": ""
+   "en": "Oh, Nakameguro.[n]What's up?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0051",
    "speaker": "中目黒善樹",
    "jp": "あの、今日って暇……？[n]もしよかったら、その……、[n]夏祭りに一緒に行かない？",
-   "en": ""
+   "en": "Um, are you free today...?[n]If you want, um...[n]would you go to the summer festival?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0055",
    "speaker": "杉崎鍵",
    "jp": "夏祭り？[n]お、おまえと俺で？",
-   "en": ""
+   "en": "The summer festival?[n]Y-you and me?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0058",
    "speaker": "中目黒善樹",
    "jp": "え、う、ううんっ。[n]あの、２年Ｂ組の人たちも一緒なんだ。[n]あの……嫌じゃなければ……。",
-   "en": ""
+   "en": "Oh, n-no, no![n]Um, some people from 2-B are coming too.[n]Um... if you don't mind...",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0061",
    "speaker": "杉崎鍵",
    "jp": "別に嫌じゃないぞ。[n]ただ……。",
-   "en": ""
+   "en": "I don't mind.[n]It's just...",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0064",
    "speaker": "中目黒善樹",
    "jp": "ただ？",
-   "en": ""
+   "en": "Just?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0067",
    "speaker": "杉崎鍵",
    "jp": "ただ、おまえと一緒にいるところを[n]見られたら……。",
-   "en": ""
+   "en": "Just, if somebody saw me[n]hanging out with you...",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0070",
    "speaker": "中目黒善樹",
    "jp": "見られたら？",
-   "en": ""
+   "en": "If somebody saw?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0073",
    "speaker": "杉崎鍵",
    "jp": "ちょっとだけ大変なことを妄想する子が[n]いるなーとか思っただけだ。",
-   "en": ""
+   "en": "I was just thinking a certain girl might[n]daydream something a little dangerous.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0076",
    "speaker": "中目黒善樹",
    "jp": "大変なことを妄想？[n]杉崎君、なにを言っているのか、[n]わからないよ？",
-   "en": ""
+   "en": "Daydream something dangerous?[n]Sugisaki-kun, I don't understand[n]what you're saying...",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0079",
    "speaker": "杉崎鍵",
    "jp": "遺言だよ。",
-   "en": ""
+   "en": "These are my last words.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0083",
    "speaker": "中目黒善樹",
    "jp": "えぇ！？[n]遺言なの、杉崎君！！？",
-   "en": ""
+   "en": "Whaa!?[n]Your last words, Sugisaki-kun!!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0087",
    "speaker": "杉崎鍵",
    "jp": "いや、違う、嘘だ。[n]元ネタを知らないなら、[n]知らないままのおまえでいてくれ。",
-   "en": ""
+   "en": "No, wait, I'm kidding.[n]If you don't get the reference,[n]please stay that way.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0090",
    "speaker": "中目黒善樹",
    "jp": "そ、そうなの？[n]じゃあ、待ち合わせは学校なんだけど、[n]大丈夫かな？",
-   "en": ""
+   "en": "R-really?[n]So, we're meeting up at school.[n]Is that okay?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0093",
    "speaker": "杉崎鍵",
    "jp": "いいとも！！",
-   "en": ""
+   "en": "You bet!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0096",
    "speaker": "中目黒善樹",
    "jp": "よかった！！　それじゃ、[n]１６時に校門前で待ってるね。",
-   "en": ""
+   "en": "Great!! Then I'll wait for you[n]at the school gate at 4 PM.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0099",
    "speaker": "杉崎鍵",
    "jp": "おう。わかった。[n]じゃあ、またあとでな。",
-   "en": ""
+   "en": "Yeah, got it.[n]See you later, then.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0104",
    "speaker": "杉崎鍵",
    "jp": "クラスメイトと夏祭りか……。[n]ま、それもたまにはいいよな。",
-   "en": ""
+   "en": "A summer festival with classmates, huh...[n]Well, it's nice once in a while.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0108",
    "speaker": "杉崎鍵",
    "jp": "願わくば、真冬ちゃんに目撃されません[n]ように……。",
-   "en": ""
+   "en": "Please, oh please, don't let[n]Mafuyu-chan see us...",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0119",
    "speaker": "杉崎鍵",
    "jp": "予定より早くついちまったな。[n]あれ、あそこに立っているのは……。",
-   "en": ""
+   "en": "I got here earlier than planned.[n]Huh, the one standing over there is...",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0129",
    "speaker": "中目黒善樹",
    "jp": "杉崎君！　来るの、早いんだね。",
-   "en": ""
+   "en": "Sugisaki-kun! You're early.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0132",
    "speaker": "杉崎鍵",
    "jp": "それはおまえのほうだろ。[n]約束の時間までまだ十分以上あるぞ。",
-   "en": ""
+   "en": "Look who's talking. There's still[n]over ten minutes until we meet.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0137",
    "speaker": "中目黒善樹",
    "jp": "それは……その……嬉しくて、[n]早く来ちゃったんだ。",
-   "en": ""
+   "en": "Well... um... I was so happy,[n]I came early.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0141",
    "speaker": "杉崎鍵",
    "jp": "嬉しい？",
-   "en": ""
+   "en": "Happy?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0145",
    "speaker": "中目黒善樹",
    "jp": "うん。前の学校では……こんなふうに[n]友達とお祭りに行くなんて……、[n]なかったから。",
-   "en": ""
+   "en": "Yeah. At my old school... going to[n]a festival with friends like this...[n]never happened.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0149",
    "speaker": "中目黒善樹",
    "jp": "だから、すごく嬉しいんだ。",
-   "en": ""
+   "en": "So I'm really happy.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0152",
    "speaker": "杉崎鍵",
    "jp": "中目黒……。",
-   "en": ""
+   "en": "Nakameguro...",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0156",
    "speaker": "中目黒善樹",
    "jp": "あ、ごめんっ、[n]なんかしんみりしちゃったよね。[n]ボク、空気が読めなくてっ。",
-   "en": ""
+   "en": "Ah, sorry,[n]I made it all gloomy, didn't I?[n]I'm no good at reading the room.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0159",
    "speaker": "杉崎鍵",
    "jp": "中目黒、夏休みは長いんだぞ。",
-   "en": ""
+   "en": "Nakameguro, summer break is long.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0162",
    "speaker": "中目黒善樹",
    "jp": "え？　うん、そうだね……？",
-   "en": ""
+   "en": "Huh? Yeah, it is...?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0165",
    "speaker": "杉崎鍵",
    "jp": "夏祭りぐらいで嬉しがってるようじゃ[n]夏休みが終わるまで、体力持たないぞ。",
-   "en": ""
+   "en": "If a festival's enough to make you this[n]happy, you won't last till summer's over.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0168",
    "speaker": "中目黒善樹",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0171",
    "speaker": "杉崎鍵",
    "jp": "よし、明日は海にでも行くか！[n]んで、明後日は肝試しだな！",
-   "en": ""
+   "en": "Alright, tomorrow we hit the beach![n]And the day after, a test of courage!",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0174",
    "speaker": "杉崎鍵",
    "jp": "遊びつくすぞ、中目黒！",
-   "en": ""
+   "en": "We're squeezing out every drop[n]of fun, Nakameguro!",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0178",
    "speaker": "中目黒善樹",
    "jp": "杉崎君……！！[n]うん、遊びつくそう！！",
-   "en": ""
+   "en": "Sugisaki-kun...!![n]Yeah, every last drop!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0186",
    "speaker": "杉崎鍵",
    "jp": "お、祭りが始まったみたいだな。[n]中目黒、俺たちだけでも先に行って[n]遊んでようぜ。",
-   "en": ""
+   "en": "Oh, looks like the festival's started.[n]Nakameguro, let's go on ahead[n]and have some fun.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0190",
    "speaker": "中目黒善樹",
    "jp": "え？　でも、他の人たちと待ち合わせ[n]しなくても、いいの？",
-   "en": ""
+   "en": "Huh? But is it okay not to wait[n]for the others?",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0193",
    "speaker": "杉崎鍵",
    "jp": "携帯電話で連絡を取り合えばいいって。[n]行こうぜ！",
-   "en": ""
+   "en": "We can just keep in touch by phone.[n]Let's go!",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0197",
    "speaker": "中目黒善樹",
    "jp": "うん！！",
-   "en": ""
+   "en": "Yeah!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0211",
    "speaker": "",
    "jp": "こうして俺の夏休みは[n]中目黒一色になった。",
-   "en": ""
+   "en": "And so my summer break became[n]all Nakameguro, all the time.",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0214",
    "speaker": "",
    "jp": "中目黒はいいヤツだ。[n]後悔はしていない。[n]そう……。",
-   "en": ""
+   "en": "Nakameguro's a good guy.[n]I have no regrets.[n]None...",
+   "status": "done"
   },
   {
    "id": "Other/Week/010:0217",
    "speaker": "",
    "jp": "真冬ちゃんに目撃されたこと以外は。",
-   "en": ""
+   "en": "Except for getting spotted by Mafuyu-chan.",
+   "status": "done"
   }
  ]
 }

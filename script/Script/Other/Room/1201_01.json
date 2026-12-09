@@ -5,151 +5,176 @@
    "id": "Other/Room/1201_01:0010",
    "speaker": "杉崎鍵",
    "jp": "……で。",
-   "en": ""
+   "en": "...So.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0019",
    "speaker": "杉崎鍵",
    "jp": "なんにもしないまま[n]そろそろ下校時刻ですが。",
-   "en": ""
+   "en": "We've done absolutely nothing,[n]and it's almost time to go home.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0028",
    "speaker": "桜野くりむ",
    "jp": "えー。[n]外寒いから出たくなぁい、[n]帰りたくなぁい。",
-   "en": ""
+   "en": "Awww.[n]It's cold out, I don't wanna leave,[n]I don't wanna go hoome.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0032",
    "speaker": "杉崎鍵",
    "jp": "おっと、そのセリフ[n]もう少し色っぽく！",
-   "en": ""
+   "en": "Ooh, say that line again,[n]a little sexier!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0036",
    "speaker": "桜野くりむ",
    "jp": "やだ。",
-   "en": ""
+   "en": "No.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0039",
    "speaker": "杉崎鍵",
    "jp": "瞬殺！　……いいでしょう。[n]次は俺の家で言わせてみせる！",
-   "en": ""
+   "en": "Instantly shot down! ...Very well.[n]Next time I'll make you say it[n]at my place!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0043",
    "speaker": "紅葉知弦",
    "jp": "キー君、そんなの私が許すと思う？",
-   "en": ""
+   "en": "Key-kun, do you think I'd allow that?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0046",
    "speaker": "杉崎鍵",
    "jp": "もちろん、[n]知弦さんにも言わせてみせます！",
-   "en": ""
+   "en": "Of course, I'll make you[n]say it too, Chizuru-san!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0050",
    "speaker": "桜野くりむ",
    "jp": "杉崎、いい加減にしなさい！[n]そういうイケナイことは許しません！",
-   "en": ""
+   "en": "Sugisaki, that's enough![n]I won't allow any naughty stuff[n]like that!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0053",
    "speaker": "杉崎鍵",
    "jp": "……おや？[n]会長はイケナイことがなんなのか[n]ご存じのようですね。",
-   "en": ""
+   "en": "...Oh?[n]So the President knows what[n]\"naughty stuff\" means.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0058",
    "speaker": "桜野くりむ",
    "jp": "なっ、なっ、なな……。",
-   "en": ""
+   "en": "Wh-wh-wh-wha...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0062",
    "speaker": "杉崎鍵",
    "jp": "さぁおっしゃってみてください。[n]イケナイこととはなんぞや？",
-   "en": ""
+   "en": "Go on, tell us.[n]What exactly is this[n]\"naughty stuff\"?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0075",
    "speaker": "杉崎鍵",
    "jp": "み、深夏……手加減しようぜ。[n]……カハッ！",
-   "en": ""
+   "en": "M-Minatsu... go easy on me.[n]...Kahak!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0080",
    "speaker": "椎名深夏",
    "jp": "顔が婦女子の敵にしか[n]見えなかったもんでな。[n]つい本気になっちまった。",
-   "en": ""
+   "en": "Your face looked like the enemy of[n]all fujoshi--all womankind, I mean.[n]I went all out without thinkin'.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0090",
    "speaker": "椎名真冬",
    "jp": "腐女子？",
-   "en": ""
+   "en": "Fujoshi? The BL kind?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0095",
    "speaker": "椎名深夏",
    "jp": "腐ってるほうじゃないからな。",
-   "en": ""
+   "en": "Not the rotten kind.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0100",
    "speaker": "椎名真冬",
    "jp": "さすがお姉ちゃん！[n]ツッコミが早いです！",
-   "en": ""
+   "en": "That's Sis for you![n]Such a quick comeback!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0111",
    "speaker": "桜野くりむ",
    "jp": "……ふぅ。[n]やっと落ち着いたわ。[n]深夏、ありがとね。",
-   "en": ""
+   "en": "...Phew.[n]I've finally calmed down.[n]Thanks, Minatsu.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0116",
    "speaker": "桜野くりむ",
    "jp": "……で、杉崎！",
-   "en": ""
+   "en": "...Now, Sugisaki!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0120",
    "speaker": "桜野くりむ",
    "jp": "あんまりヘンなことばかり[n]口走っているようじゃ、[n]サンタさん来てくれないわよ？",
-   "en": ""
+   "en": "If you keep blurting out[n]weird stuff like that,[n]Santa won't come, you know?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0123",
    "speaker": "桜野くりむ",
    "jp": "審判の日は近いんだから、[n]少しはいい子にしてなさいよね。",
-   "en": ""
+   "en": "Judgment Day is near, so[n]try being a good boy for once.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0126",
    "speaker": "杉崎鍵",
    "jp": "……審判の日？",
-   "en": ""
+   "en": "...Judgment Day?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0131",
    "speaker": "桜野くりむ",
    "jp": "そうよ。クリスマスの日は、[n]いい子かどうかの判定が下される[n]とっても重要な日なんだからね！",
-   "en": ""
+   "en": "That's right. Christmas is a super[n]important day, when the verdict[n]on who's been good is handed down!",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0135",
    "speaker": "杉崎鍵",
    "jp": "（うわー、つっこみづれぇー。[n]　マジで信じてるのか？[n]　会長ならありうるからなぁ……）",
-   "en": ""
+   "en": "(Wow, that's hard to retort to.[n]Does she seriously believe it?[n]With the President, it's possible...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/1201_01:0138",
    "speaker": "杉崎鍵",
    "jp": "（そして会長だからこそ[n]　信じ続けてほしい気も……[n]　ん？　この感じ……いけるっ！）",
-   "en": ""
+   "en": "(And precisely because she's the[n]President, part of me wants her to[n]keep believing... Hm? This vibe... yes!)",
+   "status": "done"
   }
  ]
 }

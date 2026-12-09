@@ -5,169 +5,197 @@
    "id": "Other/Week/030:0040",
    "speaker": "桜野くりむ",
    "jp": "よーし、[n]じゃあいったん集合してー！",
-   "en": ""
+   "en": "All right,[n]everybody gather round for a sec!",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0057",
    "speaker": "桜野くりむ",
    "jp": "えー、みなさん！[n]今日は本当におつかれさまでした！",
-   "en": ""
+   "en": "Ahem, everyone![n]Thank you so much for your hard work today!",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0062",
    "speaker": "桜野くりむ",
    "jp": "中庭のもみの木のバラシは明日なので、[n]今日はこれで終了です。",
-   "en": ""
+   "en": "We'll take down the fir tree in the[n]courtyard tomorrow, so that's it for today.",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0067",
    "speaker": "桜野くりむ",
    "jp": "とてもいい[n]パーティーだったと思います！[n]スタッフのみなさんのおかげです！",
-   "en": ""
+   "en": "I think it was[n]a really great party![n]It's all thanks to you staff!",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0072",
    "speaker": "桜野くりむ",
    "jp": "本当にありがとうございました！[n]以上、解散！",
-   "en": ""
+   "en": "Thank you all so much![n]That's all, dismissed!",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0077",
    "speaker": "杉崎鍵",
    "jp": "おつかれさまでした。",
-   "en": ""
+   "en": "Good work today.",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0082",
    "speaker": "桜野くりむ",
    "jp": "あ、うん、杉崎もおつかれー。[n]そういえばあんた、途中しばらく[n]消えてなかった？",
-   "en": ""
+   "en": "Oh, yeah, good work, Sugisaki.[n]Come to think of it, didn't you[n]disappear for a while partway?",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0085",
    "speaker": "杉崎鍵",
    "jp": "えっ、ええ……。",
-   "en": ""
+   "en": "Uh, y-yeah...",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0090",
    "speaker": "桜野くりむ",
    "jp": "まぁ、べつに大した支障は[n]なかったけどね。",
-   "en": ""
+   "en": "Well, it didn't cause[n]any real trouble, though.",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0095",
    "speaker": "桜野くりむ",
    "jp": "あ、ケーキのとりおき、ありがとね。[n]全部美味しかったよ。",
-   "en": ""
+   "en": "Oh, thanks for saving me cake.[n]It was all yummy.",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0098",
    "speaker": "杉崎鍵",
    "jp": "そうですか、それはよかった。",
-   "en": ""
+   "en": "I see. I'm glad.",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0103",
    "speaker": "桜野くりむ",
    "jp": "……なによ、なんか元気ないわね。",
-   "en": ""
+   "en": "...What? You seem kinda down.",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0106",
    "speaker": "杉崎鍵",
    "jp": "いえ、そんなことは。",
-   "en": ""
+   "en": "No, not at all.",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0111",
    "speaker": "桜野くりむ",
    "jp": "……そう？[n]あっ知弦ー、待ってー！[n]いっしょに帰ろー！",
-   "en": ""
+   "en": "...Really?[n]Oh, Chizuru~, wait up![n]Let's go home together!",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0120",
    "speaker": "杉崎鍵",
    "jp": "あ……。",
-   "en": ""
+   "en": "Ah...",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0123",
    "speaker": "杉崎鍵",
    "jp": "（なんか、みんな帰っちゃうし……[n]　打ち上げとかもナシ？[n]　……さ、寂しすぎる！）",
-   "en": ""
+   "en": "(Everyone's just going home...[n]No after-party or anything?[n]...Th-That's way too lonely!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0134",
    "speaker": "真儀瑠紗鳥",
    "jp": "杉崎、なにをボンヤリしてる？[n]カギ閉めるから早く出てくれ。",
-   "en": ""
+   "en": "Sugisaki, what are you spacing out for?[n]I'm locking up, so get out already.",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0137",
    "speaker": "杉崎鍵",
    "jp": "あ、はい……。",
-   "en": ""
+   "en": "Ah, yes...",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0142",
    "speaker": "真儀瑠紗鳥",
    "jp": "じゃあな、気をつけて帰れよ。",
-   "en": ""
+   "en": "See ya. Get home safe.",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0145",
    "speaker": "杉崎鍵",
    "jp": "えっ？　先生の絡みもナシ？",
-   "en": ""
+   "en": "Huh? No scene with you either, Sensei?",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0150",
    "speaker": "真儀瑠紗鳥",
    "jp": "なんだ、絡んで欲しいのか？[n]こんな日におまえらの相手してる[n]女の愚痴がそんなに聞きたいか？",
-   "en": ""
+   "en": "What, you want one?[n]You that eager to hear a woman bitch[n]about babysitting you lot on a night like this?",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0153",
    "speaker": "杉崎鍵",
    "jp": "いえ、結構です！",
-   "en": ""
+   "en": "No, I'm good!",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0158",
    "speaker": "真儀瑠紗鳥",
    "jp": "……ほら、さっさと帰れ。",
-   "en": ""
+   "en": "...Go on, get home already.",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0165",
    "speaker": "杉崎鍵",
    "jp": "…………えっ？　本当にそれだけ？",
-   "en": ""
+   "en": "..........Huh? Really, that's it?",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0174",
    "speaker": "杉崎鍵",
    "jp": "…………あ、消された。",
-   "en": ""
+   "en": "..........Ah, the lights went off.",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0177",
    "speaker": "杉崎鍵",
    "jp": "ええと……マジでおしまい？",
-   "en": ""
+   "en": "Um... is this seriously the end?",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0180",
    "speaker": "杉崎鍵",
    "jp": "…………。",
-   "en": ""
+   "en": ".......",
+   "status": "done"
   },
   {
    "id": "Other/Week/030:0183",
    "speaker": "杉崎鍵",
    "jp": "俺のハーレムはーーーー！！？？",
-   "en": ""
+   "en": "Whaaat about my harem!!??",
+   "status": "done"
   }
  ]
 }

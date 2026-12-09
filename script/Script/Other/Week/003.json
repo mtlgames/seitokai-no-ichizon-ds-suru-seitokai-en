@@ -5,541 +5,631 @@
    "id": "Other/Week/003:0020",
    "speaker": "椎名深夏",
    "jp": "はい、こちら作戦本部……[n]そうか、速やかに排除してくれ。[n]……ああ、よろしく頼む。",
-   "en": ""
+   "en": "Yeah, this is HQ...[n]Got it. Take 'em out, fast.[n]...Yeah, counting on you.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0023",
    "speaker": "杉崎鍵",
    "jp": "どうした？",
-   "en": ""
+   "en": "What's up?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0040",
    "speaker": "椎名深夏",
    "jp": "守からだ。[n]敵の諜報部隊がこの近くを[n]ウロウロしてたらしい。",
-   "en": ""
+   "en": "That was Mamoru.[n]Looks like enemy spies were[n]sneaking around nearby.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0043",
    "speaker": "杉崎鍵",
    "jp": "……なんというか、[n]敵さんもずいぶん本格的だな。",
-   "en": ""
+   "en": "...Man, the other side's[n]really going all out, huh.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0048",
    "speaker": "椎名深夏",
    "jp": "まったくだ。[n]こんなに本気の体育祭なんて[n]初めてだぞ。",
-   "en": ""
+   "en": "No kidding.[n]Never seen a sports festival[n]this serious before.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0052",
    "speaker": "杉崎鍵",
    "jp": "午前中の競技を終えて五分五分、[n]午後もここまで接戦とくれば、[n]あちらも必死さ。",
-   "en": ""
+   "en": "The morning ended dead even, and the[n]afternoon's this close too, so of course[n]they're desperate.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0056",
    "speaker": "椎名深夏",
    "jp": "てことは……[n]最後の騎馬戦で勝負がつくな。",
-   "en": ""
+   "en": "Which means...[n]it all comes down to the final[n]cavalry battle.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0059",
    "speaker": "杉崎鍵",
    "jp": "だな……[n]真冬ちゃんの方は、どう？",
-   "en": ""
+   "en": "Yeah...[n]Mafuyu-chan, how's your end?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0066",
    "speaker": "椎名真冬",
    "jp": "……やっぱりです。[n]侵入の形跡があります。",
-   "en": ""
+   "en": "...Just as Mafuyu thought.[n]There are signs of an intrusion.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0070",
    "speaker": "杉崎鍵",
    "jp": "なっ……マジかよ！",
-   "en": ""
+   "en": "Wha... seriously!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0074",
    "speaker": "椎名深夏",
    "jp": "……どういうことだ？",
-   "en": ""
+   "en": "...What's going on?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0077",
    "speaker": "杉崎鍵",
    "jp": "ウチのチームで使っていた[n]連絡用のネットの掲示板が、[n]どうもクラッキングされてたらしい。",
-   "en": ""
+   "en": "Looks like the online message board[n]our team's been using to keep in touch[n]got cracked.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0080",
    "speaker": "椎名深夏",
    "jp": "クラッキング？",
-   "en": ""
+   "en": "Cracked?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0083",
    "speaker": "杉崎鍵",
    "jp": "ハッキングと言った方が[n]わかりやすいか？[n]正式には違うんだけど。",
-   "en": ""
+   "en": "Would \"hacked\" make more sense?[n]Technically it's not the same,[n]though.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0087",
    "speaker": "椎名深夏",
    "jp": "ああ、なるほど……[n]やっぱりそんなことになってたのか。[n]どうもおかしいと思ってたんだ。",
-   "en": ""
+   "en": "Ah, I get it...[n]So that's what was going on.[n]I knew something was off.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0090",
    "speaker": "椎名深夏",
    "jp": "さっきの棒倒しだって、[n]事前にこちらの陣形や戦術が[n]全部読まれてるみたいだったんだ。",
-   "en": ""
+   "en": "In the pole-toppling earlier, too,[n]it was like they'd read our formation[n]and tactics ahead of time.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0093",
    "speaker": "杉崎鍵",
    "jp": "ニセ情報のメールまで[n]チームメイトになりすまして[n]一斉送信されてたし。",
-   "en": ""
+   "en": "Somebody even mass-mailed fake info[n]to everyone, posing as our teammates.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0098",
    "speaker": "椎名深夏",
    "jp": "かく乱か……[n]誰がこんなことを……。",
-   "en": ""
+   "en": "Sowing confusion, huh...[n]Who'd pull something like this...",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0103",
    "speaker": "椎名真冬",
    "jp": "あっ、またです！",
-   "en": ""
+   "en": "Ah, again!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0109",
    "speaker": "椎名真冬",
    "jp": "……すごい。[n]次々に突破されて……ああっ！",
-   "en": ""
+   "en": "...Amazing.[n]They're breaking through one after[n]another... aah!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0114",
    "speaker": "杉崎鍵",
    "jp": "ど、どうした？",
-   "en": ""
+   "en": "Wh-what's wrong?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0120",
    "speaker": "椎名真冬",
    "jp": "やだ、どんどん入ってくるぅ。[n]止まりませぇん！",
-   "en": ""
+   "en": "No, it keeps coming in deeper~.[n]Mafuyu can't stop iiit!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0125",
    "speaker": "杉崎鍵",
    "jp": "（クッ……字面だけ見れば[n]　けっこうエロいのに！[n]　そんなこと言ってる場合じゃない！）",
-   "en": ""
+   "en": "(Ngh... out of context, that sounds[n]pretty erotic! But this is[n]no time for that!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0129",
    "speaker": "椎名真冬",
    "jp": "まずいです！　我がチームの[n]騎馬戦の演習データに[n]アクセスしようとしてます！",
-   "en": ""
+   "en": "This is bad! They're trying to get[n]into our team's cavalry battle[n]drill data!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0132",
    "speaker": "杉崎鍵",
    "jp": "マズい、そこだけは守って！",
-   "en": ""
+   "en": "Not good! Protect that at all costs!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0138",
    "speaker": "椎名真冬",
    "jp": "情報障壁展開……ダメ、破られた！[n]次……ッ！　ダメェ、速過ぎるぅ！",
-   "en": ""
+   "en": "Deploying info barrier... no, it's down![n]Next...! Nooo, they're too faaast!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0143",
    "speaker": "椎名深夏",
    "jp": "なぁ鍵、大変なことになってるのは[n]わかるんだが、[n]あたしにはサッパリなんだ。",
-   "en": ""
+   "en": "Hey, Ken, I get that this is[n]some serious trouble, but[n]I don't have a clue.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0147",
    "speaker": "椎名深夏",
    "jp": "これ、どういうことになってんだ？",
-   "en": ""
+   "en": "What the heck's going on here?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0150",
    "speaker": "杉崎鍵",
    "jp": "ああ、うん。実は俺も、高校生に[n]やれることか？　とかやりすぎだろ？[n]とか、ちょっと思ってる。",
-   "en": ""
+   "en": "Ah, yeah. Honestly, part of me's thinking[n]\"can high schoolers even do this?\" and[n]\"isn't this overkill?\" too.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0154",
    "speaker": "椎名深夏",
    "jp": "……まぁそこは[n]『生徒会の一存』だから。",
-   "en": ""
+   "en": "...Well, this IS[n]\"The Student Council's Discretion.\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0157",
    "speaker": "杉崎鍵",
    "jp": "ともあれ、とんでもないレベルの[n]クラッカーが現在攻撃中だ。",
-   "en": ""
+   "en": "Anyway, a cracker of insane skill[n]is attacking us right now.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0162",
    "speaker": "椎名深夏",
    "jp": "なんだよそれ、ウチの学校には[n]凄腕のシステムエンジニアでも[n]いるのかよ？",
-   "en": ""
+   "en": "The heck? Does our school have[n]some ace systems engineer[n]or something?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0175",
    "speaker": "椎名真冬",
    "jp": "真冬、一人だけ心当たりがあります。",
-   "en": ""
+   "en": "Mafuyu can think of just one person.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0178",
    "speaker": "杉崎鍵",
    "jp": "……知弦さん、か。",
-   "en": ""
+   "en": "...Chizuru-san, huh.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0182",
    "speaker": "椎名深夏",
    "jp": "ああ……やりかねんな、あの人なら。",
-   "en": ""
+   "en": "Yeah... she'd totally do it.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0193",
    "speaker": "宇宙巡",
    "jp": "ハァ、ハァ……[n]どうなの、そっちの様子は？",
-   "en": ""
+   "en": "Huff, huff...[n]How's it looking on your end?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0205",
    "speaker": "杉崎鍵",
    "jp": "押されてる、状況は良くない。",
-   "en": ""
+   "en": "We're being pushed back. It's not good.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0209",
    "speaker": "椎名深夏",
    "jp": "諜報員は？",
-   "en": ""
+   "en": "And the spies?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0213",
    "speaker": "宇宙巡",
    "jp": "そっちは問題ないわ。[n]守がテレパシーで脅してやったら[n]あっさり退散したみたいよ。",
-   "en": ""
+   "en": "No problem there.[n]Mamoru threatened them telepathically,[n]and they ran off just like that.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0216",
    "speaker": "杉崎鍵",
    "jp": "おお、初めて役に立ったな、[n]守の超能力！",
-   "en": ""
+   "en": "Whoa, Mamoru's psychic powers[n]actually helped for once!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0221",
    "speaker": "宇宙巡",
    "jp": "まあ、この私の弟ですもの。[n]それぐらいはできないとね。",
-   "en": ""
+   "en": "Well, he IS my little brother.[n]He should at least manage that.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0225",
    "speaker": "杉崎鍵",
    "jp": "しかしサイバーテロに加えて、[n]サイキックウォーとは……まったく、[n]どんだけ非常識なんだよ、この学校は！",
-   "en": ""
+   "en": "Cyberterrorism AND psychic warfare...[n]Seriously, how far off the rails[n]is this school!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0229",
    "speaker": "椎名深夏",
    "jp": "おまえは常識の範囲内で[n]非常識だけどな。",
-   "en": ""
+   "en": "Says the guy who's off the rails[n]within reason.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0244",
    "speaker": "椎名真冬",
    "jp": "ああっ、ダメです、入られちゃう！[n]時間の問題です！",
-   "en": ""
+   "en": "Aah, no, they're getting in![n]It's only a matter of time!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0250",
    "speaker": "椎名深夏",
    "jp": "……現時刻をもって[n]真冬のノートＰＣを破棄、[n]物理的に破壊する！",
-   "en": ""
+   "en": "...As of now, Mafuyu's laptop[n]is to be scrapped--[n]physically destroyed!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0254",
    "speaker": "椎名真冬",
    "jp": "ちょ、お姉ちゃん！[n]真冬の壊してもダメだよぅ！",
-   "en": ""
+   "en": "W-wait, Big Sis![n]Breaking Mafuyu's won't help!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0257",
    "speaker": "杉崎鍵",
    "jp": "深夏、壊すなら[n]学校のサーバーだ。",
-   "en": ""
+   "en": "Minatsu, if you're gonna break[n]something, it's the school server.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0262",
    "speaker": "椎名深夏",
    "jp": "鯖？",
-   "en": ""
+   "en": "Server? Like, a waiter?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0266",
    "speaker": "杉崎鍵",
    "jp": "それがボケかネットスラングか[n]判断迷うなぁ！",
-   "en": ""
+   "en": "I can't tell if that's a gag[n]or if you really don't know!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0270",
    "speaker": "椎名深夏",
    "jp": "冗談だ。電算室のヤツだな。[n]よし、行こう！",
-   "en": ""
+   "en": "Kidding. The thing in the computer[n]room, right? Okay, let's go!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0276",
    "speaker": "杉崎鍵",
    "jp": "ちょ、おい、深夏！？[n]待てよ！！",
-   "en": ""
+   "en": "H-hey, Minatsu!?[n]Wait up!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0288",
    "speaker": "杉崎鍵",
    "jp": "……これだ、このマシンだ。",
-   "en": ""
+   "en": "...This is it. This machine.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0303",
    "speaker": "椎名真冬",
    "jp": "お姉ちゃん、[n]本当に壊すつもりなの？",
-   "en": ""
+   "en": "Big Sis,[n]are you really going to break it?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0308",
    "speaker": "椎名深夏",
    "jp": "今更なにを言ってるんだ？[n]先に仕掛けてきたのは向こうだぞ。",
-   "en": ""
+   "en": "What're you saying now?[n]They started it.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0311",
    "speaker": "杉崎鍵",
    "jp": "やらなきゃやられるんだ。[n]真冬ちゃん、これは正義の鉄拳だよ！！",
-   "en": ""
+   "en": "It's us or them.[n]Mafuyu-chan, this is the iron fist[n]of justice!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0316",
    "speaker": "椎名深夏",
    "jp": "よし……二人とも下がってろ。[n]あたしのコブシで[n]ひと思いにやってやるっ！",
-   "en": ""
+   "en": "Okay... you two stand back.[n]I'll finish it in one blow[n]with my fist!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0320",
    "speaker": "椎名真冬",
    "jp": "でも……そこまでやらなくても……。",
-   "en": ""
+   "en": "But... you don't have to[n]go that far...",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0323",
    "speaker": "椎名深夏",
    "jp": "真冬、慈悲の心は捨てろ！！[n]今更ためらう必要はない！！",
-   "en": ""
+   "en": "Mafuyu, cast aside your mercy!![n]There's no time to hesitate!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0329",
    "speaker": "椎名真冬",
    "jp": "でも……ＬＡＮケーブルを抜けば[n]アクセスできなくなるんじゃ……？[n]それに電源落とせば、それだけで……。",
-   "en": ""
+   "en": "But... if you just unplug the LAN cable,[n]they can't get in, right...? And just[n]turning off the power would...",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0333",
    "speaker": "深夏＆健",
    "jp": "……あ。",
-   "en": ""
+   "en": "...Oh.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0357",
    "speaker": "椎名深夏",
    "jp": "真冬がいなきゃ、今ごろ[n]ボコボコにしてたな、あのマシン。",
-   "en": ""
+   "en": "If not for Mafuyu, I'd have pounded[n]that machine to scrap by now.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0360",
    "speaker": "杉崎鍵",
    "jp": "ああ、まったくだ。[n]さすが真冬ちゃん、俺の嫁。",
-   "en": ""
+   "en": "Yeah, no kidding.[n]That's Mafuyu-chan, my waifu.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0364",
    "speaker": "椎名真冬",
    "jp": "違います。",
-   "en": ""
+   "en": "Mafuyu is not.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0368",
    "speaker": "杉崎鍵",
    "jp": "即答ですかっ！！",
-   "en": ""
+   "en": "Not even a pause!?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0372",
    "speaker": "椎名深夏",
    "jp": "ともあれ、これで競技が終わるまでは[n]時間が稼げるな。[n]ひとまず情報は守られたし。",
-   "en": ""
+   "en": "Anyway, that buys us time until[n]the events are over.[n]At least our info's safe for now.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0375",
    "speaker": "椎名深夏",
    "jp": "あとは真冬のＰＣと、[n]あたしらのアタマだけが頼りだ。",
-   "en": ""
+   "en": "Now all we've got is Mafuyu's PC[n]and our own heads.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0379",
    "speaker": "椎名真冬",
    "jp": "……お姉ちゃん、そろそろ時間だよ。",
-   "en": ""
+   "en": "...Big Sis, it's almost time.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0382",
    "speaker": "杉崎鍵",
    "jp": "よし……。[n]行こうか、『大将』。",
-   "en": ""
+   "en": "All right...[n]Let's go, \"General.\"",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0387",
    "speaker": "椎名深夏",
    "jp": "ああ。[n]おまえもよろしく頼むぜ。",
-   "en": ""
+   "en": "Yeah.[n]I'm counting on you too.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0391",
    "speaker": "杉崎鍵",
    "jp": "ああ、任せろ！",
-   "en": ""
+   "en": "Yeah, leave it to me!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0405",
    "speaker": "椎名深夏",
    "jp": "勇敢なる選手諸君……。",
-   "en": ""
+   "en": "My brave competitors...",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0417",
    "speaker": "椎名深夏",
    "jp": "午前に行われた棒倒しは[n]卑劣なる敵の諜報行為により[n]健闘むなしく惨敗だった。",
-   "en": ""
+   "en": "This morning's pole-toppling ended in[n]a crushing defeat, our valiant efforts[n]undone by the enemy's vile espionage.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0420",
    "speaker": "椎名深夏",
    "jp": "散っていった仲間の屈辱は[n]我々の手でこそ晴らされる！",
-   "en": ""
+   "en": "The humiliation of our fallen[n]comrades shall be avenged[n]by our own hands!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0423",
    "speaker": "杉崎鍵",
    "jp": "（あ、深夏のヤツ、[n]　漫画からパクってやがる！）",
-   "en": ""
+   "en": "(Hey, Minatsu's ripping that[n]off from a manga!)",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0426",
    "speaker": "椎名深夏",
    "jp": "昼過ぎから学校のサーバーが攻撃を受け[n]作戦が敵に漏れた可能性はあるが、[n]しかし恐れることはない。",
-   "en": ""
+   "en": "Since noon the school server has been[n]under attack, and our plans may have[n]leaked, but there is nothing to fear.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0429",
    "speaker": "椎名深夏",
    "jp": "我がチームの[n]総合優勝もかかったこの一戦！[n]復讐するは我らにあり！！",
-   "en": ""
+   "en": "This battle decides our team's[n]overall victory![n]Vengeance is ours!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0434",
    "speaker": "椎名深夏",
    "jp": "目標、敵参謀紅葉知弦、[n]並びに大将、桜野くりむ！！",
-   "en": ""
+   "en": "Targets: enemy strategist Chizuru Akaba,[n]and their general, Kurimu Sakurano!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0438",
    "speaker": "椎名深夏",
    "jp": "全騎、突撃！[n]あたしに続けぇーーー！！",
-   "en": ""
+   "en": "All riders, charge![n]Follow meeeee!!",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0444",
    "speaker": "",
    "jp": "やがて、深夏を先頭に[n]次々と敵騎馬を討ち取った俺たちは、[n]辛くも激戦を制し……。",
-   "en": ""
+   "en": "Then, with Minatsu in the lead, we took[n]down enemy riders one after another and[n]narrowly won the fierce battle...",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0454",
    "speaker": "",
    "jp": "そして同時に、[n]体育祭総合優勝を果たした。",
-   "en": ""
+   "en": "and at the same time, we won[n]the sports festival overall.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0471",
    "speaker": "紅葉知弦",
    "jp": "負けたわ……完敗。[n]気持ちいいくらいにね。",
-   "en": ""
+   "en": "We lost... A total defeat.[n]So total, it almost feels good.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0475",
    "speaker": "杉崎鍵",
    "jp": "らしくないですね。",
-   "en": ""
+   "en": "That's not like you.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0479",
    "speaker": "紅葉知弦",
    "jp": "そう？　私、けっこう潔いのよ。[n]それに……ウン、[n]全力で手は尽くしたもの。",
-   "en": ""
+   "en": "Isn't it? I'm actually quite a good[n]loser. Besides... yes, I did[n]everything I could.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0484",
    "speaker": "椎名真冬",
    "jp": "真冬はあのままだったら[n]きっと負けてました。",
-   "en": ""
+   "en": "If things had gone on like that,[n]Mafuyu would surely have lost.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0490",
    "speaker": "紅葉知弦",
    "jp": "まさか実力行使に出るとはね、[n]キー君たちも大胆ねぇ。",
-   "en": ""
+   "en": "Who'd have thought you'd resort to[n]brute force? You're quite bold,[n]Key-kun, you and the others.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0494",
    "speaker": "杉崎鍵",
    "jp": "そこまでしなくちゃ[n]勝てないと思ったんですよ。",
-   "en": ""
+   "en": "We figured we couldn't win[n]any other way.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0498",
    "speaker": "椎名深夏",
    "jp": "……会長さんは？",
-   "en": ""
+   "en": "...Where's Prez?",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0502",
    "speaker": "紅葉知弦",
    "jp": "ああ、ウン。[n]ちょっと泣いちゃったけど、[n]全然平気よ。",
-   "en": ""
+   "en": "Oh, her.[n]She cried a little,[n]but she's totally fine.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0506",
    "speaker": "紅葉知弦",
    "jp": "今、顔洗いに行ってるから……[n]さ、閉会式の準備しましょ。",
-   "en": ""
+   "en": "She's off washing her face...[n]Come on, let's get ready[n]for the closing ceremony.",
+   "status": "done"
   },
   {
    "id": "Other/Week/003:0509",
    "speaker": "杉崎鍵",
    "jp": "はい。",
-   "en": ""
+   "en": "Okay.",
+   "status": "done"
   }
  ]
 }

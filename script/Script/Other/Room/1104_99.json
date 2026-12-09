@@ -5,199 +5,232 @@
    "id": "Other/Room/1104_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Okay, time to write the minutes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0023",
    "speaker": "杉崎鍵",
    "jp": "今回、会長は[n]漢文の授業で影響を受けたんだよな。[n]どんな言葉だったっけ……。",
-   "en": ""
+   "en": "This time, the President was[n]influenced by her Classical Chinese[n]class. What was the phrase again...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0026.c0",
    "kind": "choice",
    "jp": "自由闊達",
-   "en": ""
+   "en": "Free and uninhibited",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0026.c1",
    "kind": "choice",
    "jp": "口耳講説",
-   "en": ""
+   "en": "Parroting what you just heard",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0026.c2",
    "kind": "choice",
    "jp": "温故知新",
-   "en": ""
+   "en": "Learn from the old, know the new",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0029",
    "speaker": "杉崎鍵",
    "jp": "つまりいつもの生徒会だな……。",
-   "en": ""
+   "en": "So, the usual student council...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0035",
    "speaker": "杉崎鍵",
    "jp": "つまり、いつもの格言のことだな……。",
-   "en": ""
+   "en": "So, the usual secondhand quote...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0041",
    "speaker": "杉崎鍵",
    "jp": "最も会長に似合わないような……。",
-   "en": ""
+   "en": "The one that suits the President[n]the least...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0049",
    "speaker": "杉崎鍵",
    "jp": "さて、次は…。",
-   "en": ""
+   "en": "Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0052",
    "speaker": "杉崎鍵",
    "jp": "あぁ、そうだ、深夏セレクションの[n]１／２００サイズの東京タワーに[n]ついては、どう書こうかな。",
-   "en": ""
+   "en": "Oh, right, how should I write about[n]Minatsu's selection, the 1/200 scale[n]Tokyo Tower?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0055.c0",
    "kind": "choice",
    "jp": "みんな大喜び",
-   "en": ""
+   "en": "Everyone was thrilled",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0055.c1",
    "kind": "choice",
    "jp": "みんなドン引き",
-   "en": ""
+   "en": "Everyone was weirded out",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0055.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0059",
    "speaker": "杉崎鍵",
    "jp": "ここは大喜びしたって書いたほうが[n]みんなのためだよな。あのときは、[n]言い出せる雰囲気じゃなかったし。",
-   "en": ""
+   "en": "Writing that everyone was thrilled is[n]better for everybody. At the time,[n]the mood was all wrong to admit it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0066",
    "speaker": "杉崎鍵",
    "jp": "俺が悪かったにせよ、みんなをドン引き[n]させたのは、間違いないよな…。[n]悪い、深夏……。",
-   "en": ""
+   "en": "Even if it was my fault, it definitely[n]weirded everyone out...[n]Sorry, Minatsu...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0071",
    "speaker": "杉崎鍵",
    "jp": "ここは適当でいいよな。[n]大した問題でもないし。",
-   "en": ""
+   "en": "Whatever's fine here.[n]It's not a big deal anyway.",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0079",
    "speaker": "杉崎鍵",
    "jp": "よし、次はっと……。",
-   "en": ""
+   "en": "Okay, next up...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0082",
    "speaker": "杉崎鍵",
    "jp": "深夏は俺と勝負して勝ったけど、[n]なんの勝負をしたんだっけ……。",
-   "en": ""
+   "en": "Minatsu beat me in a contest,[n]but what was the contest again...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0085.c0",
    "kind": "choice",
    "jp": "持久走",
-   "en": ""
+   "en": "Endurance run",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0085.c1",
    "kind": "choice",
    "jp": "腕立て",
-   "en": ""
+   "en": "Push-ups",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0085.c2",
    "kind": "choice",
    "jp": "東京タワーを階段でのぼる",
-   "en": ""
+   "en": "Climb Tokyo Tower's stairs",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0088",
    "speaker": "杉崎鍵",
    "jp": "確か持久走だったよな。うん。[n]……って、アレ……？",
-   "en": ""
+   "en": "It was the endurance run, I'm sure.[n]Yeah. ...Wait, huh...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0094",
    "speaker": "杉崎鍵",
    "jp": "確か腕立てだったよな。うん。[n]……って、アレ……？",
-   "en": ""
+   "en": "It was push-ups, I'm sure.[n]Yeah. ...Wait, huh...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0100",
    "speaker": "杉崎鍵",
    "jp": "アレは本当、きつかったな……。[n]それにしても深夏、[n]よくのぼったよなぁ……。",
-   "en": ""
+   "en": "That really was brutal...[n]Still, Minatsu really made it[n]all the way up...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0108",
    "speaker": "杉崎鍵",
    "jp": "まぁ、こんなもんだろ。[n]さて、次は……。",
-   "en": ""
+   "en": "Well, that should do it.[n]Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0111",
    "speaker": "杉崎鍵",
    "jp": "そういえば、姉妹校から来ていた[n]苦情って、どんなものだったっけ……？",
-   "en": ""
+   "en": "Come to think of it, what was the[n]complaint from our sister school...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0114.c0",
    "kind": "choice",
    "jp": "深夏のケンカ",
-   "en": ""
+   "en": "Minatsu's fight",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0114.c1",
    "kind": "choice",
    "jp": "男の戦い",
-   "en": ""
+   "en": "A battle between men",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0114.c2",
    "kind": "choice",
    "jp": "花火大会",
-   "en": ""
+   "en": "A fireworks show",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0119",
    "speaker": "杉崎鍵",
    "jp": "暴力からは、[n]なにも生まれないのに……。[n]深夏……。",
-   "en": ""
+   "en": "Violence never[n]solves anything...[n]Minatsu...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0125",
    "speaker": "杉崎鍵",
    "jp": "………多くは語るまい……。",
-   "en": ""
+   "en": ".........I'll say no more...",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0130",
    "speaker": "杉崎鍵",
    "jp": "あの花火大会は楽しかったなぁ……。[n]……って、花火のレベルじゃないよっ！[n]そうですよね？　真儀瑠先生！？",
-   "en": ""
+   "en": "That fireworks show sure was fun...[n]...Wait, that was way beyond fireworks![n]Right, Magiru-sensei!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/1104_99:0140",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to my part-time job.",
+   "status": "done"
   }
  ]
 }

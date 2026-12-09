@@ -5,775 +5,904 @@
    "id": "Other/Room/0603_02:0018",
    "speaker": "桜野くりむ",
    "jp": "よーしっ！　それじゃあ、[n]さくさくっと校則を変えるわよ！",
-   "en": ""
+   "en": "All righty! Then let's change[n]the school rules, quick-quick!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0022",
    "speaker": "桜野くりむ",
    "jp": "知弦！　校則を変えるには、[n]どうしたらいいの？",
-   "en": ""
+   "en": "Chizuru! What do we have to do[n]to change the school rules?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0028",
    "speaker": "紅葉知弦",
    "jp": "え、えーっと……。",
-   "en": ""
+   "en": "Uh, w-well...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0032",
    "speaker": "杉崎鍵",
    "jp": "（知弦さん、困ってるな……。[n]　しかしどうすれば…………あっ！）",
-   "en": ""
+   "en": "(Chizuru-san's stuck...[n]But what do I do... Ah!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0035",
    "speaker": "杉崎鍵",
    "jp": "会長！！",
-   "en": ""
+   "en": "President!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0039",
    "speaker": "桜野くりむ",
    "jp": "なによ、杉崎。",
-   "en": ""
+   "en": "What is it, Sugisaki?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0042",
    "speaker": "杉崎鍵",
    "jp": "校則を変えるなら、[n]もっと他の不便なものも一緒に[n]変更したほうがいいと思います！",
-   "en": ""
+   "en": "If we're changing the school rules,[n]I think we should change other[n]inconvenient things while we're at it!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0051",
    "speaker": "紅葉知弦",
    "jp": "（キー君！？）",
-   "en": ""
+   "en": "(Key-kun!?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0054",
    "speaker": "杉崎鍵",
    "jp": "（大丈夫ですよ、知弦さん。[n]　ここは任せてください！）",
-   "en": ""
+   "en": "(It's okay, Chizuru-san.[n]Leave this to me!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0061",
    "speaker": "桜野くりむ",
    "jp": "他のものも？[n]例えば、どんなもの？",
-   "en": ""
+   "en": "Other things?[n]Like what?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0064",
    "speaker": "杉崎鍵",
    "jp": "例えば、敷地内に教会を建てるとか！",
-   "en": ""
+   "en": "Like building a chapel on campus!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0068",
    "speaker": "桜野くりむ",
    "jp": "教会！？　なんで！？",
-   "en": ""
+   "en": "A chapel!? Why!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0072",
    "speaker": "杉崎鍵",
    "jp": "制服がウェディングドレスなんですよ？[n]学校に教会があってもいいと思います。",
-   "en": ""
+   "en": "The uniform's a wedding dress, right?[n]Then the school should have a chapel.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0076",
    "speaker": "桜野くりむ",
    "jp": "えー、そう？",
-   "en": ""
+   "en": "Hmm, you think so?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0079",
    "speaker": "杉崎鍵",
    "jp": "そうですよ！[n]そこで記念写真を撮れば、[n]いい思い出になりますよ。",
-   "en": ""
+   "en": "Of course![n]Take commemorative photos there,[n]and they'll be great memories.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0084",
    "speaker": "桜野くりむ",
    "jp": "わぁ……それはいいかも！[n]だったら真っ白な教会がいいよね！[n]そして、真っ青な空！",
-   "en": ""
+   "en": "Ooh... that might be nice![n]Then it should be a pure white chapel![n]And a bright blue sky!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0088",
    "speaker": "杉崎鍵",
    "jp": "赤いヴァージンロードもつけます！",
-   "en": ""
+   "en": "And I'll throw in a red carpet aisle!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0092",
    "speaker": "桜野くりむ",
    "jp": "すてき、すてき！[n]絶対いいよ、それ！！",
-   "en": ""
+   "en": "Lovely, lovely![n]That's totally perfect!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0095",
    "speaker": "杉崎鍵",
    "jp": "教会で結婚式も挙げられるように、[n]校則も変更しましょう！",
-   "en": ""
+   "en": "Let's change the school rules so[n]people can hold weddings in the chapel!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0098",
    "speaker": "杉崎鍵",
    "jp": "卒業と同時に結婚、という生徒も増え、[n]碧陽学園の新しい目玉になりますよ！[n]受験者数も増えます！",
-   "en": ""
+   "en": "More students will marry at graduation,[n]it'll be Hekiyou Academy's new selling[n]point! Applications will go up!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0102",
    "speaker": "桜野くりむ",
    "jp": "いいわね！　それは教師陣を[n]説得するのにいい材料になるわ！",
-   "en": ""
+   "en": "Nice! That'll be great ammo[n]for convincing the teachers!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0105",
    "speaker": "杉崎鍵",
    "jp": "そうでしょう！！[n]そして、鐘の音が鳴り響くなか、[n]結婚する、会長と俺！！",
-   "en": ""
+   "en": "Isn't it!![n]And then, as the bells ring out,[n]the President and I get married!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0110",
    "speaker": "桜野くりむ",
    "jp": "え？　……えぇぇぇぇぇ！？",
-   "en": ""
+   "en": "Huh? ...Whaaaaaat!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0115",
    "speaker": "桜野くりむ",
    "jp": "なんで私が！？[n]杉崎と結婚しなくちゃいけないの！？",
-   "en": ""
+   "en": "Why would I!?[n]Why do I have to marry Sugisaki!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0118",
    "speaker": "杉崎鍵",
    "jp": "あ、間違えました。[n]俺と会長たちです。",
-   "en": ""
+   "en": "Oops, my mistake.[n]I meant me and the President[n]and the others.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0122",
    "speaker": "桜野くりむ",
    "jp": "なに、『たち』って！？",
-   "en": ""
+   "en": "What do you mean, \"and the others\"!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0125",
    "speaker": "杉崎鍵",
    "jp": "俺と、知弦さん、深夏、真冬ちゃんの、[n]ハーレム結婚です。",
-   "en": ""
+   "en": "A harem wedding: me, Chizuru-san,[n]Minatsu, and Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0130",
    "speaker": "桜野くりむ",
    "jp": "犯罪よ！！[n]重婚は犯罪だから！！",
-   "en": ""
+   "en": "That's a crime!![n]Bigamy is a crime!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0134",
    "speaker": "杉崎鍵",
    "jp": "わかりました。[n]では、校則で重婚を許可しましょう！",
-   "en": ""
+   "en": "Understood.[n]Then let's make the school rules[n]allow polygamy!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0138",
    "speaker": "桜野くりむ",
    "jp": "そんなことできるの！？",
-   "en": ""
+   "en": "Can you even do that!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0141",
    "speaker": "杉崎鍵",
    "jp": "許可できます！！　させてみせます！！[n]とりあえず、俺だけに許可をください！",
-   "en": ""
+   "en": "We can! I'll make it happen!![n]For now, just give the permit[n]to me alone!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0146",
    "speaker": "桜野くりむ",
    "jp": "あんただけには許可を出せないわ！",
-   "en": ""
+   "en": "You're the one person I'll never[n]give a permit to!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0150",
    "speaker": "杉崎鍵",
    "jp": "強情ですね。ならば仕方ありません。",
-   "en": ""
+   "en": "So stubborn. Then I have no choice.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0157",
    "speaker": "杉崎鍵",
    "jp": "本日、碧陽学園は日本から独立します！",
-   "en": ""
+   "en": "As of today, Hekiyou Academy declares[n]independence from Japan!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0161",
    "speaker": "桜野くりむ",
    "jp": "独立宣言！？",
-   "en": ""
+   "en": "A declaration of independence!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0164",
    "speaker": "杉崎鍵",
    "jp": "新しい学園の名前は、[n]その名も、合衆国碧陽学園！！",
-   "en": ""
+   "en": "And the name of our new academy is...[n]The United States of Hekiyou Academy!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0169",
    "speaker": "桜野くりむ",
    "jp": "合衆国が意味不明すぎる！！",
-   "en": ""
+   "en": "\"United States\" makes no sense!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0173",
    "speaker": "杉崎鍵",
    "jp": "クラス一つ一つが衆となり、[n]人気投票で大統領、副大統領、[n]書記長、会計長を決めます！！",
-   "en": ""
+   "en": "Each class becomes a state! Popularity[n]votes elect a President, Vice President,[n]Secretary, and Chief Treasurer!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0176",
    "speaker": "桜野くりむ",
    "jp": "それって今の生徒会と一緒でしょ！[n]っていうか、会計長ってなに！？",
-   "en": ""
+   "en": "That's the same as the student council![n]And what's a \"Chief Treasurer\"!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0179",
    "speaker": "杉崎鍵",
    "jp": "彼らの任期は一年。そして無条件に[n]俺のファーストレディになれるのです！",
-   "en": ""
+   "en": "They serve one-year terms. And they[n]automatically become my First Ladies!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0182",
    "speaker": "桜野くりむ",
    "jp": "それ、なんの嫌がらせよ！！",
-   "en": ""
+   "en": "What kind of harassment is that!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0185",
    "speaker": "杉崎鍵",
    "jp": "合衆国の挨拶は『エロー！』",
-   "en": ""
+   "en": "The national greeting is \"'Ello, sexy!\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0189",
    "speaker": "桜野くりむ",
    "jp": "Ｈを発音しない[n]フランス人もびっくり！",
-   "en": ""
+   "en": "Even the French, who drop their H's,[n]would be shocked!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0192",
    "speaker": "杉崎鍵",
    "jp": "必修科目に、ギャルゲの歴史。",
-   "en": ""
+   "en": "Required course: History of Dating Sims.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0196",
    "speaker": "桜野くりむ",
    "jp": "なんて無駄なっ！！",
-   "en": ""
+   "en": "How pointless!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0199",
    "speaker": "杉崎鍵",
    "jp": "はい、このギャルゲの分岐地点はここ。[n]いいか？　ここ、テスト出るぞー。",
-   "en": ""
+   "en": "Okay, this dating sim's branch point[n]is right here. Got that? This'll be[n]on the test.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0202",
    "speaker": "桜野くりむ",
    "jp": "そんなの知りたくもなかった！[n]知らずに人生を送りたかった！[n]返して、私の純情人生！！",
-   "en": ""
+   "en": "I never wanted to know that![n]I wanted to live my whole life not[n]knowing! Give me back my innocence!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0205",
    "speaker": "杉崎鍵",
    "jp": "ふう……会長、いいですか？[n]プレイもしていないゲームを[n]先入観だけで批判してはだめです。",
-   "en": ""
+   "en": "Sigh... President, listen.[n]You can't criticize a game you've[n]never played based on prejudice.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0208",
    "speaker": "杉崎鍵",
    "jp": "批判からは何も生まれません。[n]受け入れて、なぜウケたのかを、[n]自分なりに分析しないと。",
-   "en": ""
+   "en": "Nothing comes from criticism.[n]You have to accept it, and figure out[n]for yourself why it was a hit.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0211",
    "speaker": "杉崎鍵",
    "jp": "これからの人生、[n]やっていけないですよ？",
-   "en": ""
+   "en": "Otherwise, you won't make it[n]through life, you know?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0215",
    "speaker": "桜野くりむ",
    "jp": "私、間違ってないはずなのに、[n]なんだか諭されてる！？",
-   "en": ""
+   "en": "I'm sure I'm not the one who's wrong,[n]so why am I getting lectured!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0218",
    "speaker": "杉崎鍵",
    "jp": "会長もここで暮らせば、[n]この国のよさがいつかわかります……。",
-   "en": ""
+   "en": "Live here long enough, President,[n]and someday you'll see how great[n]this country is...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0222",
    "speaker": "桜野くりむ",
    "jp": "なんで遠い目で語るの！？[n]そんなの絶対わからないから！",
-   "en": ""
+   "en": "Why are you staring into the distance!?[n]I'll never see that, ever!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0228",
    "speaker": "桜野くりむ",
    "jp": "うぇーん、知弦ーー！",
-   "en": ""
+   "en": "Waaah, Chizuruuu!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0241",
    "speaker": "紅葉知弦",
    "jp": "あらあら、アカちゃんったら、[n]そんなに泣いちゃって。",
-   "en": ""
+   "en": "My, my, Aka-chan,[n]crying like that.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0253",
    "speaker": "桜野くりむ",
    "jp": "だって、杉崎がめちゃくちゃなこと[n]言うんだもん！",
-   "en": ""
+   "en": "But Sugisaki's saying[n]totally crazy stuff!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0258",
    "speaker": "紅葉知弦",
    "jp": "大丈夫よ、アカちゃん。[n]キー君が言うような国、[n]すぐにクーデターが起こるから。",
-   "en": ""
+   "en": "It's all right, Aka-chan.[n]A country like the one Key-kun wants[n]would have a coup in no time.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0262",
    "speaker": "杉崎鍵",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0276",
    "speaker": "椎名深夏",
    "jp": "あ、それいいな。[n]ここはやっぱり、軍部が主導で？",
-   "en": ""
+   "en": "Ooh, I like that.[n]Led by the military, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0281",
    "speaker": "紅葉知弦",
    "jp": "そうでしょうね。[n]国の体制に疑念を抱いた、[n]若い将校が今、颯爽と立ち上がる。",
-   "en": ""
+   "en": "I'd imagine so.[n]A young officer, doubting the regime,[n]boldly rises up.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0286",
    "speaker": "椎名深夏",
    "jp": "その名は、椎名深夏！！",
-   "en": ""
+   "en": "And her name is Minatsu Shiina!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0290",
    "speaker": "杉崎鍵",
    "jp": "えぇ！？",
-   "en": ""
+   "en": "Whaaat!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0294",
    "speaker": "椎名深夏",
    "jp": "我が憂国の士たちよ！[n]今こそ立ち上がるとき！！[n]さぁ、あたしに続け！！",
-   "en": ""
+   "en": "My fellow patriots![n]Now is the time to rise up!![n]Come, follow me!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0300",
    "speaker": "椎名真冬",
    "jp": "お姉ちゃん、かっこいいです！",
-   "en": ""
+   "en": "Big Sis, you're so cool!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0305",
    "speaker": "椎名深夏",
    "jp": "軍服って、ちょっと憧れるよな！",
-   "en": ""
+   "en": "Military uniforms are kinda cool,[n]y'know?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0308",
    "speaker": "杉崎鍵",
    "jp": "軍服の深夏……。[n]それもなかなか萌えだな……。",
-   "en": ""
+   "en": "Minatsu in a military uniform...[n]That's pretty moe too...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0313",
    "speaker": "椎名深夏",
    "jp": "なに言ってるんだよ、鍵。[n]あたしはこれから、[n]おまえを倒しに行くんだぞ。",
-   "en": ""
+   "en": "What're you talkin' about, Ken?[n]I'm about to go[n]take you down.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0317",
    "speaker": "杉崎鍵",
    "jp": "えぇ！？　俺が標的！？[n]いつの間に！？",
-   "en": ""
+   "en": "Huh!? I'm the target!?[n]Since when!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0321",
    "speaker": "椎名深夏",
    "jp": "今の流れからいえば、[n]そうなるのは必然だろう。",
-   "en": ""
+   "en": "Way things are going,[n]that's how it's gotta go.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0325",
    "speaker": "紅葉知弦",
    "jp": "将校・深夏は、同士と共に宮殿に突入。[n]捕らわれの生徒たちを次々と解放。",
-   "en": ""
+   "en": "Officer Minatsu storms the palace[n]with her comrades, freeing the[n]captive students one after another.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0330",
    "speaker": "椎名真冬",
    "jp": "みんなウェディングドレスだから、[n]お姉ちゃんは、お姫様を解放する、[n]勇者みたいです！",
-   "en": ""
+   "en": "Everyone's in wedding dresses,[n]so Big Sis is like a hero[n]rescuing princesses!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0335",
    "speaker": "椎名深夏",
    "jp": "ドレスを着た、お姫様か……。[n]あたしもそっちのほうが……。",
-   "en": ""
+   "en": "A princess in a dress, huh...[n]I'd kinda rather be that...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0339",
    "speaker": "椎名真冬",
    "jp": "え？　お姉ちゃん？",
-   "en": ""
+   "en": "Huh? Big Sis?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0343",
    "speaker": "椎名深夏",
    "jp": "いや、なんでもない！！",
-   "en": ""
+   "en": "N-nothing!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0348",
    "speaker": "椎名深夏",
    "jp": "さあ、この宮殿は占拠した！[n]魔王ケン、出てこい！！",
-   "en": ""
+   "en": "All right, this palace is ours![n]Demon Lord Ken, show yourself!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0352",
    "speaker": "杉崎鍵",
    "jp": "いつの間に魔王設定！？",
-   "en": ""
+   "en": "Since when am I a Demon Lord!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0356",
    "speaker": "椎名深夏",
    "jp": "正義を愛する世紀末の救世主、[n]ライジングエアの攻撃を受けてみろ！",
-   "en": ""
+   "en": "Taste the might of Rising Air, the[n]justice-loving savior of the[n]post-apocalypse!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0360",
    "speaker": "杉崎鍵",
    "jp": "キャラ設定違ぇぇぇぇ！！",
-   "en": ""
+   "en": "That's the wrong characterrrr!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0364",
    "speaker": "紅葉知弦",
    "jp": "そして滅ぼされる、杉崎鍵。",
-   "en": ""
+   "en": "And so Ken Sugisaki was destroyed.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0367",
    "speaker": "杉崎鍵",
    "jp": "あっという間に！！",
-   "en": ""
+   "en": "Just like that!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0370",
    "speaker": "紅葉知弦",
    "jp": "しかしよみがえる、杉崎鍵。",
-   "en": ""
+   "en": "But Ken Sugisaki was revived.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0375",
    "speaker": "椎名深夏",
    "jp": "えぇ！？",
-   "en": ""
+   "en": "Whaaat!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0379",
    "speaker": "杉崎鍵",
    "jp": "ふ、ふははははは！　俺は死なん！！[n]不死鳥のごとく、何度でも蘇るのだ！",
-   "en": ""
+   "en": "F-fuhahahaha! I will not die!![n]Like a phoenix, I'll rise again[n]and again!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0382",
    "speaker": "紅葉知弦",
    "jp": "しかしまた倒される、杉崎鍵。",
-   "en": ""
+   "en": "But Ken Sugisaki was defeated again.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0386",
    "speaker": "杉崎鍵",
    "jp": "ま、またぁ！？",
-   "en": ""
+   "en": "A-again!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0389",
    "speaker": "紅葉知弦",
    "jp": "そして、また蘇る。",
-   "en": ""
+   "en": "And revived again.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0392",
    "speaker": "杉崎鍵",
    "jp": "なんでっ！？",
-   "en": ""
+   "en": "Why!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0395",
    "speaker": "紅葉知弦",
    "jp": "そしてまた倒される。",
-   "en": ""
+   "en": "And defeated again.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0398",
    "speaker": "杉崎鍵",
    "jp": "エンドレス！？",
-   "en": ""
+   "en": "It's endless!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0404",
    "speaker": "紅葉知弦",
    "jp": "キー君の罪は１００万回死んでも、[n]許されるものじゃないのよ。",
-   "en": ""
+   "en": "Key-kun's sins can't be forgiven[n]even if he dies a million times.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0408",
    "speaker": "杉崎鍵",
    "jp": "そんなに罪深いんですか！？[n]俺はただ、自分の欲に、[n]忠実に従っただけなのに……！",
-   "en": ""
+   "en": "Am I that sinful!?[n]All I did was stay true[n]to my desires...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0411",
    "speaker": "杉崎鍵",
    "jp": "くっ、こうなったら、[n]こんな国、捨ててやる！　亡命だ！！",
-   "en": ""
+   "en": "Ngh, fine then![n]I'll ditch this country! I'm defecting!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0416",
    "speaker": "紅葉知弦",
    "jp": "けれど、キー君が何度も何度も[n]倒されている間に……。",
-   "en": ""
+   "en": "However, while Key-kun was being[n]defeated over and over and over...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0421",
    "speaker": "杉崎鍵",
    "jp": "その表現、怖すぎます！！",
-   "en": ""
+   "en": "That phrasing is way too scary!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0426",
    "speaker": "紅葉知弦",
    "jp": "近隣の国々は滅亡を迎えていて、[n]残っていたのはウィンターランドのみ。",
-   "en": ""
+   "en": "...the neighboring countries had[n]fallen, and only Winterland remained.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0429",
    "speaker": "杉崎鍵",
    "jp": "ま、まさかその国は……。",
-   "en": ""
+   "en": "D-don't tell me that country is...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0436",
    "speaker": "紅葉知弦",
    "jp": "そう……。[n]国家元首、椎名真冬が推進し、[n]ＢＬが国是とされているわ。",
-   "en": ""
+   "en": "Yes...[n]Under head of state Mafuyu Shiina,[n]BL is the national policy.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0441",
    "speaker": "椎名真冬",
    "jp": "楽園です！！",
-   "en": ""
+   "en": "It's paradise!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0445",
    "speaker": "杉崎鍵",
    "jp": "失楽園……！！",
-   "en": ""
+   "en": "Paradise Lost...!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0448",
    "speaker": "紅葉知弦",
    "jp": "そうとも知らずに足を踏み入れた、[n]杉崎鍵。彼はそこで新たな目覚めを[n]体験することになる。",
-   "en": ""
+   "en": "Unaware of this, Ken Sugisaki[n]set foot there. And there, he would[n]experience a new awakening.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0451",
    "speaker": "杉崎鍵",
    "jp": "目覚めるなーーーー！！[n]むしろ、永遠に眠ってて！！",
-   "en": ""
+   "en": "Don't awaken!![n]Actually, just sleep forever!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0456",
    "speaker": "椎名真冬",
    "jp": "どうしてですか！？[n]こんな理想の国、そうそうないです！",
-   "en": ""
+   "en": "Why not!?[n]A country this ideal hardly exists!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0461",
    "speaker": "椎名真冬",
    "jp": "戦いで傷つき、行き倒れた杉崎先輩。[n]それを介抱する中目黒先輩……！",
-   "en": ""
+   "en": "Sugisaki-senpai, wounded in battle,[n]collapses. And Nakameguro-senpai[n]nurses him...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0464",
    "speaker": "杉崎鍵",
    "jp": "中目黒、そこにもいるの！？",
-   "en": ""
+   "en": "Nakameguro's there too!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0469",
    "speaker": "椎名真冬",
    "jp": "傷が悪化したせいで、[n]熱を出した先輩の体を温めようと、[n]中目黒先輩は服を脱ぎ……Ω",
-   "en": ""
+   "en": "When Senpai's wounds worsen and he[n]runs a fever, Nakameguro-senpai[n]strips to warm his body...Ω",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0474",
    "speaker": "杉崎鍵",
    "jp": "ひぃぃぃぃぃぃぃぃぃぃぃぃぃぃ！！",
-   "en": ""
+   "en": "Eeeeeeeeeeeeeeek!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0480",
    "speaker": "椎名真冬",
    "jp": "真冬、悟りました。[n]理想の国が見つからないなら、[n]自分で建国すればいいのですね。",
-   "en": ""
+   "en": "Mafuyu has seen the light.[n]If she can't find her ideal country,[n]she should just found one herself.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0485",
    "speaker": "紅葉知弦",
    "jp": "今ここに、[n]革命家、椎名真冬が誕生する。",
-   "en": ""
+   "en": "And here and now,[n]the revolutionary Mafuyu Shiina[n]is born.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0489",
    "speaker": "紅葉知弦",
    "jp": "ちなみに、キー君が出て行ったあと、[n]合衆国碧陽学園は元の学園に戻り、[n]平和な国となったわ。",
-   "en": ""
+   "en": "By the way, after Key-kun left, the[n]United States of Hekiyou Academy went[n]back to normal and became peaceful.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0492",
    "speaker": "紅葉知弦",
    "jp": "そして、キー君の暴挙は、[n]『杉崎の愚の三日間』と名付けられ、[n]末永く語り続けられました。",
-   "en": ""
+   "en": "And Key-kun's outrage was named[n]\"Sugisaki's Three Days of Folly\"[n]and told for generations to come.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0495",
    "speaker": "杉崎鍵",
    "jp": "俺の天下、三日間だったんだ……。",
-   "en": ""
+   "en": "My reign only lasted three days...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0500",
    "speaker": "紅葉知弦",
    "jp": "という話はここまでにして。[n]アカちゃん、制服の変更はどうする？",
-   "en": ""
+   "en": "But enough of that story.[n]Aka-chan, what about[n]changing the uniform?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0505",
    "speaker": "桜野くりむ",
    "jp": "もう、いいよ。",
-   "en": ""
+   "en": "Never mind.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0515",
    "speaker": "椎名深夏",
    "jp": "え？　いいのか？",
-   "en": ""
+   "en": "Huh? You sure?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0521",
    "speaker": "桜野くりむ",
    "jp": "杉崎の話を聞いてたら、[n]今の学園が一番いい気がしてきたもん。",
-   "en": ""
+   "en": "Listening to Sugisaki, I started[n]thinking our school's best[n]the way it is now.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0527",
    "speaker": "椎名真冬",
    "jp": "ウェディングドレスのことは、[n]いいんですか？",
-   "en": ""
+   "en": "What about the wedding dress?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0532",
    "speaker": "桜野くりむ",
    "jp": "それはちょっと残念だけど……。[n]ドレスは花嫁さんになるまで、[n]大事にとっておく。",
-   "en": ""
+   "en": "That's a little disappointing, but...[n]I'll save the dress for when[n]I become a bride.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0537",
    "speaker": "桜野くりむ",
    "jp": "一生に一度の楽しみのほうが、[n]着たときにすっごく嬉しいと思うもん！",
-   "en": ""
+   "en": "If it's a once-in-a-lifetime thing,[n]I bet I'll be sooo much happier[n]when I wear it!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0543",
    "speaker": "紅葉知弦",
    "jp": "そうね。[n]でも、着ようと思えば、[n]何回だって着られるのよ？",
-   "en": ""
+   "en": "That's true.[n]But if you really want to, you can[n]wear one as many times as you like.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0548",
    "speaker": "桜野くりむ",
    "jp": "え？　どういう意味？",
-   "en": ""
+   "en": "Huh? What do you mean?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0553",
    "speaker": "紅葉知弦",
    "jp": "うふふ。内緒Ω",
-   "en": ""
+   "en": "Ufufu. It's a secretΩ",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0559",
    "speaker": "桜野くりむ",
    "jp": "えー。",
-   "en": ""
+   "en": "Awww.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0564",
    "speaker": "紅葉知弦",
    "jp": "私のアカちゃんは、[n]この意味がわからないままで[n]ずっといてちょうだいΩ",
-   "en": ""
+   "en": "My Aka-chan, please stay[n]never knowing what that means,[n]foreverΩ",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0568",
    "speaker": "桜野くりむ",
    "jp": "むーー。",
-   "en": ""
+   "en": "Hmmmph.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0573",
    "speaker": "紅葉知弦",
    "jp": "ほらほら、そんなお顔をしないで。[n]帰りにアイスを食べさせてあげるから。",
-   "en": ""
+   "en": "Now, now, don't make that face.[n]I'll buy you ice cream[n]on the way home.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0579",
    "speaker": "桜野くりむ",
    "jp": "ほんとっ！？[n]わーいΩ",
-   "en": ""
+   "en": "Really!?[n]YayΩ",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0591",
    "speaker": "椎名深夏",
    "jp": "まるで母親だな。",
-   "en": ""
+   "en": "She's like her mom.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0594",
    "speaker": "杉崎鍵",
    "jp": "すごい人心掌握術だ……！",
-   "en": ""
+   "en": "What incredible people skills...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0603_02:0598",
    "speaker": "桜野くりむ",
    "jp": "では！[n]今日の生徒会！　終了～～っ！",
-   "en": ""
+   "en": "And so![n]Today's student council meeting![n]Is ooover!",
+   "status": "done"
   }
  ]
 }

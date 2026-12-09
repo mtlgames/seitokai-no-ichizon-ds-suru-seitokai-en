@@ -5,247 +5,288 @@
    "id": "Other/Room/0903_99:0013",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Now, I'd better write the minutes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0022",
    "speaker": "杉崎鍵",
    "jp": "いくらなんでも、生徒会室で[n]ゲームなんて、まずいよな。[n]さて、どうしようか……。",
-   "en": ""
+   "en": "Say what you like, playing games in[n]the student council room isn't good.[n]Now, what to do...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0025.c0",
    "kind": "choice",
    "jp": "事実を書く",
-   "en": ""
+   "en": "Write the facts",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0025.c1",
    "kind": "choice",
    "jp": "真面目に活動していたと書く",
-   "en": ""
+   "en": "Say we worked seriously",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0025.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0028",
    "speaker": "杉崎鍵",
    "jp": "どうであれ、事実をまげることは[n]よくないよな。うん、よくない。",
-   "en": ""
+   "en": "Whatever happened, twisting the facts[n]is wrong. Yep, it's wrong.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0035",
    "speaker": "杉崎鍵",
    "jp": "最近流行りのゲームを検証していた、[n]ということにしておくか。",
-   "en": ""
+   "en": "I'll say we were researching a game[n]that's trendy lately.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0040",
    "speaker": "杉崎鍵",
    "jp": "大したことじゃないし、[n]適当に書いておくか。",
-   "en": ""
+   "en": "It's no big deal, so I'll just[n]write whatever.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0048",
    "speaker": "杉崎鍵",
    "jp": "さて、次はっと……。",
-   "en": ""
+   "en": "Okay, next up...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0051",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんの好きな言葉、[n]『ゲームこそ我が命！！』[n]って、いいのかなぁ……。",
-   "en": ""
+   "en": "Mafuyu-chan's favorite saying,[n]\"Gaming is my life!!\"[n]Is that really okay...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0054.c0",
    "kind": "choice",
    "jp": "事実を書く",
-   "en": ""
+   "en": "Write the facts",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0054.c1",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0054.c2",
    "kind": "choice",
    "jp": "格好いい言葉に改変",
-   "en": ""
+   "en": "Make it sound cooler",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0057",
    "speaker": "杉崎鍵",
    "jp": "捏造イクナイ！[n]そういうわけだから、全部書こう。[n]真冬ちゃんなら大丈夫、だよな……？",
-   "en": ""
+   "en": "Faking it is a no-no![n]Which means I'm writing it all down.[n]Mafuyu-chan won't mind... right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0063",
    "speaker": "杉崎鍵",
    "jp": "うまいことフォローしておくか。[n]あまり堂々と表に出せることじゃ[n]ないし。",
-   "en": ""
+   "en": "I'll cover for her nicely.[n]It's not something to show off[n]out in the open.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0071",
    "speaker": "杉崎鍵",
    "jp": "『ゲーム王になる！』[n]よし、これだ！　どこかで聞いたような[n]気がするけど、気のせいだよな。うん。",
-   "en": ""
+   "en": "\"I'll be the King of Games!\"[n]Okay, that's it! Feels like I've heard[n]it somewhere, but it's my imagination.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0079",
    "speaker": "杉崎鍵",
    "jp": "よし、こんな感じでいいな。[n]さて、次は……。",
-   "en": ""
+   "en": "Okay, that should do.[n]Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0082",
    "speaker": "杉崎鍵",
    "jp": "深夏のゲームキャラ、[n]初期ＬＶはいくつだっけ？",
-   "en": ""
+   "en": "What was the starting level of[n]Minatsu's game character again?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0085.c0",
    "kind": "choice",
    "jp": "３２",
-   "en": ""
+   "en": "32",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0085.c1",
    "kind": "choice",
    "jp": "４０",
-   "en": ""
+   "en": "40",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0085.c2",
    "kind": "choice",
    "jp": "５６",
-   "en": ""
+   "en": "56",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0090",
    "speaker": "杉崎鍵",
    "jp": "確か……うん。[n]……アレ？",
-   "en": ""
+   "en": "I'm pretty sure... yeah.[n]...Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0096",
    "speaker": "杉崎鍵",
    "jp": "現実でのＬＶはもっと高そうだな……。",
-   "en": ""
+   "en": "Her real-life level seems even higher...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0102",
    "speaker": "杉崎鍵",
    "jp": "確か……うん。[n]……アレ？",
-   "en": ""
+   "en": "I'm pretty sure... yeah.[n]...Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0110",
    "speaker": "杉崎鍵",
    "jp": "まぁ、こんなもんか。[n]さて、次。",
-   "en": ""
+   "en": "Well, that'll do.[n]Now, next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0113",
    "speaker": "杉崎鍵",
    "jp": "深夏がプリティドレスを[n]着たいだなんて、かわいいなぁ。[n]さーて、これはどう書いておこうかな。",
-   "en": ""
+   "en": "Minatsu wanting to wear the Pretty[n]Dress, how cute. Now then, how[n]should I write this up?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0116.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it happened",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0116.c1",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0116.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0120",
    "speaker": "杉崎鍵",
    "jp": "これは議事録だからな。[n]起こったことを書かないとな！[n]かわいく書いてやるぜ、深夏。",
-   "en": ""
+   "en": "These are the minutes, after all.[n]I've gotta write what happened![n]I'll make you sound cute, Minatsu.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0127",
    "speaker": "杉崎鍵",
    "jp": "隠したそうにしていたし、[n]ここはフォローしておいてやるか。",
-   "en": ""
+   "en": "She looked like she wanted to hide it,[n]so I'll cover for her here.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0132",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "Writing whatever once in a while[n]won't hurt anyone.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0140",
    "speaker": "杉崎鍵",
    "jp": "さてと、次は……。",
-   "en": ""
+   "en": "All right, next is...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0143",
    "speaker": "杉崎鍵",
    "jp": "結局、なんで[n]ゲームしてたんだっけ……。",
-   "en": ""
+   "en": "So why were we playing a game in the[n]first place...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0146.c0",
    "kind": "choice",
    "jp": "秋の夜長の過ごし方の模索",
-   "en": ""
+   "en": "Ideas for long autumn nights",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0146.c1",
    "kind": "choice",
    "jp": "真冬ちゃんの提案",
-   "en": ""
+   "en": "Mafuyu-chan's suggestion",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0146.c2",
    "kind": "choice",
    "jp": "ハーレムへの道を目指して",
-   "en": ""
+   "en": "On the road to my harem",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0149",
    "speaker": "杉崎鍵",
    "jp": "夜９時には寝ちゃう人なのに、[n]かわいいなぁ、会長……。",
-   "en": ""
+   "en": "And her, asleep by nine every night.[n]So cute, President...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0156",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんオススメのゲームを[n]みんなで試してみようってことに[n]なったんだよな。……って、アレ……？",
-   "en": ""
+   "en": "We decided to all try a game[n]Mafuyu-chan recommended. ...Huh,[n]wait...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0164",
    "speaker": "杉崎鍵",
    "jp": "『勇者になってみんなを守る！』[n]と思ったのに、駄目男キャラとか……。[n]やべぇ、目から汗が……。",
-   "en": ""
+   "en": "I wanted to \"become a hero and protect[n]everyone!\", but I got the Loser class...[n]Crap, my eyes are sweating...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0903_99:0174",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to work.",
+   "status": "done"
   }
  ]
 }

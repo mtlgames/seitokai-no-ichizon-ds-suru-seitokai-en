@@ -5,133 +5,155 @@
    "id": "Other/Room/0604_99:0013",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。[n]って、言っても、[n]あまり書くことがなさそうだな。",
-   "en": ""
+   "en": "Well, gotta write up the minutes.[n]Though there doesn't seem to be[n]much to write.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0022",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんの『創作』……。[n]一番のお気に入りのセリフって、[n]なんだっけ……。",
-   "en": ""
+   "en": "Mafuyu-chan's \"creative work\"...[n]What was her favorite line again...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0025",
    "speaker": "杉崎鍵",
    "jp": "思い出したくないけど、[n]これも生徒会の仕事だしな……。",
-   "en": ""
+   "en": "I don't want to remember, but this[n]is student council work too...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0028.c0",
    "kind": "choice",
    "jp": "『おまえが……欲しい』",
-   "en": ""
+   "en": "\"I want... you.\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0028.c1",
    "kind": "choice",
    "jp": "『俺は……おまえのものだ』",
-   "en": ""
+   "en": "\"I'm... yours.\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0028.c2",
    "kind": "choice",
    "jp": "『別れてくれ……』",
-   "en": ""
+   "en": "\"Let's break up...\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0032",
    "speaker": "杉崎鍵",
    "jp": "……真冬ちゃん。",
-   "en": ""
+   "en": "...Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0038",
    "speaker": "杉崎鍵",
    "jp": "……真冬ちゃん。",
-   "en": ""
+   "en": "...Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0046",
    "speaker": "杉崎鍵",
    "jp": "……真冬ちゃん。",
-   "en": ""
+   "en": "...Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0054",
    "speaker": "杉崎鍵",
    "jp": "やべぇ、今、ものすごく泣きたい。[n]だが、泣いている時間は俺にはない！[n]よし、次！",
-   "en": ""
+   "en": "Crap, right now I really want to cry.[n]But I've got no time for tears![n]Okay, next!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0057",
    "speaker": "杉崎鍵",
    "jp": "『梅雨ならではのもの』か。[n]会長らしいな。[n]それで結局、どうなったんだっけ……。",
-   "en": ""
+   "en": "\"Things only in the rainy season,\" huh.[n]So like the President. And how did[n]that end up again...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0060.c0",
    "kind": "choice",
    "jp": "雨がやんだので帰った",
-   "en": ""
+   "en": "Went home when the rain stopped",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0060.c1",
    "kind": "choice",
    "jp": "天然のシャワーを楽しんだ",
-   "en": ""
+   "en": "Enjoyed a natural shower",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0060.c2",
    "kind": "choice",
    "jp": "みんなで昼寝した",
-   "en": ""
+   "en": "Everyone took a nap",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0066",
    "speaker": "杉崎鍵",
    "jp": "晴れているときに帰る。[n]これが一番だよな。[n]さて、俺も帰る準備するか。",
-   "en": ""
+   "en": "Go home while it's clear.[n]That's the best plan.[n]Well, time I got ready to go too.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0077",
    "speaker": "杉崎鍵",
    "jp": "びしょびしょにぬれた美女たち！[n]イイよ、最高だよ！",
-   "en": ""
+   "en": "Soaking-wet beauties! A drop-dead[n]gorgeous downpour! The best!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0080",
    "speaker": "杉崎鍵",
    "jp": "だ、駄洒落じゃないからな？",
-   "en": ""
+   "en": "I-I'm not making puns, okay?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0083",
    "speaker": "杉崎鍵",
    "jp": "それにしても、[n]雨にぬれたハーレムメンバーか。",
-   "en": ""
+   "en": "Still... the harem members,[n]soaked by the rain, huh.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0086",
    "speaker": "杉崎鍵",
    "jp": "体に張り付くシャツ！[n]そこからうっすらと見える下着……。",
-   "en": ""
+   "en": "Shirts clinging to their bodies![n]And the underwear faintly showing[n]through...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0089",
    "speaker": "杉崎鍵",
    "jp": "イイ！　イイよ！！[n]これぞオトコのロマン！[n]すばらしいーーーー！",
-   "en": ""
+   "en": "Nice! So nice!![n]This is a man's romance![n]Magnificent!!!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0095",
    "speaker": "杉崎鍵",
    "jp": "あれは気持ちよかったなぁ。[n]……って、アレ……？",
-   "en": ""
+   "en": "That felt so good...[n]...Wait, huh...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0604_99:0105",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、雨が止んでるうちに[n]バイト行くか。",
-   "en": ""
+   "en": "Right. Done! Now, I'll head to my[n]part-time job while the rain's[n]let up.",
+   "status": "done"
   }
  ]
 }
