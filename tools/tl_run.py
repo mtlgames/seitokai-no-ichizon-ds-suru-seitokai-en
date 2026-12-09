@@ -19,6 +19,17 @@ TL = ROOT / "work/tl"
 LOGS = TL / "logs"
 
 
+def claude_cmd(prompt, model):
+    """A headless session limited to the file tools plus the batch tool: Bash may run only tools/batches.py
+    (game text is data, but nothing in it should be able to run other commands). The binary must live outside
+    the repo (Windows' which() also searches the current directory)."""
+    exe = shutil.which("claude")
+    if not exe or Path(exe).resolve().is_relative_to(ROOT):
+        sys.exit(f"claude not found on PATH outside the repo: {exe}")
+    return [exe, "-p", prompt, "--model", model, "--permission-mode", "acceptEdits",
+            "--tools", "Read,Write,Edit,Bash", "--allowedTools", "Bash(python -X utf8 tools/batches.py:*)"]
+
+
 def passing(batch):
     if not (TL / f"{batch}.out.tsv").exists():
         return False
@@ -51,9 +62,7 @@ def main():
             g = groups.pop(0)
             prompt = f"Read docs/translator-brief.md and follow it for batches {' '.join(g)}."
             log = open(LOGS / f"{g[0]}.log", "w", encoding="utf-8")
-            cmd = [shutil.which("claude") or "claude", "-p", prompt, "--model", a.model, "--permission-mode", "bypassPermissions",
-                   "--tools", "Read,Write,Edit,Bash"]
-            running.append((g, subprocess.Popen(cmd, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL), log))
+            running.append((g, subprocess.Popen(claude_cmd(prompt, a.model), cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL), log))
             print(f"started {' '.join(g)}", flush=True)
         time.sleep(20)
         for item in running[:]:

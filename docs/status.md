@@ -2,8 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate: not started (phase 5 done 2026-12-09: width gate `boxes.py work/text.tsv docs/boxes.tsv`
-  exits 0, all 21 groups measured; marker build toured). Last builds 2026-12-09 20:37, both with font + VWF, both
+- **Phase:** 6. Translate in progress (phase 5 done 2026-12-09: width gate `boxes.py work/text.tsv docs/boxes.tsv`
+  exits 0, all 21 groups measured; marker build toured).
+- **Phase 6 pipeline (2026-12-09):** `glossary.md` (names, terms; lint-enforced), `docs/synopsis.md`,
+  `docs/style-reference.md` (voices + prologue pilot pairs), `docs/translator-brief.md`, `docs/reviewer-brief.md`.
+  Name plates done by hand (D9: given names). `tools/batches.py split` made b001-b137 in `work/tl/` (gitignored:
+  the merged English in `script/` is what counts); `batches.py fit GROUP "text"` = dry-run px per line.
+  Translators: `tools/tl_run.py [-j 6 --per 4]` (headless `claude -p` sessions, D10; logs `work/tl/logs/`; re-run it
+  to redo anything not passing). Review: `tools/review_run.py [-j 4 --per 4]` (review agent per D8, report
+  `work/qa/review/<b>.md`, then a fixer session for Critical/Important, Minors to `docs/polish.md`; state
+  `work/qa/review/state.tsv`). Then `batches.py merge <b..>` into `script/` and commit. Then the story pass. Last builds 2026-12-09 20:37, both with font + VWF, both
   smoke ok: `build/seitokai_en.nds` (no English yet, sha1 1ef4beb3...), `build/seitokai_marker.nds` (sha1 0974020f...).
 - **Done:**
   - Step 0: DeSmuME QA fork `qa-3` in `tools/desmume/desmume-qa/`, guard hook, pre-commit runs `tools/check.py`,
