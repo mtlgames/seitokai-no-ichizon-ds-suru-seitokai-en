@@ -8,6 +8,7 @@ A group is done when gfx/<group>.tsv exists and `tools/gfx.py check --group <gro
 builds, looks in game and commits. Exit 1 if any group isn't done.
 """
 import argparse
+import re
 import shutil
 import subprocess
 import sys
@@ -19,7 +20,10 @@ LOGS = ROOT / "work/gfx_logs"
 sys.path.insert(0, str(ROOT / "tools"))
 from skill import SKILL  # noqa: E402
 
-SKILL = str(SKILL).replace("\\", "/")   # Git Bash eats backslashes in the agents' commands
+SKILL = Path(SKILL).resolve().as_posix()   # Git Bash eats backslashes in the agents' commands
+# SKILL goes into permission rules: only a plain path to an existing skill directory
+if not re.fullmatch(r"[A-Za-z]:/[A-Za-z0-9_./-]+", SKILL) or not (Path(SKILL) / "SKILL.md").is_file():
+    sys.exit(f"gfx_run: refusing skill path for permission rules: {SKILL!r}")
 
 
 def claude_cmd(prompt, model, groups):
