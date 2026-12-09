@@ -38,7 +38,7 @@ be in the English; spellings in the Avoid column fail. Terms match whole kanji/k
 | 知弦 | Chizuru | | | |
 | 椎名深夏 | Minatsu Shiina / Minatsu | | vice president (2nd year, Ken's class), tomboy, hot-blooded, shonen-manga talk | |
 | 深夏 | Minatsu | | | |
-| 椎名真冬 | Mafuyu Shiina / Mafuyu | | treasurer (1st year), Minatsu's little sister, shy gamer and BL fan, says "Mafuyu" for "I" | |
+| 椎名真冬 | Mafuyu Shiina / Mafuyu | | treasurer (1st year), Minatsu's little sister, shy gamer and BL fan, says "Mafuyu" for "I"; calls Minatsu (お姉ちゃん) "Big Sis", never "my sister" / "Onee-chan" (D12) | |
 | 真冬 | Mafuyu | | | |
 | 椎名 | Shiina | | | |
 | 真儀瑠紗鳥 | Satori Magiru / Magiru | | the council's adviser, a teacher; blunt, lazy, bossy | |

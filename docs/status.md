@@ -2,8 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (phase 5 done 2026-12-09: width gate `boxes.py work/text.tsv docs/boxes.tsv`
-  exits 0, all 21 groups measured; marker build toured).
+- **Phase:** 7. Insert, fit, check: next (phase 6 done 2026-12-10: `check.py` 0 problems over 20337 entries, all
+  137 batches reviewed and merged, story gate `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts`
+  exits 0 with 42/42 chapters current: 31 `ok`, 11 `fixed` after re-check; D12 "Big Sis" applied and in the glossary).
+  **Phase 7 start:** build `tools/build.py` with the English and work the two Phase-7 items below (arm9 relocation for
+  `insert.ARM9_DEFERRED`, save-slot date labels), then width/overflow lint, control codes, `romdiff.py`.
+  Any line changed now costs its chapter its story verdict (re-run `chapters.py`, `qa_gate init`, re-review that chapter).
 - **Phase 6 pipeline (2026-12-09):** `glossary.md` (names, terms; lint-enforced), `docs/synopsis.md`,
   `docs/style-reference.md` (voices + prologue pilot pairs), `docs/translator-brief.md`, `docs/reviewer-brief.md`.
   Name plates done by hand (D9: given names). `tools/batches.py split` made b001-b137 in `work/tl/` (gitignored:
@@ -29,8 +33,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   failed (story_run passed no `--overwrite`; fixed now, and a failed merge now stops the run); merged by hand,
   `chapters.py` + `qa_gate init` re-run, `check.py` green. Claude Code then killed the run for low system memory
   during the re-checks. Reviewer Minors went to `docs/polish.md`.
-  **Next:** `python -X utf8 tools/story_run.py -j 2` (resumes: only the 11 read-only re-checks are left; `-j 1` if
-  memory is short, another project's agents share this machine). Then `qa_gate.py check` exits 0 and phase 6 is done.
+  The 11 re-checks then finished (all `fixed`, `work/qa/story/verdicts/<ch>.fix.tsv`); D12 (Mafuyu says "Big Sis")
+  applied across the script and committed 2026-12-10.
   work/ is gitignored: if work/tl is lost, `batches.py split` re-batches whatever has no English in script/.
   Phase-7 item from review: save-slot date labels `arm9:0BEEA8/B0/B8` are "Mo.0%d"/"Mo.%d"/"Wk.%d" to fit 34 px;
   full "Month %d"/"Week %d" needs the slot card's date fields moved or the strings repointed (D4).
