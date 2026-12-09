@@ -15,7 +15,8 @@
 --                         New Game, then the first script the game loads is this one; the week card and status
 --                         screen show month/week (default 4/1)
 --   proc    id=N [ending=N trial=N ng=1]   from the title menu, switch to screen proc N (ids: docs/re/state.md);
---                         ng=1: New Game on 4/2 first, then switch from the map screen (in-game screens)
+--                         ng=1: New Game on 4/2 first, then switch from the map screen (in-game screens);
+--                         secret=N (proc 12): bits 0/1 show the 杉崎チャプター / 碧陽美少女ファイル unlock notices
 --   newgame               plain New Game (Week/000 as the game starts it)
 --   date    month=M week=W [menu=N]   New Game, but the game starts on that week (its chapter script, or the map
 --                         screen); menu=N then opens the X menu and picks item N (0 save .. 4 options, -1 just open)
@@ -150,7 +151,14 @@ L.on_frame(function(f)
         end
       end
     elseif sc.kind == "proc" then
-      if pr == sc.p.id then state = "landed"; landed_at = f; L.log("WARP_LANDED f" .. f .. " proc=" .. pr) end
+      if pr == sc.p.id then
+        state = "landed"; landed_at = f; L.log("WARP_LANDED f" .. f .. " proc=" .. pr)
+        if sc.p.secret then   -- proc 12 state 6 = queue the notices (docs/re/state.md); else it goes on to the week card
+          memory.writedword(0x020CAF0C, sc.p.secret % 2)
+          memory.writedword(0x020CAF10, math.floor(sc.p.secret / 2) % 2)
+          memory.writebyte(memory.readdword(PROC_OBJ) + 0x680F, 6)
+        end
+      end
     elseif sc.kind == "date" and pr == 5 then
       state = "landed"; landed_at = f; L.log("WARP_LANDED f" .. f .. " map")
     else

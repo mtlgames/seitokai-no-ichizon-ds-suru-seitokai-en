@@ -57,6 +57,21 @@ Boot order (statelog): 0 -> 2 (logos) -> 3 (title, f402) -> New Game: P month/we
 no match: proc 5 (map). Other week scripts are chained by ChangeWeekScript (op 91) from those; Week/031 and
 Chara/98/00_3_000 are dispatchers (Switch on var 0x38 -> Week/028-030).
 
+Unlock notices (phase 5 width gate): CProcSystemSave (0x0C) runs a state byte at [proc+0x680F] (jump table at
+0x02033B94, 12 states). State 6 (set at 0x020336E0 when the backup call 0x02021A9C returns 3) calls 0x02034048,
+which queues one CSecretOpenWindow notice per non-zero word at 0x020CAF0C (杉崎チャプターが追加されました, member fn
+0x02033940) and 0x020CAF10 (碧陽美少女ファイルが追加されました, 0x020339B0); the window object is [proc+0x6804],
+sized by 0x020342B0 (width 20.12 immediates 0xC2000 / 0xDA000), text set by 0x02034320. A plain switch to proc 12
+goes on to the week card (proc 0x11) without notices: the `secret_open` scene (warp.lua `secret=N`) sets the flags
+and forces state 6 on landing; the first notice then waits for A (docs/boxes/unlock.png).
+
+Theme select (op 7B CScriptSetThemeSelect, handler 0x0202E10C, in 21 Room scripts): builds a 0x158-byte selector
+(ctor 0x0208A43C) at [AdvTalk+0x1318], loads `Proposal/proposal_data.bin` (u32 36 weeks, u32 11; a byte per
+proposal per week, week index from 0x02022224/48) and `proposal_str.bin` (0x0208A510), sets it up on the AdvTalk
+layers (0x0208B418). Reached by warp (room_0402_05, f1613) the bottom screen stays black and draws no NNS text until
+a key moves on to the next script: the proposal list has not been seen yet (proposal_slogan / proposal_aside boxes
+unmeasured).
+
 ## Script opcodes: `tools/opnames.py` (all 204 named from RTTI)
 
 Factory 0x02079B14 case -> constructor -> vtable ([vtable-4] = type_info `{vtable, name*, base*}`) -> class name

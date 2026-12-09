@@ -147,7 +147,7 @@ def tsv_field(s):
 def write(path, rs):
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write("id\tgroup\tjp\ten\n")
+        f.write("# id\tgroup\tjp\ten\n")  # commented: boxes.py reads every other line as a string
         for r in rs:
             f.write("\t".join(tsv_field(x) for x in r) + "\n")
 

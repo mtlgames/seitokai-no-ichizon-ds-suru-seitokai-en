@@ -32,6 +32,8 @@ EXTRA = [
     ("book", "proc", "id=20", "CProcBook (character/voice/BGM/background book)"),
     ("staffroll", "proc", "id=13 ending=0", "CProcStaffRoll (credits), ending 0"),
     ("load", "proc", "id=10", "CProcTitleDataLoad (load screen from the title)"),
+    ("secret_open", "proc", "id=12 secret=3",
+     "CProcSystemSave with both unlock notices (杉崎チャプター / 碧陽美少女ファイルが追加されました)"),
     ("menu", "date", "month=4 week=2 menu=-1", "in-game menu (X on the map)"),
     ("menu_save", "date", "month=4 week=2 menu=0", "menu > セーブ"),
     ("menu_load", "date", "month=4 week=2 menu=1", "menu > ロード"),
