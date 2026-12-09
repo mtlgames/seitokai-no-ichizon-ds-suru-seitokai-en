@@ -8,8 +8,19 @@ proven, so a later session doesn't build on a guess:
 - **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
   before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the dump in `rom.sha1` unless a note says otherwise. arm9 addresses are RAM addresses; the
+decompressed arm9 (`ndspy` `loadArm9().save(compress=False)`, written to `work/re/arm9.bin`) has file offset = RAM -
+0x02000000 for the static section.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [rom.md](rom.md) | header, NitroFS layout, compression, free space, prior work | verified |
+| [script.md](script.md) | script bytecode container, loader, text opcode 0x03, control codes | container + op 03 verified; full opcode table is phase 4 |
+| [text-locations.md](text-locations.md) | every place text lives (scripts, data tables, arm9, banner) | verified by sweep; arm9 short strings partial |
+| [fonts.md](fonts.md) | NFTR fonts, ASCII coverage, widths | parsed; renderer behaviour is a phase-5 question |
+| [graphics.md](graphics.md), [graphics_survey.tsv](graphics_survey.tsv) | graphics-text survey: all 882 graphics rendered and reviewed | static sweep done; marker tour pending |
+
+Tools: `tools/nds_ls.py` (file list), `tools/nds_cat.py` (hex + SJIS dump of a file), `tools/sjis_survey.py`,
+`tools/ram_findfiles.py` (which file sits where in a RAM dump), `tools/nitro_gfx.py`, `tools/gfx_sheets.py`,
+`tools/gfx_survey_run.py`, `tools/re_grammar.py`; Lua probes in `tools/lua/` (`readrange.lua`, `copylog.lua`,
+`streamlog.lua`; run with `emu.py --debugger`, the JIT misses read hooks).

@@ -1,0 +1,284 @@
+num	path	japanese	kind
+0	_Data/AdvMove/Image/AdvMove_Icon_m.NCBR	MENU (only English; kept for check) / ?	other
+1	_Data/AdvMove/Image/AdvMove_Info_m.NCBR	桜野くりむ / 紅葉知弦 / 椎名深夏 / 椎名真冬 / 真儀瑠紗鳥 / 中目黒善樹 / 藤堂リリシア / 宇宙巡 / 生徒会室へ行く	menu-label
+2	_Data/AdvMove/Image/AdvMove_place_m.NCBR	東京駅 / 伝説のもみの木 / 体育館 / 保健室 / 教室 / 校庭 / 正門前 / 生徒会室 / 生徒玄関 / 屋上 / 廊下 / 正門前 / 生徒会室 / 食堂 / 杉崎の部屋 / 真冬妄想中 / 空 / 杉崎PC	menu-label
+4	_Data/AdvTalk/EyeContact_00.NCBR	桜野くりむ / 紅葉知弦 / 椎名深夏 / 椎名真冬 (also EYE CONTACT in English)	title
+11	_Data/AdvTalk/Interface_00_m.NCBR	メモ / アイコンタクト / もどる	menu-label
+12	_Data/BackUp/Backup_BG_00_s.NCGR	生徒会の一存 / 私立碧陽学園生徒会 / 公認	logo
+13	_Data/BackUp/Backup_BG_01_s.NCGR	生徒会の一存 / 私立碧陽学園生徒会 / 公認	logo
+14	_Data/BackUp/Backup_BG_02_s.NCGR	生徒会の一存 / 私立碧陽学園生徒会 / 公認	logo
+15	_Data/BackUp/Backup_BG_03_s.NCGR	生徒会の一存 / 私立碧陽学園生徒会 / 公認	logo
+16	_Data/BackUp/Backup_BG_04_s.NCGR	生徒会の一存 / 私立碧陽学園生徒会 / 公認	logo
+17	_Data/BackUp/Backup_BG_05_s.NCGR	生徒会の一存 / 私立碧陽学園生徒会 / 公認	logo
+18	_Data/BackUp/Backup_BG_06_s.NCGR	生徒会の一存 / 私立碧陽学園生徒会 / 公認	logo
+19	_Data/BackUp/Backup_BG_07_s.NCGR	生徒会の一存 / 私立碧陽学園生徒会 / 公認	logo
+22	_Data/BackUp/Backup_OBJ_01_s.NCGR	公認 / 私立碧陽学園生徒会 (seal, wrong palette)	stamp
+23	_Data/BackUp/Backup_TEX_00_m.NCBR	セーブ / ロード / 公認 (seal) (also SLOT 1-4, PLAY TIME)	button
+24	_Data/BackUp/Backup_TEX_01_m.NCBR	セーブしますか? / する / しない / ロードしますか? / する / しない / セーブ中 / セーブしました / する / しない	banner
+25	_Data/BackUp/Backup_TEX_01_m.NCGR	セーブしますか? / する / しない / ロードしますか? / する / しない / セーブ中 / セーブしました / する / しない	banner
+26	_Data/Book/Book_Bg.NCGR	碧陽美少女ファイル / キャラクター / フェイス / ボイス / サウンド / シーン / ボイス再生 / サウンド再生/停止	menu-label
+27	_Data/Book/Book_Interface.NCGR	脳内描写! / キャラクター / フェイス / ボイス / サウンド / シーン	button
+28	_Data/Compo/PocketBook/PocketBook_Emblem_00.NCGR	名無??? (tiny, dark)	card
+29	_Data/Compo/PocketBook/PocketBook_Emblem_01.NCGR	一方通行	card
+30	_Data/Compo/PocketBook/PocketBook_Emblem_02.NCGR	?問??	card
+31	_Data/Compo/PocketBook/PocketBook_Emblem_03.NCGR	一触即発	card
+32	_Data/Compo/PocketBook/PocketBook_Emblem_04.NCGR	??名人	card
+33	_Data/Compo/PocketBook/PocketBook_Emblem_05.NCGR	実事求是	card
+34	_Data/Compo/PocketBook/PocketBook_Emblem_06.NCGR	八方美人	card
+35	_Data/Compo/PocketBook/PocketBook_Emblem_07.NCGR	?大?援	card
+36	_Data/Compo/PocketBook/PocketBook_Emblem_08.NCGR	行雲流水	card
+37	_Data/Compo/PocketBook/PocketBook_Emblem_09.NCGR	????	card
+38	_Data/Compo/PocketBook/PocketBook_Emblem_10.NCGR	自画自賛	card
+39	_Data/Compo/PocketBook/PocketBook_Emblem_11.NCGR	空空寂寂	card
+40	_Data/Compo/PocketBook/PocketBook_Emblem_12.NCGR	純情可憐	card
+41	_Data/Compo/PocketBook/PocketBook_Emblem_13.NCGR	天真爛漫	card
+42	_Data/Compo/PocketBook/PocketBook_Emblem_14.NCGR	光彩陸離	card
+43	_Data/Compo/PocketBook/PocketBook_Emblem_15.NCGR	?花風月	card
+44	_Data/Compo/PocketBook/PocketBook_Emblem_16.NCGR	花顔雪?	card
+45	_Data/Compo/PocketBook/PocketBook_Emblem_17.NCGR	春夏秋冬	card
+46	_Data/Compo/PocketBook/PocketBook_Emblem_18.NCGR	永久不変	card
+47	_Data/Compo/PocketBook/PocketBook_Emblem_19.NCGR	女??王	card
+48	_Data/Compo/PocketBook/PocketBook_Info.NCGR	新たなる二つ名を手に入れた / 新しい議題を入手しました	banner
+49	_Data/Compo/PocketBook/PocketBook_MainBG.NCGR	ステータス / 生徒会 / 副会長 / 杉崎 鍵 / 日付 / 月 / 週 / 現在位置 / 自称	menu-label
+62	_Data/Compo/PocketBook/PocketBook_Pos_02.NCGR	食堂	menu-label
+63	_Data/Compo/PocketBook/PocketBook_Pos_03.NCGR	?販機前	menu-label
+64	_Data/Compo/PocketBook/PocketBook_Pos_04.NCGR	漢の職場	menu-label
+65	_Data/Compo/PocketBook/PocketBook_Pos_05.NCGR	姉妹校体育館	menu-label
+66	_Data/Compo/PocketBook/PocketBook_Pos_06.NCGR	作戦本部	menu-label
+67	_Data/Compo/PocketBook/PocketBook_Pos_07.NCGR	電算室	menu-label
+68	_Data/Compo/PocketBook/PocketBook_Pos_08.NCGR	電脳魔都	menu-label
+69	_Data/Compo/PocketBook/PocketBook_Pos_09.NCGR	深夜の?校	menu-label
+70	_Data/Compo/PocketBook/PocketBook_Pos_10.NCGR	屋台	menu-label
+71	_Data/Compo/PocketBook/PocketBook_Pos_11.NCGR	夏祭り会場	menu-label
+72	_Data/Compo/PocketBook/PocketBook_Pos_12.NCGR	人生相談コーナー	menu-label
+73	_Data/Compo/PocketBook/PocketBook_Pos_13.NCGR	執事喫茶	menu-label
+74	_Data/Compo/PocketBook/PocketBook_Pos_14.NCGR	お化け屋敷	menu-label
+75	_Data/Compo/PocketBook/PocketBook_Pos_15.NCGR	三途の川	menu-label
+77	_Data/Compo/PocketBook/PocketBook_Pos_17.NCGR	桃源郷	menu-label
+78	_Data/Compo/PocketBook/PocketBook_Pos_18.NCGR	武力介入ポイント	menu-label
+79	_Data/Compo/PocketBook/PocketBook_Pos_19.NCGR	合衆国??	menu-label
+80	_Data/Compo/PocketBook/PocketBook_Pos_20.NCGR	移動中	menu-label
+82	_Data/Compo/PocketBook/PocketBook_Pos_22.NCGR	生徒会室	menu-label
+83	_Data/Compo/PocketBook/PocketBook_Pos_23.NCGR	廊下	menu-label
+84	_Data/Compo/PocketBook/PocketBook_Pos_24.NCGR	体育館	menu-label
+85	_Data/Compo/PocketBook/PocketBook_Pos_25.NCGR	屋上	menu-label
+86	_Data/Compo/PocketBook/PocketBook_Pos_26.NCGR	生徒玄関	menu-label
+87	_Data/Compo/PocketBook/PocketBook_Pos_27.NCGR	校庭	menu-label
+88	_Data/Compo/PocketBook/PocketBook_Pos_28.NCGR	校門前	menu-label
+89	_Data/Compo/PocketBook/PocketBook_Pos_29.NCGR	伝説のもみの木	menu-label
+90	_Data/Compo/PocketBook/PocketBook_Pos_30.NCGR	東京駅	menu-label
+91	_Data/Compo/PocketBook/PocketBook_Pos_31.NCGR	杉崎の部屋	menu-label
+92	_Data/Compo/PocketBook/PocketBook_Pos_32.NCGR	保健室	menu-label
+93	_Data/Compo/PocketBook/PocketBook_Pos_33.NCGR	富士見書房前	menu-label
+94	_Data/Compo/PocketBook/PocketBook_Pos_34.NCGR	掲示板前	menu-label
+95	_Data/Compo/PocketBook/PocketBook_Pos_35.NCGR	帰り道	menu-label
+109	_Data/EventMain/Event_00_040.NCBR	碧陽学? (school gate plate)	sign-in-art
+115	_Data/EventMain/Event_00_110.NCBR	?焼? / ? (festival stall banners and lanterns)	sign-in-art
+116	_Data/EventMain/Event_00_111.NCBR	焼きそ? / ミックス / 碧陽風 / 400円	sign-in-art
+119	_Data/EventMain/Event_00_140.NCBR	ジュース / ?80円	sign-in-art
+123	_Data/EventMain/Event_00_180.NCBR	?事喫? (執事喫茶 sign)	sign-in-art
+127	_Data/EventMain/Event_00_220.NCBR	富士?書房	sign-in-art
+145	_Data/EventMain/Event_00_390.NCBR	アイコンタクト / コレ	other
+147	_Data/EventMain/Event_00_401.NCBR	メモ / コレ	other
+149	_Data/EventMain/Event_00_410.NCBR	ハーレムビジョン	title
+150	_Data/EventMain/Event_00_411.NCBR	桜野くりむ	title
+151	_Data/EventMain/Event_00_420.NCBR	ハーレムビジョン	title
+152	_Data/EventMain/Event_00_421.NCBR	紅葉知弦	title
+153	_Data/EventMain/Event_00_430.NCBR	ハーレムビジョン	title
+154	_Data/EventMain/Event_00_431.NCBR	椎名深夏	title
+155	_Data/EventMain/Event_00_440.NCBR	ハーレムビジョン	title
+156	_Data/EventMain/Event_00_441.NCBR	椎名真冬	title
+157	_Data/EventMain/Event_00_450.NCBR	ハーレムビジョン	title
+158	_Data/EventMain/Event_00_451.NCBR	桜野くりむ	title
+159	_Data/EventMain/Event_00_460.NCBR	ハーレムビジョン	title
+160	_Data/EventMain/Event_00_461.NCBR	紅葉知弦	title
+161	_Data/EventMain/Event_00_470.NCBR	ハーレムビジョン	title
+162	_Data/EventMain/Event_00_471.NCBR	椎名深夏	title
+163	_Data/EventMain/Event_00_480.NCBR	ハーレムビジョン	title
+164	_Data/EventMain/Event_00_481.NCBR	椎名真冬	title
+166	_Data/EventMain/Event_00_491.NCBR	DSを縦にもってね!	banner
+168	_Data/EventMain/Event_00_501.NCBR	DSを縦にもってね!	banner
+170	_Data/EventMain/Event_00_011.NCBR	DSを縦にもってね!	banner
+172	_Data/EventMain/Event_00_021.NCBR	DSを縦にもってね!	banner
+174	_Data/EventMain/Event_00_031.NCBR	DSを縦にもってね!	banner
+175	_Data/EventMain/Event_00_370.NCBR	「始まる生徒会」	title
+177	_Data/EventMain/Event_00_380.NCBR	「?える生徒会」 (考?)	title
+179	_Data/EventMain/Event_00_390.NCBR	「連休に入る生徒会」	title
+181	_Data/EventMain/Event_00_400.NCBR	「対策する生徒会」	title
+183	_Data/EventMain/Event_00_410.NCBR	「取材される生徒会」	title
+185	_Data/EventMain/Event_00_420.NCBR	「できる生徒会」	title
+187	_Data/EventMain/Event_00_430.NCBR	「受け入れる生徒会」	title
+189	_Data/EventMain/Event_00_440.NCBR	「準備する生徒会!」	title
+191	_Data/EventMain/Event_00_450.NCBR	「改正する生徒会」	title
+193	_Data/EventMain/Event_00_460.NCBR	「腐る生徒会」	title
+195	_Data/EventMain/Event_00_470.NCBR	「勉強する生徒会」	title
+197	_Data/EventMain/Event_00_480.NCBR	「脱ぐ生徒会」	title
+199	_Data/EventMain/Event_00_490.NCBR	「見据える生徒会」	title
+201	_Data/EventMain/Event_00_500.NCBR	「振り返る生徒会」	title
+203	_Data/EventMain/Event_00_510.NCBR	「?館する生徒会」	title
+204	_Data/EventMain/Event_00_511.NCBR	(none: blank white panel)	other
+205	_Data/EventMain/Event_00_520.NCBR	「引きこもる生徒会」	title
+207	_Data/EventMain/Event_00_530.NCBR	「準備する生徒会２」	title
+209	_Data/EventMain/Event_00_541.NCBR	「片付ける生徒会」	title
+211	_Data/EventMain/Event_00_550.NCBR	「食べる生徒会」	title
+213	_Data/EventMain/Event_00_560.NCBR	「外出する生徒会」	title
+215	_Data/EventMain/Event_00_570.NCBR	「憧れる生徒会」	title
+217	_Data/EventMain/Event_00_580.NCBR	「思い出す生徒会」	title
+219	_Data/EventMain/Event_00_590.NCBR	「冬を迎える生徒会」	title
+221	_Data/EventMain/Event_00_600.NCBR	「準備する生徒会３」	title
+223	_Data/EventMain/Event_00_610.NCBR	「ゲーム化する生徒会」	title
+225	_Data/EventSub/Event_00_32.NCGR	☆くりむのおねがい☆	banner
+226	_Data/EventSub/Event_00_33.NCGR	☆知弦のおねがい☆	banner
+227	_Data/EventSub/Event_00_34.NCGR	☆深夏のおねがい☆	banner
+228	_Data/EventSub/Event_00_35.NCGR	☆真冬のおねがい☆	banner
+229	_Data/EventSub/Event_00_36.NCGR	☆善樹のおねがい☆	banner
+230	_Data/EyeCatch/stamp.NCBR	私立碧陽学園生徒会 / 公認	stamp
+231	_Data/Gallery/Gallery_Bg.NCGR	杉崎チャプター	banner
+232	_Data/Gallery/Gallery_Bg0.NCBR	杉崎チャプター	banner
+234	_Data/Gallery/Gallery_Interface.NCBR	脳内描写！ / 妄想開始！ / スライドでスクロール	menu-label
+278	_Data/Gallery/Gallery_Thumbnail_43.NCBR	らくがき	card
+281	_Data/Logo/LogoBG01.NCGR	角川書店	logo
+282	_Data/Logo/LogoBG02.NCGR	富士見書房	logo
+283	_Data/MainTitle/bg_00.NCGR	生徒会の一存 / 碧陽学園生徒会公認	logo
+284	_Data/MainTitle/bg_01.NCGR	生徒会の一存 / 碧陽学園生徒会公認	logo
+285	_Data/MainTitle/bg_02.NCGR	生徒会の一存 / 碧陽学園生徒会公認	logo
+286	_Data/MainTitle/bg_03.NCGR	生徒会の一存 / 碧陽学園生徒会公認	logo
+287	_Data/MainTitle/bg_04.NCGR	物静かな夜間戦闘のエキスパート / サーニャ・V・リトヴャク / 中尉	card
+288	_Data/MainTitle/bg_05.NCGR	?気なし 遊び気なし ????なしの怪力豪傑 / ゲルトルート・バルクホルン / 大尉	card
+289	_Data/MainTitle/bg_06.NCGR	最強の撃墜女王「黒い小悪魔」 / エーリカ・ハルトマン / 中尉	card
+290	_Data/MainTitle/bg_07.NCGR	あらゆるミッションを可能にする隊長殿 / ミーナ・ディートリンデ・ヴィルケ / 中佐	card
+291	_Data/MainTitle/bg_08.NCGR	扶桑??の『大空のサムライ』 / 坂本 美緒 / 少佐	card
+292	_Data/MainTitle/bg_09.NCGR	??????エース候補スナイパー少女 / リネット・ビショップ / 軍曹	card
+300	_Data/MainTitle/MainTitle01_00.NCBR	どき魔女ぷらす	logo
+301	_Data/MainTitle/MainTitle01_01.NCBR	ニューゲーム / サバイバル / コンティニュー / フリー魔女チェック / エクストラ / オプション / ギャラリー / どき魔女図鑑 / エクストラエピソード / スターラディッシュ / フリースイーツ	menu-label
+303	_Data/MainTitle/MainTitle_Obj_d.NCGR	はじめから / つづきから / オプション / 碧陽美少女ファイル / 杉崎チャプター / ©2009 葵せきな・狗神煌／富士見書房／碧陽学園生徒会 / ©2010 角川書店	menu-label
+340	_Data/MainTitle/MainTitle_Tex05_u.NCBR	生徒会の一存 / ～DSする生徒会～	logo
+358	_Data/MainTitle/MainTitleObject_00.NCBR	どきどき魔女神判2 / どきどきまじょしんぱん	logo
+359	_Data/MainTitle/MainTitleObject_01.NCBR	ニューゲーム / コンティニュー / エクストラ / ギャラリー / エクストラエピソード / サバイバル / フリー魔女チェック / オプション	menu-label
+360	_Data/MainTitle/Title01.NCGR	ストライクウィッチーズ	logo
+362	_Data/MainTitle/Title03.NCGR	生徒会の一存	logo
+363	_Data/MainTitle/word_00.NCBR	画面をタッチして下さい	button
+365	_Data/Memo/MemoOBJ.NCGR	この絵をセーブしますか？ / する / しない / セーブ中 / セーブしました / もどる	button
+366	_Data/Menu/Menu.NCBR	メニュー / セーブ / ロード / 二つ名 / オプション / ハーレムビジョン	menu-label
+385	_Data/NormalMain/Bg_00_000.NCBR	? / ? (festival posters and signs, too small to read)	sign-in-art
+386	_Data/NormalMain/Bg_03_021.NCBR	? / ? (large rotated wall lettering and a sign, unreadable)	sign-in-art
+391	_Data/NormalMain/Bg_04_020.NCBR	3-B ?? / ? (class sign and posters)	sign-in-art
+392	_Data/NormalMain/Bg_04_021.NCBR	?陽祭 (rotated wall lettering with an arrow; probably 碧陽祭)	sign-in-art
+395	_Data/NormalMain/Bg_05_020.NCBR	? (classroom banner text, unreadable)	sign-in-art
+405	_Data/NormalMain/Bg_06_050.NCBR	? (stage banner, unreadable)	sign-in-art
+407	_Data/NormalMain/Bg_06_060.NCBR	? (stage banner, unreadable)	sign-in-art
+409	_Data/NormalMain/Bg_06_070.NCBR	? (stage banner, unreadable)	sign-in-art
+417	_Data/NormalMain/Bg_08_010.NCBR	? (posters, unreadable)	sign-in-art
+423	_Data/NormalMain/Bg_09_020.NCBR	? (sign/banner by the gate, unreadable)	sign-in-art
+424	_Data/NormalMain/Bg_09_021.NCBR	? (banners, unreadable)	sign-in-art
+427	_Data/NormalMain/Bg_10_000.NCBR	碧陽学園 / ? (gate plaque)	sign-in-art
+428	_Data/NormalMain/Bg_10_001.NCBR	? (gate plaque, unreadable)	sign-in-art
+429	_Data/NormalMain/Bg_10_010.NCBR	碧陽学園 / ? (gate plaque)	sign-in-art
+430	_Data/NormalMain/Bg_10_011.NCBR	? (gate plaque, unreadable)	sign-in-art
+431	_Data/NormalMain/Bg_10_020.NCBR	碧陽祭 / 碧陽祭 / 碧陽祭 / ? (festival arch and banners)	sign-in-art
+432	_Data/NormalMain/Bg_10_021.NCBR	碧陽祭 / 碧陽祭 (festival banners)	sign-in-art
+433	_Data/NormalMain/Bg_11_000.NCBR	? (small blue sign, unreadable)	sign-in-art
+462	_Data/Option/Option_BG_00_m.NCGR	オプション / メッセージ音 / メモ操作 / 右手 / 左手 / 文章スキップ / 既読 / 未読 / 妄想キャラ表示 / 通常 / 分割 / LL (also BGM / SE / VOICE)	menu-label
+463	_Data/Option/Option_OBJ_00_m.NCBR	右手 / 左手 / 既読 / 未読 / 通常 / 分割 / LL	button
+466	_Data/StaffRoll/StaffImage_00_01.NCBR	原作 / 富士見ファンタジア文庫「生徒会の一存」シリーズ / 原作：葵せきな / イラスト：狗神煌	other
+467	_Data/StaffRoll/StaffImage_00_02.NCBR	ゲーム開発 / 株式会社セブンスコード / 株式会社インフォ・スパイシー	other
+468	_Data/StaffRoll/StaffImage_00_03.NCBR	ディレクション＆ゲームデザイン / 下?所盛彦	other
+469	_Data/StaffRoll/StaffImage_00_04.NCBR	サウンドプロデュース / 志?川洋平 / （株式会社キャッツドライブ）	other
+470	_Data/StaffRoll/StaffImage_00_05.NCBR	シナリオ / シナリオ工房　月光 / 喜多雅 / 平林佐和子（ぷらざあのっぽ） / 松田沙也	other
+471	_Data/StaffRoll/StaffImage_00_06.NCBR	メインプログラマー / 車谷勇人 / プログラマー / 櫻井達也 / 豊嶋弘?	other
+472	_Data/StaffRoll/StaffImage_00_07.NCBR	プランナー / 小山和光 / 佐々木美穂	other
+473	_Data/StaffRoll/StaffImage_00_08.NCBR	スクリプター / 辻井真矢 / 荒井?治 / 清水将輝 / 広瀬政和 / 松永桂吾 / 清水康史	other
+474	_Data/StaffRoll/StaffImage_00_09.NCBR	チーフデザイナー / 戸谷大輔 / デザイナー / 有坂俊平 / 飛鳥馬恒 / 宗雅 / 佐藤裕幸 / 小島千昌	other
+475	_Data/StaffRoll/StaffImage_00_10.NCBR	グラフィック協力 / 有限会社アーガイル / 川上修司 / 眞玉亜矢子 / 庄子好彦 / 白石洋 / 佐藤義博 / 宮脇聡志 / フォントワークス株式会社	other
+476	_Data/StaffRoll/StaffImage_00_11.NCBR	音響効果 / 大城戸聡史 / （株式会社キャッツドライブ） / ディレクション＆プランニングサポート / 青木恭美 / プロダクトマネージャー / 小溝幸一	other
+477	_Data/StaffRoll/StaffImage_00_12.NCBR	キャスト / 桜野くりむ：本多真梨子 / 紅葉知弦：斎藤佑圭 / 椎名深夏：富樫美鈴 / 椎名真冬：堀中優希 / 真儀瑠紗鳥：小菅真美 / 中目黒善樹：山本和臣 / 藤堂リリシア：能登麻美子 / 宇宙巡：新谷良子	other
+478	_Data/StaffRoll/StaffImage_00_13.NCBR	音声収録監督 / 森下広人 / （グロービジョン） / 音声収録担当 / 熊谷拓? / （グロービジョン）	other
+479	_Data/StaffRoll/StaffImage_00_14.NCBR	開発プロデューサー / 後藤広樹（インフォ・スパイシー） / 協力 / 佐藤卓哉 / 花田十輝 / スペシャルサンクス / 中村昭子（富士見書房） / 今本尚志（角川書店） / 難波江?雅（角川書店）	other
+480	_Data/StaffRoll/StaffImage_00_15.NCBR	ドラゴンマガジン編集部 / ドラゴンエイジ編集部 / コンプティーク編集部 / コンプエース編集部 / 製作／制作 / 株式会社角川書店 / プロデューサー / 藤岡?彦	other
+481	_Data/StaffRoll/StaffImage_00_16.NCBR	広報 / ?太 / 小池将? / エグゼクティブプロデューサー / 安田猛 / 制作総指揮 / 井上伸一郎	other
+482	_Data/StaffRoll/StaffImage_00_17.NCBR	©2009 葵せきな・狗神煌／富士見書房／碧陽学園生徒会 / ©2010 角川書店 / 富士見書房 / 角川書店	logo
+483	_Data/Status/Status_BG_00_m.NCBR	ハーレムビジョン	title
+488	_Data/Status/Status_Chara_00_m.NCBR	桜野くりむ	card
+489	_Data/Status/Status_Chara_01_m.NCBR	紅葉知弦	card
+490	_Data/Status/Status_Chara_02_m.NCBR	椎名深夏	card
+491	_Data/Status/Status_Chara_03_m.NCBR	椎名真冬	card
+492	_Data/Status/Status_Chara_04_m.NCBR	桜野くりむ	card
+493	_Data/Status/Status_Chara_05_m.NCBR	紅葉知弦	card
+494	_Data/Status/Status_Chara_06_m.NCBR	椎名深夏	card
+495	_Data/Status/Status_Chara_07_m.NCBR	椎名真冬	card
+496	_Data/Status/Status_Chara_08_m.NCBR	桜野くりむ	card
+497	_Data/Status/Status_Chara_09_m.NCBR	紅葉知弦	card
+498	_Data/Status/Status_Chara_10_m.NCBR	椎名深夏	card
+499	_Data/Status/Status_Chara_11_m.NCBR	椎名真冬	card
+500	_Data/Status/Status_Interface_00_m.NCBR	? (small icon, possibly 回)	button
+502	_Data/Title/Title_BG_00_m.NCGR	二つ名	title
+503	_Data/Title/Title_Contents_TEX_00_m.NCBR	＜名無権兵＞ / 【ジョン・ドウ】 / 名も無き者の名。	card
+504	_Data/Title/Title_Contents_TEX_01_m.NCBR	＜一方通行＞ / 【ハニー・シャムロック】 / 届かぬ視線を送る者の名。	card
+505	_Data/Title/Title_Contents_TEX_02_m.NCBR	＜楚囚南冠＞ / 【ブレイン・シュリンカー】 / 妄想に身を窶し者の名。	card
+506	_Data/Title/Title_Contents_TEX_03_m.NCBR	＜一触即発＞ / 【ダズル・タッチャー】 / 全てに触れし者の名。	card
+507	_Data/Title/Title_Contents_TEX_04_m.NCBR	＜遊戯名人＞ / 【ハイ・ブリッヂ】 / 連打を極めし者の名。	card
+508	_Data/Title/Title_Contents_TEX_05_m.NCBR	＜実事求是＞ / 【マコト・ライター】 / 真実の記録を残した者の名。	card
+509	_Data/Title/Title_Contents_TEX_06_m.NCBR	＜八方美人＞ / 【エア・リーダー】 / 偽りの記録を残した者の名。	card
+510	_Data/Title/Title_Contents_TEX_07_m.NCBR	＜誇大妄想＞ / 【イマジン・トリッパー】 / 妄想を極めし者の名。	card
+511	_Data/Title/Title_Contents_TEX_08_m.NCBR	＜行雲流水＞ / 【イエス・マン】 / 濁流に身を任せし者の名。	card
+512	_Data/Title/Title_Contents_TEX_09_m.NCBR	＜落筆点蠅＞ / 【フラグ・メーカー】 / 自らの力で潮流を創りし者の名。	card
+513	_Data/Title/Title_Contents_TEX_10_m.NCBR	＜自画自賛＞ / 【スクリブル・ドローワー】 / 森羅万象を描いた者の名。	card
+514	_Data/Title/Title_Contents_TEX_11_m.NCBR	＜空空寂寂＞ / 【シングル・ベル】 / 四季の無い世界に生きる者の名。	card
+515	_Data/Title/Title_Contents_TEX_12_m.NCBR	＜純情可憐＞ / 【ナカメグロ・ヨシキ】 / 碧陽学園で一番健気な美少年の名。	card
+516	_Data/Title/Title_Contents_TEX_13_m.NCBR	＜天真爛漫＞ / 【サクラノ・クリム】 / 春に出会った者の名。	card
+517	_Data/Title/Title_Contents_TEX_14_m.NCBR	＜光彩陸離＞ / 【シイナ・ミナツ】 / 夏に出会った者の名。	card
+518	_Data/Title/Title_Contents_TEX_15_m.NCBR	＜鏡花風月＞ / 【アカバ・チヅル】 / 秋に出会った者の名。	card
+519	_Data/Title/Title_Contents_TEX_16_m.NCBR	＜花顔雪膚＞ / 【シイナ・マフユ】 / 冬に出会った者の名。	card
+520	_Data/Title/Title_Contents_TEX_17_m.NCBR	＜春夏秋冬＞ / 【オール・シーズン】 / 巡る四季を得た者の名。	card
+521	_Data/Title/Title_Contents_TEX_18_m.NCBR	＜永久不変＞ / 【セイトカイノ・イチゾン】 / 巡らない四季を得た者の名。	card
+522	_Data/Title/Title_Contents_TEX_19_m.NCBR	＜女男女王＞ / 【ハーレム・キング】 / 全ての道を極めし者の名。	card
+523	_Data/Title/Title_TEX_00_m.NCBR	名無権兵 / 一方通行 / 楚囚南冠 / 一触即発 / 遊戯名人 / 実事求是 / 八方美人 / 誇大妄想 / 行雲流水 / 落筆点蠅 / 自画自賛 / 空空寂寂 / 純情可憐 / 天真爛漫 / 光彩陸離 / 鏡花風月 / 花顔雪膚 / 春夏秋冬 / 永久不変 / 女男女王	menu-label
+524	_Data/Title/Title_TEX_01_m.NCBR	これが俺の二つ名だ・・・！ / はい / いいえ	button
+534	_Data/Trial/Image/Fancy00/CharaFace00_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+540	_Data/Trial/Image/Fancy00/CharaFace00_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+550	_Data/Trial/Image/Fancy01/CharaFace01_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+556	_Data/Trial/Image/Fancy01/CharaFace01_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+566	_Data/Trial/Image/Fancy02/CharaFace02_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+572	_Data/Trial/Image/Fancy02/CharaFace02_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+582	_Data/Trial/Image/Fancy03/CharaFace03_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+588	_Data/Trial/Image/Fancy03/CharaFace03_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+598	_Data/Trial/Image/Fancy04/CharaFace04_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+604	_Data/Trial/Image/Fancy04/CharaFace04_01_05.NCBR	公認 / ????????? (ring text around the seal, too small to read; possibly 私立碧陽学園生徒会)	stamp
+616	_Data/Trial/Image/Fancy05/CharaFace05_00_05.NCBR	公認 / ????????? (ring text around the seal, too small to read)	stamp
+622	_Data/Trial/Image/Fancy05/CharaFace05_01_05.NCBR	公認 / ????????? (ring text around the seal, too small to read)	stamp
+632	_Data/Trial/Image/Fancy06/CharaFace06_00_05.NCBR	公認 / ????????? (ring text around the seal, too small to read)	stamp
+638	_Data/Trial/Image/Fancy06/CharaFace06_01_05.NCBR	公認 / ????????? (ring text around the seal, too small to read)	stamp
+648	_Data/Trial/Image/Fancy07/CharaFace07_00_05.NCBR	公認 / ????????? (ring text around the seal, too small to read)	stamp
+654	_Data/Trial/Image/Fancy07/CharaFace07_01_05.NCBR	公認 / ????????? (ring text around the seal, too small to read)	stamp
+664	_Data/Trial/Image/Fancy08/CharaFace08_00_05.NCBR	公認 / ????????? (ring text around the seal, too small to read)	stamp
+670	_Data/Trial/Image/Fancy08/CharaFace08_01_05.NCBR	公認 / ????????? (ring text around the seal, too small to read)	stamp
+682	_Data/Trial/Image/Fancy09/CharaFace09_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+688	_Data/Trial/Image/Fancy09/CharaFace09_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+698	_Data/Trial/Image/Fancy10/CharaFace10_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+704	_Data/Trial/Image/Fancy10/CharaFace10_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+718	_Data/Trial/Image/Fancy11/CharaFace11_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+724	_Data/Trial/Image/Fancy11/CharaFace11_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+734	_Data/Trial/Image/Fancy12/CharaFace12_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+740	_Data/Trial/Image/Fancy12/CharaFace12_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+752	_Data/Trial/Image/Fancy13/CharaFace13_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+758	_Data/Trial/Image/Fancy13/CharaFace13_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+768	_Data/Trial/Image/Fancy14/CharaFace14_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+774	_Data/Trial/Image/Fancy14/CharaFace14_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+784	_Data/Trial/Image/Fancy15/CharaFace15_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+790	_Data/Trial/Image/Fancy15/CharaFace15_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+800	_Data/Trial/Image/Fancy16/CharaFace16_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+806	_Data/Trial/Image/Fancy16/CharaFace16_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+818	_Data/Trial/Image/Fancy17/CharaFace17_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+824	_Data/Trial/Image/Fancy17/CharaFace17_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+834	_Data/Trial/Image/Fancy18/CharaFace18_00_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+840	_Data/Trial/Image/Fancy18/CharaFace18_01_05.NCBR	公認 / ?立碧陽学園生徒会	stamp
+842	_Data/Trial/Image/Fancy19/Chara19_00_1.NCBR		
+850	_Data/Trial/Image/Fancy19/CharaFace19_00_05.NCBR	公認 / 私立碧陽学園生徒会 (ring text, partly ?)	stamp
+856	_Data/Trial/Image/Fancy19/CharaFace19_01_05.NCBR	公認 / 私立碧陽学園生徒会 (ring text, partly ?)	stamp
+866	_Data/Trial/Image/Fancy20/CharaFace20_00_05.NCBR	公認 / 私立碧陽学園生徒会 (ring text, partly ?)	stamp
+872	_Data/Trial/Image/Fancy20/CharaFace20_01_05.NCBR	公認 / 私立碧陽学園生徒会 (ring text, partly ?)	stamp
+874	_Data/Trial/TrialInterface/GameOver_01.NCBR	リトライ / タイトル / リトライ / タイトル	button
+877	_Data/Trial/TrialItem/Interface_01_00_m.NCBR	アイテム / ? (tiny marks on charm and newspaper item icons)	menu-label
+878	_Data/Trial/TrialItem/TrialItem.NCBR	? (tiny marks on charm and newspaper item icons; may not be real text)	other
+879	_Data/Week/Week_01.NCBR	生徒会の一存	title
+880	_Data/Week/Week_02.NCBR	月 / 週	numerals-units

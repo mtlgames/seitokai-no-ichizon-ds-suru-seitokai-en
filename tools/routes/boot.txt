@@ -1,0 +1,9 @@
+# Cold boot to the first line of Week/000 (verified on the original ROM, work/qa/input-orig).
+# Logos -> title (~f1200) -> A skips to the menu -> A on はじめから -> prologue question / first lines (~f1650).
+1300 -
+6 a
+200 -
+6 a
+600 -
+6 a
+100 -
