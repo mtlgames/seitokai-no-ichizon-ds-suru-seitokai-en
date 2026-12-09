@@ -23,7 +23,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   line "too!"). Expect many "one-word last line" issues: line breaks are the stored `[n]`, so fix them in script/
   (a rewrap pass over flagged ids, then rebuild).
   The full English tour (`tools/tour.py -j 3`, log `work/qa/tour.log`) was started 09:45 on build 6f1036ef; it is
-  slower than estimated (~2.5 min a scene at -j 3 for chara scenes: hours). tour.py has no resume: if
+  slower than estimated (~2.5 min a scene at -j 3 for chara scenes: hours); it was still running in the previous
+  worker's terminal at hand-back (19 of ~195 scenes): before starting anything that rebuilds `build/seitokai_en.nds`,
+  check it has finished (`work/qa/tour/summary.tsv` written, no `desmume` processes). tour.py has no resume: if
   `work/qa/tour/summary.tsv` is missing scenes, re-run with `--only` for them.
   **Next:** (1) when the tour is complete: `qa_gate.py init work/qa/tour/manifest.tsv work/qa/tour --glob
   "*sheet*.png" --build build/seitokai_en.nds`, then `tools/vqa_run.py work/qa/tour/manifest.tsv
