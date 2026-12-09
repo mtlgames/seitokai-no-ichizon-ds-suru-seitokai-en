@@ -14,13 +14,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `work/qa/review/state.tsv`). Then `batches.py merge <b..>` into `script/` and commit. Then the story pass:
   `tools/chapters.py` -> `work/qa/story/chapters/`, `qa_gate.py init work/qa/story/manifest.tsv ...`, one review per
   chapter (`docs/` has no story brief yet: use `$SKILL/assets/story-reviewer-brief.md`).
-  Run 1 (2026-12-09) ended early: Claude Code killed `tl_run.py` for low system memory (6 translator + 3 reviewer
-  `claude -p` sessions at once on a 16 GB machine). State at the stop: 91/137 batches pass check (work/tl, local);
-  reviewed and merged into `script/`: b001-b047 except b007 (not passing) and b041 (passing, not reviewed), plus b052 b054 b058 b059 b062 (56 batches);
-  b048-b051 review fix failed (b051 no longer passes check: re-run `tl_run.py --only b051`, then
-  `review_run.py --only b048,b049,b050,b051` after deleting their row in `work/qa/review/state.tsv`).
-  Next session: `tl_run.py -j 3` (redoes only non-passing batches; lower parallelism for memory), then
-  `review_run.py -j 2` (skips reviewed groups), then `batches.py merge` every approved/fixed batch and commit.
+  **Batches done (2026-12-09, run 2):** all 137 batches pass check, are reviewed (approved/fixed, state
+  `work/qa/review/state.tsv`) and merged; `chapters.py` reports 0 entries without English. Memory was fine at
+  3 translators + 2 reviewers. b007 needed D11 (Book "Council Room N") and a check change: name-plate ids skip the
+  "JP term present" glossary rule (D9 given names; Avoid spellings still apply).
+  **Story pass:** `tools/story_run.py [-j 4]` (brief `docs/story-reviewer-brief.md`): review per chapter ->
+  `work/qa/story/reports/`, fixer on work/tl + merge + `chapters.py` + `qa_gate init`, read-only re-check ->
+  `work/qa/story/verdicts/<ch>.fix.tsv`. Re-run resumes. Gate: `qa_gate.py check work/qa/story/manifest.tsv
+  work/qa/story/verdicts`.
   work/ is gitignored: if work/tl is lost, `batches.py split` re-batches whatever has no English in script/.
   Phase-7 item from review: save-slot date labels `arm9:0BEEA8/B0/B8` are "Mo.0%d"/"Mo.%d"/"Wk.%d" to fit 34 px;
   full "Month %d"/"Week %d" needs the slot card's date fields moved or the strings repointed (D4).
