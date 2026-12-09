@@ -14,11 +14,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `work/qa/review/state.tsv`). Then `batches.py merge <b..>` into `script/` and commit. Then the story pass:
   `tools/chapters.py` -> `work/qa/story/chapters/`, `qa_gate.py init work/qa/story/manifest.tsv ...`, one review per
   chapter (`docs/` has no story brief yet: use `$SKILL/assets/story-reviewer-brief.md`).
-  Run 1 (2026-12-09): b001 translated + reviewed + fixed; `tl_run.py` started on b002-b137 (6 parallel),
-  `review_run.py` on whatever passes. Next session: re-run `tl_run.py` (redoes only non-passing batches), then
-  `review_run.py` (skips reviewed groups), then merge every approved/fixed batch.
+  Run 1 (2026-12-09) ended early: Claude Code killed `tl_run.py` for low system memory (6 translator + 3 reviewer
+  `claude -p` sessions at once on a 16 GB machine). State at the stop: 91/137 batches pass check (work/tl, local);
+  reviewed and merged into `script/`: b001-b047 except b041, plus b052 b054 b058 b059 b062 (56 batches);
+  b048-b051 review fix failed (b051 no longer passes check: re-run `tl_run.py --only b051`, then
+  `review_run.py --only b048,b049,b050,b051` after deleting their row in `work/qa/review/state.tsv`).
+  Next session: `tl_run.py -j 3` (redoes only non-passing batches; lower parallelism for memory), then
+  `review_run.py -j 2` (skips reviewed groups), then `batches.py merge` every approved/fixed batch and commit.
+  work/ is gitignored: if work/tl is lost, `batches.py split` re-batches whatever has no English in script/.
   Phase-7 item from review: save-slot date labels `arm9:0BEEA8/B0/B8` are "Mo.0%d"/"Mo.%d"/"Wk.%d" to fit 34 px;
-  full "Month %d"/"Week %d" needs the slot card's date fields moved or the strings repointed (D4). Last builds 2026-12-09 20:37, both with font + VWF, both
+  full "Month %d"/"Week %d" needs the slot card's date fields moved or the strings repointed (D4).
+  Phase-7 item: `insert.py` leaves arm9 English over its in-place byte budget Japanese (`insert.ARM9_DEFERRED`,
+  the build prints a WARNING with the count) until arm9 relocation is written. Last builds 2026-12-09 20:37, both with font + VWF, both
   smoke ok: `build/seitokai_en.nds` (no English yet, sha1 1ef4beb3...), `build/seitokai_marker.nds` (sha1 0974020f...).
 - **Done:**
   - Step 0: DeSmuME QA fork `qa-3` in `tools/desmume/desmume-qa/`, guard hook, pre-commit runs `tools/check.py`,

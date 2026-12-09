@@ -503,79 +503,92 @@
    "id": "Other/Room/0902_00:0455.c1",
    "kind": "choice",
    "jp": "流れに身を任せる",
-   "en": ""
+   "en": "Go with the flow",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0460",
    "speaker": "杉崎鍵",
    "jp": "（……よし、これでいこう！）",
-   "en": ""
+   "en": "(...Right, let's go with this!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0463",
    "speaker": "杉崎鍵",
    "jp": "会長！　そんなことより[n]緊急に話し合うべき議題があります！",
-   "en": ""
+   "en": "President! Never mind that, there's[n]an urgent topic we need to discuss!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0471",
    "speaker": "桜野くりむ",
    "jp": "へっ？[n]な、なによ……？",
-   "en": ""
+   "en": "Huh?[n]Wh-What is it...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0482",
    "speaker": "杉崎鍵",
    "jp": "（……やっぱりやめておこう）",
-   "en": ""
+   "en": "(...Actually, let's not.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0485",
    "speaker": "杉崎鍵",
    "jp": "（美少女たちと『見た目』の話題……。[n]　この議題ならばもっと楽しく有意義な[n]　話の持っていき方があるはず）",
-   "en": ""
+   "en": "(Talking \"looks\" with beautiful girls...[n]There's got to be a more fun, more[n]rewarding way to steer this topic.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0488",
    "speaker": "杉崎鍵",
    "jp": "（……そうだ！）",
-   "en": ""
+   "en": "(...That's it!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0493",
    "speaker": "杉崎鍵",
    "jp": "（……と思ったけど、ダメだ。[n]　提案できるような議題がないぞ）",
-   "en": ""
+   "en": "(...Or so I thought, but no good.[n]I don't have a topic to propose.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0496",
    "speaker": "杉崎鍵",
    "jp": "（もっと楽しくこの場を盛り上げるには[n]　どうしたらいいんだ……）",
-   "en": ""
+   "en": "(How do I liven this place up[n]and make it more fun...?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0499",
    "speaker": "杉崎鍵",
    "jp": "（……そうだ！）",
-   "en": ""
+   "en": "(...That's it!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0506",
    "speaker": "杉崎鍵",
    "jp": "（どうしたもんかなぁ……）",
-   "en": ""
+   "en": "(What to do, what to do...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0509",
    "speaker": "杉崎鍵",
    "jp": "（……そうだ！）",
-   "en": ""
+   "en": "(...That's it!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_00:0512",
    "speaker": "杉崎鍵",
    "jp": "（いいことを思いついた）",
-   "en": ""
+   "en": "(I've got a great idea.)",
+   "status": "done"
   }
  ]
 }

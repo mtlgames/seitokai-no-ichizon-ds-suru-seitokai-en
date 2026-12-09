@@ -5,313 +5,365 @@
    "id": "Other/Room/0501_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。[n]今日は色々あったなぁ。[n]えーっと……。",
-   "en": ""
+   "en": "Right, gotta write the minutes.[n]Lots happened today.[n]Let's see...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0023",
    "speaker": "杉崎鍵",
    "jp": "みんな色々な疑惑を[n]かけられているみたいだけど、[n]会長は『生徒会長小学生疑惑』か。",
-   "en": ""
+   "en": "Everyone's had rumours pinned on them,[n]huh. The President's is \"Student Council[n]President in Grade School?\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0026",
    "speaker": "杉崎鍵",
    "jp": "これは議事録に書くべきか、[n]書かざるべきか、どうしたものか……。",
-   "en": ""
+   "en": "Should this go in the minutes,[n]or should it not? What to do...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0029.c0",
    "kind": "choice",
    "jp": "議事録に書く",
-   "en": ""
+   "en": "Put it in the minutes",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0029.c1",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0029.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0033",
    "speaker": "杉崎鍵",
    "jp": "活動の一環だし、[n]会長には悪いけど、書いておくか。",
-   "en": ""
+   "en": "It's part of our activities. Sorry,[n]President, but I'll write it down.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0040",
    "speaker": "杉崎鍵",
    "jp": "確かに小学生にしか、[n]見えないところもあるけど、[n]これはちょっと酷いよなぁ……。",
-   "en": ""
+   "en": "Sure, there are times she looks[n]like nothing but a grade-schooler,[n]but this is a bit harsh...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0043",
    "speaker": "杉崎鍵",
    "jp": "議事録に書かないわけにもいかないし、[n]ここはうまいこと、[n]俺がフォローするか。",
-   "en": ""
+   "en": "I can't leave it out of the minutes,[n]so I'll just have to cover for her[n]cleverly.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0048",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "Slacking off on it once in a while[n]won't bring down any divine wrath.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0056",
    "speaker": "杉崎鍵",
    "jp": "さーて、次、次、っと……。",
-   "en": ""
+   "en": "Okaaay, next, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0059",
    "speaker": "杉崎鍵",
    "jp": "『紅葉知弦に人生を壊された男たち』[n]知弦さんにも疑惑があるなんて[n]意外だったな。",
-   "en": ""
+   "en": "\"The Men Whose Lives Chizuru Akaba[n]Ruined.\" Never thought Chizuru-san[n]would have rumours too.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0062",
    "speaker": "杉崎鍵",
    "jp": "そういうところ、全部、[n]うまいこと闇に葬ってそうなのに。",
-   "en": ""
+   "en": "You'd think she'd have cleverly buried[n]all that stuff in the dark.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0065",
    "speaker": "杉崎鍵",
    "jp": "さて、これはどう書こうか……。",
-   "en": ""
+   "en": "Now, how should I write this one...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0068.c0",
    "kind": "choice",
    "jp": "絶対に書かない",
-   "en": ""
+   "en": "Never write it",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0068.c1",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it is",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0068.c2",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0072",
    "speaker": "杉崎鍵",
    "jp": "この選択がきっと、正しいんだ。[n]そうだよな、な？",
-   "en": ""
+   "en": "This choice has got to be right.[n]Right? Right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0075",
    "speaker": "杉崎鍵",
    "jp": "俺がもし、近日中に行方不明になったら[n]そのときは……。",
-   "en": ""
+   "en": "If I go missing sometime soon,[n]then you'll know...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0082",
    "speaker": "杉崎鍵",
    "jp": "生徒会の活動だから、[n]書かないわけにはいかないし……。",
-   "en": ""
+   "en": "It's council business,[n]so I can't just not write it...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0085",
    "speaker": "杉崎鍵",
    "jp": "知弦さんなら、[n]その辺、わかってくれるよな。",
-   "en": ""
+   "en": "Chizuru-san will understand[n]that much, I'm sure.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0091",
    "speaker": "杉崎鍵",
    "jp": "うまいことフォローしておけば[n]大丈夫だよな、きっと！[n]うん、きっと……。そう、きっと……。",
-   "en": ""
+   "en": "If I cover for her cleverly,[n]it'll be fine, I'm sure![n]Yeah, I'm sure... Yes, I'm sure...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0099",
    "speaker": "杉崎鍵",
    "jp": "よしっと。[n]さて、あとは……。",
-   "en": ""
+   "en": "Okay, done.[n]Now, the rest...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0102",
    "speaker": "杉崎鍵",
    "jp": "オンラインゲームのカリスマ[n]『瑠璃色の堕天使』の正体は[n]椎名真冬だった？",
-   "en": ""
+   "en": "Online gaming's charismatic[n]\"Lapis Fallen Angel\" revealed[n]to be Mafuyu Shiina?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0105",
    "speaker": "杉崎鍵",
    "jp": "これはこれで、真冬ちゃん、[n]ほめられてるみたいで[n]嬉しいって言ってたけど、",
-   "en": ""
+   "en": "Mafuyu-chan said she was happy[n]since it sounded like praise,[n]in its own way, but...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0108",
    "speaker": "杉崎鍵",
    "jp": "まわりにバレちゃっていいものなのか？[n]その辺も考慮しねぇとな。[n]さて、議事録に、どう書こうか。",
-   "en": ""
+   "en": "Is it really okay if people find out?[n]I'd better take that into account.[n]Now, how to put it in the minutes...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0111.c0",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0111.c1",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0111.c2",
    "kind": "choice",
    "jp": "事実を書く",
-   "en": ""
+   "en": "Write the facts",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0115",
    "speaker": "杉崎鍵",
    "jp": "うまいことフォローしておくか。[n]そっちの方が本人のためだろうし。",
-   "en": ""
+   "en": "I'll cover for her cleverly.[n]That's probably better for her anyway.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0120",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "Slacking off on it once in a while[n]won't bring down any divine wrath.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0127",
    "speaker": "杉崎鍵",
    "jp": "捏造イクナイ！[n]そういうわけだから、全部書こう。[n]真冬ちゃんなら大丈夫、だよな……？",
-   "en": ""
+   "en": "Fakery iz bad![n]So with that, I'll write it all.[n]Mafuyu-chan will be fine... right...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0135",
    "speaker": "杉崎鍵",
    "jp": "ふぅ……。大体こんなもんかな。[n]さて、次っと……。",
-   "en": ""
+   "en": "Phew... That's about it, I guess.[n]Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0138",
    "speaker": "杉崎鍵",
    "jp": "深夏は[n]『女生徒と白昼デート疑惑』[n]をかけられていた……と。",
-   "en": ""
+   "en": "Minatsu had the rumour[n]\"Daytime Date with a Girl\"[n]pinned on her... got it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0141",
    "speaker": "杉崎鍵",
    "jp": "なんというか、深夏らしい疑惑だな。[n]これは議事録にどうこう書くより、[n]どういう内容か気になる……。",
-   "en": ""
+   "en": "What a very Minatsu rumour.[n]Forget the minutes, I'm more curious[n]about what actually happened...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0144",
    "speaker": "杉崎鍵",
    "jp": "いや、いかんいかん。[n]さて、パパっと書いちまうか。",
-   "en": ""
+   "en": "No, no, focus.[n]Let's just dash this off.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0147.c0",
    "kind": "choice",
    "jp": "事実を書く",
-   "en": ""
+   "en": "Write the facts",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0147.c1",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0147.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0150",
    "speaker": "杉崎鍵",
    "jp": "事実を捻じ曲げるのは、よくないよな。[n]捻じ曲げることで、ヘンに新たな疑惑を[n]生みかねないし。",
-   "en": ""
+   "en": "Twisting the facts isn't right.[n]Twisting them could even spawn[n]weird new rumours.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0153",
    "speaker": "杉崎鍵",
    "jp": "ここは事実を書いて、[n]正々堂々としているのがいいな。",
-   "en": ""
+   "en": "I'll write the facts and keep[n]everything fair and square.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0161",
    "speaker": "杉崎鍵",
    "jp": "深夏は俺と付き合っている！[n]と書いておけば、安心だな。よし……！",
-   "en": ""
+   "en": "If I write \"Minatsu is dating me!\",[n]she's in the clear. All right...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0166",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "Slacking off on it once in a while[n]won't bring down any divine wrath.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0174",
    "speaker": "杉崎鍵",
    "jp": "…………………こんなもんかな。",
-   "en": ""
+   "en": ".....................That'll do, I guess.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0177",
    "speaker": "杉崎鍵",
    "jp": "そういえば、俺が蘇生したとき、[n]知弦さんが手に持っていたのって……。",
-   "en": ""
+   "en": "Come to think of it, when I came to,[n]the thing Chizuru-san had in her hand...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0180.c0",
    "kind": "choice",
    "jp": "銃",
-   "en": ""
+   "en": "A gun",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0180.c1",
    "kind": "choice",
    "jp": "鞭",
-   "en": ""
+   "en": "A whip",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0180.c2",
    "kind": "choice",
    "jp": "刃物",
-   "en": ""
+   "en": "A blade",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0185",
    "speaker": "杉崎鍵",
    "jp": "きっと俺の見間違いだよな……。[n]はは……。",
-   "en": ""
+   "en": "I must have been seeing things...[n]Haha...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0192",
    "speaker": "杉崎鍵",
    "jp": "知弦さん……鞭で[n]どうするつもりだったんだろう……。",
-   "en": ""
+   "en": "Chizuru-san... what was she planning[n]to do with a whip...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0198",
    "speaker": "杉崎鍵",
    "jp": "……本気だったのかな……。[n]いや、考えちゃダメ……だよな……[n]うん……。考えたら負けだ。",
-   "en": ""
+   "en": "...Was she serious...?[n]No, I shouldn't think about it...[n]Yeah... If I think about it, I lose.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_99:0208",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]って、やべぇ、もうこんな時間かよ！[n]急がねぇと、バイトに遅れちまう！",
-   "en": ""
+   "en": "Okay. Done![n]Wait, crap, it's already this late!?[n]I gotta hurry or I'll be late for work!",
+   "status": "done"
   }
  ]
 }

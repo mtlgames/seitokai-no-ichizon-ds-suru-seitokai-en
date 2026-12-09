@@ -527,19 +527,22 @@
    "id": "Other/Room/0701_01:0488",
    "speaker": "杉崎鍵",
    "jp": "いや、大事なことを思い出してな。[n]こっちの話だ。",
-   "en": ""
+   "en": "Nah, I just remembered something[n]important. Never mind me.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0494",
    "speaker": "杉崎鍵",
    "jp": "（妄想してないじゃないか！[n]　今日はそんなスキがなかった！）",
-   "en": ""
+   "en": "(I haven't daydreamed once![n]Today there wasn't a single opening!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0497",
    "speaker": "杉崎鍵",
    "jp": "（ここからなんとか……[n]　なにか拾えるものは？[n]　………………よし、アレだ！）",
-   "en": ""
+   "en": "(Somehow, from here on...[n]is there anything I can salvage?[n]......Right, that one!)",
+   "status": "done"
   }
  ]
 }

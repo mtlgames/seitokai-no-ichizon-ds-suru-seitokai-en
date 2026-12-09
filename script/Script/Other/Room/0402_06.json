@@ -432,115 +432,134 @@
    "id": "Other/Room/0402_06:0315",
    "speaker": "杉崎鍵",
    "jp": "教えて下さい。",
-   "en": ""
+   "en": "Please teach me.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0319",
    "speaker": "真儀瑠紗鳥",
    "jp": "よーし、いいだろう。",
-   "en": ""
+   "en": "Good, very well.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0323",
    "speaker": "真儀瑠紗鳥",
    "jp": "議事録というのは、まぁなんだ、[n]そのまんま今日の生徒会の[n]議事録のことだ。",
-   "en": ""
+   "en": "The minutes are, well, you know...[n]exactly that: the minutes of[n]today's student council meeting.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0326",
    "speaker": "杉崎鍵",
    "jp": "まんまじゃないですか！",
-   "en": ""
+   "en": "That's just what they are!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0329",
    "speaker": "真儀瑠紗鳥",
    "jp": "『駄弁りパート』の内容を[n]記録するわけだが……事実どおり[n]記さなくていいのがポイントだ。",
-   "en": ""
+   "en": "You record what happened in the[n]\"Chatter Part\"... but the key point is[n]you don't have to stick to the facts.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0332",
    "speaker": "杉崎鍵",
    "jp": "ええっ、それじゃ議事録の[n]意味がないじゃないですか！",
-   "en": ""
+   "en": "Whaaat? Then what's the point[n]of having minutes at all!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0337",
    "speaker": "真儀瑠紗鳥",
    "jp": "ほう、そうは言うが、[n]ラノベの原作だって、決して事実に[n]則してるわけじゃなかろう？",
-   "en": ""
+   "en": "Oh? You say that, but the original[n]light novels hardly stick strictly[n]to the facts either, do they?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0341",
    "speaker": "杉崎鍵",
    "jp": "ま、まぁ、[n]多少は脚色してますが……。",
-   "en": ""
+   "en": "W-well, I do[n]dramatize them a little...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0345",
    "speaker": "真儀瑠紗鳥",
    "jp": "要はそれと同じだ。[n]おまえの都合の良いように[n]作成してかまわん。",
-   "en": ""
+   "en": "Same thing here.[n]You can write them up however[n]suits you.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0348",
    "speaker": "真儀瑠紗鳥",
    "jp": "そして、その内容によっては、[n]生徒会メンバーの好感度が[n]上下したりもするからな。",
-   "en": ""
+   "en": "And depending on what you write,[n]the council members' affection[n]for you can go up or down.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0351",
    "speaker": "杉崎鍵",
    "jp": "なんと！",
-   "en": ""
+   "en": "No way!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0356",
    "speaker": "真儀瑠紗鳥",
    "jp": "作り方は……[n]まぁ、やってみればわかる。",
-   "en": ""
+   "en": "As for how to write them...[n]you'll figure it out once you try.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0360",
    "speaker": "真儀瑠紗鳥",
    "jp": "……と、そんなとこだな。",
-   "en": ""
+   "en": "...And that's about it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0363",
    "speaker": "杉崎鍵",
    "jp": "はい、ありがとうございます。",
-   "en": ""
+   "en": "Right. Thank you very much.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0368",
    "speaker": "杉崎鍵",
    "jp": "もう知ってます。",
-   "en": ""
+   "en": "I know already.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0372",
    "speaker": "真儀瑠紗鳥",
    "jp": "なんだ、そうだったのか。[n]そいつは失礼したな。",
-   "en": ""
+   "en": "Oh, you did?[n]My mistake, then.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0376",
    "speaker": "杉崎鍵",
    "jp": "いえ、わざわざお気遣い[n]ありがとうございます。",
-   "en": ""
+   "en": "No, thanks for going out[n]of your way for me.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0383",
    "speaker": "真儀瑠紗鳥",
    "jp": "では、せいぜい[n]捏造でも楽しめ！",
-   "en": ""
+   "en": "Well then, have fun[n]making stuff up!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_06:0387",
    "speaker": "杉崎鍵",
    "jp": "ええ～？[n]そ、それでいいのかよ……。",
-   "en": ""
+   "en": "Whaaa~? A-are we really[n]allowed to do that...?",
+   "status": "done"
   }
  ]
 }

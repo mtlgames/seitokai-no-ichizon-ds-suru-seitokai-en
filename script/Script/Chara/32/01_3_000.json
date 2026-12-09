@@ -5,385 +5,449 @@
    "id": "Chara/32/01_3_000:0020",
    "speaker": "中目黒善樹",
    "jp": "杉崎君！",
-   "en": ""
+   "en": "Sugisaki-kun!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0024",
    "speaker": "杉崎鍵",
    "jp": "おう、中目黒。",
-   "en": ""
+   "en": "Hey, Nakameguro.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0027",
    "speaker": "中目黒善樹",
    "jp": "ちょうどよかった、探してたんだ。[n]杉崎君、次の日曜日はヒマ？",
-   "en": ""
+   "en": "Perfect timing, I was looking for you.[n]Sugisaki-kun, are you free next Sunday?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0030",
    "speaker": "杉崎鍵",
    "jp": "うっ！！[n]いや、暇の逆の逆の逆の逆[n]……の、逆の逆？",
-   "en": ""
+   "en": "Urk!![n]Uh, I'm not not not not...[n]not not free?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0035",
    "speaker": "中目黒善樹",
    "jp": "よかった、暇なんだね！",
-   "en": ""
+   "en": "Great, so you're free!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0039",
    "speaker": "杉崎鍵",
    "jp": "自分でも、もはやどっちを申告したか[n]わからないんだが。",
-   "en": ""
+   "en": "Even I don't know which one[n]I told you anymore.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0042",
    "speaker": "中目黒善樹",
    "jp": "映画の招待券もらったんだけど[n]一緒にどうかな、と思って。",
-   "en": ""
+   "en": "I got some free movie tickets,[n]so I thought maybe we could go together.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0045",
    "speaker": "杉崎鍵",
    "jp": "甘酸っぱい！[n]相変わらず導入が甘酸っぱすぎるぞ[n]中目黒！！",
-   "en": ""
+   "en": "So sappy![n]Your openers are way too sappy[n]as usual, Nakameguro!!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0049",
    "speaker": "中目黒善樹",
    "jp": "面白そうだよ？[n]なんだかすごく熱い友情物みたいで。[n]……この映画なんだけど。",
-   "en": ""
+   "en": "It looks fun, though![n]It seems like a really heated friendship[n]story. ...It's this movie.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0052",
    "speaker": "杉崎鍵",
    "jp": "どれどれ？[n]……こ、これは！",
-   "en": ""
+   "en": "Let's see...[n]...Wh-why, this is...!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0055",
    "speaker": "杉崎鍵",
    "jp": "（友情……[n]　じゃねーだろ、これ！）",
-   "en": ""
+   "en": "(Friendship...[n]my ass!)",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0058",
    "speaker": "杉崎鍵",
    "jp": "（腐女子狙いの、[n]　間違いまくった友情……[n]　というより、愛情もの！）",
-   "en": ""
+   "en": "(It's a fujoshi-bait \"friendship\"[n]gone totally wrong... no, it's[n]a love story!)",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0062",
    "speaker": "中目黒善樹",
    "jp": "高校が舞台のスポ根モノらしいよ。[n]よさそうじゃない？",
-   "en": ""
+   "en": "It's a sports drama set in a high school.[n]Doesn't it sound good?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0065",
    "speaker": "杉崎鍵",
    "jp": "確かに水泳部男子と陸上部男子が[n]絡み合ってるな。[n]あらゆる意味で。",
-   "en": ""
+   "en": "Sure, the swim team guy and the track[n]team guy are getting tangled up.[n]In every sense of the word.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0068",
    "speaker": "中目黒善樹",
    "jp": "ね、一緒に行こうよ！",
-   "en": ""
+   "en": "C'mon, let's go together!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0071",
    "speaker": "杉崎鍵",
    "jp": "う、うーむ……。",
-   "en": ""
+   "en": "W-well, hmm...",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0074",
    "speaker": "杉崎鍵",
    "jp": "（こんな危険な映画、速攻で断りたい！[n]　……ところなんだが……）",
-   "en": ""
+   "en": "(I want to turn down this dangerous[n]movie on the spot! ...Except...)",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0077",
    "speaker": "杉崎鍵",
    "jp": "（これまでＢＬを避けようとすれば[n]　するほど、ドツボにはまってきた[n]　からな……）",
-   "en": ""
+   "en": "(So far, the harder I've tried to[n]dodge BL, the deeper into the pit[n]I've fallen...)",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0080",
    "speaker": "杉崎鍵",
    "jp": "（ここはあえて受けて立ったほうが[n]　良かったりするのか？）",
-   "en": ""
+   "en": "(Maybe I'm better off taking[n]the challenge head-on?)",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0083.c0",
    "kind": "choice",
    "jp": "一緒に行ってみるか",
-   "en": ""
+   "en": "Maybe I'll go with him",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0083.c1",
    "kind": "choice",
    "jp": "危険だ！　やめておこう",
-   "en": ""
+   "en": "Danger! Better not",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0083.c2",
    "kind": "choice",
    "jp": "守を誘ってみたらどうだ？",
-   "en": ""
+   "en": "Why not invite Mamoru?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0086",
    "speaker": "杉崎鍵",
    "jp": "わかった。[n]次の日曜だな。",
-   "en": ""
+   "en": "Okay.[n]Next Sunday, then.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0089",
    "speaker": "中目黒善樹",
    "jp": "本当！？",
-   "en": ""
+   "en": "Really!?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0092",
    "speaker": "杉崎鍵",
    "jp": "ああ。約束だ。",
-   "en": ""
+   "en": "Yeah. It's a promise.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0097",
    "speaker": "中目黒善樹",
    "jp": "嬉しいなぁ。[n]杉崎君忙しいから、[n]なかなか予定が合わなかったもんね。",
-   "en": ""
+   "en": "I'm so happy.[n]You're always so busy, Sugisaki-kun,[n]our schedules never matched up.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0101",
    "speaker": "杉崎鍵",
    "jp": "そ、そうだったかな。",
-   "en": ""
+   "en": "Wa-was that so?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0104",
    "speaker": "杉崎鍵",
    "jp": "俺は美少女とのデートに[n]忙しかったからな！",
-   "en": ""
+   "en": "I was busy going on dates[n]with pretty girls, that's why!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0108",
    "speaker": "中目黒善樹",
    "jp": "そのわりには、[n]バイトばっかりだったみたいだけど。",
-   "en": ""
+   "en": "For someone so busy dating,[n]you seemed to work your part-time[n]job an awful lot.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0111",
    "speaker": "杉崎鍵",
    "jp": "放っとけ！",
-   "en": ""
+   "en": "Mind your own business!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0115",
    "speaker": "中目黒善樹",
    "jp": "そうだ、ボク、[n]お弁当作っていこうかな！",
-   "en": ""
+   "en": "Oh, I know![n]Maybe I'll make us bento lunches!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0118",
    "speaker": "杉崎鍵",
    "jp": "甘酸っぱーーーーい！！[n]いやいや、弁当はいらないから！",
-   "en": ""
+   "en": "Sooo sappyyy!![n]No, no, you don't need to make lunch!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0122",
    "speaker": "中目黒善樹",
    "jp": "どうして？[n]最近、料理の腕が上がったんだよ！[n]食べてみてほしいな。",
-   "en": ""
+   "en": "Why not?[n]My cooking's gotten better lately![n]I'd love for you to try it.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0125",
    "speaker": "中目黒善樹",
    "jp": "杉崎君も一人暮らしでしょ？[n]食事の準備の大変さ、[n]ボクもよくわかるから……。",
-   "en": ""
+   "en": "You live alone too, right, Sugisaki-kun?[n]I know how hard it is[n]to make your own meals...",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0129",
    "speaker": "中目黒善樹",
    "jp": "ね？",
-   "en": ""
+   "en": "Right?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0132",
    "speaker": "杉崎鍵",
    "jp": "断る理由が見つからない！",
-   "en": ""
+   "en": "I can't find a reason to say no!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0135",
    "speaker": "中目黒善樹",
    "jp": "あ、水族館のタダ券もあるよ！[n]夕方から水槽がライトアップされて[n]とっても綺麗なんだって。",
-   "en": ""
+   "en": "Oh, I've got free aquarium tickets too![n]In the evening they light up the tanks,[n]and I hear it's really pretty.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0138",
    "speaker": "杉崎鍵",
    "jp": "甘酸っぱーーーーい！！[n]いやいや、それは女の子との[n]デートのときに使えよ！",
-   "en": ""
+   "en": "Sooo sappyyy!![n]No, no, save those for when[n]you go on a date with a girl!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0142",
    "speaker": "中目黒善樹",
    "jp": "そんな予定ないし……。[n]それに、期限がもうすぐ切れるんだ。",
-   "en": ""
+   "en": "I don't have any plans like that...[n]Besides, they expire soon.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0146",
    "speaker": "中目黒善樹",
    "jp": "せっかくだから、いいよね！",
-   "en": ""
+   "en": "It'd be a waste otherwise, so it's okay, right?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0149",
    "speaker": "杉崎鍵",
    "jp": "またしても[n]断る理由が見つからない！",
-   "en": ""
+   "en": "Once again,[n]I can't find a reason to say no!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0153",
    "speaker": "中目黒善樹",
    "jp": "楽しみだねっ、杉崎君！",
-   "en": ""
+   "en": "I can't wait, Sugisaki-kun!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0157",
    "speaker": "杉崎鍵",
    "jp": "あ、ああ……。",
-   "en": ""
+   "en": "Y-yeah...",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0160",
    "speaker": "杉崎鍵",
    "jp": "（結局フラグはバリ３ですけど！）",
-   "en": ""
+   "en": "(The flag's at full bars, though!)",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0163",
    "speaker": "杉崎鍵",
    "jp": "（考えすぎるんじゃなかった……。[n]　策士、策に溺れる。[n]　……ちーん……）",
-   "en": ""
+   "en": "(I shouldn't have overthought it...[n]Hoist by my own petard.[n]...*ding*...)",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0169",
    "speaker": "杉崎鍵",
    "jp": "（いやいや、早まるな）",
-   "en": ""
+   "en": "(No, no, don't be hasty.)",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0172",
    "speaker": "杉崎鍵",
    "jp": "（この展開は避けておいたほうが[n]　無難だ。そうに決まってる）",
-   "en": ""
+   "en": "(Steering clear of this plot is[n]the safe bet. Has to be.)",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0175",
    "speaker": "杉崎鍵",
    "jp": "すまん、中目黒。[n]次の日曜日はもう予定があるんだ。",
-   "en": ""
+   "en": "Sorry, Nakameguro.[n]I already have plans next Sunday.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0178",
    "speaker": "杉崎鍵",
    "jp": "名も無き美少女と[n]タイトル未定の映画を見て[n]看板のない料理店に行く予定が！",
-   "en": ""
+   "en": "Plans to see an untitled movie[n]with a nameless pretty girl, then[n]go to a restaurant with no sign!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0182",
    "speaker": "中目黒善樹",
    "jp": "そう、なんだ……。",
-   "en": ""
+   "en": "Oh... I see...",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0185",
    "speaker": "杉崎鍵",
    "jp": "ああ、悪いな。",
-   "en": ""
+   "en": "Yeah, sorry.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0190",
    "speaker": "中目黒善樹",
    "jp": "ううん、ごめんね。[n]杉崎君は忙しいもんね。",
-   "en": ""
+   "en": "No, I'm sorry.[n]You're busy, Sugisaki-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0194",
    "speaker": "杉崎鍵",
    "jp": "あ、ああ……。",
-   "en": ""
+   "en": "Y-yeah...",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0198",
    "speaker": "中目黒善樹",
    "jp": "いつか一緒に映画に行けたらいいね。",
-   "en": ""
+   "en": "I hope we can go to a movie[n]together someday.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0201",
    "speaker": "杉崎鍵",
    "jp": "そうだな。",
-   "en": ""
+   "en": "Yeah.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0204",
    "speaker": "杉崎鍵",
    "jp": "そのときは、アクションとか[n]サスペンスとかそっち系で[n]くれぐれも頼む！",
-   "en": ""
+   "en": "When we do, please, I'm begging you,[n]make it something like action[n]or suspense!",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0208",
    "speaker": "中目黒善樹",
    "jp": "残念だけど……[n]このチケット、返してくるよ。",
-   "en": ""
+   "en": "It's a shame, but...[n]I'll go return these tickets.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0211",
    "speaker": "杉崎鍵",
    "jp": "ちょっと待て。[n]返してくるって？",
-   "en": ""
+   "en": "Hold on.[n]Return them?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0214",
    "speaker": "中目黒善樹",
    "jp": "親切な人からもらったんだ。[n]杉崎君と行ってこい、って。",
-   "en": ""
+   "en": "A kind person gave them to me.[n]Said to go with Sugisaki-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0217",
    "speaker": "杉崎鍵",
    "jp": "そ、その人の名前は？",
-   "en": ""
+   "en": "Wh-what was this person's name?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0221",
    "speaker": "中目黒善樹",
    "jp": "えっと、[n]ウィンターさん……[n]って言ったかな？",
-   "en": ""
+   "en": "Um...[n]Winter-san...[n]I think?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0224",
    "speaker": "杉崎鍵",
    "jp": "ウィンター？[n]……ウィンター……[n]なんだ、この引っかかる感じは。",
-   "en": ""
+   "en": "Winter?[n]...Winter...[n]Why does that ring a bell?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0227",
    "speaker": "中目黒善樹",
    "jp": "ボクもその正体はよく[n]わからないんだけど。[n]悪い人ではなさそう……かな？",
-   "en": ""
+   "en": "I don't really know who[n]they are, either.[n]But they seemed nice... I think?",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0230",
    "speaker": "杉崎鍵",
    "jp": "いいか中目黒。",
-   "en": ""
+   "en": "Listen, Nakameguro.",
+   "status": "done"
   },
   {
    "id": "Chara/32/01_3_000:0233",

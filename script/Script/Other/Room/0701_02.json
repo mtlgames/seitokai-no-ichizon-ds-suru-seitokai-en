@@ -5,61 +5,71 @@
    "id": "Other/Room/0701_02:0013",
    "speaker": "杉崎鍵",
    "jp": "（……よし！　我ながらグッジョブ！[n]　強引に妄想したわりには[n]　素晴らしいクオリティだった！！）",
-   "en": ""
+   "en": "(...Yes! Good job, me! For a forced[n]daydream, that was top-quality stuff!!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_02:0029",
    "speaker": "椎名深夏",
    "jp": "鍵……。",
-   "en": ""
+   "en": "Ken...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_02:0042",
    "speaker": "杉崎鍵",
    "jp": "……ん？",
-   "en": ""
+   "en": "...Hm?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_02:0050",
    "speaker": "椎名深夏",
    "jp": "いや、あたしも大事なことを[n]思い出したんだ……。",
-   "en": ""
+   "en": "Nah, I just remembered something[n]important too...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_02:0053",
    "speaker": "杉崎鍵",
    "jp": "どうした深夏、[n]急にシリアスモードで……。[n]まさか、ここで俺に告白か？",
-   "en": ""
+   "en": "What's up, Minatsu, going all serious[n]on me? Don't tell me you're finally[n]confessing to me here?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_02:0058",
    "speaker": "椎名深夏",
    "jp": "告白忘れるって、どんだけだよ。",
-   "en": ""
+   "en": "How do you FORGET to confess? Get real.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_02:0063",
    "speaker": "椎名深夏",
    "jp": "いや、そんなことはどうでもいい。[n]真冬も聞いてくれ……。",
-   "en": ""
+   "en": "Nah, forget that stuff.[n]Mafuyu, you listen too...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_02:0073",
    "speaker": "椎名真冬",
    "jp": "な、なに？",
-   "en": ""
+   "en": "Wh-What?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_02:0076",
    "speaker": "椎名深夏",
    "jp": "……来週のテスト。[n]あたしらも勉強しとかないと[n]マズいんじゃねーか？",
-   "en": ""
+   "en": "...The test next week.[n]Ain't we gonna be in trouble[n]if we don't study too?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_02:0079",
    "speaker": "杉崎鍵",
    "jp": "……あ。",
-   "en": ""
+   "en": "...Ah.",
+   "status": "done"
   }
  ]
 }

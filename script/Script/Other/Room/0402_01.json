@@ -5,337 +5,393 @@
    "id": "Other/Room/0402_01:0007",
    "speaker": "杉崎鍵",
    "jp": "聞きます。",
-   "en": ""
+   "en": "I'll hear it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0012",
    "speaker": "真儀瑠紗鳥",
    "jp": "ふむ、いいだろう。",
-   "en": ""
+   "en": "Hm, good.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0016",
    "speaker": "真儀瑠紗鳥",
    "jp": "話というのはほかでもない、[n]おまえの妄想能力のことだ。",
-   "en": ""
+   "en": "It's about nothing other than[n]your daydream power.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0019",
    "speaker": "杉崎鍵",
    "jp": "……はい？",
-   "en": ""
+   "en": "...Come again?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0023",
    "speaker": "真儀瑠紗鳥",
    "jp": "その前に、登場のタイミングがつかめず[n]言うのが遅くなったが……。",
-   "en": ""
+   "en": "Before that: I couldn't find the right[n]moment to show up, so this is late, but...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0027",
    "speaker": "真儀瑠紗鳥",
    "jp": "今おまえがプレイしているのが[n]このゲームのメインである[n]『駄弁りパート』だ。",
-   "en": ""
+   "en": "What you're playing right now is[n]this game's main section,[n]the \"Chatter Part.\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0030",
    "speaker": "杉崎鍵",
    "jp": "ああ、やっぱり……[n]本来は生徒会のミーティングと[n]呼ばれてしかるべきものですがね。",
-   "en": ""
+   "en": "Ah, figures... By rights it ought[n]to be called the student council[n]meeting, though.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0035",
    "speaker": "真儀瑠紗鳥",
    "jp": "より実態に近いネーミングだな。[n]まぁ、とりあえず駄弁ってればいい。[n]原作同様にな。",
-   "en": ""
+   "en": "The name's closer to the reality.[n]Anyway, just chatter away.[n]Same as in the original.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0040",
    "speaker": "真儀瑠紗鳥",
    "jp": "それから……杉崎、[n]おまえの妄想能力のことだがな。",
-   "en": ""
+   "en": "And then... Sugisaki,[n]about your daydream power.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0044",
    "speaker": "真儀瑠紗鳥",
    "jp": "実を言うとこのゲームは、[n]おまえの妄想能力が[n]ウリの半分を占めている。",
-   "en": ""
+   "en": "Truth is, your daydream power[n]makes up half of this game's[n]selling points.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0047",
    "speaker": "杉崎鍵",
    "jp": "なっ、なんですと！",
-   "en": ""
+   "en": "Wh-What did you say!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0050",
    "speaker": "真儀瑠紗鳥",
    "jp": "その妄想は画面に具現化され、[n]そして驚くべきことに、[n]タッチにも反応するのだ。",
-   "en": ""
+   "en": "Your daydreams take shape on screen,[n]and, amazingly, they even[n]respond to touch.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0053",
    "speaker": "杉崎鍵",
    "jp": "なっ……えええっ！",
-   "en": ""
+   "en": "Wha... Whaaat!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0056",
    "speaker": "真儀瑠紗鳥",
    "jp": "無論、ボイス付きだ！",
-   "en": ""
+   "en": "Fully voiced, of course!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0059",
    "speaker": "杉崎鍵",
    "jp": "そ、そんな恐れ多いモードが……ん？[n]なんかそういうゲームがあったような？",
-   "en": ""
+   "en": "S-Such an awe-inspiring mode... Hm?[n]Wasn't there a game like that somewhere?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0064",
    "speaker": "真儀瑠紗鳥",
    "jp": "それ以上は言わん方が利口だな。[n]おまえも、好きに妄想を楽しむ方が[n]いいんじゃないか？",
-   "en": ""
+   "en": "You'd be smart not to say more.[n]Better to just enjoy your daydreams[n]however you like, isn't it?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0068",
    "speaker": "杉崎鍵",
    "jp": "ですね。[n]これ以上は追及はしません！",
-   "en": ""
+   "en": "You're right.[n]I won't pry any further!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0072",
    "speaker": "真儀瑠紗鳥",
    "jp": "で、だ。杉崎にはこれから[n]様々なシチュエーションで……。",
-   "en": ""
+   "en": "So. From here on, Sugisaki,[n]in all kinds of situations...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0075",
    "speaker": "真儀瑠紗鳥",
    "jp": "生徒会メンバーに対する妄想を[n]繰り広げてもらうわけだが、[n]いつでも妄想できるとは限らない。",
-   "en": ""
+   "en": "you'll be daydreaming about the student[n]council members. But you can't always[n]daydream whenever you want.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0078",
    "speaker": "杉崎鍵",
    "jp": "と、言いますと？",
-   "en": ""
+   "en": "Meaning what?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0082",
    "speaker": "真儀瑠紗鳥",
    "jp": "妄想が始まるのは主に[n]『駄弁りパート』においてだ。",
-   "en": ""
+   "en": "Daydreams start mainly[n]in the \"Chatter Part.\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0085",
    "speaker": "真儀瑠紗鳥",
    "jp": "話の流れ、誰かが口にしたキーワード、[n]そういったものをきっかけに[n]おまえの妄想はかき立てられる。",
-   "en": ""
+   "en": "The flow of talk, a keyword someone[n]says, things like that will set[n]your daydreams off.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0088",
    "speaker": "杉崎鍵",
    "jp": "なるほど！",
-   "en": ""
+   "en": "I see!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0093",
    "speaker": "真儀瑠紗鳥",
    "jp": "妄想に入ったならば、[n]そこからは触り放題だ。[n]存分に楽しめ。なんせ妄想だからな！",
-   "en": ""
+   "en": "Once you're in a daydream, it's[n]all-you-can-touch. Enjoy it to the[n]fullest. It's a daydream, after all!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0096",
    "speaker": "杉崎鍵",
    "jp": "妄想ですからね！",
-   "en": ""
+   "en": "It's a daydream, after all!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0099",
    "speaker": "真儀瑠紗鳥",
    "jp": "もう一度言う。[n]妄想だからな！！",
-   "en": ""
+   "en": "I'll say it again.[n]It's a daydream!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0102",
    "speaker": "杉崎鍵",
    "jp": "ええ、妄想ですからね！！",
-   "en": ""
+   "en": "Yes, it's a daydream!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0106",
    "speaker": "真儀瑠紗鳥",
    "jp": "うむ！[n]では、簡単に解説してやる。",
-   "en": ""
+   "en": "Good![n]Now, I'll give you a quick rundown.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0110",
    "speaker": "真儀瑠紗鳥",
    "jp": "基本操作は[n]タッチ、スライド、スクロールの３つ。",
-   "en": ""
+   "en": "There are three basic controls:[n]touch, slide and scroll.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0113",
    "speaker": "真儀瑠紗鳥",
    "jp": "タッチとスライドはそのまんまだな。[n]画面をつつくとタッチ、[n]撫でるとスライドだ。",
-   "en": ""
+   "en": "Touch and slide are what they sound[n]like. Poke the screen to touch,[n]stroke it to slide.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0116",
    "speaker": "真儀瑠紗鳥",
    "jp": "スクロールは十字ボタンの上下、[n]もしくはＸ、Ｂボタンだ。[n]表示しているキャラを上下に動かせる。",
-   "en": ""
+   "en": "Scroll is Up/Down on the +Control Pad,[n]or the X and B Buttons. It moves the[n]character on screen up and down.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0120",
    "speaker": "真儀瑠紗鳥",
    "jp": "妄想内容によっては[n]本体を縦向きに持つこともあるぞ。",
-   "en": ""
+   "en": "Depending on the daydream, you may[n]have to hold the system vertically.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0124",
    "speaker": "真儀瑠紗鳥",
    "jp": "まぁ、そのときはきちんと[n]本体を縦向きに持つようにと[n]言ってくれるから大丈夫だろう。",
-   "en": ""
+   "en": "Well, when that happens, it'll tell[n]you to hold the system vertically,[n]so you should be fine.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0127",
    "speaker": "真儀瑠紗鳥",
    "jp": "この３つの操作で、[n]それぞれの妄想に設定された[n]クリア目的を探し出すんだ。",
-   "en": ""
+   "en": "With these three controls, you hunt[n]for the clear objective set for[n]each daydream.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0130",
    "speaker": "杉崎鍵",
    "jp": "ちょっと待ってください。[n]クリア、ということは、[n]失敗することも…？",
-   "en": ""
+   "en": "Hold on a sec. \"Clear\"[n]means... I can fail, too...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0134",
    "speaker": "真儀瑠紗鳥",
    "jp": "ある。",
-   "en": ""
+   "en": "You can.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0137",
    "speaker": "杉崎鍵",
    "jp": "俺の妄想なのに！？",
-   "en": ""
+   "en": "But it's my own daydream!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0140",
    "speaker": "真儀瑠紗鳥",
    "jp": "おまえの妄想だからこそ、だろう。[n]生々しく妄想してしまって妄想の中でも[n]嫌われてしまうらしいからな。",
-   "en": ""
+   "en": "Precisely because it's your daydream.[n]Seems you imagine things so vividly[n]they hate you even inside the daydream.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0143",
    "speaker": "杉崎鍵",
    "jp": "中でも、って現実で俺が[n]嫌われてるみたいじゃないですか！",
-   "en": ""
+   "en": "\"Even inside\"? You make it sound like[n]they hate me in real life!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0147",
    "speaker": "真儀瑠紗鳥",
    "jp": "ちなみに、嫌われ過ぎると[n]妄想から現実に戻って来れなくなるぞ。[n]気をつけろよ。",
-   "en": ""
+   "en": "By the way, get hated too much and you[n]won't make it back from the daydream[n]to reality. Watch yourself.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0150",
    "speaker": "杉崎鍵",
    "jp": "スルーされた！",
-   "en": ""
+   "en": "She ignored that!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0153",
    "speaker": "杉崎鍵",
    "jp": "……しかし、それは怖いですね。[n]気をつけます。",
-   "en": ""
+   "en": "...Still, that's scary.[n]I'll be careful.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0159",
    "speaker": "真儀瑠紗鳥",
    "jp": "それと今回から[n]妄想中にＳＴＡＲＴボタンを押せば、[n]その時点で妄想を抜けられる。",
-   "en": ""
+   "en": "Also, starting this time, press START[n]during a daydream and you can leave[n]the daydream right then and there.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0162",
    "speaker": "杉崎鍵",
    "jp": "この俺が、そんなもったいないことを[n]するとでも思いますかっ！？",
-   "en": ""
+   "en": "Do you really think I, of all people,[n]would do something so wasteful!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0165",
    "speaker": "真儀瑠紗鳥",
    "jp": "思わん。[n]しかし、前世のおまえからの要望だ。[n]よほど忘れたい妄想でもあるらしいな。",
-   "en": ""
+   "en": "No. But it's a request from you in your[n]past life. Seems there's a daydream[n]you badly wanted to forget.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0168",
    "speaker": "杉崎鍵",
    "jp": "前世の俺にいったい何が……。",
-   "en": ""
+   "en": "What on earth happened to me[n]in my past life...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0171",
    "speaker": "杉崎鍵",
    "jp": "って前世！？[n]もしかして俺、２周目なんですか！？",
-   "en": ""
+   "en": "Wait, past life!?[n]Am I on my second playthrough!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0176",
    "speaker": "真儀瑠紗鳥",
    "jp": "いや、２周目とは限らんぞ。[n]おまえはこの世界を[n]周り続けているのかもしれん。",
-   "en": ""
+   "en": "No, not necessarily your second.[n]You may be going around this world[n]over and over.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0181",
    "speaker": "真儀瑠紗鳥",
    "jp": "ともあれ、この裏技が使えるのは[n]前世まででおまえが体験してきた[n]妄想のみだ。気をつけろ。",
-   "en": ""
+   "en": "Anyway, this trick only works on[n]daydreams you've already had in your[n]past lives. Keep that in mind.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0189",
    "speaker": "真儀瑠紗鳥",
    "jp": "ひとまず以上だ。まぁ、あとは[n]手元にある説明書でも読め。",
-   "en": ""
+   "en": "That's all for now. For the rest,[n]read the manual you've got in hand.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0192",
    "speaker": "杉崎鍵",
    "jp": "はい、ありがとうございます。",
-   "en": ""
+   "en": "Okay, thank you.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0195",
    "speaker": "真儀瑠紗鳥",
    "jp": "よし、戻っていいぞ。",
-   "en": ""
+   "en": "Right, you can go back.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0198",
    "speaker": "杉崎鍵",
    "jp": "えっ？[n]……ええと、妄想は？",
-   "en": ""
+   "en": "Huh?[n]...Um, what about the daydream?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0203",
    "speaker": "真儀瑠紗鳥",
    "jp": "戻ってから励め。[n]じゃあな。",
-   "en": ""
+   "en": "Get to it once you're back.[n]See ya.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0210",
    "speaker": "杉崎鍵",
    "jp": "あ……。",
-   "en": ""
+   "en": "Ah...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_01:0213",
    "speaker": "杉崎鍵",
    "jp": "（……ま、まぁ、こんなところで[n]　突っ立ってても仕方ないし、[n]　いったん戻るか……）",
-   "en": ""
+   "en": "(...W-Well, no point just standing[n]around here. Guess I'll head back[n]for now...)",
+   "status": "done"
   }
  ]
 }

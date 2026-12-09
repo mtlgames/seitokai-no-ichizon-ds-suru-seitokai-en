@@ -5,181 +5,211 @@
    "id": "Other/Room/0504_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さー、議事録作るかぁ。",
-   "en": ""
+   "en": "Okay, time to write the minutes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0023",
    "speaker": "杉崎鍵",
    "jp": "う……。これも一応書いておくか……。[n]『鍵は善樹のメガネを外しながら[n]　こう囁く……』",
-   "en": ""
+   "en": "Ugh... I guess I'll write this down too...[n]\"Slipping off Zenki's glasses,[n]Ken whispers...\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0026.c0",
    "kind": "choice",
    "jp": "おまえが……欲しい",
-   "en": ""
+   "en": "I... want you",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0026.c1",
    "kind": "choice",
    "jp": "初めて会ったときから……",
-   "en": ""
+   "en": "Ever since we first met...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0026.c2",
    "kind": "choice",
    "jp": "俺は……おまえのものだ",
-   "en": ""
+   "en": "I'm... yours",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0030",
    "speaker": "杉崎鍵",
    "jp": "……真冬ちゃん。",
-   "en": ""
+   "en": "...Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0036",
    "speaker": "杉崎鍵",
    "jp": "……真冬ちゃん。",
-   "en": ""
+   "en": "...Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0043",
    "speaker": "杉崎鍵",
    "jp": "……真冬ちゃん。",
-   "en": ""
+   "en": "...Mafuyu-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0051",
    "speaker": "杉崎鍵",
    "jp": "き、気を取り直して、次……。",
-   "en": ""
+   "en": "L-let's pull myself together. Next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0054",
    "speaker": "杉崎鍵",
    "jp": "体育館でキャンプファイヤーを[n]やろうだなんて……[n]会長、どこまで本気なんだ……。",
-   "en": ""
+   "en": "Wanting to have a campfire[n]in the gym...[n]How serious is the President...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0057",
    "speaker": "杉崎鍵",
    "jp": "いや、会長のことだから、[n]本気だろうな……。一歩間違ったら、[n]体育館、燃えちまうってのに……。",
-   "en": ""
+   "en": "No, it's the President. She's serious...[n]One wrong move and the gym[n]would burn right down...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0060",
    "speaker": "杉崎鍵",
    "jp": "さすがに、こんな危ないことを[n]議事録に載せるのもな……。[n]さて、どう書こうか……。",
-   "en": ""
+   "en": "I really shouldn't put something[n]this dangerous in the minutes...[n]So how do I write it...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0063.c0",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Smooth it over",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0063.c1",
    "kind": "choice",
    "jp": "ありのまま書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0063.c2",
    "kind": "choice",
    "jp": "バカにする",
-   "en": ""
+   "en": "Make fun of it",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0067",
    "speaker": "杉崎鍵",
    "jp": "ここは、会長が場を盛り上げるために、[n]わざと言ったってことにしておこう。[n]それが、一番安全だな。",
-   "en": ""
+   "en": "I'll say the President said it on[n]purpose to liven things up.[n]That's the safest way.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0072",
    "speaker": "杉崎鍵",
    "jp": "会長には悪いけど、事実を書かないと[n]ダメだよな。会長は会長だし、[n]きっとわかってくれるはずさ！",
-   "en": ""
+   "en": "Sorry, President, but I have to write[n]the facts. She's the President,[n]so I'm sure she'll understand!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0080",
    "speaker": "杉崎鍵",
    "jp": "ここはオモシロおかしく[n]書いておいたほうがいいよな。",
-   "en": ""
+   "en": "Best to write this up[n]as something funny.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0088",
    "speaker": "杉崎鍵",
    "jp": "ふぅ……。いい感じにかけたぞ。[n]さて、次っと。",
-   "en": ""
+   "en": "Phew... That came out nicely.[n]Okay, next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0091",
    "speaker": "杉崎鍵",
    "jp": "それにしても真冬ちゃんの妄想キャラが[n]現実にいたなんて……。[n]世の中、なにが起こるかわからないな。",
-   "en": ""
+   "en": "Still, to think Mafuyu-chan's daydream[n]character actually exists...[n]You never know what'll happen.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0094",
    "speaker": "杉崎鍵",
    "jp": "えーと、名前は確か……。",
-   "en": ""
+   "en": "Uh, his name was...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0097.c0",
    "kind": "choice",
    "jp": "中目黒善樹",
-   "en": ""
+   "en": "Zenki Nakameguro",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0097.c1",
    "kind": "choice",
    "jp": "残響死滅",
-   "en": ""
+   "en": "Reverb Annihilation",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0097.c2",
    "kind": "choice",
    "jp": "宇宙守",
-   "en": ""
+   "en": "Mamoru Uchu",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0100",
    "speaker": "杉崎鍵",
    "jp": "多くは語るまい……。",
-   "en": ""
+   "en": "Enough said...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0107",
    "speaker": "杉崎鍵",
    "jp": "まさかこの俺を追ってきたのか……？[n]やはりあのときトドメをさして[n]おくべきだったな……。",
-   "en": ""
+   "en": "Don't tell me he followed me here...?[n]I should've finished him off[n]back then after all...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0110",
    "speaker": "杉崎鍵",
    "jp": "って……これは一体[n]なんの話なんだろうな……。[n]深夏の影響かな……。",
-   "en": ""
+   "en": "Wait... what am I even[n]talking about...?[n]Must be Minatsu rubbing off on me...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0116",
    "speaker": "杉崎鍵",
    "jp": "……って、なんで守……。[n]疲れてるのかな……俺……。",
-   "en": ""
+   "en": "...Wait, why Mamoru...?[n]Am I tired or something...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0126",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]なんだか今日はやたらと精神[n]すり減らした気がするな……。",
-   "en": ""
+   "en": "Okay. Done![n]I feel like today really[n]wore down my nerves...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_99:0129",
    "speaker": "杉崎鍵",
    "jp": "おっと、そんなことより、[n]バイト、バイト。",
-   "en": ""
+   "en": "Whoops, more importantly,[n]work, work.",
+   "status": "done"
   }
  ]
 }

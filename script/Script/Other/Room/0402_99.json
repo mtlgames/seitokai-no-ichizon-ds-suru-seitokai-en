@@ -5,199 +5,232 @@
    "id": "Other/Room/0402_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Okay, time to write the minutes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0023",
    "speaker": "杉崎鍵",
    "jp": "それにしても、[n]ヴィクトリア女王も[n]まともに言えないなんて、会長……。",
-   "en": ""
+   "en": "Still, not even being able to say[n]\"Queen Victoria\" properly,[n]President...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0026",
    "speaker": "杉崎鍵",
    "jp": "……って、いつものことだな。[n]さて、どう書こうか。",
-   "en": ""
+   "en": "...Well, that's nothing new.[n]Now, how should I write it?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0029.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0029.c1",
    "kind": "choice",
    "jp": "会長の名誉を守る",
-   "en": ""
+   "en": "Protect the President's honor",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0029.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Just wing it",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0033",
    "speaker": "杉崎鍵",
    "jp": "どうであれ、事実をまげることは[n]よくないよな。うん、よくない。[n]というわけで、会長、すいません！",
-   "en": ""
+   "en": "Whatever happens, twisting the facts[n]is wrong. Yep, totally wrong.[n]So, President, I'm sorry!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0040",
    "speaker": "杉崎鍵",
    "jp": "ここは、[n]俺がなんとかしなければいけない。",
-   "en": ""
+   "en": "This is where I have[n]to step up.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0043",
    "speaker": "杉崎鍵",
    "jp": "そう……[n]今、会長を守れるのはこの俺だけ！",
-   "en": ""
+   "en": "Yes... right now, I'm the only one[n]who can protect the President!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0046",
    "speaker": "杉崎鍵",
    "jp": "ちょっと厄介だけど、[n]これもフラグ成立のためだ。[n]よし、うまいこと書いておこう！！",
-   "en": ""
+   "en": "It's a bit of a hassle, but it's all[n]for raising that flag.[n]Okay, let's write it up nicely!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0051",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。[n]適当万歳！",
-   "en": ""
+   "en": "Writing any old thing once in a while[n]won't get me punished, right?[n]Hooray for winging it!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0059",
    "speaker": "杉崎鍵",
    "jp": "さて、次は、っと……。",
-   "en": ""
+   "en": "Okay, what's next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0062",
    "speaker": "杉崎鍵",
    "jp": "そういえば、会長はなんのために[n]議題を出したんだっけ……？",
-   "en": ""
+   "en": "Come to think of it, why did the[n]President bring up the topic...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0065.c0",
    "kind": "choice",
    "jp": "俺のため！",
-   "en": ""
+   "en": "For my sake!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0065.c1",
    "kind": "choice",
    "jp": "いかに威厳を獲得するか",
-   "en": ""
+   "en": "How to gain dignity",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0065.c2",
    "kind": "choice",
    "jp": "学園の統制",
-   "en": ""
+   "en": "Keeping the school in line",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0070",
    "speaker": "杉崎鍵",
    "jp": "うんうん。俺のためだよな！[n]ああ、かわいいなぁ……会長……。",
-   "en": ""
+   "en": "Yeah, yeah. It was for my sake![n]Ahh, she's so cute... the President...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0077",
    "speaker": "杉崎鍵",
    "jp": "そうそう。[n]身長を伸ばして威厳が欲しいとか[n]言ってたんだよな……。アレ……？",
-   "en": ""
+   "en": "Right, right. She said she wanted[n]to grow taller and get some dignity,[n]or something... Huh...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0083",
    "speaker": "杉崎鍵",
    "jp": "一般生徒をいかに統制し、[n]規律正しい学園生活を送るために、[n]だったな。",
-   "en": ""
+   "en": "It was about keeping the regular[n]students in line, so everyone leads[n]a disciplined school life.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0091",
    "speaker": "杉崎鍵",
    "jp": "さて、次は、っと……。",
-   "en": ""
+   "en": "Okay, what's next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0094",
    "speaker": "杉崎鍵",
    "jp": "ああ、そうだ……。文句のあるヤツは[n]かかって来い！　という深夏に、[n]ネットバトルをする真冬ちゃん……。",
-   "en": ""
+   "en": "Oh, right... Minatsu with her \"Got[n]a problem? Come at me!\" and[n]Mafuyu-chan with her flame wars...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0097",
    "speaker": "杉崎鍵",
    "jp": "椎名姉妹、恐ろしいな……。[n]やべぇ、どう書こう。",
-   "en": ""
+   "en": "The Shiina sisters are terrifying...[n]Crap, how do I write this?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0100.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0100.c1",
    "kind": "choice",
    "jp": "面白く捏造しておく",
-   "en": ""
+   "en": "Make up something fun",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0100.c2",
    "kind": "choice",
    "jp": "ふたりをかばう",
-   "en": ""
+   "en": "Cover for the two of them",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0102",
    "speaker": "杉崎鍵",
    "jp": "まぁ、事実を書くしかないよな。[n]なんたって、俺は生徒会副会長だし！",
-   "en": ""
+   "en": "Well, I've got no choice but to[n]write the facts. I'm the student[n]council vice president, after all!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0105",
    "speaker": "杉崎鍵",
    "jp": "け、決して、知弦さんが怖いとか[n]そんなんじゃないんだからな！",
-   "en": ""
+   "en": "I-it's not like I'm scared of[n]Chizuru-san or anything, okay!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0108",
    "speaker": "杉崎鍵",
    "jp": "く……どこのツンデレだ……。[n]俺がツンになったところで、[n]面白くもなんともないのに！",
-   "en": ""
+   "en": "Ugh... what kind of tsundere am I...?[n]Me going all tsun isn't fun[n]or interesting in the slightest!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0111",
    "speaker": "杉崎鍵",
    "jp": "どうせなら、知弦さんのツンデレが[n]見たかった……。",
-   "en": ""
+   "en": "If anything, I wanted to see[n]Chizuru-san be the tsundere...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0114",
    "speaker": "杉崎鍵",
    "jp": "……なんだか、むなしくなってきたし、[n]さっさと書こう……。",
-   "en": ""
+   "en": "......This is getting depressing.[n]Let's just get it written...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0123",
    "speaker": "杉崎鍵",
    "jp": "どうせなら、面白くしたほうが[n]あとで読んだとき、楽しめるよな。",
-   "en": ""
+   "en": "If I'm doing it anyway, making it fun[n]means I'll enjoy reading it later.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0131",
    "speaker": "杉崎鍵",
    "jp": "ここでかばわなきゃ、男じゃない！[n]男、杉崎鍵、[n]ふたりのために、ひと肌脱ぐぜ！",
-   "en": ""
+   "en": "I wouldn't be a man if I didn't cover[n]for them here! Ken Sugisaki, man[n]of men, will take one for the team!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_99:0141",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to my part-time job.",
+   "status": "done"
   }
  ]
 }

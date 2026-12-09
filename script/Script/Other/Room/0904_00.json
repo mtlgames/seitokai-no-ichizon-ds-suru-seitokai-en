@@ -335,901 +335,1051 @@
    "id": "Other/Room/0904_00:0297",
    "speaker": "杉崎鍵",
    "jp": "（ま、待ってください、知弦さん！[n]　わかりました！　ここは、俺が！[n]　俺がなんとか…………………………）",
-   "en": ""
+   "en": "(W-wait, Chizuru-san! All right, I get it![n]Leave this to me! I'll figure[n]something out.......................)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0300",
    "speaker": "杉崎鍵",
    "jp": "（やばい……なにも思いつかない……）",
-   "en": ""
+   "en": "(Crap... I've got nothing...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0308",
    "speaker": "杉崎鍵",
    "jp": "（深夏、この状況を打破する、[n]　なにかいい策はないか！？）",
-   "en": ""
+   "en": "(Minatsu, got any bright ideas[n]for breaking out of this mess!?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0311",
    "speaker": "椎名深夏",
    "jp": "（……そうだな。[n]　とりあえず、ここはさりげなく……）",
-   "en": ""
+   "en": "(...Let's see. For now, let's[n]just casually...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0324",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃん……！）",
-   "en": ""
+   "en": "(Mafuyu-chan...!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0327",
    "speaker": "椎名真冬",
    "jp": "（………………）",
-   "en": ""
+   "en": "(..................)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0332",
    "speaker": "杉崎鍵",
    "jp": "（……あれ？[n]　アイコンタクトが通じていない？）",
-   "en": ""
+   "en": "(...Huh? My eye contact[n]isn't getting through?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0335",
    "speaker": "杉崎鍵",
    "jp": "（いや、違う！！[n]　真冬ちゃんはわざと……、[n]　わざと俺と目を合わせていない！！）",
-   "en": ""
+   "en": "(No, that's not it!![n]Mafuyu-chan is deliberately...[n]deliberately not meeting my eyes!!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0338",
    "speaker": "杉崎鍵",
    "jp": "（うわっ、この対応は軽く凹むな……）",
-   "en": ""
+   "en": "(Ouch, that kinda stings...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0354",
    "speaker": "椎名深夏",
    "jp": "……あー、えっと、そうだ。[n]会長さんと知弦さんのクラスは[n]どんな出しものをやるんだ？",
-   "en": ""
+   "en": "...Uh, so, right. Prez, Chizuru-san,[n]what's your class doing[n]for the festival?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0357",
    "speaker": "杉崎鍵",
    "jp": "（ナイス、深夏！[n]　いい切り替えだ！）",
-   "en": ""
+   "en": "(Nice one, Minatsu![n]Smooth change of subject!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0361",
    "speaker": "紅葉知弦",
    "jp": "うちのクラスの出しもの？[n]人生相談よ。",
-   "en": ""
+   "en": "Our class's event?[n]Life counseling.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0364",
    "speaker": "杉崎鍵",
    "jp": "人生相談……？",
-   "en": ""
+   "en": "Life counseling...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0368",
    "speaker": "椎名深夏",
    "jp": "人生相談か……。",
-   "en": ""
+   "en": "Life counseling, huh...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0373",
    "speaker": "椎名真冬",
    "jp": "まさかの人生相談ですね……。",
-   "en": ""
+   "en": "Life counseling, of all things...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0379",
    "speaker": "桜野くりむ",
    "jp": "ほえ？[n]どうしたの、みんな。[n]私の顔、なにかついてる？",
-   "en": ""
+   "en": "Huh? What's wrong, everyone?[n]Is there something on my face?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0384",
    "speaker": "紅葉知弦",
    "jp": "なんでもないわ、アカちゃん。",
-   "en": ""
+   "en": "It's nothing, Aka-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0388",
    "speaker": "桜野くりむ",
    "jp": "そお？[n]んー、じゃあ、いいけど……。",
-   "en": ""
+   "en": "Really?[n]Hmm, well, okay then...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0392",
    "speaker": "紅葉知弦",
    "jp": "うちのクラスの人生相談、わりと衣装が[n]こっているから、みんなもよかったら[n]見に来てね。",
-   "en": ""
+   "en": "Our class went pretty elaborate on[n]the costumes for life counseling,[n]so do come and see if you like.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0409",
    "speaker": "椎名深夏",
    "jp": "知弦さんの人生相談も、それはそれで[n]いろいろ怖いよな……。",
-   "en": ""
+   "en": "Then again, getting life counseling[n]from Chizuru-san is scary in its[n]own way...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0412",
    "speaker": "椎名真冬",
    "jp": "……です。",
-   "en": ""
+   "en": "...Yes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0422",
    "speaker": "紅葉知弦",
    "jp": "あら、深夏と真冬ちゃん。[n]小さな声で何を話しているの？",
-   "en": ""
+   "en": "My, Minatsu, Mafuyu-chan.[n]What are you two whispering about?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0439",
    "speaker": "椎名深夏",
    "jp": "な、ななななんでもないですっ！！[n]なっ、真冬！！",
-   "en": ""
+   "en": "N-n-n-n-nothing at all!![n]Right, Mafuyu!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0442",
    "speaker": "椎名真冬",
    "jp": "はいっ、です！！",
-   "en": ""
+   "en": "Y-yes!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0453",
    "speaker": "紅葉知弦",
    "jp": "うふふ。なら、いいんだけど。",
-   "en": ""
+   "en": "Ufufu. Well, if you say so.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0459",
    "speaker": "桜野くりむ",
    "jp": "ねえねえ、深夏。[n]深夏は？　当日の午前中、暇？",
-   "en": ""
+   "en": "Hey, hey, Minatsu.[n]What about you? Are you free on[n]the morning of the festival?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0471",
    "speaker": "椎名深夏",
    "jp": "午前中？　あー、予定が入ってるな。[n]その時間はクラスの出しものの喫茶店で[n]働いてる時間だから。",
-   "en": ""
+   "en": "The morning? Ah, I've got plans.[n]That's when I'm working at[n]our class's cafe.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0476",
    "speaker": "紅葉知弦",
    "jp": "どんな喫茶店をやるの？",
-   "en": ""
+   "en": "What kind of cafe is it?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0480",
    "speaker": "椎名深夏",
    "jp": "執事喫茶。",
-   "en": ""
+   "en": "A butler cafe.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0484",
    "speaker": "紅葉知弦",
    "jp": "あら、意外。",
-   "en": ""
+   "en": "My, that's unexpected.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0489",
    "speaker": "桜野くりむ",
    "jp": "うん、意外。",
-   "en": ""
+   "en": "Yeah, unexpected.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0492",
    "speaker": "椎名深夏",
    "jp": "へ？　そうか？[n]執事の服、あたしに似合いそうだろ？",
-   "en": ""
+   "en": "Huh? You think so?[n]Don't you think I'd look good[n]in a butler outfit?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0495",
    "speaker": "桜野くりむ",
    "jp": "似合うとは思うけど……。[n]杉崎のいるクラスの出しものなら、[n]メイド喫茶かと思ってた。",
-   "en": ""
+   "en": "I think it'd suit you, but...[n]Since it's Sugisaki's class, I figured[n]it'd be a maid cafe.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0500",
    "speaker": "紅葉知弦",
    "jp": "そうね。執事喫茶ってつまり、[n]深夏は男装するってことでしょ？[n]キー君にしては……手抜かりね。",
-   "en": ""
+   "en": "True. A butler cafe means Minatsu[n]will be cross-dressing, doesn't it?[n]Rather sloppy of you, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0504",
    "speaker": "杉崎鍵",
    "jp": "手抜かりって何ですか！[n]俺は最後の一人になるまで[n]必死に抵抗したんです！！",
-   "en": ""
+   "en": "What do you mean, sloppy!?[n]I fought it tooth and nail till[n]I was the last one standing!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0507",
    "speaker": "杉崎鍵",
    "jp": "女子の勢いに押され[n]敗北を喫しましたが……。",
-   "en": ""
+   "en": "The girls overpowered me[n]and I went down in defeat, but...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0510",
    "speaker": "杉崎鍵",
    "jp": "…しかし、俺は気付きましたっ！[n]いいですか？　執事喫茶の奥深さは、[n]メイド喫茶に匹敵して……！！",
-   "en": ""
+   "en": "...But then I realized something![n]Listen, okay? The depths of a butler[n]cafe rival those of a maid cafe...!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0514",
    "speaker": "桜野くりむ",
    "jp": "あ、別に聞きたくないから。",
-   "en": ""
+   "en": "Oh, I don't really want to hear it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0517",
    "speaker": "杉崎鍵",
    "jp": "ひ、ひどい……！！",
-   "en": ""
+   "en": "Th-that's cruel...!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0522",
    "speaker": "桜野くりむ",
    "jp": "じゃあ、真冬ちゃんは？[n]学園祭の日、午前中の予定はなに？",
-   "en": ""
+   "en": "What about you, Mafuyu-chan?[n]What are your plans for the morning[n]of the festival?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0528",
    "speaker": "椎名真冬",
    "jp": "真冬も午前中はフリータイムです。",
-   "en": ""
+   "en": "Mafuyu's free in the morning too.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0532",
    "speaker": "桜野くりむ",
    "jp": "え！　じゃあ、私と一緒に行かない！？",
-   "en": ""
+   "en": "Really! Then why don't you[n]come around with me!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0537",
    "speaker": "椎名真冬",
    "jp": "にゅう……。ごめんなさい。[n]真冬、実はもう行くところを[n]決めているんです。",
-   "en": ""
+   "en": "Nyuu... I'm sorry. Actually,[n]Mafuyu has already decided[n]where she's going.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0542",
    "speaker": "桜野くりむ",
    "jp": "えーー、そうなの？[n]あ！　だったら、食べ歩きしながら、[n]そこにも行けばいいんじゃない？",
-   "en": ""
+   "en": "Awww, really?[n]Oh! Then we can just stop there[n]while we go around eating!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0546",
    "speaker": "椎名真冬",
    "jp": "でも……真冬が行きたいのって、[n]お化け屋敷ですよ？",
-   "en": ""
+   "en": "But... the place Mafuyu wants[n]to go is the haunted house,[n]you know?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0551",
    "speaker": "桜野くりむ",
    "jp": "お、お化け屋敷……。",
-   "en": ""
+   "en": "Th-the haunted house...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0556",
    "speaker": "紅葉知弦",
    "jp": "お化け屋敷はアカちゃんには無理ね。",
-   "en": ""
+   "en": "A haunted house is out of the[n]question for Aka-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0559",
    "speaker": "杉崎鍵",
    "jp": "でも意外だな。[n]真冬ちゃんがお化け屋敷に行きたい、[n]だなんて。",
-   "en": ""
+   "en": "That's a surprise, though.[n]Mafuyu-chan wanting to go to[n]a haunted house.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0562",
    "speaker": "杉崎鍵",
    "jp": "お化け、平気だったっけ？",
-   "en": ""
+   "en": "Are you okay with ghosts?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0567",
    "speaker": "椎名真冬",
    "jp": "怖い話は大好きなんですけど、[n]お化け屋敷は……あまり好きでは[n]ないんです。",
-   "en": ""
+   "en": "Mafuyu loves scary stories, but[n]haunted houses... she doesn't[n]really like them much.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0571",
    "speaker": "杉崎鍵",
    "jp": "でも、お化け屋敷に行きたいの？",
-   "en": ""
+   "en": "But you want to go to one?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0576",
    "speaker": "椎名真冬",
    "jp": "はいっ！　実は今回のお化け屋敷は[n]ただのお化け屋敷じゃないんです！",
-   "en": ""
+   "en": "Yes! You see, this year's haunted[n]house isn't just any haunted house!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0580",
    "speaker": "杉崎鍵",
    "jp": "『ただのお化け屋敷じゃない』？",
-   "en": ""
+   "en": "\"Not just any haunted house\"?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0584",
    "speaker": "椎名深夏",
    "jp": "ああ、そう言えば、噂を聞いたな。[n]体育館でやるお化け屋敷は相当……[n]怖いらしい。",
-   "en": ""
+   "en": "Oh yeah, I heard the rumors.[n]Supposedly the haunted house in the[n]gym is seriously... terrifying.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0589",
    "speaker": "桜野くりむ",
    "jp": "な、なななななんで、体育館！？[n]どうしてそんなに広いところで！！？",
-   "en": ""
+   "en": "Wh-wh-wh-wh-why the gym!?[n]Why somewhere so huge!!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0593",
    "speaker": "杉崎鍵",
    "jp": "会長、忘れたんですか？[n]今年のお化け屋敷は３クラス合同で、[n]場所は体育館にするって。",
-   "en": ""
+   "en": "Did you forget, President? This year[n]three classes are doing the haunted[n]house together, in the gym.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0596",
    "speaker": "杉崎鍵",
    "jp": "俺、会長に承認の印をもらうときに、[n]ちゃんと説明しましたよ。",
-   "en": ""
+   "en": "I explained it properly when I got[n]your approval stamp, President.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0600",
    "speaker": "桜野くりむ",
    "jp": "…………学園祭の出しものの承認、[n]すっごく多かったから……。",
-   "en": ""
+   "en": "...There were sooo many festival[n]events to approve...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0603",
    "speaker": "杉崎鍵",
    "jp": "つまり、覚えてないんですね。",
-   "en": ""
+   "en": "In other words, you don't remember.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0608",
    "speaker": "桜野くりむ",
    "jp": "う、うう……承認なんか出さなきゃ[n]よかったよぉ……。",
-   "en": ""
+   "en": "U-uuu... I wish I'd never[n]approved it...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0612",
    "speaker": "椎名深夏",
    "jp": "で、そのお化け屋敷だけどさ。[n]作り込みがすごくて、もうあれは、[n]前代未聞の悲鳴ワールドらしいぞ。",
-   "en": ""
+   "en": "Anyway, about that haunted house.[n]They went all out on it. I hear it's[n]an unheard-of world of screams.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0617",
    "speaker": "桜野くりむ",
    "jp": "ふぇぇぇぇぇっ！！[n]なんでそんなものを作っちゃうの！？[n]体育館が呪われた館になっちゃう！",
-   "en": ""
+   "en": "Hyaaaaaah!![n]Why would they build something like[n]that!? The gym will be cursed!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0622",
    "speaker": "椎名真冬",
    "jp": "それで噂が噂を呼んで……。",
-   "en": ""
+   "en": "And so the rumors snowballed...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0625",
    "speaker": "椎名真冬",
    "jp": "新聞部による事前調査では、[n]お化け屋敷の人気は[n]ワースト３に入ってるんです。",
-   "en": ""
+   "en": "In the newspaper club's advance[n]poll, the haunted house ranks in[n]the bottom three for popularity.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0630",
    "speaker": "紅葉知弦",
    "jp": "大がかりにしすぎたのが、[n]アダとなったのね。",
-   "en": ""
+   "en": "Going so big backfired on them.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0634",
    "speaker": "椎名真冬",
    "jp": "なので、主催者クラスは打開策を[n]打ち出したのです。",
-   "en": ""
+   "en": "So the organizing classes came up[n]with a way to turn things around.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0638",
    "speaker": "桜野くりむ",
    "jp": "打開策？",
-   "en": ""
+   "en": "A way to turn things around?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0642",
    "speaker": "椎名真冬",
    "jp": "お化け屋敷の出口で[n]今、熱いゲームのレアデータを[n]配信することにしたんです！",
-   "en": ""
+   "en": "At the haunted house exit, they're[n]handing out rare data for a game[n]that's super hot right now!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0645",
    "speaker": "杉崎鍵",
    "jp": "ま、まさか真冬ちゃんは……。",
-   "en": ""
+   "en": "D-don't tell me, Mafuyu-chan...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0649",
    "speaker": "椎名真冬",
    "jp": "はいっ！！[n]真冬はそこで配信されるデータを[n]絶対ゲットしたいんです！！",
-   "en": ""
+   "en": "Yes!![n]Mafuyu absolutely has to get[n]the data they're handing out!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0654",
    "speaker": "紅葉知弦",
    "jp": "ゲームのために、苦手なお化けも[n]乗り越えてみせるというわけね……。",
-   "en": ""
+   "en": "So for the sake of a game, you'll[n]even brave the ghosts you hate...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0659",
    "speaker": "椎名深夏",
    "jp": "我が妹ながら、その心意気は熱いな。",
-   "en": ""
+   "en": "That's my little sister. What[n]a fiery spirit!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0664",
    "speaker": "桜野くりむ",
    "jp": "でも、でも！！[n]お化け屋敷なんだよ！？",
-   "en": ""
+   "en": "But, but!![n]It's a haunted house, you know!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0667",
    "speaker": "椎名真冬",
    "jp": "でも、とてもレアなデータなんですよ？[n]真冬だって噂でしか聞いたことのない[n]キャラと戦えるとか！！",
-   "en": ""
+   "en": "But it's super rare data, you know?[n]Supposedly you can fight a character[n]even Mafuyu has only heard rumors of!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0670",
    "speaker": "杉崎鍵",
    "jp": "（……ということは、この学園には、[n]　真冬ちゃん以上のゲーマーがいる、[n]　ということになるのか……）",
-   "en": ""
+   "en": "(...Which means this school has[n]a gamer even more hardcore than[n]Mafuyu-chan...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0673",
    "speaker": "杉崎鍵",
    "jp": "（おそるべし、碧陽学園！！）",
-   "en": ""
+   "en": "(Hekiyou Academy, you're terrifying!!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0677",
    "speaker": "紅葉知弦",
    "jp": "真冬ちゃんの熱意を、アカちゃんが[n]おさえることはできないわ。[n]アカちゃん、あきらめなさい。",
-   "en": ""
+   "en": "Aka-chan, you can't hold back[n]Mafuyu-chan's passion.[n]Give it up, Aka-chan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0682",
    "speaker": "桜野くりむ",
    "jp": "う～～～。",
-   "en": ""
+   "en": "Uuuuu...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0689",
    "speaker": "杉崎鍵",
    "jp": "（うーーーむ。ここは重要な選択だな）",
-   "en": ""
+   "en": "(Hmmmm. This is a big decision.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0692",
    "speaker": "杉崎鍵",
    "jp": "（学園祭当日の俺の自由時間も午前中。[n]　会長と食べ歩きをすることは可能だ。[n]　しかし……）",
-   "en": ""
+   "en": "(My free time on festival day is[n]the morning too. I could go eating[n]with the President. But...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0695",
    "speaker": "杉崎鍵",
    "jp": "（知弦さんの人生相談も気になる。[n]　深夏の執事喫茶もしっかり見たい。[n]　真冬ちゃんとお化け屋敷も……）",
-   "en": ""
+   "en": "(I'm curious about Chizuru-san's life[n]counseling. I want a good look at[n]Minatsu's butler cafe. And Mafuyu-chan...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0698",
    "speaker": "杉崎鍵",
    "jp": "（誰を選ぶか……。それが問題だな）",
-   "en": ""
+   "en": "(Who to pick... That is the question.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0702.c0",
    "kind": "choice",
    "jp": "会長と食べ歩きをしよう",
-   "en": ""
+   "en": "Go eating with the President",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0702.c1",
    "kind": "choice",
    "jp": "知弦さんに人生相談だな",
-   "en": ""
+   "en": "Life counseling with Chizuru",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0702.c2",
    "kind": "choice",
    "jp": "次へ",
-   "en": ""
+   "en": "Next",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0704.c0",
    "kind": "choice",
    "jp": "深夏の執事喫茶はガチだ",
-   "en": ""
+   "en": "Minatsu's butler cafe, for real",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0704.c1",
    "kind": "choice",
    "jp": "真冬ちゃんとお化け屋敷だな",
-   "en": ""
+   "en": "Haunted house with Mafuyu",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0704.c2",
    "kind": "choice",
    "jp": "次へ",
-   "en": ""
+   "en": "Next",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0706.c0",
    "kind": "choice",
    "jp": "当日決めよう",
-   "en": ""
+   "en": "Decide on the day",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0706.c1",
    "kind": "choice",
    "jp": "戻る",
-   "en": ""
+   "en": "Back",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0710",
    "speaker": "杉崎鍵",
    "jp": "（一緒に行く人を探しているんだし、[n]　会長と一緒に行くのがいいかもな）",
-   "en": ""
+   "en": "(She's looking for someone to go[n]with, so going with the President[n]might be the way to go.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0713",
    "speaker": "杉崎鍵",
    "jp": "（会長も口では、俺と行きたくないって[n]　言ってるけど、二人っきりになれば、[n]　きっと素直に頷くはず……！）",
-   "en": ""
+   "en": "(The President says she doesn't want[n]to go with me, but once we're alone,[n]she's sure to give a meek little nod...!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0716",
    "speaker": "杉崎鍵",
    "jp": "（ふっ……ハーレム王の俺の魅力が、[n]　自分のことながら怖いぜ……！）",
-   "en": ""
+   "en": "(Heh... Even I'm scared of my own[n]charm as the Harem King...!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0723",
    "speaker": "杉崎鍵",
    "jp": "（知弦さんとじっくり話せるなんて、[n]　そうそうない体験だしな。ここは、[n]　行っておく価値がありそうだ）",
-   "en": ""
+   "en": "(It's not every day I get to have a[n]proper talk with Chizuru-san. That[n]alone makes it worth going.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0726",
    "speaker": "杉崎鍵",
    "jp": "（しかも、あの知弦さんが自ら、[n]　『こってる衣装』というからには、[n]　相当なものが期待できる！！）",
-   "en": ""
+   "en": "(Plus, if Chizuru-san herself calls[n]the costumes \"elaborate,\" I can[n]expect something serious!!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0729",
    "speaker": "杉崎鍵",
    "jp": "（これは外せないな！）",
-   "en": ""
+   "en": "(Can't miss this!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0736",
    "speaker": "杉崎鍵",
    "jp": "（執事姿の深夏が見れるなんて…[n]　これは神が与えてくれた[n]　チャンスに違いない！）",
-   "en": ""
+   "en": "(A chance to see Minatsu dressed[n]as a butler... This has to be[n]a gift from the gods!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0739",
    "speaker": "杉崎鍵",
    "jp": "（ここで執事喫茶に行かなければ[n]　男じゃないぞ！）",
-   "en": ""
+   "en": "(If I don't go to that butler cafe,[n]I'm not a man!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0742",
    "speaker": "杉崎鍵",
    "jp": "（よし、執事喫茶で決まりだな！）",
-   "en": ""
+   "en": "(Right, the butler cafe it is!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0749",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃんの話からすると、どうも[n]　お化け屋敷には一人で行くっぽいな）",
-   "en": ""
+   "en": "(From what Mafuyu-chan said, it sounds[n]like she's going to the haunted[n]house alone.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0752",
    "speaker": "杉崎鍵",
    "jp": "（怖いって評判のお化け屋敷に、[n]　真冬ちゃんを一人で行かせるのは[n]　心配だよな）",
-   "en": ""
+   "en": "(I'd be worried letting Mafuyu-chan[n]go alone to a haunted house that's[n]famous for being scary.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0755",
    "speaker": "杉崎鍵",
    "jp": "（よし、当日は真冬ちゃんの[n]　お化け屋敷に付き合うことにしよう）",
-   "en": ""
+   "en": "(Okay, on the day, I'll go with[n]Mafuyu-chan to the haunted house.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0762",
    "speaker": "杉崎鍵",
    "jp": "（俺には……できない。[n]　今ここで誰かを選ぶなんて……！！）",
-   "en": ""
+   "en": "(I... can't do it.[n]I can't pick just one of them[n]right here and now...!!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0765",
    "speaker": "杉崎鍵",
    "jp": "（時間はまだあるんだし、少し様子を[n]　見ながらじっくり考えるか）",
-   "en": ""
+   "en": "(There's still time. I'll watch how[n]things go and think it over.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0781",
    "speaker": "椎名深夏",
    "jp": "ん？　なんだよ、鍵。[n]顔がにやけてるぞ。",
-   "en": ""
+   "en": "Hm? What's up, Ken?[n]You're grinning like an idiot.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0785",
    "speaker": "杉崎鍵",
    "jp": "え、えぇ！？[n]いや、なんでもないぞ！",
-   "en": ""
+   "en": "Wh-what!?[n]No, it's nothing!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0788",
    "speaker": "杉崎鍵",
    "jp": "（とりあえず、今決めたことは内緒に[n]　しておこう。当日のサプライズだ）",
-   "en": ""
+   "en": "(I'll keep what I just decided a[n]secret for now. A surprise for[n]the big day.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0792",
    "speaker": "桜野くりむ",
    "jp": "杉崎の顔がいやらしいのは、[n]いつものことじゃない。",
-   "en": ""
+   "en": "Sugisaki's face is always lewd.[n]That's nothing new.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0795",
    "speaker": "杉崎鍵",
    "jp": "か、会長！！[n]ひどいっすよ。これでも一応、[n]俺は美形キャラなんですから！！",
-   "en": ""
+   "en": "P-President!![n]That's harsh. Believe it or not,[n]I'm supposed to be the hot guy here!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0799",
    "speaker": "桜野くりむ",
    "jp": "絵師さんのおかげでしょ。",
-   "en": ""
+   "en": "That's all thanks to the artist.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0803",
    "speaker": "椎名深夏",
    "jp": "うわ……元も子もないことを……。",
-   "en": ""
+   "en": "Whoa... That's just brutal...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0809",
    "speaker": "桜野くりむ",
    "jp": "えーー、じゃあ、誰も一緒に学園祭を[n]回ってくれないのぉ？",
-   "en": ""
+   "en": "Awww, so nobody's going to go[n]around the festival with meee?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0812",
    "speaker": "杉崎鍵",
    "jp": "……会長、思いっきり俺のことを[n]『みんな』から除外してませんか？",
-   "en": ""
+   "en": "...President, you're not even counting[n]me, are you?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0816",
    "speaker": "桜野くりむ",
    "jp": "あれ？　杉崎は『みんな』に入ってると[n]思っていたの？",
-   "en": ""
+   "en": "Huh? Sugisaki, did you think[n]you counted?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0820",
    "speaker": "紅葉知弦",
    "jp": "かわいそうな子……。",
-   "en": ""
+   "en": "Poor thing...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0824",
    "speaker": "椎名深夏",
    "jp": "鍵、視野は広く持ったほうがいいぞ。",
-   "en": ""
+   "en": "Ken, you should broaden your[n]horizons a bit.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0828",
    "speaker": "椎名真冬",
    "jp": "大丈夫ですよ、杉崎先輩。[n]先輩には、たった一人になっても、[n]中目黒先輩がいますから！",
-   "en": ""
+   "en": "It's okay, Sugisaki-senpai.[n]Even if everyone else leaves you,[n]you'll still have Nakameguro-senpai!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0831",
    "speaker": "杉崎鍵",
    "jp": "うわーん、ひどいよーっ！",
-   "en": ""
+   "en": "Waaah, you're all so mean!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0841",
    "speaker": "杉崎鍵",
    "jp": "ぐすん、いじいじ……。",
-   "en": ""
+   "en": "*sniff* *sulk, sulk*...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0856",
    "speaker": "椎名深夏",
    "jp": "おお、鍵が新たな反応、[n]『いじける』を見せたな。",
-   "en": ""
+   "en": "Whoa, Ken's showing a new[n]reaction: \"sulking.\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0862",
    "speaker": "紅葉知弦",
    "jp": "本当ね。今まで、打たれ強いことが[n]彼の美点だと思っていたけど。",
-   "en": ""
+   "en": "So he is. Until now, I thought his[n]resilience was his one redeeming[n]quality.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0867",
    "speaker": "椎名真冬",
    "jp": "そうですね。真冬も先輩の、[n]踏まれても踏まれても立ち上がる、[n]雑草のような根性は尊敬してます。",
-   "en": ""
+   "en": "Right. Mafuyu respects Senpai's[n]weed-like grit, too. However much[n]he's trampled, he gets back up.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0871",
    "speaker": "桜野くりむ",
    "jp": "それ、本当に尊敬なの！？",
-   "en": ""
+   "en": "Is that really respect!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0874",
    "speaker": "杉崎鍵",
    "jp": "ふっかーーつ！！",
-   "en": ""
+   "en": "I'M BAAACK!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0878",
    "speaker": "桜野くりむ",
    "jp": "きゃっ！！",
-   "en": ""
+   "en": "Eek!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0881",
    "speaker": "杉崎鍵",
    "jp": "どうしたんですかっ、会長！[n]そんなに驚いた顔をして！",
-   "en": ""
+   "en": "What's wrong, President![n]Why such a startled face!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0886",
    "speaker": "桜野くりむ",
    "jp": "そんなに急に復活したら、[n]驚くに決まってるでしょ！！",
-   "en": ""
+   "en": "Of course I'm startled when you[n]bounce back that suddenly!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0890",
    "speaker": "杉崎鍵",
    "jp": "いやだな～。[n]打たれ強いところが俺の美徳！[n]これぐらいじゃ、へこたれません！",
-   "en": ""
+   "en": "Oh, come on~[n]Resilience is my virtue![n]This much won't keep me down!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0893",
    "speaker": "杉崎鍵",
    "jp": "さっ、議題はなんでしたっけ？[n]ああ、『旅は道づれ』でしたね。",
-   "en": ""
+   "en": "So, what was the topic again?[n]Ah, right: \"A journey needs company.\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0898",
    "speaker": "椎名深夏",
    "jp": "戻りすぎだろ、話題。",
-   "en": ""
+   "en": "You rewound way too far.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0902",
    "speaker": "杉崎鍵",
    "jp": "なーんだ、こんな議題簡単ですよ！[n]つまり、みんなで一緒にハーレム旅団を[n]作ればいいんです！！",
-   "en": ""
+   "en": "Pfft, this topic's a piece of cake![n]We just all form a harem travel[n]brigade together!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0905",
    "speaker": "杉崎鍵",
    "jp": "みんな一緒に旅をして、そしてその間中[n]俺はみんなに愛情を注ぎ込む！！",
-   "en": ""
+   "en": "We all travel together, and the whole[n]time I pour my love into everyone!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0908",
    "speaker": "杉崎鍵",
    "jp": "すばらしい！！　これぞ愛！[n]世界は愛でできている！！",
-   "en": ""
+   "en": "Wonderful!! This is love![n]The world is made of love!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0913",
    "speaker": "椎名深夏",
    "jp": "…………。",
-   "en": ""
+   "en": "............",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0917",
    "speaker": "椎名真冬",
    "jp": "…………。",
-   "en": ""
+   "en": "............",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0921",
    "speaker": "紅葉知弦",
    "jp": "…………。",
-   "en": ""
+   "en": "............",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0925",
    "speaker": "桜野くりむ",
    "jp": "…………。",
-   "en": ""
+   "en": "............",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0929",
    "speaker": "杉崎鍵",
    "jp": "……って、あれ？[n]みんなどうしたんですか？",
-   "en": ""
+   "en": "...Huh? What's wrong, everyone?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0947",
    "speaker": "椎名深夏",
    "jp": "真冬、調理室の事前使用許可申請、[n]どこのクラスから出てたっけ？",
-   "en": ""
+   "en": "Mafuyu, which classes filed for[n]advance use of the cooking room?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0951",
    "speaker": "椎名真冬",
    "jp": "今、調べますね。[n]えーっと、２年Ｂ組と……。",
-   "en": ""
+   "en": "I'll check now.[n]Um, Class 2-B and...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0964",
    "speaker": "紅葉知弦",
    "jp": "さ、アカちゃん。[n]これに承認印をちょうだい。",
-   "en": ""
+   "en": "Here, Aka-chan.[n]Give this your stamp of approval.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0968",
    "speaker": "桜野くりむ",
    "jp": "うん。承認っと。",
-   "en": ""
+   "en": "Okay. Approved.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0974",
    "speaker": "杉崎鍵",
    "jp": "あの～～みなさ～ん？",
-   "en": ""
+   "en": "Um~~ everyoooone?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0985",
    "speaker": "椎名深夏",
    "jp": "鍵、お遊びはそこまでだ。[n]学園祭はもうすぐ。[n]これがどういうことか、わかるな？",
-   "en": ""
+   "en": "Ken, playtime's over.[n]The festival's right around the[n]corner. You know what that means?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0988",
    "speaker": "杉崎鍵",
    "jp": "あ、あの……。",
-   "en": ""
+   "en": "U-um...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0993",
    "speaker": "椎名真冬",
    "jp": "お仕事の邪魔をするのは、[n]よくないことだと思いますです。",
-   "en": ""
+   "en": "Mafuyu thinks getting in the way[n]of work is not a good thing.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0998",
    "speaker": "紅葉知弦",
    "jp": "息抜きはほどほどにね、キー君。",
-   "en": ""
+   "en": "Don't slack off too much, Key-kun.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:1002",
    "speaker": "桜野くりむ",
    "jp": "承認、承認、承認、承認っと。",
-   "en": ""
+   "en": "Approved, approved, approved,[n]approved.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:1012",
    "speaker": "杉崎鍵",
    "jp": "ああ、会長に至っては[n]俺のこと完全無視……！！",
-   "en": ""
+   "en": "And the President is ignoring[n]me completely...!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:1015",
    "speaker": "杉崎鍵",
    "jp": "そんな……俺はみんなのことを思って。",
-   "en": ""
+   "en": "But... I was only thinking of you all.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0904_00:1018",

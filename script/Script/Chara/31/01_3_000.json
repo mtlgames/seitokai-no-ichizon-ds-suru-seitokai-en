@@ -418,517 +418,603 @@
    "id": "Chara/31/01_3_000:0251",
    "speaker": "椎名深夏",
    "jp": "完全にこの状況を楽しんでるな、[n]先生……。",
-   "en": ""
+   "en": "Sensei's totally enjoying this,[n]isn't she...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0256",
    "speaker": "中目黒善樹",
    "jp": "杉崎君、学年でトップなんだよね。[n]すごいなぁ、尊敬しちゃう。",
-   "en": ""
+   "en": "You're top of our year, right,[n]Sugisaki-kun? That's amazing.[n]I really look up to you.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0259",
    "speaker": "杉崎鍵",
    "jp": "頼む中目黒。[n]そんな潤んだ目で俺を見るな。",
-   "en": ""
+   "en": "Please, Nakameguro.[n]Don't look at me with those teary eyes.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0262",
    "speaker": "中目黒善樹",
    "jp": "潤んでるかなぁ……？",
-   "en": ""
+   "en": "Are they teary...?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0266",
    "speaker": "椎名深夏",
    "jp": "ま、二人ともがんばれよ。[n]あたしは一足先に生徒会室に[n]行ってるからな。",
-   "en": ""
+   "en": "Well, good luck, you two.[n]I'm heading to the student council[n]room ahead of you.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0269",
    "speaker": "杉崎鍵",
    "jp": "え？　深夏、行っちまうのか？[n]おい！",
-   "en": ""
+   "en": "Huh? Minatsu, you're leaving?[n]Hey!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0273",
    "speaker": "椎名深夏",
    "jp": "健闘を祈るっ！",
-   "en": ""
+   "en": "I'll pray for your success!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0282",
    "speaker": "杉崎鍵",
    "jp": "深夏……俺を見捨てやがって……。",
-   "en": ""
+   "en": "Minatsu... she abandoned me...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0287",
    "speaker": "中目黒善樹",
    "jp": "忙しいのに、ごめんね？[n]早く終わらせるようにがんばるから！",
-   "en": ""
+   "en": "Sorry, when you're so busy.[n]I'll do my best to finish quickly!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0291",
    "speaker": "杉崎鍵",
    "jp": "（うっ……。このキラキラした[n]　目がヤバいよなぁ）",
-   "en": ""
+   "en": "(Ugh... Those sparkly eyes[n]are dangerous...)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0294",
    "speaker": "杉崎鍵",
    "jp": "（勉強の進度を教える、か……。[n]　転校生イベントの定番ではあるが）",
-   "en": ""
+   "en": "(Telling him how far the classes got...[n]A staple of transfer-student events.)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0297",
    "speaker": "杉崎鍵",
    "jp": "（万が一、これで中目黒の好感度が[n]　上がったりしたら……）",
-   "en": ""
+   "en": "(If by some chance this raises[n]Nakameguro's affection...)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0301",
    "speaker": "中目黒善樹",
    "jp": "杉崎君？",
-   "en": ""
+   "en": "Sugisaki-kun?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0304",
    "speaker": "杉崎鍵",
    "jp": "あ、ああ。すまない。",
-   "en": ""
+   "en": "Ah, yeah. Sorry.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0307",
    "speaker": "杉崎鍵",
    "jp": "（地雷を踏まないように、[n]　慎重にやっていこう）",
-   "en": ""
+   "en": "(Let's tread carefully[n]so I don't step on a landmine.)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0310",
    "speaker": "杉崎鍵",
    "jp": "どの教科からがいいかな……。",
-   "en": ""
+   "en": "Which subject should we start with...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0313.c0",
    "kind": "choice",
    "jp": "数学を教える",
-   "en": ""
+   "en": "Teach him math",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0313.c1",
    "kind": "choice",
    "jp": "保健体育を教える",
-   "en": ""
+   "en": "Teach him health and P.E.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0313.c2",
    "kind": "choice",
    "jp": "授業のサボリ方を教える",
-   "en": ""
+   "en": "Teach him how to skip class",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0316",
    "speaker": "杉崎鍵",
    "jp": "じゃあ、まずは数学な。[n]……んー、数学はかなり進度が[n]違うみたいだな。",
-   "en": ""
+   "en": "Okay, math first.[n]...Hmm, looks like we're way ahead[n]of your old school in math.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0320",
    "speaker": "中目黒善樹",
    "jp": "そうなの？[n]困ったな、数学苦手なんだけど……。",
-   "en": ""
+   "en": "Really?[n]Oh no, I'm not good at math...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0323",
    "speaker": "杉崎鍵",
    "jp": "まぁ、数学なんてコツを掴めば[n]なんとかなるから。",
-   "en": ""
+   "en": "Eh, once you get the knack,[n]math isn't so bad.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0326",
    "speaker": "杉崎鍵",
    "jp": "いいか？　例えばコレとか。[n]公式を丸暗記するんじゃなく、[n]なぜそうなったかを考えるんだ。",
-   "en": ""
+   "en": "Look. Take this one, for example.[n]Don't just memorize the formula,[n]think about why it works.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0338",
    "speaker": "中目黒善樹",
    "jp": "うんうん。",
-   "en": ""
+   "en": "Uh-huh.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0341",
    "speaker": "杉崎鍵",
    "jp": "そうすることにより、コレとコレの[n]関係性が見えてくるから……。",
-   "en": ""
+   "en": "If you do that, you start to see[n]how this and this are related...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0356",
    "speaker": "中目黒善樹",
    "jp": "うんうんうん。",
-   "en": ""
+   "en": "Uh-huh, uh-huh.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0359",
    "speaker": "杉崎鍵",
    "jp": "中目黒……。",
-   "en": ""
+   "en": "Nakameguro...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0362",
    "speaker": "中目黒善樹",
    "jp": "なに？",
-   "en": ""
+   "en": "What?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0365",
    "speaker": "杉崎鍵",
    "jp": "顔が近いっ！！",
-   "en": ""
+   "en": "Your face is too close!!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0368",
    "speaker": "中目黒善樹",
    "jp": "あっ、ごめんね！[n]ボク、目が悪いから……。",
-   "en": ""
+   "en": "Ah, sorry![n]My eyesight's bad, so...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0371",
    "speaker": "杉崎鍵",
    "jp": "あああああああ、[n]メガネっ娘攻略の王道パターンを[n]まい進している！！",
-   "en": ""
+   "en": "Aaaaaaaaah,[n]he's charging straight down the classic[n]glasses-girl route!!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0374",
    "speaker": "杉崎鍵",
    "jp": "どうする、[n]どうするよ、俺！？",
-   "en": ""
+   "en": "What do I do?[n]What do I do, me!?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0380",
    "speaker": "杉崎鍵",
    "jp": "保健体育をやろう！",
-   "en": ""
+   "en": "Let's do health and P.E.!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0385",
    "speaker": "中目黒善樹",
    "jp": "なんで保健体育！？",
-   "en": ""
+   "en": "Why health and P.E.!?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0389",
    "speaker": "杉崎鍵",
    "jp": "引越しで、おまえの生活環境も[n]一変したことだろう。",
-   "en": ""
+   "en": "With the move, your whole life[n]must've been turned upside down.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0392",
    "speaker": "杉崎鍵",
    "jp": "そこでいま一度、女体の神秘と[n]男子の生理現象の素晴らしさについて[n]確認しようじゃないか！",
-   "en": ""
+   "en": "So let's take another look at the[n]mysteries of the female body and the[n]wonders of male physiology!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0396",
    "speaker": "中目黒善樹",
    "jp": "でもボク、そういうの苦手だなぁ。",
-   "en": ""
+   "en": "But I'm not really into that stuff.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0399",
    "speaker": "杉崎鍵",
    "jp": "ギャルゲとかに興味はないか？[n]アイドルの写真集とか。",
-   "en": ""
+   "en": "Not into dating sims?[n]Idol photo books?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0403",
    "speaker": "中目黒善樹",
    "jp": "持ってない。",
-   "en": ""
+   "en": "I don't have any.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0406",
    "speaker": "杉崎鍵",
    "jp": "かーっ、なんて枯れた青春を[n]送ってるんだ、おまえは！",
-   "en": ""
+   "en": "Gah, what a dried-up youth[n]you're living!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0409",
    "speaker": "杉崎鍵",
    "jp": "女性は素晴らしいぞ！[n]なんなら俺がいろいろ教えてやる！",
-   "en": ""
+   "en": "Women are wonderful![n]Heck, I'll teach you all about them!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0412",
    "speaker": "中目黒善樹",
    "jp": "でも、学校にはそんなの[n]持ってこれないよね。",
-   "en": ""
+   "en": "But you can't bring that kind[n]of stuff to school, right?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0415",
    "speaker": "杉崎鍵",
    "jp": "じゃあ今度、俺の家に来い。[n]家でたっぷり保健体育を教えてやる。",
-   "en": ""
+   "en": "Then come over to my place sometime.[n]I'll give you all the health and P.E.[n]lessons you want there.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0420",
    "speaker": "中目黒善樹",
    "jp": "う、うん。[n]ありがとう……。",
-   "en": ""
+   "en": "O-okay.[n]Thanks...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0424",
    "speaker": "杉崎鍵",
    "jp": "気にするな。[n]二人で思う存分保健体育を楽しもう！[n]なっ！",
-   "en": ""
+   "en": "Don't mention it.[n]Let's enjoy health and P.E.[n]to our hearts' content, just us two!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0427",
    "speaker": "杉崎鍵",
    "jp": "…………？",
-   "en": ""
+   "en": "..........?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0430",
    "speaker": "杉崎鍵",
    "jp": "……あれ？",
-   "en": ""
+   "en": "......Huh?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0433",
    "speaker": "杉崎鍵",
    "jp": "（ものすごくヤバい方向に[n]　舵を切ってしまった気がするっ！）",
-   "en": ""
+   "en": "(I feel like I just steered this[n]in a seriously dangerous direction!)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0438",
    "speaker": "杉崎鍵",
    "jp": "よし、まずは[n]授業のサボり方から。",
-   "en": ""
+   "en": "Okay, first up:[n]how to skip class.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0443",
    "speaker": "中目黒善樹",
    "jp": "ええ～っ！？",
-   "en": ""
+   "en": "Whaaat!?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0447",
    "speaker": "杉崎鍵",
    "jp": "なんだ？[n]最も重要な情報だと思うぞ？",
-   "en": ""
+   "en": "What?[n]I'd say it's the most important info.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0450",
    "speaker": "杉崎鍵",
    "jp": "どの先生なら寝てても平気か、[n]どの先生なら内職に適してるか、[n]効率よく過ごすにはどうすればいいか、",
-   "en": ""
+   "en": "Which sensei let you sleep in class,[n]which sensei are good for side work,[n]how to spend your time efficiently...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0453",
    "speaker": "杉崎鍵",
    "jp": "学校生活を送るには必要なことだぞ。",
-   "en": ""
+   "en": "You need all that to survive school.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0456",
    "speaker": "杉崎鍵",
    "jp": "ああ、そうだ。[n]真儀瑠先生の国語の授業だけは、[n]寝るなよ？　あとが怖いからな。",
-   "en": ""
+   "en": "Oh, right.[n]Just don't sleep in Magiru-sensei's[n]Japanese class. The fallout is scary.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0461",
    "speaker": "中目黒善樹",
    "jp": "う、うん…。",
-   "en": ""
+   "en": "O-okay...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0465",
    "speaker": "杉崎鍵",
    "jp": "それで、寝てても平気なのが…ん…？",
-   "en": ""
+   "en": "Now, the ones where you can safely[n]sleep are... Hm...?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0468",
    "speaker": "中目黒善樹",
    "jp": "…………。",
-   "en": ""
+   "en": "..........",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0471",
    "speaker": "杉崎鍵",
    "jp": "ちょ、ちょっと待て中目黒！[n]なんで涙目？",
-   "en": ""
+   "en": "H-hold on, Nakameguro![n]Why the teary eyes?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0475",
    "speaker": "中目黒善樹",
    "jp": "杉崎君…。[n]もしかして、ボクのこと嫌いなの…？",
-   "en": ""
+   "en": "Sugisaki-kun...[n]Do you... hate me...?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0479",
    "speaker": "中目黒善樹",
    "jp": "だから、勉強のことを[n]教えてくれないの…？",
-   "en": ""
+   "en": "Is that why you won't[n]help me with studying...?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0482",
    "speaker": "杉崎鍵",
    "jp": "そ、それは……アレだ！[n]俺はおまえに、一刻も早く[n]学校生活に馴れてほしかっただけだ！",
-   "en": ""
+   "en": "Th-that's... um, you see![n]I just wanted you to get used to[n]school life as fast as possible!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0485",
    "speaker": "中目黒善樹",
    "jp": "……そうなの？",
-   "en": ""
+   "en": "......Really?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0488",
    "speaker": "杉崎鍵",
    "jp": "当たり前だ！[n]勉強なんてのは、後からだって[n]どうにでもなる！",
-   "en": ""
+   "en": "Of course![n]Studying is something you can[n]always catch up on later!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0491",
    "speaker": "杉崎鍵",
    "jp": "けど、生活に馴れないままじゃ、[n]楽しいことだって楽しめないぞ？[n]違うか！？",
-   "en": ""
+   "en": "But if you never settle in,[n]you can't enjoy the fun stuff either.[n]Am I wrong!?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0499",
    "speaker": "中目黒善樹",
    "jp": "……ウン、そうだね！",
-   "en": ""
+   "en": "......Yeah, you're right!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0502",
    "speaker": "杉崎鍵",
    "jp": "勉強ばっかりしてて、[n]学校生活を楽しめないなんて、[n]愚の極み！",
-   "en": ""
+   "en": "Studying nonstop and never[n]enjoying school life is[n]the height of foolishness!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0505",
    "speaker": "杉崎鍵",
    "jp": "青春してこその高校生活だ！[n]違うか？　中目黒！！",
-   "en": ""
+   "en": "High school is all about youth![n]Am I wrong, Nakameguro!?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0510",
    "speaker": "中目黒善樹",
    "jp": "うんうん！　そうだね！！[n]ありがとう、杉崎君！",
-   "en": ""
+   "en": "Uh-huh! You're right!![n]Thank you, Sugisaki-kun!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0514",
    "speaker": "杉崎鍵",
    "jp": "（ホッ……よかった……）",
-   "en": ""
+   "en": "(Phew... thank goodness...)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0517",
    "speaker": "杉崎鍵",
    "jp": "（って、俺はなんでこうまでして[n]　フォローしまくってんだよ！？）",
-   "en": ""
+   "en": "(Wait, why am I bending over[n]backwards to smooth this over!?)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0524",
    "speaker": "中目黒善樹",
    "jp": "……ふふ。",
-   "en": ""
+   "en": "......Hehe.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0528",
    "speaker": "杉崎鍵",
    "jp": "ん？[n]な、なに笑ってるんだよ。",
-   "en": ""
+   "en": "Hm?[n]Wh-what are you laughing at?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0531",
    "speaker": "中目黒善樹",
    "jp": "ううん。",
-   "en": ""
+   "en": "Nothing.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0535",
    "speaker": "中目黒善樹",
    "jp": "こうして友達と話をしたりするのは、[n]久しぶりだなと思って。",
-   "en": ""
+   "en": "It's just been a long time since[n]I talked with a friend like this.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0538",
    "speaker": "中目黒善樹",
    "jp": "ボク、前の学校で上手くいってなくて。[n]それで転校してきたんだ、だから。",
-   "en": ""
+   "en": "Things didn't go well at my old school.[n]That's why I transferred here. So...",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0542",
    "speaker": "中目黒善樹",
    "jp": "こういうの、すごくいいなって。",
-   "en": ""
+   "en": "this feels really nice.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0545",
    "speaker": "杉崎鍵",
    "jp": "…………。",
-   "en": ""
+   "en": "..........",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0550",
    "speaker": "中目黒善樹",
    "jp": "あ、ごめんね、[n]湿っぽくなっちゃって！",
-   "en": ""
+   "en": "Ah, sorry,[n]I made things all gloomy!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0554",
    "speaker": "杉崎鍵",
    "jp": "……よし。[n]全教科やっちまうか！",
-   "en": ""
+   "en": "......Alright.[n]Let's do every subject!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0558",
    "speaker": "中目黒善樹",
    "jp": "いいの？",
-   "en": ""
+   "en": "Are you sure?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0561",
    "speaker": "杉崎鍵",
    "jp": "ああ、そうしたかったんだろう？",
-   "en": ""
+   "en": "Yeah. That's what you wanted, right?",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0566",
    "speaker": "中目黒善樹",
    "jp": "ありがとう。[n]やっぱり杉崎君って、頼りになるね。",
-   "en": ""
+   "en": "Thank you.[n]You really are dependable, Sugisaki-kun.",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0570",
    "speaker": "杉崎鍵",
    "jp": "あああああああ！[n]自らガンガンにフラグ立てに[n]いっちゃう俺のバカ！",
-   "en": ""
+   "en": "Aaaaaaaaah![n]I'm raising flags left and right[n]all by myself! I'm such an idiot!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0573",
    "speaker": "中目黒善樹",
    "jp": "なんかよくわからないけど……。[n]ボクもがんばるよ！",
-   "en": ""
+   "en": "I don't really get it, but...[n]I'll do my best too!",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0576",
    "speaker": "杉崎鍵",
    "jp": "（……ま、いっか……）",
-   "en": ""
+   "en": "(...Oh well, whatever...)",
+   "status": "done"
   },
   {
    "id": "Chara/31/01_3_000:0579",
    "speaker": "杉崎鍵",
    "jp": "（まさか中目黒エンドなんて……[n]　な、ないよな！？）",
-   "en": ""
+   "en": "(There's no way there's a[n]Nakameguro ending... r-right!?)",
+   "status": "done"
   }
  ]
 }

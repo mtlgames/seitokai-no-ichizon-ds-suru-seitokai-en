@@ -5,391 +5,456 @@
    "id": "Other/Room/0501_02:0017",
    "speaker": "桜野くりむ",
    "jp": "……観念したようね。",
-   "en": ""
+   "en": "...Looks like you've given up.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0020",
    "speaker": "杉崎鍵",
    "jp": "それで……対策って言ったって、[n]具体的に何をするんです？",
-   "en": ""
+   "en": "So... when you say \"prep,\"[n]what exactly are we doing?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0025",
    "speaker": "桜野くりむ",
    "jp": "[c:14][c:05]そうね……とりあえず少しでも[n]更生させるとして……うーん……。",
-   "en": ""
+   "en": "[c:14][c:05]Let's see... for now, we reform you[n]at least a little... hmmm...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0029",
    "speaker": "杉崎鍵",
    "jp": "（おっ……こうして大人ぶって[n]　考え込む会長も……萌える！）",
-   "en": ""
+   "en": "(Oh... the President, all grown-up[n]and lost in thought... so moe!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0032",
    "speaker": "桜野くりむ",
    "jp": "まずはその、変態的なこと考えてる時の[n]アホ面を改善してみましょうか。",
-   "en": ""
+   "en": "First, let's fix that dopey face you make[n]when you're thinking pervy things.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0035",
    "speaker": "杉崎鍵",
    "jp": "アホ面だなんてそんな！[n]俺は真剣に会長のことを[n]考えてたのに…そりゃもう、心から！",
-   "en": ""
+   "en": "Dopey? How could you! I was thinking[n]about you so seriously, President...[n]With all my heart, I swear!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0039",
    "speaker": "桜野くりむ",
    "jp": "そんなふうに言われて嬉しいとでも！？",
-   "en": ""
+   "en": "You think that makes me happy!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0042",
    "speaker": "杉崎鍵",
    "jp": "嬉しくないんですか！？[n]そんな…ぐすん。",
-   "en": ""
+   "en": "It doesn't make you happy!?[n]But... *sniff*.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0047",
    "speaker": "桜野くりむ",
    "jp": "泣いたってダメだからね！",
-   "en": ""
+   "en": "Crying won't work on me!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0051",
    "speaker": "杉崎鍵",
    "jp": "ツンデレ萌えー！！",
-   "en": ""
+   "en": "Tsundere moe!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0056",
    "speaker": "桜野くりむ",
    "jp": "もおー！　人の、話を、[n]聞きなさーーーーーいっ！！",
-   "en": ""
+   "en": "Geez! Listen! To! What![n]I'm saaaaaaying!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0064",
    "speaker": "桜野くりむ",
    "jp": "はぁっ、はぁっ……。",
-   "en": ""
+   "en": "*pant, pant*...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0076",
    "speaker": "杉崎鍵",
    "jp": "（ふっ……勝った！）",
-   "en": ""
+   "en": "(Heh... I win!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0087",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、ダメよそんなんじゃ。[n]キー君の更生は、[n]そんな手ぬるい方法では無理よ。",
-   "en": ""
+   "en": "Aka-chan, that won't do at all.[n]You'll never reform Key-kun[n]with methods that soft.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0091",
    "speaker": "杉崎鍵",
    "jp": "おっと……ここで真打登場ですか？",
-   "en": ""
+   "en": "Whoa... is the headliner taking[n]the stage now?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0100",
    "speaker": "紅葉知弦",
    "jp": "フフッ、分かってるじゃない。",
-   "en": ""
+   "en": "Ufufu, you do understand.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0105",
    "speaker": "紅葉知弦",
    "jp": "プランは３つ、松・竹・梅。[n]どれが聞きたい？",
-   "en": ""
+   "en": "There are three plans: Gold, Silver,[n]and Bronze. Which do you want to hear?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0108",
    "speaker": "杉崎鍵",
    "jp": "では……竹で。",
-   "en": ""
+   "en": "Then... Silver.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0113",
    "speaker": "紅葉知弦",
    "jp": "竹でいいの？[n]本当に？",
-   "en": ""
+   "en": "Silver's fine?[n]Are you sure?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0118",
    "speaker": "紅葉知弦",
    "jp": "…………フフ。",
-   "en": ""
+   "en": "............Ufufu.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0121",
    "speaker": "杉崎鍵",
    "jp": "（しまった、あれはＳの目だ！）",
-   "en": ""
+   "en": "(Crap, those are a sadist's eyes!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0124",
    "speaker": "杉崎鍵",
    "jp": "やっぱ梅から…あっ、やっぱいいです！[n]聞きたくないです！！",
-   "en": ""
+   "en": "Actually, Bronze first... no, forget it![n]I don't want to hear any of them!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0132",
    "speaker": "紅葉知弦",
    "jp": "[c:14][c:08]なんだ、つまんない……。",
-   "en": ""
+   "en": "[c:14][c:08]What, how boring...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0136",
    "speaker": "杉崎鍵",
    "jp": "いやぁぁぁぁぁ！",
-   "en": ""
+   "en": "Nooooooo!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0145",
    "speaker": "紅葉知弦",
    "jp": "……フフッ。",
-   "en": ""
+   "en": "...Ufufu.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0149",
    "speaker": "杉崎鍵",
    "jp": "（だ、ダメだ……[n]　この人やっぱホンモノだ……）",
-   "en": ""
+   "en": "(N-No good...[n]this woman is the real deal...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0154",
    "speaker": "椎名深夏",
    "jp": "鍵、泣いてたって[n]なにも変わりゃしねぇぞ？",
-   "en": ""
+   "en": "Ken, cryin' about it[n]ain't gonna change a thing, y'know?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0166",
    "speaker": "椎名真冬",
    "jp": "そうですよ先輩。[n]真冬も、イロイロ案がありますっ！",
-   "en": ""
+   "en": "That's right, Senpai.[n]Mafuyu has all sorts of ideas too!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0172",
    "speaker": "椎名深夏",
    "jp": "おう、あたしだってあるぜー！[n]杉崎鍵改造計画！",
-   "en": ""
+   "en": "Yeah, I got some too![n]The Ken Sugisaki Makeover Plan!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0176",
    "speaker": "杉崎鍵",
    "jp": "うわー、姉妹揃って[n]目が輝いてるよー。",
-   "en": ""
+   "en": "Wow, both sisters' eyes[n]are sparkling...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0181",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩は、まずカバンを[n]ピンクにしたらいいと思います。",
-   "en": ""
+   "en": "Mafuyu thinks Sugisaki-senpai should[n]start by making his bag pink.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0186",
    "speaker": "椎名深夏",
    "jp": "いや、そこは硬派にだな、[n]やっぱカバンに鉄板仕込んで……。",
-   "en": ""
+   "en": "Nah, it's gotta be tough-guy style,[n]like sewing a steel plate into the bag...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0189",
    "speaker": "杉崎鍵",
    "jp": "ふたりとも、微妙になんか[n]間違ってるよ？",
-   "en": ""
+   "en": "You're both kinda wrong[n]in some subtle way, you know?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0194",
    "speaker": "椎名真冬",
    "jp": "……っと、はい出来ました！[n]真冬、裁縫は得意なんです、えへん！",
-   "en": ""
+   "en": "...There, all done![n]Mafuyu's great at sewing, hehe!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0198",
    "speaker": "杉崎鍵",
    "jp": "あああ！　俺の制服に[n]くまさんアップリケがっ！",
-   "en": ""
+   "en": "Aaagh! There's a teddy bear patch[n]sewn onto my uniform!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0202",
    "speaker": "椎名深夏",
    "jp": "山吹高の番長なら、[n]決闘受けてくれっかな……っと。",
-   "en": ""
+   "en": "I wonder if the boss of Yamabuki High[n]will take on a duel... and send.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0211",
    "speaker": "杉崎鍵",
    "jp": "なんのメール打ってんだ深夏？[n]果たし状までＩＴ革命！？",
-   "en": ""
+   "en": "What are you texting, Minatsu?[n]Even challenge letters went digital!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0214",
    "speaker": "椎名真冬",
    "jp": "じゃ、これ、参考文献です！",
-   "en": ""
+   "en": "Then here's some reference material!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0238",
    "speaker": "杉崎鍵",
    "jp": "わー、耽美なバラが咲いてるよぉー。[n]真冬ちゃん、それ更生と関係ないから！",
-   "en": ""
+   "en": "Wow, decadent roses are blooming...[n]Mafuyu-chan, that has nothing to do[n]with reforming me!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0243",
    "speaker": "椎名深夏",
    "jp": "鍵！　決闘は来週火曜で決まったぞ！[n]『鍵盤連合』で申し込んだからな！",
-   "en": ""
+   "en": "Ken! The duel's set for next Tuesday![n]I signed us up as the \"Keyboard Alliance\"!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0247",
    "speaker": "杉崎鍵",
    "jp": "更生から逆走してるから！[n]あと鍵盤連合とか、上手くないから！",
-   "en": ""
+   "en": "You're running the opposite way from[n]reform! And \"Keyboard Alliance\"[n]isn't clever!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0251",
    "speaker": "椎名真冬",
    "jp": "…………ニコッΩ",
-   "en": ""
+   "en": "............*smile*Ω",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0254",
    "speaker": "杉崎鍵",
    "jp": "そこ！　参考文献読み耽って[n]嬉しそうにするんじゃない！",
-   "en": ""
+   "en": "Hey, you! Don't get all happy[n]while buried in that \"reference\"!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0258",
    "speaker": "椎名深夏",
    "jp": "……そっか、団旗必要じゃねーか！[n]生徒会予算で落とせるかな？",
-   "en": ""
+   "en": "...Oh right, we need a gang banner![n]Think the council budget'll cover it?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0261",
    "speaker": "杉崎鍵",
    "jp": "そんな予算通るかー！！",
-   "en": ""
+   "en": "Like that'd ever get approved!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0266",
    "speaker": "椎名真冬",
    "jp": "真冬、先輩は受けだと思うんです。",
-   "en": ""
+   "en": "Mafuyu thinks Senpai is an uke.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0270",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんこそ更生しよう、逆に！",
-   "en": ""
+   "en": "Mafuyu-chan, YOU'RE the one[n]who needs reforming!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0273",
    "speaker": "杉崎鍵",
    "jp": "はぁ、はぁ……。",
-   "en": ""
+   "en": "*pant, pant*...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0276",
    "speaker": "杉崎鍵",
    "jp": "（ダメだ……キリがない……[n]　俺の体力もここまでだ……）",
-   "en": ""
+   "en": "(It's hopeless... there's no end to it...[n]I'm at the end of my strength...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0279",
    "speaker": "杉崎鍵",
    "jp": "（会長～！　助けてー！）",
-   "en": ""
+   "en": "(President! Heeelp meee!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0290",
    "speaker": "桜野くりむ",
    "jp": "杉崎、ちょっといいかしら？",
-   "en": ""
+   "en": "Sugisaki, do you have a moment?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0293",
    "speaker": "杉崎鍵",
    "jp": "（おお、通じた！！）[n]な、なんです、会長？",
-   "en": ""
+   "en": "(Whoa, she got the message!!)[n]Wh-What is it, President?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0296",
    "speaker": "桜野くりむ",
    "jp": "色々と案が出たけど、[n]杉崎としてはどうしたいわけ？",
-   "en": ""
+   "en": "We've had lots of ideas, but what[n]do YOU want to do, Sugisaki?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0299",
    "speaker": "杉崎鍵",
    "jp": "いや、今までの案ではちょっと…。[n]でも大丈夫です！",
-   "en": ""
+   "en": "Well, the ideas so far are kinda...[n]But it's fine!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0302",
    "speaker": "杉崎鍵",
    "jp": "ちゃんとインタビューは[n]乗り切ってみせますよ、[n]俺のハーレムを守るために！！",
-   "en": ""
+   "en": "I'll get through the interview[n]just fine, you'll see.[n]To protect my harem!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0306",
    "speaker": "桜野くりむ",
    "jp": "はぁ…。でも[n]杉崎がその気なら、それでいいわ。[n]取材も、まぁ大丈夫でしょ。",
-   "en": ""
+   "en": "Sigh... But if that's how you feel,[n]Sugisaki, then fine. The interview[n]should be okay, I guess.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0310",
    "speaker": "桜野くりむ",
    "jp": "はい、後は好きにしてよーし。",
-   "en": ""
+   "en": "Okay, girls, he's all yours again!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0313",
    "speaker": "杉崎鍵",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0317",
    "speaker": "椎名深夏",
    "jp": "そもそも取り繕おうとするから[n]ボロが出るんだぞ、鍵。",
-   "en": ""
+   "en": "Trying to cover stuff up is exactly[n]what gets you caught, Ken.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0320",
    "speaker": "杉崎鍵",
    "jp": "いや、最初からその気ないから。[n]むしろキミらのほうが[n]取り繕おうとしてたよね？",
-   "en": ""
+   "en": "I never meant to in the first place.[n]If anything, you guys were the ones[n]trying to cover things up, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0324",
    "speaker": "椎名深夏",
    "jp": "そんなつもりはねぇぞ。[n]改造計画って言ったろ？",
-   "en": ""
+   "en": "That's not what I was doin'.[n]I said it was a makeover plan, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0334",
    "speaker": "椎名真冬",
    "jp": "ま、真冬もです、改造です！",
-   "en": ""
+   "en": "M-Mafuyu too, it's a makeover!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0337",
    "speaker": "杉崎鍵",
    "jp": "あれ？　今回のコレって、[n]ちょっといい話じゃなかったの？[n]ねぇ、知弦さん？",
-   "en": ""
+   "en": "Huh? Wasn't this supposed to be[n]a kinda heartwarming episode?[n]Right, Chizuru-san?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0348",
    "speaker": "紅葉知弦",
    "jp": "フフフ…。",
-   "en": ""
+   "en": "Ufufufu...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0501_02:0351",
    "speaker": "杉崎鍵",
    "jp": "か、会長ぉ～！",
-   "en": ""
+   "en": "P-President, come ooon!",
+   "status": "done"
   }
  ]
 }

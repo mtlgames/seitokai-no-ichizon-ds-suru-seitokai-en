@@ -5,247 +5,288 @@
    "id": "Other/Room/0504_00:0028",
    "speaker": "桜野くりむ",
    "jp": "友あり遠方より来る、なのよ！",
-   "en": ""
+   "en": "A friend comes from afar!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0034",
    "speaker": "",
    "jp": "会長がいつものように小さな胸を張って[n]なにかの本の受け売りを語っていた。",
-   "en": ""
+   "en": "As usual, the President puffed out her[n]flat little chest and recited something[n]she'd read in a book.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0048",
    "speaker": "椎名深夏",
    "jp": "そのまんまだな。",
-   "en": ""
+   "en": "That's just literally it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0058",
    "speaker": "紅葉知弦",
    "jp": "そのまんまね。",
-   "en": ""
+   "en": "It really is.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0071",
    "speaker": "桜野くりむ",
    "jp": "うるさーい！[n]とにかくっ！",
-   "en": ""
+   "en": "Shut uuup![n]Anyway!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0077",
    "speaker": "桜野くりむ",
    "jp": "生徒会としては貴重な存在である[n]転校生について理解を深め、より良い[n]学園生活を応援していこうと思うの！",
-   "en": ""
+   "en": "As the student council, we'll get to[n]know transfer students, who are so rare,[n]and support them in a better school life!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0081",
    "speaker": "椎名深夏",
    "jp": "張り切ってるなー、会長さん。[n]『転校生』がツボに入ったようで。",
-   "en": ""
+   "en": "You're really fired up, Prez.[n]\"Transfer student\" must've hit[n]the spot.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0086",
    "speaker": "紅葉知弦",
    "jp": "あら、カワイイじゃないΩ[n]ツボがわかりやすくて。",
-   "en": ""
+   "en": "My, isn't that cuteΩ[n]She's so easy to read.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0091",
    "speaker": "椎名深夏",
    "jp": "あっちも、[n]別の意味で張り切ってるし……。",
-   "en": ""
+   "en": "And that one over there's fired up[n]in a whole different way...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0100",
    "speaker": "椎名真冬",
    "jp": "『危ない、杉崎君！』[n]一瞬の出来事だった。鍵を庇った善樹の[n]細い体が、校庭に高く舞った……。",
-   "en": ""
+   "en": "\"Look out, Sugisaki-kun!\" It happened[n]in an instant. Shielding Ken, Zenki's[n]slender body flew high over the field...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0104",
    "speaker": "杉崎鍵",
    "jp": "どんな状況だよ！",
-   "en": ""
+   "en": "What kind of situation is that!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0108",
    "speaker": "椎名真冬",
    "jp": "『大丈夫か、中目黒！』[n]……鍵は咄嗟に善樹を抱きかかえると、[n]人の目も気にせず保健室へ急ぐ。",
-   "en": ""
+   "en": "\"Are you okay, Nakameguro!?\"[n]...Ken swept Zenki up in his arms and[n]rushed to the nurse's office, heedless.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0112",
    "speaker": "杉崎鍵",
    "jp": "抱きかかえねぇよ！",
-   "en": ""
+   "en": "I would NOT sweep him up!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0116",
    "speaker": "椎名真冬",
    "jp": "温かい腕の中で、善樹はぼんやりと[n]鍵の顔を見上げていた……。",
-   "en": ""
+   "en": "Cradled in those warm arms, Zenki[n]gazed dreamily up at Ken's face...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0121",
    "speaker": "杉崎鍵",
    "jp": "えーーーーい、[n]やめんかーーーー！！",
-   "en": ""
+   "en": "Aaaaargh,[n]cut it ouuuut!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0127",
    "speaker": "椎名真冬",
    "jp": "……もう、邪魔しないでくださいっ。[n]執筆に集中できませんっ！",
-   "en": ""
+   "en": "...Geez, please don't interrupt.[n]Mafuyu can't focus on writing!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0131",
    "speaker": "杉崎鍵",
    "jp": "集中しなくていいから！",
-   "en": ""
+   "en": "You don't need to focus!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0135",
    "speaker": "椎名真冬",
    "jp": "先輩、現実を見てください。[n]中目黒先輩が現われたという現実を！[n]その意味を！",
-   "en": ""
+   "en": "Senpai, please face reality.[n]The reality that Nakameguro-senpai[n]has appeared! And what it means!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0139",
    "speaker": "杉崎鍵",
    "jp": "うっ……。",
-   "en": ""
+   "en": "Ngh...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0142",
    "speaker": "椎名真冬",
    "jp": "指先に神が宿っているのを[n]感じるんです。[n]いわばこのＢＬ小説は神の予言！",
-   "en": ""
+   "en": "Mafuyu can feel a god dwelling in[n]these fingertips. You could say[n]this BL novel is a divine prophecy!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0145",
    "speaker": "椎名真冬",
    "jp": "逆らうことは許されないのですっ！",
-   "en": ""
+   "en": "Defying it is not allowed!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0149",
    "speaker": "杉崎鍵",
    "jp": "違う！[n]違う違うちがーう！",
-   "en": ""
+   "en": "No![n]No, no, NOOO!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0153",
    "speaker": "杉崎鍵",
    "jp": "魚が青い海を泳ぐように！[n]鳥が大空を飛ぶように！[n]俺は美少女を追い続けるっ！",
-   "en": ""
+   "en": "As fish swim the blue sea![n]As birds soar through the sky![n]I will keep chasing beautiful girls!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0156",
    "speaker": "杉崎鍵",
    "jp": "断じて俺がＢＬの世界に[n]転ぶことはないっ！",
-   "en": ""
+   "en": "I will never, ever fall into[n]the world of BL!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0161",
    "speaker": "椎名真冬",
    "jp": "先輩……。",
-   "en": ""
+   "en": "Senpai...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0165",
    "speaker": "杉崎鍵",
    "jp": "なに、その憐れむような目！",
-   "en": ""
+   "en": "What's with that pitying look!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0169",
    "speaker": "椎名真冬",
    "jp": "わかります。[n]新しい世界へ踏み出すときは、[n]誰しも足がすくむものです。",
-   "en": ""
+   "en": "Mafuyu understands.[n]When stepping into a new world,[n]anyone's legs would shake.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0173",
    "speaker": "椎名真冬",
    "jp": "でも！[n]勇気を出して！[n]自分に正直になってください！",
-   "en": ""
+   "en": "But![n]Be brave![n]Please be honest with yourself!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0177",
    "speaker": "杉崎鍵",
    "jp": "十分正直になってるから！",
-   "en": ""
+   "en": "I'm being plenty honest!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0181",
    "speaker": "椎名真冬",
    "jp": "中目黒先輩だって初めてなんです。[n]怖いに決まっています。",
-   "en": ""
+   "en": "It's Nakameguro-senpai's first time too.[n]Of course he's scared.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0184",
    "speaker": "椎名真冬",
    "jp": "むしろ中目黒先輩のほうが怖いんです。[n]そこで優しくリードしてこそ、[n]真の攻め！",
-   "en": ""
+   "en": "Nakameguro-senpai is the more scared[n]one, really. Leading him gently[n]is what makes a true seme!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0187",
    "speaker": "杉崎鍵",
    "jp": "なんの話！？",
-   "en": ""
+   "en": "What are you talking about!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0191",
    "speaker": "椎名真冬",
    "jp": "いいですか？　先輩。[n]想像してください……。",
-   "en": ""
+   "en": "Listen, Senpai.[n]Imagine it...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0196",
    "speaker": "椎名真冬",
    "jp": "放課後の保健室に二人きり……[n]夕日が善樹の頬を朱色に染め……。[n]みつめあう瞳……。",
-   "en": ""
+   "en": "Alone together in the nurse's office[n]after school... The sunset dyeing[n]Zenki's cheeks red... Eyes locked...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0200",
    "speaker": "杉崎鍵",
    "jp": "うぅっ！　おかしい！[n]想像したくない映像が頭の中に……！",
-   "en": ""
+   "en": "Ngh! Something's wrong![n]Images I don't want to imagine[n]are filling my head...!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0204",
    "speaker": "椎名真冬",
    "jp": "鍵は善樹のメガネを外しながら[n]こう囁く……。[n]『初めて会ったときからずっと……』",
-   "en": ""
+   "en": "Slipping off Zenki's glasses,[n]Ken whispers...[n]\"Ever since we first met...\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0208",
    "speaker": "杉崎鍵",
    "jp": "やめろ、やめろぉ！",
-   "en": ""
+   "en": "Stop it, stoooop!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0212",
    "speaker": "椎名真冬",
    "jp": "潤んだ善樹の瞳には鍵の姿。[n]そして、鍵の瞳にもまた……。[n]そこから先は二人だけの世界……。",
-   "en": ""
+   "en": "In Zenki's moist eyes is Ken.[n]And in Ken's eyes, too...[n]From there, a world for two alone...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0219",
    "speaker": "杉崎鍵",
    "jp": "（な、なんだ？[n]　この不思議な感覚は……！）",
-   "en": ""
+   "en": "(Wh-what is this?[n]This strange feeling...!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0222",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃんの妄想に……[n]　引きずり込まれていく……！）",
-   "en": ""
+   "en": "(I'm being dragged...[n]into Mafuyu-chan's daydream...!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0504_00:0225",
    "speaker": "杉崎鍵",
    "jp": "（や、やばい、だれか！[n]　た、助け……）",
-   "en": ""
+   "en": "(Th-this is bad! Somebody![n]H-help...)",
+   "status": "done"
   }
  ]
 }

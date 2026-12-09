@@ -5,289 +5,337 @@
    "id": "Other/Room/0701_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。[n]今日は、色々なことがあったなぁ。",
-   "en": ""
+   "en": "Well, gotta write up the minutes.[n]A lot happened today.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0023",
    "speaker": "杉崎鍵",
    "jp": "予想通り、成績悪かったんだな、会長。[n]あんなに動揺するなんて。",
-   "en": ""
+   "en": "Just as I thought, the President's[n]grades were bad. Look how rattled[n]she got.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0026",
    "speaker": "杉崎鍵",
    "jp": "しかし、これは書いてもいいのか……？[n]フラグ折れたりしないか？[n]くっ……どうする、俺！",
-   "en": ""
+   "en": "But is it okay to write this...?[n]Won't it break a flag?[n]Ngh... What'll it be, me!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0029.c0",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0029.c1",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0029.c2",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0031",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "Writing whatever once in a while[n]won't bring down divine punishment.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0038",
    "speaker": "杉崎鍵",
    "jp": "会長には悪いけど、これは議事録だし、[n]書かないわけにはいかないよな。",
-   "en": ""
+   "en": "Sorry, President, but these are[n]the minutes. I can't leave it out.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0045",
    "speaker": "杉崎鍵",
    "jp": "生徒の模範たる生徒会の生徒が、[n]成績を落としてはならない。",
-   "en": ""
+   "en": "As role models for the student body,[n]student council members must not[n]let their grades slip.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0048",
    "speaker": "杉崎鍵",
    "jp": "また、後輩の勉強を見るのも、[n]上級生である私たちの義務だ。",
-   "en": ""
+   "en": "Furthermore, it is our duty as upper-[n]classmen to help our juniors study.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0051",
    "speaker": "杉崎鍵",
    "jp": "と、会長は率先して、[n]勉強することを提案した……と……。",
-   "en": ""
+   "en": "So said the President, taking the lead[n]in proposing we study... and...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0059",
    "speaker": "杉崎鍵",
    "jp": "よし、こんな感じでいいか。[n]さて、次は……。",
-   "en": ""
+   "en": "Right, that should do.[n]Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0062",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんが[n]国語を教えてくれることに[n]なったけど、",
-   "en": ""
+   "en": "Mafuyu-chan ended up teaching[n]us Japanese,",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0065",
    "speaker": "杉崎鍵",
    "jp": "その例えがＢＬじゃあ……。[n]どうやって書いたものか……。",
-   "en": ""
+   "en": "but her example being BL...[n]How am I supposed to write that...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0068.c0",
    "kind": "choice",
    "jp": "あえて書かない",
-   "en": ""
+   "en": "Deliberately leave it out",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0068.c1",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0068.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0073",
    "speaker": "杉崎鍵",
    "jp": "ここは書かないほうが、[n]俺の精神衛生上よさそうだな。うん。",
-   "en": ""
+   "en": "Leaving it out seems better for my[n]mental health. Yep.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0079",
    "speaker": "杉崎鍵",
    "jp": "今回は俺と中目黒じゃなかったのが、[n]救いだな。",
-   "en": ""
+   "en": "At least this time it wasn't me and[n]Nakameguro. That's a mercy.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0084",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "Writing whatever once in a while[n]won't bring down divine punishment.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0092",
    "speaker": "杉崎鍵",
    "jp": "よし、終了！[n]次！！",
-   "en": ""
+   "en": "Right, done![n]Next!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0095",
    "speaker": "杉崎鍵",
    "jp": "数学のコツが[n]『圧倒的武力』だなんて……。[n]これはいいのか、悪いのか……。",
-   "en": ""
+   "en": "The trick to math is \"overwhelming[n]military might\"... Is that good[n]or bad...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0098",
    "speaker": "杉崎鍵",
    "jp": "いや、悪いだろうな……。[n]さて、どうやって書こう。",
-   "en": ""
+   "en": "No, it's probably bad...[n]Now, how do I write this?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0101.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0101.c1",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0101.c2",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0104",
    "speaker": "杉崎鍵",
    "jp": "でも、事実を書かないわけには[n]いかないよな。",
-   "en": ""
+   "en": "But I can't not write the facts.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0107",
    "speaker": "杉崎鍵",
    "jp": "カンニングって言葉を使わなきゃ[n]大丈夫だろう。",
-   "en": ""
+   "en": "As long as I don't use the word[n]\"cheating,\" it should be fine.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0112",
    "speaker": "杉崎鍵",
    "jp": "適当でいいよな、適当で。[n]適当最高ー。",
-   "en": ""
+   "en": "Whatever's fine. Whatever.[n]Whatever is the best.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0120",
    "speaker": "杉崎鍵",
    "jp": "うまいこと書いておくか。",
-   "en": ""
+   "en": "I'll word it cleverly.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0128",
    "speaker": "杉崎鍵",
    "jp": "こんな感じでいいかな。[n]さて、次はっと。",
-   "en": ""
+   "en": "That should do it.[n]Now, next up.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0131",
    "speaker": "杉崎鍵",
    "jp": "予想通り、会長、[n]普段から勉強していなかったんだな。[n]手遅れだとも言っていたっけ。",
-   "en": ""
+   "en": "Just as I thought, the President[n]never studies normally.[n]She even said it was too late.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0134",
    "speaker": "杉崎鍵",
    "jp": "うーん、うちの生徒会長が[n]こんなこと言っちゃっていいのか？[n]さて、どう書いていいものか……。",
-   "en": ""
+   "en": "Hmm, is our student council president[n]allowed to say things like that?[n]Now, how should I write this...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0137.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0137.c1",
    "kind": "choice",
    "jp": "全力でフォローしておく",
-   "en": ""
+   "en": "Cover for her all-out",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0137.c2",
    "kind": "choice",
    "jp": "フォローしない",
-   "en": ""
+   "en": "Don't cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0141",
    "speaker": "杉崎鍵",
    "jp": "事実をまげちゃ、ダメだよな。[n]会長へ戒めの意味も込めて[n]議事録に残しておこう。",
-   "en": ""
+   "en": "I can't bend the facts. I'll leave it[n]in the minutes, partly as a lesson[n]for the President.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0148",
    "speaker": "杉崎鍵",
    "jp": "勉強ができなくたって、会長には、[n]ほかにも、すばらしいところが[n]いっぱいある！！　と、書いておくか。",
-   "en": ""
+   "en": "\"She may not be good at studying, but[n]the President has plenty of other[n]wonderful qualities!!\" I'll write that.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0155",
    "speaker": "杉崎鍵",
    "jp": "フォローしないというよりかは、[n]フォローできないんだよな……。",
-   "en": ""
+   "en": "It's less that I won't cover for her[n]and more that I can't...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0163",
    "speaker": "杉崎鍵",
    "jp": "ええと、次は……。",
-   "en": ""
+   "en": "Um, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0166",
    "speaker": "杉崎鍵",
    "jp": "知弦さんが渡したノートは確か[n]人の名前を書くと、[n]名前を書かれたその人が……。",
-   "en": ""
+   "en": "The notebook Chizuru-san handed over...[n]if you write someone's name in it,[n]the person whose name you wrote...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0169.c0",
    "kind": "choice",
    "jp": "勉強を教えてくれるんだよな",
-   "en": ""
+   "en": "...tutors you, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0169.c1",
    "kind": "choice",
    "jp": "なぜかいなくなる",
-   "en": ""
+   "en": "...somehow disappears",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0169.c2",
    "kind": "choice",
    "jp": "お金を恵んでくれるんだよな",
-   "en": ""
+   "en": "...gives you money, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0173",
    "speaker": "杉崎鍵",
    "jp": "会長には必要そうだな。",
-   "en": ""
+   "en": "Sounds like the President needs that.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0179",
    "speaker": "杉崎鍵",
    "jp": "知弦さん……。[n]貴女は一体どこから、[n]あんなノートを……。",
-   "en": ""
+   "en": "Chizuru-san... Where on earth[n]did you get a notebook like that...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0186",
    "speaker": "杉崎鍵",
    "jp": "ゴクリ……。",
-   "en": ""
+   "en": "*gulp*...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0701_99:0196",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイトに行くか……って、[n]もうこんな時間かよ。やべぇ……。",
-   "en": ""
+   "en": "Right. Done! Now, off to my part-time[n]job... Wait, it's already this late?[n]Crap...",
+   "status": "done"
   }
  ]
 }

@@ -5,61 +5,71 @@
    "id": "Other/Room/0601_03:0019",
    "speaker": "紅葉知弦",
    "jp": "じゃあアカちゃん、[n]さっそくだけど、[n]対策に入りましょう。",
-   "en": ""
+   "en": "Well then, Aka-chan,[n]let's get started on[n]our strategy right away.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_03:0032",
    "speaker": "桜野くりむ",
    "jp": "そうね。[n]全力だもんね。",
-   "en": ""
+   "en": "Right.[n]We're going all-out, after all.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_03:0036",
    "speaker": "紅葉知弦",
    "jp": "彼我の戦力分析は当然として、[n]諜報活動と情報操作……。",
-   "en": ""
+   "en": "Analyzing both sides' strength goes[n]without saying. Then espionage and[n]information manipulation...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_03:0039",
    "speaker": "桜野くりむ",
    "jp": "審判の買収は？",
-   "en": ""
+   "en": "What about bribing the judges?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_03:0044",
    "speaker": "紅葉知弦",
    "jp": "当然よ。[n]場合によっては破壊工作も。",
-   "en": ""
+   "en": "Naturally.[n]And sabotage, if it comes to that.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_03:0048",
    "speaker": "杉崎鍵",
    "jp": "……あのー、お二人さん、[n]なんでそうなるかなぁ？[n]さっきまで話してたことって……。",
-   "en": ""
+   "en": "...Um, you two,[n]how did it come to this?[n]What we were just talking about...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_03:0054",
    "speaker": "くりむ＆知弦",
    "jp": "今話しかけないで！",
-   "en": ""
+   "en": "Don't talk to us right now!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_03:0068",
    "speaker": "椎名深夏",
    "jp": "……こりゃどうにもなんねーな。",
-   "en": ""
+   "en": "...Yeah, there's no helpin' this.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_03:0073",
    "speaker": "椎名真冬",
    "jp": "なんか、こわいですぅ。",
-   "en": ""
+   "en": "This is kinda scaryyy.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_03:0077",
    "speaker": "杉崎鍵",
    "jp": "……ダメだこりゃ。",
-   "en": ""
+   "en": "...It's hopeless.",
+   "status": "done"
   }
  ]
 }

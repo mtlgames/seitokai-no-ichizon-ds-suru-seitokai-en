@@ -5,181 +5,211 @@
    "id": "Other/Room/0601_99:0013",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Okay, time to write the minutes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0022",
    "speaker": "杉崎鍵",
    "jp": "今回、会長は格言を何回言ったっけ？",
-   "en": ""
+   "en": "How many quotes did the President[n]come out with this time?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0025.c0",
    "kind": "choice",
    "jp": "今日は言ってない",
-   "en": ""
+   "en": "None today",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0025.c1",
    "kind": "choice",
    "jp": "いつも通り",
-   "en": ""
+   "en": "The usual",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0025.c2",
    "kind": "choice",
    "jp": "２回以上",
-   "en": ""
+   "en": "Two or more",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0028",
    "speaker": "杉崎鍵",
    "jp": "確か……うん。[n]……アレ？",
-   "en": ""
+   "en": "I think... yeah.[n]...Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0034",
    "speaker": "杉崎鍵",
    "jp": "確か……うん。[n]……アレ？",
-   "en": ""
+   "en": "I think... yeah.[n]...Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0040",
    "speaker": "杉崎鍵",
    "jp": "そうそう、今日は多かったんだよな。",
-   "en": ""
+   "en": "Right, right, she said a lot today.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0048",
    "speaker": "杉崎鍵",
    "jp": "会長についてはこんな感じかな。[n]さて、次は……。",
-   "en": ""
+   "en": "That about covers the President.[n]Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0051",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、深夏のことを[n]脅していたけれど、これは[n]書いてもいいものなのだろうか……。",
-   "en": ""
+   "en": "Chizuru-san was threatening Minatsu,[n]but should I really be writing[n]that down...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0054.c0",
    "kind": "choice",
    "jp": "書かない",
-   "en": ""
+   "en": "Don't write it",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0054.c1",
    "kind": "choice",
    "jp": "事実から目をそむけない",
-   "en": ""
+   "en": "Face the facts",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0054.c2",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Smooth it over",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0058",
    "speaker": "杉崎鍵",
    "jp": "これが俺の生存ルートだよな？",
-   "en": ""
+   "en": "This is my survival route, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0065",
    "speaker": "杉崎鍵",
    "jp": "事実から目をそむけてはいけないのよ！",
-   "en": ""
+   "en": "You must not look away from the facts!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0068",
    "speaker": "杉崎鍵",
    "jp": "と、つい会長のように言ってしまったが[n]本当のことを書かないわけには、[n]いかないよな。",
-   "en": ""
+   "en": "...is what I said, sounding just like[n]the President, but I can't exactly[n]not write the truth.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0074",
    "speaker": "杉崎鍵",
    "jp": "脅していたと思うから、[n]そう思うんだよな。",
-   "en": ""
+   "en": "It only seems like a threat[n]because I think of it as one.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0077",
    "speaker": "杉崎鍵",
    "jp": "ここは、ライバルにエールを[n]送っていたということにしておこう。[n]うん、それが無難だな。",
-   "en": ""
+   "en": "I'll say she was cheering on[n]her rival instead.[n]Yeah, that's the safe bet.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0085",
    "speaker": "杉崎鍵",
    "jp": "ふぅ。あとちょっとだな。[n]さて、次はっと……。",
-   "en": ""
+   "en": "Phew. Almost done.[n]Okay, next up...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0088",
    "speaker": "杉崎鍵",
    "jp": "そうそう、知弦さん、深夏のこと、[n]よっぽどチームに欲しかったんだな。[n]えーと、なんでだったかな……。",
-   "en": ""
+   "en": "Right, Chizuru-san really wanted[n]Minatsu on her team.[n]Uh, why was that again...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0091.c0",
    "kind": "choice",
    "jp": "愛しあってるから",
-   "en": ""
+   "en": "Because they're in love",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0091.c1",
    "kind": "choice",
    "jp": "味方にしたら心強いから",
-   "en": ""
+   "en": "She's a strong ally",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0091.c2",
    "kind": "choice",
    "jp": "会長が頼りないから",
-   "en": ""
+   "en": "The President's unreliable",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0097",
    "speaker": "杉崎鍵",
    "jp": "百合も悪くない！！",
-   "en": ""
+   "en": "Yuri's not bad either!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0104",
    "speaker": "杉崎鍵",
    "jp": "逆に、敵に回ったら脅威な存在とも[n]言ってたっけ。わかる気がするな……。",
-   "en": ""
+   "en": "She also said Minatsu'd be a threat[n]as an enemy. I can see that...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0113",
    "speaker": "杉崎鍵",
    "jp": "……まぁ、体育祭では[n]そうかもしれないな……。",
-   "en": ""
+   "en": "...Well, at the sports festival,[n]that might be true...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0123",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Time to head to my part-time job.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0129",
    "speaker": "杉崎鍵",
    "jp": "あ、来週は体育祭か！[n]色々忙しくなるだろうし……。[n]セーブしとくか？",
-   "en": ""
+   "en": "Oh, next week's the sports festival![n]Things'll probably get busy...[n]Should I save?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0132.c0",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "Other/Room/0601_99:0132.c1",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "status": "done"
   }
  ]
 }

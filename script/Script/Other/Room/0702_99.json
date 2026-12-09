@@ -53,127 +53,148 @@
    "id": "Other/Room/0702_99:0053",
    "speaker": "杉崎鍵",
    "jp": "ふぅ……。やっぱりこの部屋暑いな。[n]さっさと終わらせよう。[n]次はっと……。",
-   "en": ""
+   "en": "Phew... This room really is hot.[n]Let's get this over with.[n]Next up...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0056",
    "speaker": "杉崎鍵",
    "jp": "今回、まんまと、みんなに騙されたな。[n]というか、今日の活動、[n]こんなんでいいのか……？",
-   "en": ""
+   "en": "They totally fooled me this time.[n]Actually, was today's meeting[n]really okay like this...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0059",
    "speaker": "杉崎鍵",
    "jp": "それよりも、これ、[n]議事録に書いていいもの……？",
-   "en": ""
+   "en": "More importantly, is this something[n]I can actually put in the minutes...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0062.c0",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Cover for them",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0062.c1",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0062.c2",
    "kind": "choice",
    "jp": "議事録なので書く",
-   "en": ""
+   "en": "It's the minutes. Write it",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0069",
    "speaker": "杉崎鍵",
    "jp": "生徒会の名誉を守るためにも、[n]今日は、想像力の実験、検証をしていた[n]とか、無難なことを書いておくか。",
-   "en": ""
+   "en": "To protect the council's honor, I'll write[n]something safe, like we spent today[n]testing the power of imagination.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0074",
    "speaker": "杉崎鍵",
    "jp": "まぁ、グダグダな感じだったし、[n]適当でいいか。",
-   "en": ""
+   "en": "Well, it was a pretty aimless day,[n]so whatever I write is fine.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0084",
    "speaker": "杉崎鍵",
    "jp": "この日のことを忘れないように、[n]議事録にも書いておくか。",
-   "en": ""
+   "en": "So I never forget this day,[n]I'll put it in the minutes too.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0087",
    "speaker": "杉崎鍵",
    "jp": "もちろん、彼女たちの水着姿は、[n]今でも俺の脳内に残っている！",
-   "en": ""
+   "en": "Naturally, the sight of them in[n]swimsuits is still burned into my brain!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0090",
    "speaker": "杉崎鍵",
    "jp": "……実際は、[n]全員制服だったけどな……。[n]はぁ……。",
-   "en": ""
+   "en": "...Though in reality,[n]they were all in uniform...[n]Sigh...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0098",
    "speaker": "杉崎鍵",
    "jp": "よし、次。",
-   "en": ""
+   "en": "Okay, next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0101",
    "speaker": "杉崎鍵",
    "jp": "まさか、真冬ちゃんに[n]あんな想像させられるとは……。",
-   "en": ""
+   "en": "Who knew Mafuyu-chan would make[n]me imagine something like that...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0104.c0",
    "kind": "choice",
    "jp": "中目黒の看病",
-   "en": ""
+   "en": "Nursing Nakameguro",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0104.c1",
    "kind": "choice",
    "jp": "真冬とデート",
-   "en": ""
+   "en": "Date with Mafuyu",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0104.c2",
    "kind": "choice",
    "jp": "想像なんてさせられていない！",
-   "en": ""
+   "en": "I imagined nothing!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0107",
    "speaker": "杉崎鍵",
    "jp": "ダメだ、早く記憶を封印しないと……。",
-   "en": ""
+   "en": "No good. I need to seal away[n]that memory, and fast...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0115",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんとのデート、[n]すっごく楽しかったなぁ。[n]……って、アレ……？",
-   "en": ""
+   "en": "My date with Mafuyu-chan[n]was soooo much fun.[n]...Wait, huh...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0123",
    "speaker": "杉崎鍵",
    "jp": "そうだ、断じて俺は、[n]中目黒の看病なんてしていない！[n]思い出したら、負けだ！　負けなんだ！",
-   "en": ""
+   "en": "That's right, I absolutely did NOT[n]nurse Nakameguro back to health![n]If I remember it, I lose! I LOSE!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0126",
    "speaker": "杉崎鍵",
    "jp": "いいか？　俺は勝者だ。[n]勝者であらねばならない！　なんたって[n]ハーレム王を目指す男だからな！！",
-   "en": ""
+   "en": "Listen up. I am a winner.[n]I must be a winner! After all, I'm the[n]man who aims to be the Harem King!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0702_99:0136",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to my part-time job.",
+   "status": "done"
   }
  ]
 }

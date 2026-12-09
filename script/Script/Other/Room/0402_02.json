@@ -5,133 +5,155 @@
    "id": "Other/Room/0402_02:0007",
    "speaker": "杉崎鍵",
    "jp": "結構です。",
-   "en": ""
+   "en": "No thanks.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0011",
    "speaker": "真儀瑠紗鳥",
    "jp": "なぜだ？",
-   "en": ""
+   "en": "Why not?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0015",
    "speaker": "杉崎鍵",
    "jp": "おっしゃろうとすることは[n]わかっています。[n]俺の妄想能力のことでしょう？",
-   "en": ""
+   "en": "I know what you're going to say.[n]It's about my daydream power,[n]right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0020",
    "speaker": "真儀瑠紗鳥",
    "jp": "……お見通しか。[n]ああ、その通りだ。",
-   "en": ""
+   "en": "...You saw through me, huh.[n]Yeah, that's right.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0024",
    "speaker": "杉崎鍵",
    "jp": "すでに把握してますので[n]大丈夫ですよ。",
-   "en": ""
+   "en": "I've already got a handle on it,[n]so I'm good.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0029",
    "speaker": "真儀瑠紗鳥",
    "jp": "そうか、そいつは失礼したな。[n]だが、あえて今一度言わせてもらう。",
-   "en": ""
+   "en": "I see, my mistake, then.[n]But I'll say it once more anyway.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0033",
    "speaker": "真儀瑠紗鳥",
    "jp": "おまえの妄想能力こそが、このゲームの[n]ウリの大半を占めている。[n]どこにきっかけがあるか、よく探せよ。",
-   "en": ""
+   "en": "Your daydream power is most of what[n]this game has going for it. Look hard[n]for where the triggers are.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0036",
    "speaker": "杉崎鍵",
    "jp": "つい今さっきのきっかけを潰したのは、[n]ほかならぬ先生ですが。",
-   "en": ""
+   "en": "The one who just crushed my last[n]trigger was none other than you, Sensei.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0041",
    "speaker": "真儀瑠紗鳥",
    "jp": "くっ……反論できん。[n]すまなかった、では生徒会室に戻って[n]続けていいぞ。",
-   "en": ""
+   "en": "Tch... Can't argue with that.[n]My bad. Go back to the student[n]council room and carry on.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0045",
    "speaker": "杉崎鍵",
    "jp": "戻らなきゃ続けられないんですか？",
-   "en": ""
+   "en": "I can't carry on unless I go back?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0049",
    "speaker": "真儀瑠紗鳥",
    "jp": "ここだと、予期せぬ邪魔が入る[n]恐れもあるからな。",
-   "en": ""
+   "en": "Out here, there's a risk of[n]unexpected interruptions.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0055",
    "speaker": "真儀瑠紗鳥",
    "jp": "それともうひとつ。今回から[n]妄想中にＳＴＡＲＴボタンを押せば、[n]その時点で妄想を抜けられる。",
-   "en": ""
+   "en": "One more thing. Starting this time,[n]press START during a daydream and you[n]can leave the daydream right then.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0058",
    "speaker": "杉崎鍵",
    "jp": "この俺が、そんなもったいないことを[n]するとでも思いますかっ！？",
-   "en": ""
+   "en": "Do you really think I, of all people,[n]would do something so wasteful!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0061",
    "speaker": "真儀瑠紗鳥",
    "jp": "思わん。[n]しかし、前世のおまえからの要望だ。[n]よほど忘れたい妄想でもあるらしいな。",
-   "en": ""
+   "en": "No. But it's a request from you in your[n]past life. Seems there's a daydream[n]you badly wanted to forget.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0064",
    "speaker": "杉崎鍵",
    "jp": "前世の俺にいったい何が……。",
-   "en": ""
+   "en": "What on earth happened to me[n]in my past life...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0067",
    "speaker": "杉崎鍵",
    "jp": "って前世！？[n]もしかして俺、２周目なんですか！？",
-   "en": ""
+   "en": "Wait, past life!?[n]Am I on my second playthrough!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0072",
    "speaker": "真儀瑠紗鳥",
    "jp": "いや、２周目とは限らんぞ。[n]おまえはこの世界を[n]周り続けているのかもしれん。",
-   "en": ""
+   "en": "No, not necessarily your second.[n]You may be going around this world[n]over and over.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0077",
    "speaker": "真儀瑠紗鳥",
    "jp": "ともあれ、この裏技が使えるのは[n]前世まででおまえが体験してきた[n]妄想のみだ。",
-   "en": ""
+   "en": "Anyway, this trick only works on[n]daydreams you've already had in your[n]past lives.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0081",
    "speaker": "真儀瑠紗鳥",
    "jp": "うまく使って、しっかり励め。",
-   "en": ""
+   "en": "Use it well, and put your back into it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0086",
    "speaker": "真儀瑠紗鳥",
    "jp": "なによりのプレイヤーへのサービスだ。[n]集中してしっかり励め。",
-   "en": ""
+   "en": "It's the best service you can give[n]the player. Focus and put your back[n]into it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0094",
    "speaker": "杉崎鍵",
    "jp": "あ……。",
-   "en": ""
+   "en": "Ah...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_02:0097",
    "speaker": "杉崎鍵",
    "jp": "（しかし……妄想に励めって、[n]　およそ教師のセリフじゃないよな。[n]　ったく、なんて世界観だ……）",
-   "en": ""
+   "en": "(Still... \"put your back into your[n]daydreams\" is no line for a teacher.[n]Geez, what kind of world is this...)",
+   "status": "done"
   }
  ]
 }

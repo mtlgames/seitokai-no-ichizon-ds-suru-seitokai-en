@@ -5,283 +5,330 @@
    "id": "Other/Room/0902_99:0013",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。",
-   "en": ""
+   "en": "Now, I'd better write the minutes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0022",
    "speaker": "杉崎鍵",
    "jp": "ノンバーバル・コミュ二ケーションの[n]こと、絶対、わかってないよな、会長。",
-   "en": ""
+   "en": "The President definitely doesn't get[n]what nonverbal communication is.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0025",
    "speaker": "杉崎鍵",
    "jp": "なんとかコミュニケーションって[n]言ってたし。",
-   "en": ""
+   "en": "She said \"something-something[n]communication,\" after all.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0028",
    "speaker": "杉崎鍵",
    "jp": "さて、どう書こうか。",
-   "en": ""
+   "en": "Now, how should I write this?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0031.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it happened",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0031.c1",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Write whatever",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0031.c2",
    "kind": "choice",
    "jp": "フォローしておく",
-   "en": ""
+   "en": "Cover for her",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0035",
    "speaker": "杉崎鍵",
    "jp": "捏造イクナイ！　そういうわけだから、[n]会長には悪いが、全部書いておこう。",
-   "en": ""
+   "en": "Faking it is a no-no! Which means,[n]sorry, President, but I'm writing[n]it all down.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0040",
    "speaker": "杉崎鍵",
    "jp": "適当でいいよな、適当で。[n]適当最高。",
-   "en": ""
+   "en": "Whatever's fine. Just wing it.[n]Winging it is the best.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0047",
    "speaker": "杉崎鍵",
    "jp": "ここは、生徒会のみんなを試したって[n]ことにしておくか。そのほうが、会長も[n]メンツを保てるし。",
-   "en": ""
+   "en": "I'll say she was testing the rest of[n]the council. That way the President[n]can save face, too.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0055",
    "speaker": "杉崎鍵",
    "jp": "よし、こんなもんだろ。[n]さて、次は……。",
-   "en": ""
+   "en": "Okay, that'll do.[n]Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0058",
    "speaker": "杉崎鍵",
    "jp": "知弦さんの嗜好を聞こうとしたのに、[n]なぜ俺は犬に……。",
-   "en": ""
+   "en": "I was trying to learn Chizuru-san's[n]tastes, so why did I end up a dog...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0061",
    "speaker": "杉崎鍵",
    "jp": "こ、これは……書くべきか、[n]書かざるべきか……。",
-   "en": ""
+   "en": "Sh-Should I write this, or[n]should I not...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0064.c0",
    "kind": "choice",
    "jp": "闇に葬る",
-   "en": ""
+   "en": "Bury it in darkness",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0064.c1",
    "kind": "choice",
    "jp": "一部を闇に葬る",
-   "en": ""
+   "en": "Bury part of it",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0064.c2",
    "kind": "choice",
    "jp": "事実を書き俺が闇に葬られる",
-   "en": ""
+   "en": "Write the truth, get buried",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0068",
    "speaker": "杉崎鍵",
    "jp": "すべてを闇に葬ることが[n]最善の策だな。",
-   "en": ""
+   "en": "Burying it all in darkness is the[n]best plan.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0074",
    "speaker": "杉崎鍵",
    "jp": "都合の悪そうなところだけ[n]闇に葬っておくか。",
-   "en": ""
+   "en": "I'll just bury the inconvenient bits[n]in darkness.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0081",
    "speaker": "杉崎鍵",
    "jp": "事実を書くことで、俺が[n]闇に葬られるんですね、わかります。",
-   "en": ""
+   "en": "If I write the truth, I'm the one who[n]gets buried in darkness. Got it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0089",
    "speaker": "杉崎鍵",
    "jp": "気を取り直して、次。",
-   "en": ""
+   "en": "Pulling myself together. Next.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0092",
    "speaker": "杉崎鍵",
    "jp": "そういえば、[n]知弦さんの好みのタイプは……。",
-   "en": ""
+   "en": "Come to think of it,[n]Chizuru-san's type is...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0095.c0",
    "kind": "choice",
    "jp": "ガチムチな人",
-   "en": ""
+   "en": "Big beefy hunks",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0095.c1",
    "kind": "choice",
    "jp": "頭の良い人",
-   "en": ""
+   "en": "Smart people",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0095.c2",
    "kind": "choice",
    "jp": "Ｓ気質の人",
-   "en": ""
+   "en": "Sadistic types",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0100",
    "speaker": "杉崎鍵",
    "jp": "こんなの知弦さんじゃない！",
-   "en": ""
+   "en": "That's not Chizuru-san at all!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0106",
    "speaker": "杉崎鍵",
    "jp": "アレー？[n]これってもしかして俺だったり！？[n]……うん。",
-   "en": ""
+   "en": "Huuuh?[n]Could this maybe be me!?[n]...Yeah.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0112",
    "speaker": "杉崎鍵",
    "jp": "知弦さんなら[n]Ｍに変えちゃいそうだな……。",
-   "en": ""
+   "en": "Knowing Chizuru-san, she'd just turn[n]them into a masochist...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0120",
    "speaker": "杉崎鍵",
    "jp": "よし、次はっと……。",
-   "en": ""
+   "en": "Okay, next up...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0123",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんの好みのタイプは[n]手が大きい男の人か。",
-   "en": ""
+   "en": "Mafuyu-chan's type is men with[n]big hands, huh.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0126",
    "speaker": "杉崎鍵",
    "jp": "それにしても、そこに至るまでに[n]言っていた、あの言葉……",
-   "en": ""
+   "en": "Still, the stuff she said on the way[n]to getting there...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0129",
    "speaker": "杉崎鍵",
    "jp": "『その指が素早く動き、[n]　テクニックを駆使して[n]　イイ所を攻めているときなんて……』",
-   "en": ""
+   "en": "\"When those fingers move fast, using[n]every technique they've got to hit[n]all the good spots...\"",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0132",
    "speaker": "杉崎鍵",
    "jp": "こ、これはどうしよう。[n]俺の胸の中にとどめておきたい[n]気持ちもあるが……。",
-   "en": ""
+   "en": "Wh-What do I do with this?[n]Part of me wants to keep it locked[n]away in my heart...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0135.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it happened",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0135.c1",
    "kind": "choice",
    "jp": "華麗に捏造",
-   "en": ""
+   "en": "Fabricate it, elegantly",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0135.c2",
    "kind": "choice",
    "jp": "書かないでおく",
-   "en": ""
+   "en": "Leave it out",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0137",
    "speaker": "杉崎鍵",
    "jp": "事実を書いてなにが悪い！[n]ということで、サクサクっと[n]書いてしまうか。",
-   "en": ""
+   "en": "What's wrong with writing the truth![n]So, let's knock it out nice[n]and quick.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0145",
    "speaker": "杉崎鍵",
    "jp": "ここは、もっとエロエロな感じで[n]書いておくか！[n]よーっし！　行くぜっ！",
-   "en": ""
+   "en": "I'll write it up way more X-rated![n]Alriiight! Here I go!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0152",
    "speaker": "杉崎鍵",
    "jp": "これも真冬ちゃんのためだ。",
-   "en": ""
+   "en": "This is for Mafuyu-chan's sake too.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0160",
    "speaker": "杉崎鍵",
    "jp": "さて、次は……。",
-   "en": ""
+   "en": "Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0163",
    "speaker": "杉崎鍵",
    "jp": "あぁ、そうだ……。[n]なんやかんやで、[n]俺たち生徒会は………。",
-   "en": ""
+   "en": "Ah, right...[n]All things considered,[n]we in the student council are.........",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0166.c0",
    "kind": "choice",
    "jp": "永久に不滅です！",
-   "en": ""
+   "en": "Immortal forever!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0166.c1",
    "kind": "choice",
    "jp": "みんなに愛されている",
-   "en": ""
+   "en": "Loved by everyone",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0166.c2",
    "kind": "choice",
    "jp": "世界一の生徒会",
-   "en": ""
+   "en": "The world's best council",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0172",
    "speaker": "杉崎鍵",
    "jp": "ずっと、こんなふうにあったかい生活が[n]続けばいいな……。……って、なに、[n]ひとりでしんみりしてんの、俺！",
-   "en": ""
+   "en": "I hope this warm life goes on like this[n]forever... ...Wait, why am I getting[n]all sentimental by myself!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0178",
    "speaker": "杉崎鍵",
    "jp": "本当、ありがたいことだよな。[n]この学校の生徒、[n]全員に感謝しないとな。",
-   "en": ""
+   "en": "Seriously, we're lucky.[n]I should be grateful to every single[n]student at this school.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0183",
    "speaker": "杉崎鍵",
    "jp": "世界一だよな！[n]……って、こういうと深夏が[n]食いついてきそうだなぁ……。",
-   "en": ""
+   "en": "We're the best in the world![n]...Though if I say that, Minatsu[n]will probably bite...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0902_99:0193",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to work.",
+   "status": "done"
   }
  ]
 }

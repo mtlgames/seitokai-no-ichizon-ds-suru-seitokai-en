@@ -5,355 +5,414 @@
    "id": "Chara/35/01_3_000:0013.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0013",
    "speaker": "藤堂リリシア",
    "jp": "アナコンダです！",
-   "en": ""
+   "en": "It's an anaconda!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0016.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0016",
    "speaker": "藤堂リリシア",
    "jp": "全長１８メートルと思しき世界最大級の[n]アナコンダが、ここ碧陽学園の校庭で[n]発見されました！",
-   "en": ""
+   "en": "One of the world's largest anacondas,[n]an estimated 18 meters long, has been[n]found here on Hekiyou Academy grounds!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0019.name",
    "kind": "name",
    "jp": "？？？",
-   "en": ""
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0019",
    "speaker": "藤堂リリシア",
    "jp": "日本の北国で巨大アナコンダ発見！[n]これは世紀の大スクープです！[n]それをすっぱ抜いた美人記者……。",
-   "en": ""
+   "en": "Giant anaconda found in northern Japan![n]The scoop of the century![n]And the beautiful reporter who broke it...",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0030",
    "speaker": "藤堂リリシア",
    "jp": "藤堂リリシアとは[n]わたくしのことですわ！！！！",
-   "en": ""
+   "en": "...is none other than[n]I, Lilicia Todo!!!!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0044",
    "speaker": "杉崎鍵",
    "jp": "……ご機嫌ですね。",
-   "en": ""
+   "en": "...You're in a good mood.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0049",
    "speaker": "藤堂リリシア",
    "jp": "ご機嫌よう、杉崎鍵。[n]と、いうわけで、わたくし。",
-   "en": ""
+   "en": "Good day, Ken Sugisaki.[n]And so, as you see.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0053",
    "speaker": "藤堂リリシア",
    "jp": "いままさに、愚脳な日本のマスコミが[n]取材と称してわたくしに群がるのを[n]待っているところですの！",
-   "en": ""
+   "en": "I am this very moment waiting for the[n]brainless Japanese media to swarm me[n]in the name of news coverage!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0056",
    "speaker": "杉崎鍵",
    "jp": "…………。[n]ちょっと通りまーす。",
-   "en": ""
+   "en": "......[n]Just passing throoough.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0061",
    "speaker": "藤堂リリシア",
    "jp": "お待ちなさい！",
-   "en": ""
+   "en": "Wait right there!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0065",
    "speaker": "杉崎鍵",
    "jp": "待てません。",
-   "en": ""
+   "en": "I can't.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0068",
    "speaker": "藤堂リリシア",
    "jp": "いいえ、簡単にここを素通りさせる[n]わけには参りませんわ、杉崎鍵。",
-   "en": ""
+   "en": "No, I cannot simply let you[n]walk on by, Ken Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0073",
    "speaker": "藤堂リリシア",
    "jp": "あなた、このわたくしの[n]世界を揺るがす大スクープに[n]興味がないとおっしゃるの？",
-   "en": ""
+   "en": "Do you mean to say you have no interest[n]in my world-shaking scoop?",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0077.c0",
    "kind": "choice",
    "jp": "興味ありません",
-   "en": ""
+   "en": "Not interested",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0077.c1",
    "kind": "choice",
    "jp": "興味ありません",
-   "en": ""
+   "en": "Not interested",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0077.c2",
    "kind": "choice",
    "jp": "興味ありません",
-   "en": ""
+   "en": "Not interested",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0080",
    "speaker": "藤堂リリシア",
    "jp": "これが噂のツンデレ！？",
-   "en": ""
+   "en": "Is this the famous tsundere!?",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0083",
    "speaker": "杉崎鍵",
    "jp": "いえ、１００％ツンです。",
-   "en": ""
+   "en": "No, it's 100% tsun.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0089",
    "speaker": "藤堂リリシア",
    "jp": "嫌よ嫌よも好きのうち、ですわ。",
-   "en": ""
+   "en": "When one says \"no, no,\" one secretly[n]means \"yes,\" you know.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0092",
    "speaker": "杉崎鍵",
    "jp": "その恋の片道切符は当駅では[n]お使いいただけません。[n]ドアが閉まりまーす。",
-   "en": ""
+   "en": "That one-way ticket to love is not[n]valid at this station.[n]The doors are now closiiing.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0099",
    "speaker": "藤堂リリシア",
    "jp": "どうしてあえて３番目の[n]『興味ありません』[n]を選んだのかしら。",
-   "en": ""
+   "en": "I wonder why you went out of your[n]way to choose the third[n]\"Not interested.\"",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0102",
    "speaker": "杉崎鍵",
    "jp": "ちょっと[n]ひねってみたくなっただけです。",
-   "en": ""
+   "en": "I just felt like[n]mixing it up a little.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0110",
    "speaker": "藤堂リリシア",
    "jp": "というか、まさかの１択！？",
-   "en": ""
+   "en": "Besides, only one option!? Really!?",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0115",
    "speaker": "杉崎鍵",
    "jp": "他に選択肢が思いつかなかったので。",
-   "en": ""
+   "en": "I couldn't think of any other choices.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0119",
    "speaker": "藤堂リリシア",
    "jp": "美少女の話に耳を傾けないなんて、[n]あなたそれでも杉崎鍵！？[n]アイデンティティの崩壊ですわよ。",
-   "en": ""
+   "en": "Not lending an ear to a beautiful girl?[n]Are you even Ken Sugisaki!?[n]Your very identity is collapsing.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0122",
    "speaker": "杉崎鍵",
    "jp": "しかしですねぇ……[n]Ｆカップがぷるるんの会長とか、[n]俺専用メイドの知弦さんとか。",
-   "en": ""
+   "en": "Well, the thing is...[n]Like the President with bouncy F-cups,[n]or Chizuru-san as my personal maid.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0125",
    "speaker": "杉崎鍵",
    "jp": "しずしず歩く花魁姿の深夏とか、[n]アゲハ嬢になった真冬ちゃんとか。",
-   "en": ""
+   "en": "Or Minatsu gliding along as an oiran,[n]or Mafuyu-chan as a glam hostess.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0128",
    "speaker": "杉崎鍵",
    "jp": "そんなスクープだったら[n]大歓迎ですけど。",
-   "en": ""
+   "en": "Scoops like that,[n]I'd welcome with open arms.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0133",
    "speaker": "藤堂リリシア",
    "jp": "１８メートルのアナコンダですわよ！？",
-   "en": ""
+   "en": "It's an 18-meter anaconda, I tell you!?",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0137",
    "speaker": "杉崎鍵",
    "jp": "ヘビを見ても面白くないですし。[n]ていうか、絶対いないし。",
-   "en": ""
+   "en": "Looking at a snake isn't any fun.[n]Besides, there's no way it exists.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0140",
    "speaker": "藤堂リリシア",
    "jp": "あなた、これまで数多の探検隊が[n]追い求めた、あのアナコンダに[n]興味がないとおっしゃるの？",
-   "en": ""
+   "en": "You have no interest in the anaconda[n]that countless expeditions[n]have hunted for?",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0143",
    "speaker": "杉崎鍵",
    "jp": "探検隊の冒険は、タイトルだけ壮大で[n]中身はショボい、これが定番です。[n]そこになにを期待しろと？",
-   "en": ""
+   "en": "Expedition shows have epic titles and[n]lame contents. That's the formula.[n]What am I supposed to expect?",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0146",
    "speaker": "杉崎鍵",
    "jp": "『ついにアナコンダ発見か！？』の[n]煽りでＣＭに行き、続きを待つと……。",
-   "en": ""
+   "en": "They tease \"Anaconda found at last!?\"[n]and cut to ads, and you wait, and...",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0149",
    "speaker": "杉崎鍵",
    "jp": "こんなちっちゃいヘビだったり。[n]もう騙されませんよ、俺は。",
-   "en": ""
+   "en": "it's some itty-bitty snake.[n]I'm not falling for that anymore.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0154",
    "speaker": "藤堂リリシア",
    "jp": "結果ではなく、[n]大切なのは過程ですわよ。",
-   "en": ""
+   "en": "It is not the result,[n]but the process that matters.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0158",
    "speaker": "杉崎鍵",
    "jp": "結果も大切だと思います。",
-   "en": ""
+   "en": "I think the result matters too.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0162",
    "speaker": "藤堂リリシア",
    "jp": "椎名深夏であれば、[n]そのようなこと言わないでしょうに。",
-   "en": ""
+   "en": "Minatsu Shiina would surely[n]never say such a thing.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0165",
    "speaker": "杉崎鍵",
    "jp": "そろそろ夢見るお年頃は過ぎなければ[n]いけないんですよ。",
-   "en": ""
+   "en": "It's about time I grew out of[n]my dreamy phase, you know.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0168",
    "speaker": "藤堂リリシア",
    "jp": "他人の情熱をそんな言葉で[n]一蹴するものではありませんわ。",
-   "en": ""
+   "en": "You should not brush aside other[n]people's passion with such words.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0171",
    "speaker": "杉崎鍵",
    "jp": "ハッキリ言おう。[n]アナコンダなんていません！！",
-   "en": ""
+   "en": "Let me say it plainly.[n]There's no such thing as that anaconda!!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0176",
    "speaker": "藤堂リリシア",
    "jp": "ああっ、そんなひと言で[n]切り捨てるなんて！",
-   "en": ""
+   "en": "Ah, to cut it down[n]in a single sentence!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0180",
    "speaker": "杉崎鍵",
    "jp": "謎の地底人もいません！！",
-   "en": ""
+   "en": "And there are no mysterious[n]underground people either!!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0183",
    "speaker": "藤堂リリシア",
    "jp": "偉大なる冒険家への冒涜ですわ！！",
-   "en": ""
+   "en": "That is blasphemy against[n]the great explorers!!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0186",
    "speaker": "杉崎鍵",
    "jp": "なんとでも言ってください。[n]じゃ、そういうことで。",
-   "en": ""
+   "en": "Say whatever you like.[n]Well, that's that.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0191",
    "speaker": "藤堂リリシア",
    "jp": "ふふふ……。[n]杉崎鍵。",
-   "en": ""
+   "en": "Fufufu...[n]Ken Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0195",
    "speaker": "杉崎鍵",
    "jp": "な、なんですか。",
-   "en": ""
+   "en": "Wh-What is it?",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0199",
    "speaker": "藤堂リリシア",
    "jp": "インタビューにご協力感謝しますわ。[n]今の会話、しかとＩＣレコーダーに[n]記録させていただきましたので。",
-   "en": ""
+   "en": "Thank you for cooperating with my[n]interview. I have duly recorded that[n]conversation on my IC recorder.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0202",
    "speaker": "杉崎鍵",
    "jp": "べ、別に、やましいことはなにも……。",
-   "en": ""
+   "en": "I-It's not like I said anything shady...",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0207",
    "speaker": "藤堂リリシア",
    "jp": "あなたは情熱を持って[n]困難に立ち向かう人間を愚弄し！[n]夢を追い求める姿勢をも嘲笑った！",
-   "en": ""
+   "en": "You mocked those who face hardship[n]with passion! You even sneered[n]at the pursuit of dreams!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0211",
    "speaker": "藤堂リリシア",
    "jp": "こんな人間が生徒会の副会長を[n]務めているなんて知ったら……。[n]生徒たちはなんと思うでしょう。",
-   "en": ""
+   "en": "If the students learned that such a[n]person serves as the student council's[n]vice president... what would they think?",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0214",
    "speaker": "杉崎鍵",
    "jp": "この意味のない会話からその結論を[n]導きますか！？",
-   "en": ""
+   "en": "You got THAT conclusion out of[n]this pointless conversation!?",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0218",
    "speaker": "藤堂リリシア",
    "jp": "椎名深夏も[n]きっと許しはしないでしょう。",
-   "en": ""
+   "en": "Minatsu Shiina will surely[n]never forgive you either.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0221",
    "speaker": "藤堂リリシア",
    "jp": "信頼しあっていた二人の間に入った[n]ささやかな亀裂。[n]そして別々の道を歩み始める二人……。",
-   "en": ""
+   "en": "A tiny crack between two who trusted[n]each other. And the two begin[n]to walk separate paths...",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0224",
    "speaker": "藤堂リリシア",
    "jp": "その決別は生徒会崩壊の序章に[n]過ぎなかったのです！[n]伝説がいま、始まる！",
-   "en": ""
+   "en": "That parting was but the prelude to[n]the student council's collapse![n]Now, the legend begins!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0229",
    "speaker": "藤堂リリシア",
    "jp": "ああっ、ゾクゾクしますわ！[n]今後が楽しみで仕方ありませんわね！",
-   "en": ""
+   "en": "Ah, it gives me shivers![n]I can hardly wait to see what comes next!",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0233",
    "speaker": "藤堂リリシア",
    "jp": "早く記事を書きたいものですわ。[n]今後も期待していましてよ、杉崎鍵。",
-   "en": ""
+   "en": "I do so long to write the article.[n]I'll be expecting great things,[n]Ken Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Chara/35/01_3_000:0236",
    "speaker": "杉崎鍵",
    "jp": "あんた、生徒会をどうしたいんだー！！",
-   "en": ""
+   "en": "What are you trying to do[n]to the student council!?",
+   "status": "done"
   }
  ]
 }

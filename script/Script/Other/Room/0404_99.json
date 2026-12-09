@@ -5,121 +5,141 @@
    "id": "Other/Room/0404_99:0014",
    "speaker": "杉崎鍵",
    "jp": "さて、今日も議事録作りますか。",
-   "en": ""
+   "en": "Right, time to write up today's minutes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0023",
    "speaker": "杉崎鍵",
    "jp": "まさか知弦さんが、会長に[n]あんなことするなんて……。",
-   "en": ""
+   "en": "Who'd have thought Chizuru-san would[n]do something like that to the President...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0026.c0",
    "kind": "choice",
    "jp": "勝負を挑んだ",
-   "en": ""
+   "en": "A challenge",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0026.c1",
    "kind": "choice",
    "jp": "マッサージ",
-   "en": ""
+   "en": "A massage",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0026.c2",
    "kind": "choice",
    "jp": "ここには書けないこと",
-   "en": ""
+   "en": "Something I can't write here",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0030",
    "speaker": "杉崎鍵",
    "jp": "あれはアツイ戦いだったぜ……。[n]あそこで深夏が入らなかったら[n]どっちもあぶなかったな。",
-   "en": ""
+   "en": "That was one heated battle...[n]If Minatsu hadn't stepped in,[n]they'd both have been in trouble.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0037",
    "speaker": "杉崎鍵",
    "jp": "ああ、会長がうらやましい！[n]俺もされてぇ！！",
-   "en": ""
+   "en": "Man, I envy the President![n]I want her to do it to me too!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0040",
    "speaker": "杉崎鍵",
    "jp": "知弦さぁあああああん！[n]俺にもマッサージをーーーーー！！",
-   "en": ""
+   "en": "Chizuru-saaaaaan![n]Give me a massage tooooo!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0046",
    "speaker": "杉崎鍵",
    "jp": "あれはすごかったな……。[n]まさか生で見れるとは……。",
-   "en": ""
+   "en": "That was incredible...[n]Never thought I'd see that live...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0054",
    "speaker": "杉崎鍵",
    "jp": "よし、こんな感じでいいな。[n]さて、次は……。",
-   "en": ""
+   "en": "Okay, that'll do.[n]Now, next...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0057",
    "speaker": "杉崎鍵",
    "jp": "結局、みんなの五月病は、会長のせい、[n]っていうことになったけど……。",
-   "en": ""
+   "en": "In the end, everyone's May sickness[n]got pinned on the President, but...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0060",
    "speaker": "杉崎鍵",
    "jp": "どう書いておこうか……。",
-   "en": ""
+   "en": "How should I write this up...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0063.c0",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Just wing it",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0063.c1",
    "kind": "choice",
    "jp": "伏せておく",
-   "en": ""
+   "en": "Keep it quiet",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0063.c2",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0065",
    "speaker": "杉崎鍵",
    "jp": "たまには適当に書いたって[n]バチは当たらないよな。",
-   "en": ""
+   "en": "Writing any old thing once in a while[n]won't get me punished, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0072",
    "speaker": "杉崎鍵",
    "jp": "会長は気付いていないだろうし、[n]ここは俺たちの秘密ってことに[n]しておいたほうが、よさそうだな。",
-   "en": ""
+   "en": "The President probably hasn't noticed,[n]so I'd better keep this[n]our little secret.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0075",
    "speaker": "杉崎鍵",
    "jp": "知らないほうが幸せって言葉もあるし。",
-   "en": ""
+   "en": "Like they say, ignorance is bliss.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0082",
    "speaker": "杉崎鍵",
    "jp": "捏造イクナイ！　そういうわけだから、[n]全部書いておこう。",
-   "en": ""
+   "en": "Fakery iz bad! So with that,[n]I'll write down everything.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0404_99:0092",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]今日はサクサク進んだな。[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]That went smoothly today.[n]Now, off to my part-time job.",
+   "status": "done"
   }
  ]
 }

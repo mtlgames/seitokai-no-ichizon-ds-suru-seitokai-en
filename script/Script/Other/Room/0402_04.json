@@ -5,331 +5,386 @@
    "id": "Other/Room/0402_04:0015",
    "speaker": "杉崎鍵",
    "jp": "（ふぅ……こんなところか。[n]　すごすぎるぞ、俺の妄想力……）",
-   "en": ""
+   "en": "(Phew... that'll do. My daydream[n]power is way too amazing...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0018",
    "speaker": "杉崎鍵",
    "jp": "（しかし、やりすぎるとやばそうだ……[n]　そうだな、質を維持するためにも[n]　週１回程度にしておこう……）",
-   "en": ""
+   "en": "(But overdoing it looks dangerous...[n]Right, to keep the quality up, I'll[n]stick to about once a week...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0041",
    "speaker": "真儀瑠紗鳥",
    "jp": "お疲れだったな、杉崎。",
-   "en": ""
+   "en": "Good work there, Sugisaki.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0044",
    "speaker": "杉崎鍵",
    "jp": "うぉっ！[n]先生いつのまに？",
-   "en": ""
+   "en": "Whoa![n]Sensei, since when were you here?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0048",
    "speaker": "桜野くりむ",
    "jp": "さっき入ってきたじゃない。[n]ボーっとしてるから[n]気付かないのよ。",
-   "en": ""
+   "en": "She came in a minute ago, didn't she?[n]You didn't notice because you were[n]spacing out.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0051",
    "speaker": "杉崎鍵",
    "jp": "そ、そうですか……。",
-   "en": ""
+   "en": "I-Is that so...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0054",
    "speaker": "杉崎鍵",
    "jp": "（妄想中に入ってきたのか？）",
-   "en": ""
+   "en": "(She came in during my daydream?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0071",
    "speaker": "真儀瑠紗鳥",
    "jp": "（そのとおりだ）",
-   "en": ""
+   "en": "(Correct.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0075",
    "speaker": "杉崎鍵",
    "jp": "（うぉっ、今度はなんだ？[n]　テレパシーですか？）",
-   "en": ""
+   "en": "(Whoa, now what is this?[n]Telepathy?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0079",
    "speaker": "真儀瑠紗鳥",
    "jp": "（なにを言っている……[n]　まさか、アイコンタクトモードも[n]　知らないのか？）",
-   "en": ""
+   "en": "(What are you on about...[n]Don't tell me you don't even know[n]about Eye Contact Mode?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0083.c0",
    "kind": "choice",
    "jp": "知りません",
-   "en": ""
+   "en": "I don't",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0083.c1",
    "kind": "choice",
    "jp": "知ってます",
-   "en": ""
+   "en": "I do",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0085",
    "speaker": "杉崎鍵",
    "jp": "（知りません）",
-   "en": ""
+   "en": "(I don't.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0088",
    "speaker": "真儀瑠紗鳥",
    "jp": "（これだから最近のヤツらは……[n]　説明書くらい読めよな。[n]　あれだってタダじゃないんだぞ）",
-   "en": ""
+   "en": "(Kids these days...[n]At least read the manual.[n]Those things aren't free, you know.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0092",
    "speaker": "杉崎鍵",
    "jp": "（じゃあ、読んできます）",
-   "en": ""
+   "en": "(Then I'll go read it.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0096",
    "speaker": "真儀瑠紗鳥",
    "jp": "（いい、簡単に説明してやる。[n]　よく聞け）",
-   "en": ""
+   "en": "(Never mind, I'll explain it quickly.[n]Listen up.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0099",
    "speaker": "杉崎鍵",
    "jp": "（はぁ……）",
-   "en": ""
+   "en": "(Uh, okay...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0102",
    "speaker": "真儀瑠紗鳥",
    "jp": "（アイコンタクトモードとは、[n]　文字通り、目で会話するモードだ）",
-   "en": ""
+   "en": "(Eye Contact Mode is, as the name[n]says, a mode for talking with your eyes.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0106",
    "speaker": "真儀瑠紗鳥",
    "jp": "（ま、テレパシーみたいなモンだな。[n]　だがおまえらに超能力設定はないから[n]　決してテレパシーではない）",
-   "en": ""
+   "en": "(Kinda like telepathy. But you lot don't[n]have psychic powers in your setting,[n]so it's absolutely not telepathy.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0109",
    "speaker": "杉崎鍵",
    "jp": "（原作設定ってヤツですね）",
-   "en": ""
+   "en": "(The original's canon, right?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0113",
    "speaker": "真儀瑠紗鳥",
    "jp": "（そのとおりだ。[n]　さて、このモードに[n]　入る方法だが……）",
-   "en": ""
+   "en": "(Exactly.[n]Now, as for how to enter[n]this mode...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0124",
    "speaker": "真儀瑠紗鳥",
    "jp": "（……こんな具合に[n]　画面が表示されている間に[n]　Ｒボタンを押すんだ）",
-   "en": ""
+   "en": "(...While a screen like this[n]is showing, you press[n]the R Button.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0127",
    "speaker": "真儀瑠紗鳥",
    "jp": "（すると、その時アイコンタクトが[n]　可能な対象が表示されるから、[n]　誰としたいか選べ）",
-   "en": ""
+   "en": "(That brings up whoever you can make[n]eye contact with at that moment,[n]so pick who you want.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0130",
    "speaker": "真儀瑠紗鳥",
    "jp": "（なお、Ｒボタンを押さずに[n]　ページを送ると、[n]　なにもしなかったことになるからな）",
-   "en": ""
+   "en": "(And if you turn the page without[n]pressing the R Button, it counts[n]as doing nothing.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0144",
    "speaker": "真儀瑠紗鳥",
    "jp": "（よし、ひとまず実践してみろ）",
-   "en": ""
+   "en": "(Right, give it a try.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0147",
    "speaker": "杉崎鍵",
    "jp": "（ええっ？）",
-   "en": ""
+   "en": "(Huh?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0154",
    "speaker": "杉崎鍵",
    "jp": "（急に言われても……[n]　誰としてみようか……？）",
-   "en": ""
+   "en": "(All of a sudden like this...[n]Who should I try it with...?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0161",
    "speaker": "杉崎鍵",
    "jp": "（か、会長？）",
-   "en": ""
+   "en": "(P-President?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0165",
    "speaker": "桜野くりむ",
    "jp": "（ん？　なによ？）",
-   "en": ""
+   "en": "(Hm? What is it?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0168",
    "speaker": "杉崎鍵",
    "jp": "（おおっ、通じてる！）",
-   "en": ""
+   "en": "(Whoa, it works!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0172",
    "speaker": "桜野くりむ",
    "jp": "（……？）",
-   "en": ""
+   "en": "(...?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0175",
    "speaker": "杉崎鍵",
    "jp": "（いえ、なんでもないです）",
-   "en": ""
+   "en": "(Uh, never mind.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0186",
    "speaker": "杉崎鍵",
    "jp": "（ち、知弦さん？）",
-   "en": ""
+   "en": "(Ch-Chizuru-san?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0190",
    "speaker": "紅葉知弦",
    "jp": "（ウン？　どうしたの？）",
-   "en": ""
+   "en": "(Mm? What's the matter?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0194",
    "speaker": "杉崎鍵",
    "jp": "（おおっ、通じてる！）",
-   "en": ""
+   "en": "(Whoa, it works!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0198",
    "speaker": "紅葉知弦",
    "jp": "（……ヘンなキー君、フフッ）",
-   "en": ""
+   "en": "(...You're a funny one, Key-kun. Ufufu.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0210",
    "speaker": "杉崎鍵",
    "jp": "（み、深夏？）",
-   "en": ""
+   "en": "(M-Minatsu?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0214",
    "speaker": "椎名深夏",
    "jp": "（おう、どうした？）",
-   "en": ""
+   "en": "(Yo, what's up?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0218",
    "speaker": "杉崎鍵",
    "jp": "（おおっ、通じてる！）",
-   "en": ""
+   "en": "(Whoa, it works!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0222",
    "speaker": "椎名深夏",
    "jp": "（……なに言ってんだ？）",
-   "en": ""
+   "en": "(...What're you talkin' about?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0226",
    "speaker": "杉崎鍵",
    "jp": "（いや、なんでもないんだ）",
-   "en": ""
+   "en": "(Nah, it's nothing.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0237",
    "speaker": "杉崎鍵",
    "jp": "（ま、真冬ちゃん？）",
-   "en": ""
+   "en": "(M-Mafuyu-chan?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0241",
    "speaker": "椎名真冬",
    "jp": "（……はい？）",
-   "en": ""
+   "en": "(...Yes?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0245",
    "speaker": "杉崎鍵",
    "jp": "（おおっ、通じてる！）",
-   "en": ""
+   "en": "(Whoa, it works!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0249",
    "speaker": "椎名真冬",
    "jp": "（……なにか？）",
-   "en": ""
+   "en": "(...Is something the matter?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0253",
    "speaker": "杉崎鍵",
    "jp": "（いや、なんでもないんだ）",
-   "en": ""
+   "en": "(Nah, it's nothing.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0264",
    "speaker": "杉崎鍵",
    "jp": "（あ……終わったか）",
-   "en": ""
+   "en": "(Ah... it's over.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0273",
    "speaker": "真儀瑠紗鳥",
    "jp": "（ほら、グズグズしてるから[n]　チャンスを逃したじゃないか）",
-   "en": ""
+   "en": "(See? You dawdled and missed[n]your chance.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0276",
    "speaker": "杉崎鍵",
    "jp": "（いえ、なにもしないのも[n]　ひとつの選択かと）",
-   "en": ""
+   "en": "(Well, doing nothing is[n]a choice too, I figure.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0280",
    "speaker": "真儀瑠紗鳥",
    "jp": "（む……まぁその通りだがな）",
-   "en": ""
+   "en": "(Hmph... Well, you're not wrong.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0292",
    "speaker": "杉崎鍵",
    "jp": "（なるほどこれが[n]　アイコンタクトモード……）",
-   "en": ""
+   "en": "(So this is[n]Eye Contact Mode...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0303",
    "speaker": "真儀瑠紗鳥",
    "jp": "（話題の流れを変えたいときなどに[n]　利用するものだと思えばいいだろう）",
-   "en": ""
+   "en": "(Think of it as something to use when[n]you want to change where the talk goes.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0307",
    "speaker": "真儀瑠紗鳥",
    "jp": "（ただ、これだけは言っておく）",
-   "en": ""
+   "en": "(But let me tell you this much.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0310",
    "speaker": "真儀瑠紗鳥",
    "jp": "（場合にもよるが、[n]　アイコンタクトチャンスは[n]　一期一会のものだと思えよ）",
-   "en": ""
+   "en": "(It depends, but think of every[n]eye contact chance as a[n]once-in-a-lifetime thing.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0313",
    "speaker": "杉崎鍵",
    "jp": "（わかりました）",
-   "en": ""
+   "en": "(Understood.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_04:0323",

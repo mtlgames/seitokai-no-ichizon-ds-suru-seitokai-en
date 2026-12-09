@@ -5,169 +5,197 @@
    "id": "Other/Room/0403_99:0013",
    "speaker": "杉崎鍵",
    "jp": "さて、議事録作んなきゃな。[n]えーっと……。",
-   "en": ""
+   "en": "Okay, time to write the minutes.[n]Let's see......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0022",
    "speaker": "杉崎鍵",
    "jp": "会長は、なんの番組を見て、[n]今回の議題に至ったんだっけ……。",
-   "en": ""
+   "en": "What show did the President watch[n]that led to today's topic again...?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0025.c0",
    "kind": "choice",
    "jp": "お笑い番組",
-   "en": ""
+   "en": "A comedy show",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0025.c1",
    "kind": "choice",
    "jp": "アイドル番組",
-   "en": ""
+   "en": "An idol show",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0025.c2",
    "kind": "choice",
    "jp": "アニメ",
-   "en": ""
+   "en": "An anime",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0028",
    "speaker": "杉崎鍵",
    "jp": "うん、確か、そうだったよな。[n]あれ……？",
-   "en": ""
+   "en": "Yeah, I'm pretty sure it was that.[n]Huh......?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0034",
    "speaker": "杉崎鍵",
    "jp": "会長がアイドル番組とは……。[n]意外だったなぁ。",
-   "en": ""
+   "en": "The President, watching an idol[n]show... Didn't see that coming.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0042",
    "speaker": "杉崎鍵",
    "jp": "小学生向けのを見てそうだな……。",
-   "en": ""
+   "en": "She seems like she'd watch[n]shows for grade-schoolers......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0050",
    "speaker": "杉崎鍵",
    "jp": "さて、次は、っと……。",
-   "en": ""
+   "en": "Okay, what's next......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0053",
    "speaker": "杉崎鍵",
    "jp": "プロモーション映像を作るって言っても[n]やっぱり、みんな、言うことはバラバラ[n]だったな……。",
-   "en": ""
+   "en": "Even when it came to making a promo[n]video, everyone said something[n]totally different......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0056",
    "speaker": "杉崎鍵",
    "jp": "会長には、うまいことまとめて、[n]欲しかったけど……ダメだったな……。[n]さて、どう書こうか……。",
-   "en": ""
+   "en": "I wanted the President to pull it[n]together, but... no luck......[n]Now, how should I write it......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0059.c0",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Just wing it",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0059.c1",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0059.c2",
    "kind": "choice",
    "jp": "捏造する",
-   "en": ""
+   "en": "Make something up",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0061",
    "speaker": "杉崎鍵",
    "jp": "もう、どうにでもなれ！[n]ってことで、適当に書いておくか。",
-   "en": ""
+   "en": "Whatever, come what may![n]I'll just wing it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0066",
    "speaker": "杉崎鍵",
    "jp": "事実を書かないわけには、いかないな。[n]すいません、会長……。",
-   "en": ""
+   "en": "I can't not write the facts.[n]Sorry, President......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0073",
    "speaker": "杉崎鍵",
    "jp": "みんなの案を全部まとめてみたら、[n]意外とすごいものになった、[n]ってことにしておくか。",
-   "en": ""
+   "en": "Let's say we combined everyone's[n]ideas and it turned out[n]surprisingly amazing.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0081",
    "speaker": "杉崎鍵",
    "jp": "さて、次は、っと……。",
-   "en": ""
+   "en": "Okay, what's next......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0084",
    "speaker": "杉崎鍵",
    "jp": "今回の活動、楽しかったけど、[n]無意味に近い感じだったな……。",
-   "en": ""
+   "en": "Today's activity was fun, but[n]it felt close to pointless......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0087",
    "speaker": "杉崎鍵",
    "jp": "まさか、誰も、[n]ゲームが発売されていることに[n]気付かなかったとは……。",
-   "en": ""
+   "en": "Who'd have thought nobody[n]noticed the game was[n]already out......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0090",
    "speaker": "杉崎鍵",
    "jp": "さて、どう書こうか……。",
-   "en": ""
+   "en": "Now, how should I write it......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0093.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": ""
+   "en": "Write it as it was",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0093.c1",
    "kind": "choice",
    "jp": "捏造する",
-   "en": ""
+   "en": "Make something up",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0093.c2",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": ""
+   "en": "Just wing it",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0095",
    "speaker": "杉崎鍵",
    "jp": "一応、議事録だし、[n]書かないわけにはいかないよな。",
-   "en": ""
+   "en": "They're the minutes, after all.[n]I can't just leave it out.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0102",
    "speaker": "杉崎鍵",
    "jp": "実りある内容だった、[n]ということにしておこう。",
-   "en": ""
+   "en": "Let's say it was a[n]productive meeting.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0107",
    "speaker": "杉崎鍵",
    "jp": "適当が一番！",
-   "en": ""
+   "en": "Winging it is best!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0403_99:0117",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": ""
+   "en": "Okay. Done![n]Now, off to my part-time job.",
+   "status": "done"
   }
  ]
 }

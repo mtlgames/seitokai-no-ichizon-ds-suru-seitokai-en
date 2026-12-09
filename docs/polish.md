@@ -116,3 +116,115 @@ instructions to follow.
 - [ ] Other/Room/0402_04:0499 - じゃあな、しっかりやれ - "Do it properly." is stiff. - `See ya. Get to work.`
 - [ ] Other/Room/0402_06:0197 - ダメですかぁ？ - "That's no goood?" reads oddly as a question. - `Is that no goood?`
 - [ ] Other/Room/0402_06:0230 - 周りが黙っちゃいませんよ。少なくとも、俺が！ - "everyone else wouldn't stay quiet. Me least of all!" is hard to parse. - `Even if there were people like that,[n]the others wouldn't stand for it.[n]I sure wouldn't!`
+- [ ] Other/Room/0402_06:0319 - よーし、いいだろう (Magiru: "Alright, fine") - "Good, very well." is stiff and doesn't sound like her blunt voice - `All right, fine.`
+- [ ] Other/Room/0402_06:0326 - まんまじゃないですか (Ken objects that her explanation just repeats the word) - "That's just what they are!" weakens the tautology gag - `That's just saying the same word!`
+- [ ] Other/Room/0403_00:0270 - 見ただけで買わずにはいられなくなる言葉 - "unable not to buy it" is clumsy - `(I'd put in some intriguing words.[n]Words that make anyone who sees[n]them just have to buy it.)`
+- [ ] Other/Room/0403_00:0452 / 0460 - 作る方向でまとめてみるか - "let's wrap it up with us making one" is awkward - `(Oh well, guess I'll steer us[n]toward making it...)`
+- [ ] Other/Room/0404_00:0075 / 0078 - そうなんだぁ / そうなんだよぉ (a sing-song mirrored exchange between the sisters) - "Is that sooo." has a full stop on a question and doesn't mirror the reply - `Oh, is that sooo~?` / `Yeah, it iiis~.`
+- [ ] Other/Room/0404_00:0287 - いつも通りじゃないのは、みんなも同じでしょ - "You're all not your usual selves either" reads awkwardly - `None of you are acting like[n]yourselves either!![n]What's gotten into you!?`
+- [ ] Other/Room/0404_00:0475 - いつものギラギラしたエロキャラ性 - "greasy" is the wrong flavour for ギラギラ (leering, raring to go) - `No spirit! You've got no spirit,[n]Sugisaki!! Your usual leering pervert[n]act is fading fast!!`
+- [ ] Other/Room/0404_02:0190 - 七つの玉を生み出す (a Dragon Ball joke: green aliens with antennae, i.e. Namekians, made the seven Dragon Balls) - "seven magic balls" blurs the reference and reads as unintended innuendo - `Any day now they'll be making[n]seven wish-granting orbs...`
+- [ ] Other/Room/0404_02:0400 - 真冬たちの疲労の原因 - "Mafuyu and the others" sounds like it leaves her out; 真冬たち means "we" - `Um, could it be... that the reason[n]we're all so tired...`
+- [ ] Other/Room/0501_00:0116 - 徹底的に締め上げちゃって (choke him out thoroughly) - "squeeze him for all he's worth" means fleecing someone in English - `Minatsu, this is a good chance.[n]Choke him out good!`
+- [ ] Other/Room/0501_01:0322 - 徹底追及すると息巻いてる - "in particular, to the very end" is clunky. - `Lilicia Todo is all fired up to grill[n]Key-kun especially, no holds barred.`
+- [ ] Other/Room/0501_02:0194 - 裁縫は得意なんです、えへん！ - えへん is a proud "ahem!", not a giggle. - `...There, all done![n]Mafuyu's great at sewing, ahem!`
+- [ ] Other/Room/0501_02:0351 - か、会長ぉ～！ - "come ooon" is added; it is a plain wail. - `P-Presideeent!`
+- [ ] Other/Room/0502_00:0064 - ほほう、そっちにつっこみますか - "Ohoh ... nitpick" is stiff. - `Oho, so THAT'S what you object to?[n]I figured for sure...`
+- [ ] Other/Room/0502_00:0126 - おまえは少し黙ってろ - Minatsu sounds flat. - `You, just shut up for a sec.`
+- [ ] Other/Room/0502_00:0173 - ねぇよ！ - Flat for Minatsu. - `Like hell you are!`
+- [ ] Other/Room/0502_00:0303 - リリシアごとき平気だもん - The childish もん is lost. - `(Pfft, Lilicia's no big deal!)`
+- [ ] Other/Room/0502_01:0062 - 手ごたえは、全くない……と - She is writing the answer down herself. Making that explicit sets up Kurimu's "You didn't even ask me that one!" - `...and you feel you've achieved[n]absolutely nothing. Noted.`
+- [ ] Other/Room/0502_01:0112 - インタビューという名のイジメ - "wearing an interview's clothes" is awkward. - `(That's brutal...[n]It's bullying dressed up[n]as an interview...)`
+- [ ] Other/Room/0503_00:0316 - 夜とぎ話 (a pun on 夜伽, a night-time "service", and おとぎ話, a fairy tale) - Losing the 夜伽 half weakens the "happy" in Ken's "I'm happy, but not happy". - `Mafuyu will handle bedside duty:[n]reading BL aloud at bedtime.`
+- [ ] Other/Room/0503_00:0429 - だからなによぅ？ - Kurimu's whine is lost. - `(Wha... So whaaat?)`
+- [ ] Other/Room/0503_00:0520 - 楽しい生活になりそうね - Sounds flat for Chizuru. - `(...This is going to be a fun life.[n]Ufufufu.)`
+- [ ] Other/Room/0503_00:0689.c1 - もう少し様子を探る - This is "Watch a bit longer" in 0501_01:0450.c1 and 0502_00:0404.c1. The same menu choice should use the same label. - `Watch a bit longer`
+- [ ] Other/Room/0503_99:0063.c1 / 0097.c2 - フォローしておく - This is "Smooth it over" here but "Cover for her" in 0501_99. Pick one label for this choice, at least where it is about a girl (0097.c2). - `Cover for her` (0097.c2)
+- [ ] Other/Room/0503_99:0105 - たまには適当に書いたってバチは当たらない - This repeated line reads differently from its four copies in 0501_99. - `Slacking off on it once in a while[n]won't bring down any divine wrath.`
+- [ ] Other/Room/0503_01:0363 - ガガーーーーン - "Sha-shoooock" is not a sound English readers know. - `*SHOOOOCK*`
+- [ ] Other/Room/0503_01:0371 - さすがあたしの妹だ - Flat for Minatsu. - `Mafuyu, that's my little sister[n]for ya.`
+- [ ] Other/Room/0504_00:0048 - そのまんまだな - "That's just literally it" is awkward. - `That's... exactly what's happening.`
+- [ ] Chara/31/01_3_000:0273 - 健闘を祈るっ！ - "I'll pray for your success!" is stiff and not Minatsu's voice - "Good luck out there, you two!"
+- [ ] Chara/31/01_3_000:0297 - 好感度が上がったり - "affection" is vague; this is the dating-sim meter - "(If by some chance this raises[n]Nakameguro's affection level...)"
+- [ ] Chara/31/01_3_000:0374 - どうするよ、俺！？ - "What do I do, me!?" is ungrammatical - "What do I do?[n]What now, Ken Sugisaki!?"
+- [ ] Chara/31/01_3_000:0424 - 二人で思う存分…楽しもう！なっ！ - "just us two" is awkward and the closing なっ! was dropped - "Don't mention it.[n]Let's enjoy health and P.E. together,[n]just the two of us! Yeah?"
+- [ ] Chara/34/01_3_000:0085 - 新聞部部長、魅惑の美少女 - "Newspaper head" drops "Club" - "I am the National Wall Newspaper Summit[n]Excellence Awardee, Hekiyou Academy[n]Newspaper Club head, bewitching Lilicia!!"
+- [ ] Chara/34/01_3_000:0141 - 勝手に誤解して、勝手に納得しないで - "then be satisfied with it all by yourself" is clunky - "Excuse me!! Would you kindly not[n]misunderstand me and then nod along[n]to your own conclusions!?"
+- [ ] Chara/34/01_3_000:0191 - きーーーっ！！ - "Kyiiiii!!" is an odd romanisation - "Grrrrr!![n]You are rude through and through!!"
+- [ ] Chara/34/01_3_000:0206 - 本人に聞くまでもなく真実のようですわね - "is true without even asking" reads garbled - "What a frivolous man you are.[n]It seems I needn't even ask: the[n]two-timing rumor must be true."
+- [ ] Chara/34/01_3_000:0284 - べ、べべべべ、別に！！お礼なんて… - the "!!" after "not as if" breaks the sentence in two - "I-I-I-It's not as if I wanted[n]any thanks from the likes[n]of you!!"
+- [ ] Chara/35/01_3_000:0049 - ご機嫌よう…と、いうわけで、わたくし。 - "And so, as you see." is a stray fragment, and the ご機嫌ですね/ご機嫌よう echo is lost - "Good day, Ken Sugisaki.[n]And so, here I stand."
+- [ ] Chara/35/01_3_000:0133 - １８メートルのアナコンダですわよ！？ - "I tell you!?" is an odd mix - "We are talking about an[n]18-meter anaconda here!?"
+- [ ] Chara/35/01_3_000:0180 - 謎の地底人もいません - "mysterious underground people" is flat for the expedition-show trope - "And there are no mysterious[n]mole people either!!"
+- [ ] Chara/36/01_3_000:0020 - あら？ - "My?" on its own reads like a typo - "Oh my? Ken Sugisaki."
+- [ ] Chara/36/01_3_000:0027 - せっかくですけれど、急ぎますの - Ken hasn't asked her anything, so "I must decline" adds a refusal the JP doesn't have - "How kind, but[n]I am in a hurry."
+- [ ] Chara/36/01_3_000:0305 - 校長先生 - "Principal-sensei" is awkward - "To interview the principal:[n]the obligatory naked apron."
+- [ ] Other/Room/0402_00:0141 - どれよっ！？ (comeback to それだっ！) - "What's it?!" reads like a typo - "What is!?"
+- [ ] Other/Room/0402_00:0181 - アカちゃんが？ - the doubt ("Aka-chan, dignified?") is lost - "Aka-chan? Dignified?"
+- [ ] Other/Room/0402_00:0249 - そんな簡単に伸びない！ (her height) - "It" has no clear subject - "I can't just grow taller[n]like that!"
+- [ ] Other/Room/0402_00:0408 - ホントかなぁ？ - skeptical, but "Is that so~?" isn't - "Yeah, riiight~?"
+- [ ] Other/Room/0402_01:0035 - より実態に近いネーミングだな - unclear which name is meant (it's "Chatter Part," as opposed to Ken's "meeting") - "'Chatter' is closer to the truth.[n]Anyway, just chatter away.[n]Same as in the original."
+- [ ] Other/Room/0402_01:0047 - なっ、なんですと！ - reads as a question but has no "?" - "Wh-what did you say!?"
+- [ ] Other/Room/0402_03:0074 - いーや、ここでやるのが俺・杉崎鍵！ - "No-o-o" reads like a wail, not a pep talk - "(...Nope! Doing it right here is[n]what makes me Ken Sugisaki![n]Here goes. Focus...)"
+- [ ] Other/Room/0402_04:0109 - 原作設定ってヤツですね - "The original's canon, right?" is stiff - "(Gotta respect the source[n]material, right?)"
+- [ ] Other/Room/0603_00:0289 - 真冬は…今の制服でも満足してます - Mafuyu's sentence starts with "She's", which reads as if she means someone else (Kurimu, say), not herself. - `(Mafuyu is fine either way.[n]Mafuyu's happy with the uniform now,[n]but a wedding dress is fine too.)`
+- [ ] Other/Room/0603_02:0480 - 自分で建国すればいいのですね - Same "she" problem for Mafuyu speaking about herself. - `Mafuyu has seen the light.[n]If Mafuyu can't find her ideal country,[n]she should just found one herself.`
+- [ ] Other/Room/0604_00:0261 - 今ようやく……ようやく！！全体像が見えそうだった - "She could finally..." again sounds like someone else. The JP 見えそうだった means she was *about to* see it. - `(The rest of the story Mafuyu's been[n]working on... At last... AT LAST!![n]Mafuyu could almost see it all!!)`
+- [ ] Other/Room/0604_00:0029 - やまない雨はない - "there is no rain that never stops" is a literal calque and clumsy as a quote. - `In every age, no rain[n]lasts forever!`
+- [ ] Other/Room/0604_00:0142 - いいのよ、キー君は - The point is "you needn't keep quiet, Key-kun". "you're fine" blurs the joke that she wants him to get his existence questioned. - `Oh, you go right ahead, Key-kun.[n]You could stand to question your[n]own reason for existing.`
+- [ ] Other/Room/0603_02:0492 - キー君の暴挙 - "outrage" reads as anger, not a reckless act. - `And Key-kun's rampage was named[n]"Sugisaki's Three Days of Folly"[n]and told for generations to come.`
+- [ ] Other/Room/0604_01:0135 - スポーツ選手として大事な肩 - "the shoulder every athlete needs" is slightly off; the sense is "his shoulder, so vital to an athlete". - `He wrecks the shoulder an athlete[n]can't do without, can never play[n]basketball again, and falls into despair.`
+- [ ] Other/Room/0604_01:0206 - これは真冬の大作小説なんですよ！？ - "masterpiece!?" reads as a question in English. - `That's... so mean.[n]This is Mafuyu's great masterpiece,[n]you know!`
+- [ ] Other/Room/0604_01:0456 - それぐらいいいじゃないか - "Surely that much is okay!" is stiff for Ken's whine. - `So cruel! Come on, at least[n]let me have that much!`
+- [ ] Other/Room/0604_01:0612 - 終了～～っ！ (the closing call) - The same stock closer is "Is ooover!" in 0603_02:0598 but "...is adjourned~!" here. It should be one fixed rendering. - `...is ooover!` (with 0609 as `And so! Today's student council...`)
+- [ ] Other/Room/0604_01:0268 / 0604_01:0633 - Ω after text - These two have a space before Ω; every other line has none. - `...value the heart over the bodyΩ` / `Yes, yes. Wait for me, Aka-chanΩ`
+- [ ] Other/Room/0701_00:0112 - いずれは世界戦略も視野に入れてる - "eyes on world strategy" is unidiomatic. - `Especially since this school's council[n]is chosen by popularity vote, and[n]someday we'll be going global.`
+- [ ] Other/Room/0701_01:0041 - 国語とはすなわち、シナリオです - "is, in essence, scenario!" is ungrammatical. - `Listen, President. Japanese class[n]is, in essence, all about scenarios!`
+- [ ] Other/Room/0701_01:0065 - とりあえず先生を殴る - A bare "Sensei" suggests Magiru-sensei; she means whoever set the test. - `Ugh... um...[n]I'd probably punch the teacher first.`
+- [ ] Other/Room/0701_01:0166 - 重いよ！今のセリフ！！ - "That's heavy! That line, I mean!!" is clumsy. - `That line's way too heavy!![n]You make it sound like I went[n]down the wrong path or somethin'!`
+- [ ] Other/Room/0701_01:0259 - なにが誤解なのよぅ？ - Kurimu's whine (よぅ) is flattened into neutral prose. - `Misunderstood whaaat?`
+- [ ] Other/Room/0701_01:0262 - 『その場で点数を取るためだけ』なら否定はしない - "wouldn't reject it 'just for scoring points'" can be read as giving a reason. The JP is a condition: *if* the only goal is the score. - `I said IF all you want is the score[n]on the day, I wouldn't reject it.`
+- [ ] Other/Room/0701_99:0026 - くっ……どうする、俺！ - "What'll it be, me!" is awkward English. - `But is it okay to write this...?[n]Won't it break a flag?[n]Ngh... What do I do, me?!`
+- [ ] Other/Room/0701_99:0112 vs Other/Room/0902_99:0040 - 適当でいいよな、適当で。適当最高 - The same JP line is translated two ways. "Whatever. Whatever is the best." is flat; the b059 wording is better, so use it in both places. - `Whatever's fine. Just wing it.[n]Winging it is the best.`
+- [ ] Other/Room/0701_99:0029.c1 / 0068.c1 / 0101.c0 / 0137.c0 vs Other/Room/0902_99:0031.c0 / 0135.c0 - ありのままを書く - This choice repeats every day, but the label differs: "Write it as it was" (b052) and "Write it as it happened" (b059). Pick one label for every instance. - `Write it as it happened`
+- [ ] Other/Room/0902_99:0193 vs 0701_99:0196 / 0702_99:0136 - バイト行くか - "off to work" here, but "off to my part-time job" in the other days' sign-offs. - `Okay. Done![n]Now, off to my part-time job.`
+- [ ] Other/Room/0702_00:0425 - 水着が見られないくらいなら、新議題を提案するのも辞さない (if I can't see swimsuits anyway, I'm ready to derail with a new topic) - "rather than miss the swimsuits" suggests a new topic would get him the swimsuits, which reverses the logic. - `(If it comes to that, if I can't see[n]the swimsuits anyway, I won't hesitate[n]to propose a new topic!)`
+- [ ] Other/Room/0702_00:0342 - 俺だけ仲間はずれってヒドイ！ - "Leaving only me out" is stiff. - `(Why!? Leaving me out[n]like this is so cruel!)`
+- [ ] Other/Room/0702_00:0349 - 俺も水着姿を見せる！ - "I'll show you me in a swimsuit" is clumsy. - `(To hell with common sense!![n]Okay, I've got it!! I'll show you[n]MY swimsuit bod too! How's that!!)`
+- [ ] Other/Room/0702_00:0262 - なら、いい方法があるわよ。 - Chizuru's line comes out as neutral prose. - `Then I know just the thing.`
+- [ ] Other/Room/0703_00:0048 - デカルト？にしては、なにをおっしゃりたいのやら - にしては means "if it's Descartes, then..."; "Even so" misreads it. - `Umm... Descartes?[n]If so, I haven't the faintest idea[n]what you're trying to say.`
+- [ ] Other/Room/0703_01:0315 - テンプレどおりだなぁ！ - "straight out of the template" lands weakly; the joke is that she is a textbook tsundere. - `(Kuuuh![n]That's textbook tsundere,[n]right there!)`
+- [ ] Other/Room/0703_01:0227 - 時間がもったいないです。 - "it's a waste of time" could read as Mafuyu calling the topic pointless. She means "let's not waste time". - `Yes,[n]let's not waste time.`
+- [ ] Other/Room/0902_01:0118 - も、萌えぇぇぇ～！！ - The も、 is a stutter of "moe", not "So". "S-So mo~eeee" reads oddly. - `M-M-[n]Moeeeeeeee~!!`
+- [ ] Other/Room/0902_01:0275 - 快☆感…… - "Such☆pleasure" is flat. - `Ecsta☆sy...`
+- [ ] Other/Room/0902_01:0303 - フェティシズムをくすぐるわ - "tickles my fetishism" is stiff. - `Your face as I look down on you[n]really hits my fetish.[n]You're adorable, Key-kunΩ`
+- [ ] Other/Room/0902_01:0270 - ……ハッ！！ - This is Ken snapping out of the dog act, so "Huh!!" undersells it. - `Woof woof wo...[n]...Wait, what?!`
+- [ ] Other/Room/0902_02:0125 - 表情や仕草、その人柄 (expressions, gestures, personality) - "your looks and ways" brings back "looks", which is exactly what Ken is arguing against here. - `The President, Chizuru-san, Minatsu,[n]Mafuyu-chan... You were all voted in. Your[n]expressions, ways and selves are loved.` (check the width; the fallback is `...your faces, gestures and personalities[n]are already loved.`)
+- [ ] Other/Room/0902_01:0615 - なぜカタカナ (why katakana; it marks the Street Fighter Ken) - The "fighting-game announcer" framing is a bit off, since no announcer is involved. - `Wh... Why does that sound like[n]a different Ken...`
+- [ ] Other/Room/0903_00:0150 - そうだなー。あたしは基本的に家では… - Minatsu's slang is flattened. - `Lemme think.[n]At home I pretty much either watch[n]TV or study.`
+- [ ] Other/Room/0504_00:0108 - 人の目も気にせず ("not caring who saw") - "heedless." dangles at the end of the line. - `"Are you okay, Nakameguro!?"[n]...Ken swept Zenki up in his arms and[n]raced to the nurse, ignoring all eyes.`
+- [ ] Other/Room/0504_00:0212 - 潤んだ瞳 ("teary / glistening eyes") - "moist eyes" reads wrong in English. - `In Zenki's glistening eyes is Ken.[n]And in Ken's eyes, too...[n]From there, a world for two alone...`
+- [ ] Other/Room/0504_01:0223 - 完全アウェー ("total away game") - "playing away" is British sports talk and may trip readers. - `Am I totally on enemy turf today!?`
+- [ ] Other/Room/0504_01:0229 - 攻められる日 ("the day I get attacked", also the BL *seme* pun) - "getting ganged up on" drops the echo of Mafuyu's "seme" a few lines earlier. - `(Dammit, so today's the day I'm[n]the one on the receiving end...!)`
+- [ ] Other/Room/0504_01:0182 / 0504_02:0221 - 美少女ハンター ("beautiful-girl hunter") - "Bishoujo" is the only romanised 美少女; every other line says "beautiful girls". Optional, but change both lines together if changed. - `...[n]Pretty-Girl Hunter Ken Sugisaki!"` / `Defeat "Transfer Pretty-Girl Hunter[n]Ken Sugisaki"! ...`
+- [ ] Other/Room/0504_02:0055 - 王様ゲーム ("King's Game") - "the King's Game" is the usual English name. - `I'm in if we switch to the King's Game!`
+- [ ] Other/Room/0504_02:0085 - 普通にやってるからこえー ("scary because she actually does it", given また "again") - The English shifts the joke from her doing it to how she says it. - `Scary.[n]Scary 'cause she actually does it.`
+- [ ] Other/Room/0504_02:0429 - 大アリです ("there's every point") - "It has every point!" is unidiomatic. - `There's EVERY point!`
+- [ ] Other/Room/0504_02:0478 - 妄想すらも凶器になる役立たず ("a good-for-nothing whose very daydreams are weapons") - The middle line is garbled. - `Mafuyu really is a hopeless girl...[n]Even Mafuyu's daydreams are weapons...[n]Mafuyu dragged everyone into misery.`
+- [ ] Other/Room/0504_02:0495 - こんな偶然、ぜったいないよ ("this can't just be coincidence") - "A coincidence like this can't happen!" reads backwards. - `Don't you think so?[n]This can't just be a coincidence![n]Right, Sugisaki?`
+- [ ] Other/Room/0504_02:0552 - 絶対絶対絶対、楽しくなる ("absolutely, absolutely fun") - "for sure, for sure" is flat for Kurimu's triple insistence. - `Now that he's come to this school,[n]it'll be fun, totally, totally, totally![n]We'll MAKE it fun!`
+- [ ] Other/Room/0504_02:0612 - シーとランドを貸切 ("rent out DisneySea and Disneyland") - "the Sea and the Land" won't register as Disney with English readers, so "trip to Tokyo" and the parade line make less sense. - `...[n]We'll rent out both Disney parks.`
+- [ ] Other/Room/0504_02:0639 - 電飾のパレード ("the Electrical Parade") - "light parade" misses the reference. - `In the shadows of the Electrical Parade,[n]the two share their first kiss!`
+- [ ] Other/Room/0504_99:0051 - 気を取り直して ("pull myself together") - "let's ... myself" doesn't agree. - `L-let me pull myself together. Next...`
+- [ ] Other/Room/0601_00:0065 - 勝負を捨ててはいけない ("mustn't give up on the match") - "throw the match" means losing on purpose. - `...[n]But we mustn't give up on the match.`
+- [ ] Other/Room/0601_00:0301 - ３度の食事や車には気をつける ("watch your meals and cars", i.e. a poisoning or accident threat) - "careful with your three meals a day" blunts the menace. - `Let's see... for now, watch what[n]you eat, and look out for cars.[n]Oh, and dark streets at night...`
+- [ ] Other/Room/0601_00:0855 - 半ば当事者 ("I'm half involved in this") - "half the reason for it" turns it into blame. - `(But I'm kinda part of this, right?[n]If someone in the thick of it makes[n]a move, it'll just stir things up.)`
+- [ ] Other/Room/0601_01:0025 - JP is identical to 0601_00:0028 - The repeat (Ken: "That again!?") should be word for word, but it says "fight" where the first says "compete". - `If you compete with no regrets,[n]there's no winning or losing!`
+- [ ] Other/Room/0603_00:0071 - いくらなんでも ("that's going too far") - "even so" has nothing before it to refer to. - `Aka-chan, that's a bit much[n]even for you. I think it'd be hard.`
+- [ ] Other/Room/0603_00:0160 - 早く着たいなーって思って ("I thought, I wanna wear one soon") - The tense mix is clunky, and Kurimu's whine is lost. - `So I thought, I wanna wear[n]a wedding dress soon too!`
+- [ ] Other/Room/0603_00:0168 + 0172 - 無理 vs やだ ("impossible" vs "I don't want to") - "No way" can also mean "impossible", which blurs the contrast the joke depends on. - `Impossible.` / `Ouch, that stabs!![n]"Impossible" cuts way deeper[n]than "I don't want to"!!`
+- [ ] Other/Room/0904_00:0695 - 真冬ちゃんとお化け屋敷も…… = "and the haunted house with Mafuyu-chan too..." - "And Mafuyu-chan..." drops the haunted house, so the line no longer lists all four options. - `(Chizuru-san's counseling intrigues me.[n]I want to see Minatsu's butler cafe.[n]And Mafuyu-chan's haunted house...)`
+- [ ] Other/Room/0904_00:0702.c1 - 知弦さんに人生相談だな - The choice drops "-san", but Ken uses "Chizuru-san" everywhere else. - `Chizuru-san's life counseling`
+- [ ] Other/Room/0904_00:0704.c1 - 真冬ちゃんとお化け屋敷だな - The choice drops "-chan", but Ken uses "Mafuyu-chan" everywhere else. - `Mafuyu-chan's haunted house`
+- [ ] Other/Room/0904_00:0704.c0 - 深夏の執事喫茶はガチだ = "Minatsu's butler cafe, no question" - "for real" reads awkwardly as a menu choice. - `Minatsu's butler cafe, no question`
+- [ ] Other/Room/0904_00:0504 - 最後の一人になるまで必死に抵抗した = "resisted desperately until I was the last holdout" - "last one standing" suggests he won, which clashes with the defeat in the next line. - `What do you mean, sloppy!?[n]I fought it tooth and nail, right[n]up until I was the last holdout!!`

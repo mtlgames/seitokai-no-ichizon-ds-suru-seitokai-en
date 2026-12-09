@@ -215,889 +215,1037 @@
    "id": "Other/Room/0503_00:0208",
    "speaker": "杉崎以外",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0211",
    "speaker": "杉崎鍵",
    "jp": "…………。[n]無言の肯定。[n]悪くない。",
-   "en": ""
+   "en": "......[n]Silence means yes.[n]Not bad at all.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0219",
    "speaker": "桜野くりむ",
    "jp": "無駄にポジティブ！",
-   "en": ""
+   "en": "Pointlessly positive!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0222",
    "speaker": "杉崎鍵",
    "jp": "そんなポジティブな俺にも[n]悩みがあるんですよ。[n]聞いてくれます？",
-   "en": ""
+   "en": "But even a positive guy like me[n]has his worries, you know.[n]Will you hear me out?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0226",
    "speaker": "桜野くりむ",
    "jp": "さっ、会議を始めましょう。",
-   "en": ""
+   "en": "Okay, let's start the meeting.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0229",
    "speaker": "杉崎鍵",
    "jp": "ハーレムを築き上げたあと、[n]どうすれば美少女たちとの共同生活を[n]円滑かつ快適に営めるかが悩みで。",
-   "en": ""
+   "en": "Once I've built my harem, how do I keep[n]life with all those beautiful girls[n]running smooth and comfy? That's my worry.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0232",
    "speaker": "杉崎鍵",
    "jp": "料理掃除洗濯裁縫。[n]生活していくためには不可欠でしょう。[n]どう役割分担をすればいいですかね。",
-   "en": ""
+   "en": "Cooking, cleaning, laundry, sewing.[n]You can't live without them, right?[n]So how should we split up the chores?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0236",
    "speaker": "桜野くりむ",
    "jp": "勝手に話し始めたっ！[n]しかもすごい無駄な悩み！",
-   "en": ""
+   "en": "He just started talking on his own!?[n]And it's such a pointless worry!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0239",
    "speaker": "杉崎鍵",
    "jp": "ローテーションで[n]全てを経験してもらい、[n]家事万能に育成するか。",
-   "en": ""
+   "en": "Do I rotate everyone through[n]every chore and raise them[n]into all-round homemakers?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0242",
    "speaker": "杉崎鍵",
    "jp": "それともそれぞれの得意分野を伸ばし、[n]スペシャリストに育てるべきか。[n]……悩みどころです。",
-   "en": ""
+   "en": "Or do I build on each one's strengths[n]and train them into specialists?[n]...Tough call.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0245",
    "speaker": "杉崎鍵",
    "jp": "ひとりで悩んでも仕方ないので、[n]みんなの意見も聞いてあげますよ。[n]さ、まずは会長。",
-   "en": ""
+   "en": "No use worrying about it alone, so I'll[n]graciously hear everyone's opinions.[n]Okay, President, you first.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0249",
    "speaker": "桜野くりむ",
    "jp": "なんで上から目線なのかしら！？",
-   "en": ""
+   "en": "Why are you looking down on me?!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0252",
    "speaker": "杉崎鍵",
    "jp": "上から目線？[n]あ、会長は上からの目線……つまり[n]高い場所が好きというわけですか。",
-   "en": ""
+   "en": "Looking down? Oh, you like looking down[n]from up high... So you're saying[n]you like high places, President?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0255",
    "speaker": "杉崎鍵",
    "jp": "仕方ないですね。早いもの順です。[n]会長は洗濯係を希望ですね。",
-   "en": ""
+   "en": "Fine, then. First come, first served.[n]The President wants laundry duty.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0258",
    "speaker": "杉崎鍵",
    "jp": "太陽の下、屋上ではためく白い洗濯物。[n]満面の笑顔でそれを見上げる会長。[n]……うん、いいですね。決定！",
-   "en": ""
+   "en": "White laundry flapping on the roof in[n]the sun, the President beaming up at it.[n]...Yep, I like it. Decided!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0261",
    "speaker": "桜野くりむ",
    "jp": "勝手に決定された！！",
-   "en": ""
+   "en": "He decided it for me!!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0264",
    "speaker": "杉崎鍵",
    "jp": "俺は柔軟剤は国産より輸入もの派です。[n]いわゆる洋モノですね。[n]しっかりメモってくださいね。",
-   "en": ""
+   "en": "I prefer imported fabric softener.[n]Foreign stuff, if you catch my drift.[n]Make sure you write that down.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0268",
    "speaker": "桜野くりむ",
    "jp": "書くだけ無駄よっ！[n]地球の環境のためにもお断りするわっ。",
-   "en": ""
+   "en": "Writing it down is pointless![n]I refuse, for the planet's sake too!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0271",
    "speaker": "杉崎鍵",
    "jp": "うむ。でもそうなると、[n]得意分野ごとに家事を割り振るという[n]方向で決定ということですか。",
-   "en": ""
+   "en": "Hmm. But then that means we've decided[n]to assign the chores according[n]to everyone's strengths?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0275",
    "speaker": "桜野くりむ",
    "jp": "さっきからポンポン決定が出るわね！",
-   "en": ""
+   "en": "You keep deciding things left and right!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0278",
    "speaker": "杉崎鍵",
    "jp": "個性は伸ばしてナンボです。[n]じゃあ次。[n]真冬ちゃんは、なにがやりたい？",
-   "en": ""
+   "en": "Individuality is meant to be nurtured.[n]Okay, next. Mafuyu-chan,[n]what do you want to do?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0283",
    "speaker": "椎名真冬",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0288",
    "speaker": "杉崎鍵",
    "jp": "おーい、真冬ちゃーん！",
-   "en": ""
+   "en": "Hellooo, Mafuyu-chaaan!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0293",
    "speaker": "椎名真冬",
    "jp": "……はっ！　す、すみません。[n]ちょっと待ってください。[n]いま、すごくいいところなんです！",
-   "en": ""
+   "en": "...Ah! S-sorry.[n]Please wait just a moment.[n]It's at a really good part right now!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0297",
    "speaker": "椎名真冬",
    "jp": "主人公の男子と受けの美少年が、[n]いままさに運命の出会いを果たす[n]場面なんです！",
-   "en": ""
+   "en": "The male lead and the pretty uke boy[n]are just about to have their fated[n]first meeting!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0300",
    "speaker": "杉崎鍵",
    "jp": "えーっと、[n]仮にもいま会議中だよね？",
-   "en": ""
+   "en": "Uh... we're technically[n]in a meeting right now, right?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0304",
    "speaker": "紅葉知弦",
    "jp": "『仮にも』ね。",
-   "en": ""
+   "en": "\"Technically,\" hm?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0308",
    "speaker": "椎名真冬",
    "jp": "あ、もしかして先輩、[n]このお話に興味が？",
-   "en": ""
+   "en": "Oh, could it be, Senpai...[n]you're interested in this story?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0311",
    "speaker": "杉崎鍵",
    "jp": "ないない、１ミクロンもないっ！[n]真冬ちゃんも参加しようよ、[n]ハーレム生活設計会議。",
-   "en": ""
+   "en": "Nope, nope, not one micron![n]Come join us, Mafuyu-chan, in the[n]Harem Life Planning Meeting.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0316",
    "speaker": "椎名真冬",
    "jp": "真冬は夜とぎ話で[n]ＢＬを読み聞かせる係です。",
-   "en": ""
+   "en": "Mafuyu will be in charge of reading[n]BL aloud as bedtime stories.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0320",
    "speaker": "杉崎鍵",
    "jp": "うはぁ！[n]嬉しいけど嬉しくない！",
-   "en": ""
+   "en": "Wahaa![n]I'm happy, but also not happy!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0324",
    "speaker": "椎名真冬",
    "jp": "もう少し！[n]もう少しだけ時間をください。",
-   "en": ""
+   "en": "Just a little more![n]Please give Mafuyu a little more time.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0327",
    "speaker": "椎名真冬",
    "jp": "ここから、現在執筆している小説の[n]インスピレーションが[n]得られそうなんです。",
-   "en": ""
+   "en": "Mafuyu thinks this could inspire[n]the novel Mafuyu is writing[n]right now.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0331",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩と中目黒先輩の[n]恋物語のインスピレーションが！",
-   "en": ""
+   "en": "Inspiration for the love story of[n]Sugisaki-senpai and Nakameguro-senpai!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0335",
    "speaker": "杉崎鍵",
    "jp": "俺登場！？[n]ていうか、中目黒って誰！？",
-   "en": ""
+   "en": "I'm in it!?[n]And wait, who the heck is Nakameguro!?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0338",
    "speaker": "椎名真冬",
    "jp": "サラサラの髪、大きく黒目がちな瞳、[n]ナイーブさを強調するような眼鏡。[n]その美少年こそが中目黒先輩！",
-   "en": ""
+   "en": "Silky hair, big dark eyes, and glasses[n]that bring out his delicate side.[n]That pretty boy is Nakameguro-senpai!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0343",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩の[n]赤い糸で結ばれた相手です。",
-   "en": ""
+   "en": "He's the one bound to you by[n]the red string of fate, Sugisaki-senpai.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0347",
    "speaker": "杉崎鍵",
    "jp": "うわああああぁぁぁん！[n]ブッタ切りたい！　そんな赤い糸！",
-   "en": ""
+   "en": "Waaaaaah![n]I wanna hack that red string to bits!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0351",
    "speaker": "椎名真冬",
    "jp": "真冬の執筆している小説では、[n]まもなく中目黒先輩がこの学校に[n]転校してきます。",
-   "en": ""
+   "en": "In the novel Mafuyu is writing,[n]Nakameguro-senpai is about to[n]transfer to this school.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0355",
    "speaker": "椎名真冬",
    "jp": "そして杉崎先輩と出会い、[n]運命的な恋に落ちるのです！",
-   "en": ""
+   "en": "And then he meets Sugisaki-senpai,[n]and they fall into a fated love!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0358",
    "speaker": "杉崎鍵",
    "jp": "俺の運命を勝手に捻じ曲げないで！",
-   "en": ""
+   "en": "Stop twisting my fate without asking!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0362",
    "speaker": "椎名真冬",
    "jp": "ふぅ。[n]真冬としたことが、少々ネタバレ[n]しすぎてしまいました。",
-   "en": ""
+   "en": "Phew.[n]How unlike Mafuyu... Mafuyu gave away[n]a few too many spoilers.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0366",
    "speaker": "椎名真冬",
    "jp": "というわけですから、[n]真冬のことはそっとしておいて[n]いただけるとありがたいです。",
-   "en": ""
+   "en": "So, with that said, Mafuyu would[n]be grateful if you would kindly[n]leave Mafuyu alone.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0369",
    "speaker": "杉崎鍵",
    "jp": "は、はい……。",
-   "en": ""
+   "en": "O-okay...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0375",
    "speaker": "杉崎鍵",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0378",
    "speaker": "みんな",
    "jp": "…………。",
-   "en": ""
+   "en": "......",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0381",
    "speaker": "杉崎鍵",
    "jp": "（あ、なんかシーンとしてしまった。[n]　俺としては、もっとハーレム計画に[n]　ついて語りたかったんだが……）",
-   "en": ""
+   "en": "(Oh, it went all quiet.[n]I wanted to talk more about[n]my harem plan, though...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0384",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃんがこんな調子だし、[n]　ちょっと続けにくいぞ……）",
-   "en": ""
+   "en": "(With Mafuyu-chan like this, it's[n]kinda hard to keep going...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0387",
    "speaker": "杉崎鍵",
    "jp": "（なにかしら突破口が欲しいが……）",
-   "en": ""
+   "en": "(I need some kind of breakthrough...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0398",
    "speaker": "杉崎鍵",
    "jp": "（会長！）",
-   "en": ""
+   "en": "(President!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0402",
    "speaker": "桜野くりむ",
    "jp": "（なによ）",
-   "en": ""
+   "en": "(What?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0405",
    "speaker": "杉崎鍵",
    "jp": "（この空気をどうにかしてください。[n]　微妙すぎます）",
-   "en": ""
+   "en": "(Please do something about this mood.[n]It's way too awkward.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0409",
    "speaker": "桜野くりむ",
    "jp": "（話題のせいね）",
-   "en": ""
+   "en": "(It's your topic's fault.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0412",
    "speaker": "杉崎鍵",
    "jp": "（いえ、それはありえません）",
-   "en": ""
+   "en": "(No, that's impossible.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0415",
    "speaker": "桜野くりむ",
    "jp": "（自覚ないんだ！）",
-   "en": ""
+   "en": "(You don't even realize it!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0418",
    "speaker": "杉崎鍵",
    "jp": "（とにかく、どうにかしてください）",
-   "en": ""
+   "en": "(Anyway, please do something.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0422",
    "speaker": "桜野くりむ",
    "jp": "（……今日はまったり日らしいし、[n]　こんなもんじゃないの？）",
-   "en": ""
+   "en": "(...They said today's a laid-back day,[n]so isn't this about right?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0425",
    "speaker": "杉崎鍵",
    "jp": "（会長、仮にも上級生でしょう！？）",
-   "en": ""
+   "en": "(President, you're technically[n]an upperclassman, aren't you!?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0429",
    "speaker": "桜野くりむ",
    "jp": "（なっ……だからなによぅ？）",
-   "en": ""
+   "en": "(Wha... So what about it?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0432",
    "speaker": "杉崎鍵",
    "jp": "（俺としては、是非とも先ほどの[n]　ハーレム生活設計の続きを[n]　議論したいのですが）",
-   "en": ""
+   "en": "(Personally, I'd love to continue[n]our discussion of harem life[n]planning from earlier.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0436",
    "speaker": "桜野くりむ",
    "jp": "（却下っ！）",
-   "en": ""
+   "en": "(Rejected!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0439",
    "speaker": "杉崎鍵",
    "jp": "（ええー。[n]　じゃあ、代替案をどうぞ）",
-   "en": ""
+   "en": "(Aww.[n]Then let's hear your alternative.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0443",
    "speaker": "桜野くりむ",
    "jp": "（そうね、そうするわ）",
-   "en": ""
+   "en": "(Right, I'll do that.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0446",
    "speaker": "杉崎鍵",
    "jp": "（おっ、珍しく反応が早いですね）",
-   "en": ""
+   "en": "(Oh, a quick reply for once.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0450",
    "speaker": "桜野くりむ",
    "jp": "（杉崎！[n]　代替案をどうぞ！）",
-   "en": ""
+   "en": "(Sugisaki![n]Let's hear your alternative!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0453",
    "speaker": "杉崎鍵",
    "jp": "（うわぁ、そのまま返された！）",
-   "en": ""
+   "en": "(Whoa, she bounced it right back!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0456",
    "speaker": "桜野くりむ",
    "jp": "（会長命令よっ！）",
-   "en": ""
+   "en": "(That's a presidential order!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0459",
    "speaker": "杉崎鍵",
    "jp": "（……しょうがないですねぇ）",
-   "en": ""
+   "en": "(...Fine, if I must.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0471",
    "speaker": "杉崎鍵",
    "jp": "（知弦さーん）",
-   "en": ""
+   "en": "(Chizuru-saaan.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0474",
    "speaker": "紅葉知弦",
    "jp": "（なに？）",
-   "en": ""
+   "en": "(What is it?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0477",
    "speaker": "杉崎鍵",
    "jp": "（この空気をなんとかしてください。[n]　俺はさっきのハーレム生活設計を[n]　もっと詰めていきたいんです）",
-   "en": ""
+   "en": "(Please do something about this mood.[n]I want to hammer out the details[n]of that harem life plan.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0481",
    "speaker": "紅葉知弦",
    "jp": "（そうね。それについて、[n]　私もさっきから考えていたの）",
-   "en": ""
+   "en": "(Yes. I've been thinking[n]about that myself, actually.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0484",
    "speaker": "杉崎鍵",
    "jp": "（おおっ、さすが知弦さん！[n]　一緒により良いハーレム生活を[n]　目指しましょう！）",
-   "en": ""
+   "en": "(Ooh, that's Chizuru-san for you![n]Let's aim for an even better[n]harem life together!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0488",
    "speaker": "紅葉知弦",
    "jp": "（本来ハーレムでは、[n]　女性が顔を見せていい相手は[n]　限られていたの）",
-   "en": ""
+   "en": "(In a true harem, there were very few[n]people a woman was allowed[n]to show her face to.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0491",
    "speaker": "杉崎鍵",
    "jp": "（ふんふん）",
-   "en": ""
+   "en": "(Uh-huh.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0494",
    "speaker": "紅葉知弦",
    "jp": "（同性である女性と、家族。[n]　それから……）",
-   "en": ""
+   "en": "(Other women, her family.[n]And also...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0497",
    "speaker": "紅葉知弦",
    "jp": "（奴隷）",
-   "en": ""
+   "en": "(Slaves.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0500",
    "speaker": "杉崎鍵",
    "jp": "（ヒッ！）",
-   "en": ""
+   "en": "(Eek!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0503",
    "speaker": "杉崎鍵",
    "jp": "（い、いや、俺はみんなの夫、[n]　すなわち家族ですから！）",
-   "en": ""
+   "en": "(B-but I'll be everyone's husband,[n]so that makes me family!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0506",
    "speaker": "紅葉知弦",
    "jp": "（残念だけれど、日本の法律は[n]　一夫多妻制ではないのよ）",
-   "en": ""
+   "en": "(Sadly, Japanese law doesn't[n]allow polygamy.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0510",
    "speaker": "紅葉知弦",
    "jp": "（そうすると、みんなと顔を合わせる[n]　キー君の身分は、必然的に……）",
-   "en": ""
+   "en": "(Which means Key-kun, who sees[n]all our faces, would naturally be...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0514",
    "speaker": "紅葉知弦",
    "jp": "（奴隷）",
-   "en": ""
+   "en": "(A slave.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0517",
    "speaker": "杉崎鍵",
    "jp": "（ヒッ！）",
-   "en": ""
+   "en": "(Eek!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0520",
    "speaker": "紅葉知弦",
    "jp": "（……楽しい生活になりそうね。[n]　フフフ）",
-   "en": ""
+   "en": "(...It sounds like a fun life.[n]Ufufufu.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0523",
    "speaker": "杉崎鍵",
    "jp": "（えーっと……[n]　少し考えさせてください！）",
-   "en": ""
+   "en": "(Uhh...[n]Please let me think it over!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0535",
    "speaker": "杉崎鍵",
    "jp": "（おい、深夏！[n]　真冬ちゃんをなんとかしてくれ。[n]　おまえ、お姉さんだろ？）",
-   "en": ""
+   "en": "(Hey, Minatsu![n]Do something about Mafuyu-chan.[n]You're her big sister, aren't you?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0538",
    "speaker": "椎名深夏",
    "jp": "（残念だな、鍵。[n]　ああなったらもう[n]　手の出しようがない）",
-   "en": ""
+   "en": "(Sorry, Ken.[n]Once she's like that, there's[n]nothin' anyone can do.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0541",
    "speaker": "杉崎鍵",
    "jp": "（敵前逃亡するのか！？[n]　深夏らしくもないな）",
-   "en": ""
+   "en": "(You're fleeing the enemy!?[n]That's not like you, Minatsu.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0545",
    "speaker": "椎名深夏",
    "jp": "（なんだと？）",
-   "en": ""
+   "en": "(What'd you say?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0548",
    "speaker": "杉崎鍵",
    "jp": "（おまえ、前に言ってたじゃないか）",
-   "en": ""
+   "en": "(You told me once, didn't you?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0551",
    "speaker": "杉崎鍵",
    "jp": "（人生の打席に立ったからには、[n]　見送りの三振だけは[n]　してはならないと！）",
-   "en": ""
+   "en": "(That once you step up to the plate[n]of life, the one thing you must never[n]do is strike out looking!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0555",
    "speaker": "椎名深夏",
    "jp": "（言ったか？　そんなこと）",
-   "en": ""
+   "en": "(Did I? Say somethin' like that?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0558",
    "speaker": "杉崎鍵",
    "jp": "（わからん）",
-   "en": ""
+   "en": "(No idea.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0562",
    "speaker": "椎名深夏",
    "jp": "（わかんねーのかよ！）",
-   "en": ""
+   "en": "(You don't even know!?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0565",
    "speaker": "杉崎鍵",
    "jp": "（とにかく！　おまえはいま、[n]　３球目を見送ろうとしているっ！）",
-   "en": ""
+   "en": "(Anyway! Right now, you're about[n]to watch strike three go by!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0569",
    "speaker": "椎名深夏",
    "jp": "（そこまで決定的な場面のニオイは[n]　一切感じられねーな）",
-   "en": ""
+   "en": "(I'm not gettin' any whiff of[n]a moment that decisive.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0572",
    "speaker": "杉崎鍵",
    "jp": "（深夏……おまえ……[n]　変わっちまったな）",
-   "en": ""
+   "en": "(Minatsu... you...[n]You've changed.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0576",
    "speaker": "椎名深夏",
    "jp": "（なに２０年ぶりに会う親友みたいな[n]　空気をかもしだしてるんだよ）",
-   "en": ""
+   "en": "(Why're you actin' like we're old pals[n]meetin' after twenty years?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0579",
    "speaker": "杉崎鍵",
    "jp": "（ノリだ）",
-   "en": ""
+   "en": "(Just felt like it.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0583",
    "speaker": "椎名深夏",
    "jp": "（はい、おつかれ）",
-   "en": ""
+   "en": "(Okay, we're done here.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0589",
    "speaker": "杉崎鍵",
    "jp": "（くっ、一方的に終了かよ！[n]　ったく、どうしたもんかね……）",
-   "en": ""
+   "en": "(Tch, she just ended it on me![n]Geez, what am I supposed to do...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0598",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃーん）",
-   "en": ""
+   "en": "(Mafuyu-chaaan.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0601",
    "speaker": "杉崎鍵",
    "jp": "（…………）",
-   "en": ""
+   "en": "(......)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0604",
    "speaker": "杉崎鍵",
    "jp": "（反応がない。[n]　読書に夢中なようだ）",
-   "en": ""
+   "en": "(No reaction.[n]She's absorbed in her book.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0607",
    "speaker": "杉崎鍵",
    "jp": "（うーん、つまらんなぁ）",
-   "en": ""
+   "en": "(Hmm, this is boring.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0610",
    "speaker": "杉崎鍵",
    "jp": "（こうなったら、[n]　なんとしても振り向かせてやるぞ）",
-   "en": ""
+   "en": "(Fine, then.[n]I'll make her look my way no matter what.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0613",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃん真冬ちゃん真冬ちゃん）",
-   "en": ""
+   "en": "(Mafuyu-chan Mafuyu-chan Mafuyu-chan.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0616",
    "speaker": "杉崎鍵",
    "jp": "（…………）",
-   "en": ""
+   "en": "(......)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0619",
    "speaker": "杉崎鍵",
    "jp": "（あ、美少年が絡み合ってる）",
-   "en": ""
+   "en": "(Oh, some pretty boys are getting cozy.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0623",
    "speaker": "椎名真冬",
    "jp": "（どこですかっ！）",
-   "en": ""
+   "en": "(Where!?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0626",
    "speaker": "杉崎鍵",
    "jp": "（早っ！）",
-   "en": ""
+   "en": "(That was fast!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0630",
    "speaker": "椎名真冬",
    "jp": "（……だましたんですね、先輩）",
-   "en": ""
+   "en": "(...You tricked Mafuyu, Senpai.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0633",
    "speaker": "杉崎鍵",
    "jp": "（だって、[n]　寂しかったんだもん……）",
-   "en": ""
+   "en": "(But I was[n]lonely, so there...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0637",
    "speaker": "椎名真冬",
    "jp": "（もん、じゃないです。[n]　少しもかわいくありませんっ！）",
-   "en": ""
+   "en": "(Don't \"so there\" Mafuyu.[n]That's not cute one bit!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0640",
    "speaker": "杉崎鍵",
    "jp": "（悪かったよ、真冬ちゃん！）",
-   "en": ""
+   "en": "(I'm sorry, Mafuyu-chan!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0646",
    "speaker": "杉崎鍵",
    "jp": "（…………）",
-   "en": ""
+   "en": "(......)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0649",
    "speaker": "杉崎鍵",
    "jp": "（……反応がない。[n]　怒っちゃったか）",
-   "en": ""
+   "en": "(...No reaction.[n]Guess she's mad.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0652",
    "speaker": "杉崎鍵",
    "jp": "（それにしても、窓際で読書してる[n]　真冬ちゃん、絵になるなぁ……）",
-   "en": ""
+   "en": "(Still, Mafuyu-chan reading by the[n]window is pretty as a picture...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0655",
    "speaker": "杉崎鍵",
    "jp": "（読んでるのがＢＬじゃなきゃな）",
-   "en": ""
+   "en": "(If only it weren't BL she was reading.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0658",
    "speaker": "杉崎鍵",
    "jp": "（あんなに夢中になって……[n]　ちょっとくらいイタズラしても[n]　わからないんじゃないか？）",
-   "en": ""
+   "en": "(She's so absorbed... Bet she wouldn't[n]even notice if I pulled[n]a little prank.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0661",
    "speaker": "杉崎鍵",
    "jp": "（例えば、後ろから近づいて、[n]　こう……）",
-   "en": ""
+   "en": "(Like, say, sneaking up behind her[n]and going like...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0669",
    "speaker": "杉崎鍵",
    "jp": "（うーん。[n]　みんなどうしようか戸惑っている[n]　感じだなぁ）",
-   "en": ""
+   "en": "(Hmm.[n]Everyone seems unsure what to do.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0672",
    "speaker": "杉崎鍵",
    "jp": "（ここは男・杉崎鍵の[n]　腕の見せどころか？）",
-   "en": ""
+   "en": "(Is this the moment for Ken Sugisaki,[n]as a man, to show what he's got?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0678",
    "speaker": "杉崎鍵",
    "jp": "（適当な別の話題を見つけるのが[n]　得策か……？）",
-   "en": ""
+   "en": "(Would finding some other topic[n]be the smart move...?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0681",
    "speaker": "杉崎鍵",
    "jp": "（いやいや、[n]　ハーレム生活設計も、今のうちに[n]　話しておく必要があるしな……）",
-   "en": ""
+   "en": "(No, no, I need to discuss[n]harem life planning while[n]I've got the chance...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0684",
    "speaker": "杉崎鍵",
    "jp": "（さて……）",
-   "en": ""
+   "en": "(Now then...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0689.c0",
    "kind": "choice",
    "jp": "議題を提案してみる",
-   "en": ""
+   "en": "Propose a topic",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0689.c1",
    "kind": "choice",
    "jp": "もう少し様子を探る",
-   "en": ""
+   "en": "Feel things out a bit more",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0689.c2",
    "kind": "choice",
    "jp": "流れに身を任せる",
-   "en": ""
+   "en": "Go with the flow",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0691.c0",
    "kind": "choice",
    "jp": "議題を提案してみる",
-   "en": ""
+   "en": "Propose a topic",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0691.c1",
    "kind": "choice",
    "jp": "流れに身を任せる",
-   "en": ""
+   "en": "Go with the flow",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0696",
    "speaker": "杉崎鍵",
    "jp": "（よし、[n]　やはり態勢の立て直しが必要だ！）",
-   "en": ""
+   "en": "(Right,[n]I need to regroup after all!)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0699",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん！[n]君はなぜここにいるのか、[n]今一度考え直す必要がある！",
-   "en": ""
+   "en": "Mafuyu-chan![n]You need to think again about[n]why you're here!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0707",
    "speaker": "椎名真冬",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0710",
    "speaker": "杉崎鍵",
    "jp": "生徒会に休みなんてないんだ！[n]が、解決するべき問題は山積み！[n]そうですよね、会長！",
-   "en": ""
+   "en": "The student council never takes a break![n]W-we have a mountain of problems[n]to solve! Right, President?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0714",
    "speaker": "桜野くりむ",
    "jp": "へっ？[n]あ、そ、そうねっ！",
-   "en": ""
+   "en": "Huh?[n]Oh, r-right!",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0717",
    "speaker": "杉崎鍵",
    "jp": "というわけで、[n]緊急に話し合うべき案件があります。[n]いいですね、会長！",
-   "en": ""
+   "en": "And so, there's an urgent matter[n]we need to discuss.[n]Okay, President?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0720",
    "speaker": "桜野くりむ",
    "jp": "いいけど……[n]じゃあ、言ってみて。",
-   "en": ""
+   "en": "Fine, I guess...[n]Go on, then, say it.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0731",
    "speaker": "杉崎鍵",
    "jp": "（うーん、やっぱりやめておこう）",
-   "en": ""
+   "en": "(Hmm, maybe I'll pass after all.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0734",
    "speaker": "杉崎鍵",
    "jp": "（…………）",
-   "en": ""
+   "en": "(......)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0737",
    "speaker": "杉崎鍵",
    "jp": "（ここは冒頭の道徳の話に[n]　戻してから、自分好みの話題に[n]　持って行くとしよう）",
-   "en": ""
+   "en": "(I'll steer us back to the morals[n]talk from the start, then work it[n]around to a topic I like.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0742",
    "speaker": "杉崎鍵",
    "jp": "（ダメだな、この状況を打破する[n]　適当な話題が見つからない……）",
-   "en": ""
+   "en": "(No good. I can't find a topic[n]that'll break through this mess...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0745",
    "speaker": "杉崎鍵",
    "jp": "（…………）",
-   "en": ""
+   "en": "(......)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0748",
    "speaker": "杉崎鍵",
    "jp": "（ここは冒頭の道徳の話に[n]　戻してから、自分好みの話題に[n]　持って行くとしよう）",
-   "en": ""
+   "en": "(I'll steer us back to the morals[n]talk from the start, then work it[n]around to a topic I like.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0753",
    "speaker": "杉崎鍵",
    "jp": "（もう少しみんなの様子を探るか……）",
-   "en": ""
+   "en": "(Let's feel everyone out a bit more...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0758",
    "speaker": "杉崎鍵",
    "jp": "（…………）",
-   "en": ""
+   "en": "(......)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0761",
    "speaker": "杉崎鍵",
    "jp": "（こうしていても始まらない）",
-   "en": ""
+   "en": "(Sitting around won't get me anywhere.)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0503_00:0764",
    "speaker": "杉崎鍵",
    "jp": "（ここは冒頭の道徳の話に[n]　戻してから、自分好みの話題に[n]　持って行くとしよう）",
-   "en": ""
+   "en": "(I'll steer us back to the morals[n]talk from the start, then work it[n]around to a topic I like.)",
+   "status": "done"
   }
  ]
 }

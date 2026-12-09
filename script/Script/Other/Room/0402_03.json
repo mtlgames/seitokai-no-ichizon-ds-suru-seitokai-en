@@ -5,79 +5,92 @@
    "id": "Other/Room/0402_03:0015",
    "speaker": "杉崎鍵",
    "jp": "（とは言うものの……）",
-   "en": ""
+   "en": "(That said...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0031",
    "speaker": "桜野くりむ",
    "jp": "あ、おかえり。[n]先生なんだって？",
-   "en": ""
+   "en": "Oh, welcome back.[n]What did Sensei want?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0035",
    "speaker": "杉崎鍵",
    "jp": "いえ、大した用事じゃないです。[n]ちょっと個人的な話で。",
-   "en": ""
+   "en": "Nothing important.[n]Just something personal.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0038",
    "speaker": "桜野くりむ",
    "jp": "そう。",
-   "en": ""
+   "en": "Okay.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0043",
    "speaker": "紅葉知弦",
    "jp": "……とりあえず座れば？",
-   "en": ""
+   "en": "...Why don't you sit down for now?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0047",
    "speaker": "杉崎鍵",
    "jp": "あ、そ、そうですね……。",
-   "en": ""
+   "en": "Ah, r-right...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0052",
    "speaker": "椎名深夏",
    "jp": "……どうした鍵？[n]なんかボンヤリしてねーか？",
-   "en": ""
+   "en": "...What's up, Ken?[n]Aren't you kinda spaced out?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0056",
    "speaker": "杉崎鍵",
    "jp": "そ、そうか？",
-   "en": ""
+   "en": "A-Am I?",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0061",
    "speaker": "椎名真冬",
    "jp": "明らかに挙動不審です。[n]いつものことと言えば[n]それまでですけど。",
-   "en": ""
+   "en": "You're clearly acting suspicious.[n]Though that's nothing new,[n]Mafuyu supposes.",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0065",
    "speaker": "杉崎鍵",
    "jp": "相変わらず辛らつだねぇ、[n]ハハ……。",
-   "en": ""
+   "en": "Harsh as ever, huh,[n]haha...",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0071",
    "speaker": "杉崎鍵",
    "jp": "（……こ、こんな環境で[n]　集中して妄想できるか？）",
-   "en": ""
+   "en": "(...C-Can I really focus on[n]daydreaming in a place like this?)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0074",
    "speaker": "杉崎鍵",
    "jp": "（……いーや、ここでやるのが[n]　俺・杉崎鍵！[n]　やるぞ、集中だ……）",
-   "en": ""
+   "en": "(...No-o-o, doing it right here is[n]what makes me Ken Sugisaki![n]Here goes. Focus...)",
+   "status": "done"
   },
   {
    "id": "Other/Room/0402_03:0077",
    "speaker": "杉崎鍵",
    "jp": "（目標、会長の整体！[n]　来い来い来い来い……）",
-   "en": ""
+   "en": "(Target: the President at the[n]chiropractor! Come on, come on,[n]come on, come on...)",
+   "status": "done"
   }
  ]
 }
