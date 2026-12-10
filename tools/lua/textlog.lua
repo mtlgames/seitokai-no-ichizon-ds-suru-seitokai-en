@@ -27,15 +27,28 @@ end
 
 -- TL_MSG_AT / TL_MSG_LEN (globals): frame the current message started and its byte length; tools/debug/warp.lua
 -- MASH_TEXT waits for it to type out before pressing A
-local last_ptr
+local last_ptr, last_key
 L.on_exec(0x0207DAB0, function()
   local o = memory.getregister("arm9.r0")
   if memory.readdword(o + 0x18) ~= 0 then log(memory.readdword(o + 0x20)) end
   local p = memory.readdword(o + 0x24)
   log(p)
   if p ~= last_ptr then
-    last_ptr = p
+    last_ptr, last_key = p, key(p)
     TL_MSG_AT, TL_MSG_LEN = L.frame, memory.readbyte(o + 0x28)
+  end
+end)
+
+-- "ROT <key>": the current message is laid out in rotated (hold-the-DS-sideways) mode. Layout step 0x02072820
+-- (tools/vwf.py hook site): sl = Msg object, +0x6A4 != 0 when rotated (docs/re/fonts.md). Sideways lines run down
+-- the bottom screen and need their own width budget (group "sideways_msg" in docs/boxes.tsv)
+local rot_seen = {}
+L.on_exec(0x02072820, function()
+  if not last_key or rot_seen[last_key] then return end
+  local m = memory.getregister("arm9.r10")
+  if m >= 0x02000000 and m < 0x02400000 and memory.readdword(m + 0x6A4) ~= 0 then
+    rot_seen[last_key] = true
+    L.log(string.format("ROT %X", last_key))
   end
 end)
 

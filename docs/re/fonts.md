@@ -64,3 +64,27 @@ Result: proportional English with correct punctuation; "The quick brown fox, jum
 fits one line. Limits: per-line buffer 0x38 bytes (keep lines <= 54 bytes, **guess** for the terminator), the
 pixel width of the box (measured in the width gate, `docs/boxes.tsv`). Names, choices and other whole strings are
 drawn by DrawText in one call, so they are proportional without the hook.
+
+## Rotated (hold-the-DS-sideways) text: BROKEN in English (found 2026-12-10, phase 8 VQA)
+
+Which strings: every Trial pack's unit **#700** (23 packs) and PackScript19 **#995** draw rotated (`Msg+0x6A4 != 0`,
+Font1010ROT90). Found at runtime: `tools/lua/textlog.lua` now logs `ROT <key>` when the current message lays out in
+rotated mode (hook at the layout step 0x02072820, sl = Msg). Checked on room_0404_01, room_0501_00, theme_008_000
+(`work/qa/rot_test/`): every ROT line is a #700 line (plus 19#995), every #700 line shown is ROT. #995 in the other
+packs was not reached; check the full re-tour's ROT keys against this rule.
+Lines run down the bottom screen, ~184 px from the line start to the screen edge; JP lines there are <= 18 cells
+(180 px). Zoom `work/qa/tour_check/room_0404_01/t008075.png` (rotate 90): English draws on a near-fixed ~8 px
+pitch ("More importantly, Key-k" = 23 chars to the edge; narrow letters don't pack), most word spaces vanish, and
+M/W/m/w are clipped ("Hore", "sone", "Hould"). So the VWF hook's rotated path (`namew_rot` is only the plate) and
+the ROT90 font's ASCII CWDH after `font.tighten` (it tightens the rotated font with the same (0, w, w+1) rule;
+for a 90-degree glyph the CWDH width is probably the wrong axis) don't match how the rotated typewriter draws.
+Next: torture line in a #700 unit (`build.py --qa "Trial/PackScript05#700:0000=MMMM iiii WWWW ...."`, warp
+room_0404_01), dump the ROT90 ASCII glyphs + CWDH before/after tighten, and trace the rotated draw (0x02072A8C,
+y = y0 + column) with `tools/lua/drawlog.lua`. Until fixed, the 23 #700 units (+19#995) are unreadable.
+Font1010ROT90 ASCII (original, 9x9 cells): CWDH is (left, 9 or 7, **5**) for every glyph, e.g. M (1,9,5), i (2,9,5),
+o (1,7,5), space (5,0,5); the ink runs along the **rows** (M = rows 0-3, o = rows 0-3), i.e. the advance axis is the
+bitmap's vertical, and CWDH width is the 9 px cross axis. So the original rotated ASCII is a fixed 5 px pitch, and
+`font.tighten` (advance = CWDH width + 1 = 10) is wrong for this font. Fix direction: for ROT90, advance = ink
+rows + 1 (space 3), and the VWF hook's rotated path needs a rotated advance table (it uses the 1212 table now).
+The screen shows bigger letters at ~8 px than these 4-row glyphs, so confirm which font the rotated typewriter
+really draws with (drawlog) before changing anything.
