@@ -39,7 +39,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `GFX_ONLY=a,b` env limits build/tests to reviewed groups). Done and committed: menu, options, week_card, sideways,
   event_sub, status, locations, emblems, nicknames (`docs/gfx_groups.md`). Killed mid-way (no output): backup,trial
   and talk_ui,harem. Still todo: those + title, book_gallery,stamps, credits, signs.
-  **Next:** (0) resume the tour (`--resume`, -j 3, nothing else heavy alongside), then the graphics runner for the
+  **Session 2026-12-10 (d):** resumed the tour (`-j 3 --resume`, nothing else running, 3.6 GB free at start);
+  Claude Code killed it again for low system memory at **155/193** (last done week_020; log
+  `work/qa/tour_resume.log`). Nothing else changed. The machine has too little free RAM even at -j 3: free memory
+  (close other apps/sessions) or resume at `-j 2`.
+  **Next:** (0) resume the tour (`--resume`, -j 2, nothing else heavy alongside), then the graphics runner for the
   remaining groups: `tools/gfx_run.py backup,trial talk_ui,harem title book_gallery,stamps credits signs -j 2`;
   (1) when the tour is complete: `qa_gate.py init work/qa/tour/manifest.tsv work/qa/tour --glob
   "*sheet*.png" --build build/seitokai_en.nds`, then `tools/vqa_run.py work/qa/tour/manifest.tsv
