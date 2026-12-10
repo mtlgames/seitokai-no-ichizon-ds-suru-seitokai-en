@@ -2,9 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; session j: stress gate + epithet list
-  done; left: textcover (coverage chain running), the seal stamps).
-  **Session 2026-12-10 (j), read first.** Build unchanged: `build/seitokai_en.nds` **e8a41d13**.
+- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; session k: stamps done; left: textcover
+  only, coverage chain running).
+  **Session 2026-12-10 (k), read first.** Build unchanged: `build/seitokai_en.nds` **e8a41d13**.
+  - **Stamps done** (docs/gfx_groups.md stamps row): the EyeCatch stamp is the stamp wipe into a room, seen English
+    under an unfaded black (`tools/lua/unfade.lua`, `work/qa/stamp_unfade/zoom.png`); the CharaFace*_05 seal is a
+    texture part the game never draws (real clear via `tools/lua/trialclear.lua`, `work/qa/trialclear/clr.png`;
+    built texture English: `tools/seal_proof.py` -> `work/qa/seal_faces.png`). Every gfx group is now seen or proven
+    undrawn. New probe `tools/lua/taps.lua` (touches at fixed frames).
+  - **Coverage chain** (`tools/cover.py -j 3`, Orca keep-open terminal "cover (phase 8)") was restarted 18:47 and at
+    19:40 was in the trial pass (9 of 23 packs; pick1..3, if1, if0 follow, roughly 1-1.5 h each). The session-j
+    steps below still apply once `work/qa/cover/chain.done` exists.
+  **Session 2026-12-10 (j).** Build unchanged: `build/seitokai_en.nds` **e8a41d13**.
   - **Stress gate passes:** `qa_gate check work/qa/stress/manifest.tsv work/qa/stress/verdicts` = 14/14 ok. Sheets:
     `s1_menus` (slot 1, 4/1, lv 1: route = the s2 route without the first `8 right;40 -`), `s2_menus` (slot 2,
     12/4, lv 99), `epi_full/sheet.png` (all 20 epithets unlocked + an open card, zoom 2). The 4 VQA issues were
