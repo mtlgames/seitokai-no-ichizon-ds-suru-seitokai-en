@@ -9,6 +9,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   "cover chain 2 (phase 8)": `cover.py --passes dbg,trial2,pick1,pick2,pick3,if1,if0 -j 3 > chain2.log`, then
   `trialcover.py --resheet > resheet.log`, then it writes `work/qa/cover/chain.done`. The 26 pick1 chara dirs run
   without taps had their `_done.txt` removed (7 tapped ones kept). After the first `dbg` textcover: 15665/19187.
+  At 21:00 chain 2 was alive in dbg 21/158; `chara_19_01_3_000 FAIL never landed` (warp miss under --debugger:
+  re-run that one scene after the chain). This worker's background wait for chain.done was reaped for low memory,
+  so it handed back with the chain still running: check `tasklist | grep -i desmume` and `chain2.log` first.
   Next once chain.done exists: resheet trial2 (`--resheet --out work/qa/cover/trial2`), textcover, VQA (below).
   **Session 2026-12-10 (m).** Build unchanged (**e8a41d13**). The chain was at pick1 33/116 at 20:10.
   - **Trial sheets were unreviewable:** they cropped tour.py's bottom strip, but the trial's text is a band across
