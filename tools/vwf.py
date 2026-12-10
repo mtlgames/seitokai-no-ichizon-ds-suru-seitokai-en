@@ -53,6 +53,9 @@ PATCHES = [
     # (0x0203462C) draws at centre - len*12/4; store 2 * the pixel width instead (inkbox 18/45 -> centred)
     (0x0203433C, "bl #0x2014edc", 12),
     (0x02034630, "mov r0, #0xc", "mov r0, #1"),
+    # book list entries (碧陽美少女ファイル, 5 green bars): x = 0xB6 - strlen*12/4 (strlen 0x02011274; r1-r3, ip free)
+    (0x0209ACD8, "bl #0x2011274", 12),
+    (0x0209ACDC, "mov r1, #0xc", "mov r1, #1"),
 ]
 
 # Entry table: HOOK_AT+0 the layout hook, +4 / +8 the name-plate width hooks, +12 the slot-card width hook

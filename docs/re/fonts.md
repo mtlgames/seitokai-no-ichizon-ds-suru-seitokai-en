@@ -65,6 +65,15 @@ fits one line. Limits: per-line buffer 0x38 bytes (keep lines <= 54 bytes, **gue
 pixel width of the box (measured in the width gate, `docs/boxes.tsv`). Names, choices and other whole strings are
 drawn by DrawText in one call, so they are proportional without the hook.
 
+**Centring by byte count (fixed 2026-12-10, phase 8, `tools/vwf.py` PATCHES).** The game centres some strings itself
+at `centre - strlen * 12 / 4` (6 px a byte, right for full-width SJIS), which puts proportional English left of
+centre. Each site now calls the `slotw` hook (2 * pixel width) in place of strlen, with the multiplier 1: name plate
+(0x0207CE64/44), save-slot card epithet + new-game label (0x02091EF8, 0x02092040), unlock notices (CSecretOpenWindow
+text setter 0x0203433C stores the length at +0x6C, read at 0x0203462C), book list entries (0x0209ACD8: x = 0xB6 -
+len*3; found by walking callers up from NNS DrawChar with `tools/lua/callers.lua`). Sweep of arm9 + overlay 0 for
+strlen (0x02014EDC, 0x02011274) followed by `* 12`: the only other site is the load-screen ticker's scroll length
+(0x02091148, harmless). NNS's own centring (DrawTextRect flag 0x400) measures with CWDH, so it is right as is.
+
 ## Rotated (hold-the-DS-sideways) text: FIXED 2026-12-10 (session g)
 
 Cause: `font.tighten` gave Font1010ROT90 the upright rule (advance = CWDH width + 1), but this font stores glyphs
