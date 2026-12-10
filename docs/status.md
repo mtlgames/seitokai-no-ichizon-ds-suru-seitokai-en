@@ -25,6 +25,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
       waived in `docs/text_unshown.tsv`). `reach.py --gaps work/qa/cover/gaps.txt` counts gaps by gate; after the
       trial pass: Eye 1274, Choice 1220, Jump-only 394, entry 300 (JIT), If 235+69 trial, Switch 134+179 trial,
       fall 167, RandJump 73 trial.
+  - **VQA of the trial sheets started then stopped**: `work/qa/cover/manifest.tsv` holds the 388 trial sheets (init
+    with `--glob "trial/*/sheet*.png"`); `vqa_run.py ... -j 3` was killed by Claude Code at 19:48 for low system
+    memory (3 emulators + reviewers), a few verdicts written. Re-run it (it resumes from the verdicts) when memory
+    allows, ideally after the chain ends; re-init with the full glob below after the gap passes.
   - **Then:** textcover again; for what is left use `reach.py --gaps` by gate, add runs or waive only proven
     unreachable lines; VQA the new cover sheets (`qa_gate init work/qa/cover/manifest.tsv work/qa/cover --glob
     "*/*/sheet*.png" --build build/seitokai_en.nds`, `tools/vqa_run.py work/qa/cover/manifest.tsv
