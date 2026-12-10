@@ -65,7 +65,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Graphics: backup, trial, talk_ui, harem done (D15-reviewed, seen in game except trial's game over), build
   fcfa2620. Then title, credits, book_gallery, stamps done by agents, D15-reviewed and committed (build 34412a78,
   223 images; book_gallery **partial**: book tabs フェイス/ボイス/サウンド/シーン + 脳内描写！ still JP, see
-  `docs/gfx_groups.md`). **signs**: its agent was still running at hand-off (`work/gfx_run2.log`; if
+  `docs/gfx_groups.md`). **signs**: its agent was killed by Claude Code for low memory after hand-off (output may be incomplete;
+  re-run `tools/gfx_run.py signs` in the foreground or start fresh; `work/gfx_run2.log`; if
   `gfx/signs.tsv` + `tools/gfx_signs.py` exist, they are NOT reviewed: read per D15, `gfx.py check --group signs`,
   build, see in game, commit). Commit with `GFX_ONLY=<reviewed groups>` while any unreviewed gfx/*.tsv exists (the
   pre-commit gfx test reads every one).
