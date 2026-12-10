@@ -4,7 +4,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; left: textcover only, coverage chain
   running).
-  **Session 2026-12-10 (n), read first.** At 20:30 the first chain was stopped in pick1 (it would have run
+  **Session 2026-12-11 (o), read first.** Chain 2 ended 05:56: textcover 18158/19187, 1026 failing. Two tool bugs
+  found and fixed (aa96c40): (1) **textlog.lua never logged a Choice option**: it hashed the option *objects*
+  (Choice +0x1C) instead of the option texts (+0x20); 639 of the 1026 gaps were options (only 3 of 642 ever
+  "seen"). (2) **warp.lua never landed** room_0502_00 / chara_19_01_3_000 under --debugger: AdvTalk cleared G+0x5150
+  while the proc id still read the old proc, warp re-applied the scene and set it again. Every log written before
+  aa96c40 lacks Choice options, so chain 3 re-runs the gap scenes into new dirs, in Orca keep-open terminal "cover
+  chain 3 (phase 8)": `cover.py --passes dbg-c,pick1-c,pick2-c,pick3-c,if1-c,if0-c -j 3 > chain3.log`, then writes
+  `work/qa/cover/chain3.done` (started 06:50, ~6 h). Gaps left by gate before it (`reach.gates()`): Jump 295, entry
+  195 (mostly Choice options), Choice 166, If 135, Eye 100, fall 93, Switch 14, trial_01 RandJump 16 + #999 1
+  (trial_01's queue did not finish: run a trial3 pass). **Next once chain3.done exists:** textcover; trial3; look at
+  what is left by gate; resheet trial2 (`trialcover.py --resheet --out work/qa/cover/trial2`); VQA of the cover
+  sheets (`-j 2`, memory).
+  **Session 2026-12-10 (n).** At 20:30 the first chain was stopped in pick1 (it would have run
   pick2..if0 before dbg, then again after) and the follow-up chain started at once in Orca keep-open terminal
   "cover chain 2 (phase 8)": `cover.py --passes dbg,trial2,pick1,pick2,pick3,if1,if0 -j 3 > chain2.log`, then
   `trialcover.py --resheet > resheet.log`, then it writes `work/qa/cover/chain.done`. The 26 pick1 chara dirs run
