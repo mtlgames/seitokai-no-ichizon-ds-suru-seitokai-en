@@ -2,9 +2,43 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10, review fixes 0642f97; session h: all
-  graphics groups done, 3 centring bugs fixed, stress save; **a full re-tour is RUNNING**, see session h below).
-  **Session 2026-12-10 (h), read first:**
+- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; session i: the re-tour gate passes,
+  left: textcover, the seal stamps, the stress sheets in the gate, the epithet list).
+  **Session 2026-12-10 (i), read first.** Build now `build/seitokai_en.nds` **e8a41d13** (smoke ok, check.py green).
+  - **Tour gate passes:** full re-tour on f4e11cd3 finished (193/193, 11853/15786 strings shown). `qa_gate check
+    work/qa/tour/manifest.tsv work/qa/verdicts` exits 0: 617 sheets ok (vqa_run + 3 controller verdicts in
+    `work/qa/verdicts/controller_p8_session_i.tsv`: credits ghosting = scroll frames, same on JP `work/qa/staff_jp`;
+    chara_99 stub), waived for e8a41d13 (the changed scenes were re-toured; the rest differ by j/plates only).
+    Manifest rows whose sheet no longer exists were pruned (`old manifest` copy had 26).
+    ROT check: all ROT keys are #700 / PackScript19#995 lines plus PackScript03#995 and PackScript22#995 (also
+    rotated, drawn by the same fixed path; their sheets passed).
+  - **Fixed from the VQA:** new graphics group **harem_event** (Event_00_240..311: the Harem Vision screen as story
+    pictures in Chara/27 and Chara/30 was Japanese; `tools/gfx_harem_event.py` pastes group harem's English art);
+    lowercase j narrowed (`tools/font.py`, "re ject"); pair plates "A & B" -> "A, B" (glossary pattern); rewraps
+    Chara/16:0266, Room/1003_02:0224, 1004_99:0029, dash Theme/004/000:0194, "...is that" Room/1003_02:0428. Story
+    re-checks `fix_run` tags p8v, p8v2: all fixed, story gate 42/42.
+  - **Seen in game (docs/gfx_groups.md):** every credits page (`work/qa/staff_full`), GAME OVER / RETRY / TITLE
+    (`work/qa/go_try4/gameover_zoom.png`; route: warp trial_00, then AFTER = "600 -" + 150 x ("6 t{100+(i%5)*15},
+    {50+(i%3)*15}", "50 -", "6 a", "30 -") = skirt touches; game over by ~f8400), all five request banners + "Hold the
+    DS vertically!" (`work/qa/event_sub_seen.png`; ChangeSubBg 0x2730+n before each trial).
+  - **Still open for phase 8:**
+    1. **stamps** not seen: EyeCatch/stamp did not appear at room_0502_04's SetEyeCatch (shots every 4 frames,
+       `work/qa/eyecatch*`); the CharaFace*_05 seal is a separate region of the face texture drawn on a trial clear
+       (forcing SetTrialFace 5 at 0x02080040 only changes the expression). Trial 00 = chiropractic: varied short taps,
+       no repeats, no skirt; #999 = clear, #998 = fail at time-up (`work/qa/clear1/2` got close, no clear). Try
+       mapping which touch points give #6/#12/#18 (good) and repeat that cycle, or find the trial's score in RAM.
+    2. **Stress sheets** shot on the test build (same sources): `work/qa/stress/s2_menus` (slot 2, 12/4, lv 99: load
+       prompt, menu, save cards, Harem Vision, Epithets, Options). Make sheets into a manifest (`qa_gate init
+       work/qa/stress/manifest.tsv work/qa/stress --glob "sheet*.png"`), vqa_run, add slot 1 (lv 1). Route: SCENE
+       load + AFTER "60 -;8 right;40 -;8 a;90 -;8 left;40 -;8 a;1000 -;8 x;150 -" then down/a per menu item.
+    3. **Epithet list** shows only "John Doe" (index 0 of the table at 0x020BE808); unlock flags are NOT at slot
+       P+0x142.. or P+0x147.. (set to 1: still ????), nor in G+0x480C; no read of 0x020BE808 seen with readrange
+       during the list (the list may draw from overlay 0 or a copy). Needed for the "full lists" stress case and to
+       see the arm9 epithet names on screen.
+    4. **textcover** (`textcover.py work/qa/tour build/strings.tsv --waive docs/text_unshown.tsv`): waiver file still
+       missing; choice branches via `tour.py --pick N --out work/qa/tour_pickN`. Note build/strings.tsv is now
+       e8a41d13's; logs of the 182 scenes not re-toured carry f4e1c keys (only ~6 strings differ).
+  **Session 2026-12-10 (h):**
   - book_gallery **done** (d256c45): `gfx.decode` zero-pads a partial last row, so Book_Interface (tab cells,
     "Imagine!") and the Doodles thumbnail are in `gfx/book_gallery.tsv`; every tab seen English on warp book_voice.
     Every row of `docs/gfx_groups.md` is now done (or keep).
