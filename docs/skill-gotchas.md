@@ -2,6 +2,9 @@
 
 One line per gotcha: the skill reference it belongs in, then the fact.
 
+- references/platform-nds.md: an NFTR made for sideways text (here Font1010ROT90) stores each glyph turned: the ink runs down the bitmap rows (the reading axis) and CWDH left/width are the cross axis, so "advance = width + 1" tightening gives an 8-10 px pitch; use advance = ink rows + 1. Its 4 px ASCII M/W/m/w read as H/n: redraw them 5 px.
+- references/emulator-qa.md: chunked `timeout 580` runs of a resumable agent runner can kill an agent mid-answer and record "no verdict" as an issue: delete that verdict and its output and re-run, rather than reading it as a finding.
+
 - references/emulator-qa.md (DeSmuME): on qa-3, `L.on_read` read hooks miss nearly all CPU reads under the JIT (only 2 PCs logged for a whole script parse); with `--debugger` they fire. An `L.on_exec` on a function's first instruction (0x02049D3C, a stream Read) never fired even with `--debugger`, while a hook on an instruction inside the same function (0x02049D54) fired every call: hook after the prologue and read the caller's lr from the stack.
 - references/emulator-qa.md (watch.lua): logging one line per PC hid that the reads came from MI_CpuCopy8 (memcpy); a per-PC lo/hi/count probe (this repo's `tools/lua/readrange.lua`) showed the whole-file copy at once. Worth shipping as a probe.
 - SKILL.md Step 0 (Claude Code): adding the `hooks` block to `.claude/settings.json` mid-session took effect without a restart here; and `$HOME/...` in the hook command fails open on machines without the plugin, so point it at an in-repo copy (`$CLAUDE_PROJECT_DIR/.claude/hooks/guard_bash.py`).
