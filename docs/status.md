@@ -11,7 +11,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     built texture English: `tools/seal_proof.py` -> `work/qa/seal_faces.png`). Every gfx group is now seen or proven
     undrawn. New probe `tools/lua/taps.lua` (touches at fixed frames).
   - **Coverage chain** (`tools/cover.py -j 3`, Orca keep-open terminal "cover (phase 8)") was restarted 18:47 and at
-    19:40 was in the trial pass (9 of 23 packs; pick1..3, if1, if0 follow, roughly 1-1.5 h each). The session-j
+    19:10 was in the trial pass (9 of 23 packs; pick1..3, if1, if0 follow, roughly 1-1.5 h each). The session-j
     steps below still apply once `work/qa/cover/chain.done` exists.
   **Session 2026-12-10 (j).** Build unchanged: `build/seitokai_en.nds` **e8a41d13**.
   - **Stress gate passes:** `qa_gate check work/qa/stress/manifest.tsv work/qa/stress/verdicts` = 14/14 ok. Sheets:
