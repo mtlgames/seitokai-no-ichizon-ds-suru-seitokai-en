@@ -65,7 +65,19 @@ fits one line. Limits: per-line buffer 0x38 bytes (keep lines <= 54 bytes, **gue
 pixel width of the box (measured in the width gate, `docs/boxes.tsv`). Names, choices and other whole strings are
 drawn by DrawText in one call, so they are proportional without the hook.
 
-## Rotated (hold-the-DS-sideways) text: BROKEN in English (found 2026-12-10, phase 8 VQA)
+## Rotated (hold-the-DS-sideways) text: FIXED 2026-12-10 (session g)
+
+Cause: `font.tighten` gave Font1010ROT90 the upright rule (advance = CWDH width + 1), but this font stores glyphs
+turned (ink down the rows = the reading axis, CWDH width = the 9 px cross axis), so English drew at 8-10 px a letter.
+The VWF hook already uses the rotated font's own advance table and the rotated typewriter honours it; NNS draws
+both bytes of a unit along the reading axis. Fix (`tools/font.py`): rotated advance = ink rows + 1 (space 3), left
+and width kept; M/W/m/w redrawn 5 px wide (`WIDE_ROT`, `turn()` checked against 6 original glyphs), since the 4 px
+originals read as H/n. Seen in game: torture line in PackScript05#700:0000 on room_0404_01
+(`work/rot/tour2/room_0404_01/t0079*.png`, rotate 90): proportional, spaces kept, M/W/m/w distinct. Test:
+`tests/test_insert.py::test_rotated_font_advances_along_rows`. Lint measures these lines with Font1212, which is wider
+than ROT90 for every letter, so lint is conservative there. Box: ~184 px from line start to the box edge.
+
+### Findings before the fix
 
 Which strings: every Trial pack's unit **#700** (23 packs) and PackScript19 **#995** draw rotated (`Msg+0x6A4 != 0`,
 Font1010ROT90). Found at runtime: `tools/lua/textlog.lua` now logs `ROT <key>` when the current message lays out in

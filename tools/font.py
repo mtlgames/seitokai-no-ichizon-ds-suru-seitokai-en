@@ -18,8 +18,33 @@ PAD = 0x60  # "`": blank, zero advance. The encoder pads odd single-byte runs wi
 
 HYPHEN = 0x2D
 
+# Font1010ROT90's ASCII is 4 px wide upright, so M/W/m/w drew as H/H/n/u ("Hore", "sone"). These 5 px upright
+# shapes (9 rows, baseline row 8, lowercase from row 2 like its "o") replace them, turned into the font's layout.
+WIDE_ROT = {
+    "M": ["#...#", "##.##", "#.#.#", "#.#.#", "#...#", "#...#", "#...#", "#...#", "#...#"],
+    "W": ["#...#", "#...#", "#...#", "#...#", "#...#", "#.#.#", "#.#.#", "##.##", "#...#"],
+    "m": [".....", ".....", "####.", "#.#.#", "#.#.#", "#.#.#", "#.#.#", "#.#.#", "#.#.#"],
+    "w": [".....", ".....", "#...#", "#...#", "#...#", "#.#.#", "#.#.#", "#.#.#", ".#.#."],
+}
+
+
+def turn(upright, cell_w, cell_h):
+    """upright rows (top first) -> Font1010ROT90 bitmap: rot[r][c] = upright[8 - c][r] (checked against its M)"""
+    rot = [[0] * cell_w for _ in range(cell_h)]
+    for y, row in enumerate(upright):
+        for x, ch in enumerate(row):
+            if ch == "#":
+                rot[x][len(upright) - 1 - y] = 1
+    return rot
+
 
 def tighten(f: NFTR, rotated: bool = False):
+    if rotated:
+        for ch, up in WIDE_ROT.items():
+            g = f.cmap[ord(ch)]
+            old = f.bitmap(g)
+            ink = max(max(r) for r in old)
+            f.set_bitmap(g, [[ink * v for v in r] for r in turn(up, f.cell_w, f.cell_h)])
     for code in range(0x20, 0x7F):
         g = f.cmap[code]
         left, gw, adv = f.width(g)
@@ -28,6 +53,11 @@ def tighten(f: NFTR, rotated: bool = False):
             f.set_bitmap(g, [[0] * f.cell_w for _ in range(f.cell_h)])
         elif code == 0x20:
             f.set_width(g, 0, 0, SPACE)
+        elif rotated:
+            # Font1010ROT90 stores each glyph turned: the ink runs down the bitmap rows (the reading/advance axis,
+            # packed from row 0) and CWDH left/width are the 9 px cross axis. Keep those; advance = ink rows + 1.
+            rows = [i for i, r in enumerate(f.bitmap(g)) if any(r)]
+            f.set_width(g, left, gw, (rows[-1] + 2) if rows else adv)
         elif code == HYPHEN and not rotated:
             # with 1 px each side "I-I" (stammers) drew as #.##.# and read "H": one more blank column before the bar
             f.set_bitmap(g, [[0] + list(r[:-1]) for r in f.bitmap(g)])

@@ -73,6 +73,22 @@ def test_vwf_patch():
         vwf.apply(rom)   # a second patch finds the patched words and refuses
 
 
+def test_rotated_font_advances_along_rows():
+    """Font1010ROT90 (the sideways #700 units): advance = ink rows + 1, not the cross-axis CWDH width + 1 (that drew
+    English on a ~8-10 px pitch); M/W/m/w are the 5 px wide shapes; the VWF rotated table follows the font."""
+    import font
+    import vwf
+    rom = extract.load_rom()
+    orig = NFTR(rom.getFileByName(vwf.FONT_ROT))
+    font.apply(rom)
+    f = NFTR(rom.getFileByName(vwf.FONT_ROT))
+    w = {c: f.width(f.cmap[ord(c)]) for c in "oiMm "}
+    assert w["o"] == (1, 7, 5) and w["i"][2] == 2 and w["M"][2] == 6 and w["m"][2] == 6 and w[" "][2] == font.SPACE
+    up = [orig.bitmap(orig.cmap[ord("o")])[r] for r in range(9)]
+    assert f.bitmap(f.cmap[ord("o")]) == up   # untouched glyphs keep their bitmaps
+    assert vwf.width_table(f, vwf.CELL_ROT)[ord("m")] == 6
+
+
 def test_qa_unknown_id_fails(docs):
     with pytest.raises(ValueError, match="not found"):
         insert.apply(extract.load_rom(), insert.en_text, qa={"nope:0000": "x"}, docs=docs)
