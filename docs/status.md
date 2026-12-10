@@ -63,9 +63,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   with the snippet idea in this session (work/text.tsv, `\n` = break, lint.line_px of prev+" "+last <= px), list in
   `work/one_word.tsv`; rewrap pass via translator agents (Edit tool only), lint after.
   Graphics: backup, trial, talk_ui, harem done (D15-reviewed, seen in game except trial's game over), build
-  fcfa2620; agents for title, book_gallery+stamps, credits, signs started (`work/gfx_run2.log`): read each new
-  `tools/gfx_<group>.py` per D15 before building/committing; commit with `GFX_ONLY=<reviewed groups>` while any
-  agent is still writing (the pre-commit gfx test reads every gfx/*.tsv).
+  fcfa2620. Then title, credits, book_gallery, stamps done by agents, D15-reviewed and committed (build 34412a78,
+  223 images; book_gallery **partial**: book tabs フェイス/ボイス/サウンド/シーン + 脳内描写！ still JP, see
+  `docs/gfx_groups.md`). **signs**: its agent was still running at hand-off (`work/gfx_run2.log`; if
+  `gfx/signs.tsv` + `tools/gfx_signs.py` exist, they are NOT reviewed: read per D15, `gfx.py check --group signs`,
+  build, see in game, commit). Commit with `GFX_ONLY=<reviewed groups>` while any unreviewed gfx/*.tsv exists (the
+  pre-commit gfx test reads every one).
   `warp_all.py` needs `--rom build/seitokai_en.nds`: its default is the JP ROM.
   **Next:** (0) finish/review the last graphics groups; (1) fix (A) rotated text, (B), (C); (2) rebuild, full re-tour
   on the final build in foreground chunks (`timeout 580 python -X utf8 tools/tour.py -j 2 --resume`; the build
