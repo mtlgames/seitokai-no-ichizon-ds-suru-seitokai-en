@@ -16,7 +16,10 @@ SPACE = 3   # advance of the ASCII space
 PAD = 0x60  # "`": blank, zero advance. The encoder pads odd single-byte runs with it (text is read in 2-byte units)
 
 
-def tighten(f: NFTR):
+HYPHEN = 0x2D
+
+
+def tighten(f: NFTR, rotated: bool = False):
     for code in range(0x20, 0x7F):
         g = f.cmap[code]
         left, gw, adv = f.width(g)
@@ -25,6 +28,10 @@ def tighten(f: NFTR):
             f.set_bitmap(g, [[0] * f.cell_w for _ in range(f.cell_h)])
         elif code == 0x20:
             f.set_width(g, 0, 0, SPACE)
+        elif code == HYPHEN and not rotated:
+            # with 1 px each side "I-I" (stammers) drew as #.##.# and read "H": one more blank column before the bar
+            f.set_bitmap(g, [[0] + list(r[:-1]) for r in f.bitmap(g)])
+            f.set_width(g, 0, gw + 1, gw + 2)
         else:
             f.set_width(g, 0, gw, gw + 1)
 
@@ -32,7 +39,7 @@ def tighten(f: NFTR):
 def apply(rom, log=None):
     for path in FONTS:
         f = NFTR(rom.getFileByName(path))
-        tighten(f)
+        tighten(f, rotated="ROT90" in path)
         rom.setFileByName(path, f.save())
     if log:
         log(f"font: tightened ASCII in {len(FONTS)} fonts")
