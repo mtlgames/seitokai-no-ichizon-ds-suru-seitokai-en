@@ -15,7 +15,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   195 (mostly Choice options), Choice 166, If 135, Eye 100, fall 93, Switch 14, trial_01 RandJump 16 + #999 1
   (trial_01's queue did not finish: run a trial3 pass). **Next once chain3.done exists:** textcover; trial3; look at
   what is left by gate; resheet trial2 (`trialcover.py --resheet --out work/qa/cover/trial2`); VQA of the cover
-  sheets (`-j 2`, memory).
+  sheets (`-j 2`, memory). At 07:09 chain 3 was alive in dbg-c 24/102; this worker's wait for chain3.done was
+  reaped for low memory, so it handed back: check `tasklist | grep -i desmume` and `chain3.log` first.
   **Session 2026-12-10 (n).** At 20:30 the first chain was stopped in pick1 (it would have run
   pick2..if0 before dbg, then again after) and the follow-up chain started at once in Orca keep-open terminal
   "cover chain 2 (phase 8)": `cover.py --passes dbg,trial2,pick1,pick2,pick3,if1,if0 -j 3 > chain2.log`, then
