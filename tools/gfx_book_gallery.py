@@ -31,8 +31,7 @@ JOBS[path] ("|" in a label forces a line break where the drawing allows one).
 Label classes: PLATE (Nunito 900, 12 px: the two screen titles), TAB (Nunito 900, 11 px: tabs and the narrow
 vertical title), PIXEL (1-bit Nunito 700, 9 px like group talk_ui, glyphs packed by ink with a 1 px gap, the way a
 bitmap font is spaced), CHALK (Nunito 900, 14 px, thumbnail).
-Book_Interface and the thumbnail need gfx.decode to pad a partial last row (and gfx.preview to take it): until then
-their rows stay out of gfx/book_gallery.tsv; work/gfx_scratch/pending.py renders and checks them offline.
+Book_Interface and the thumbnail are not a whole number of rows: gfx.decode zero-pads the last one, encode drops it.
 `python -X utf8 tools/gfx_book_gallery.py widths` prints each label's ink box (for the centring check).
 """
 import sys

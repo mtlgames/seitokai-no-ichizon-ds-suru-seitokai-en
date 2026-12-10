@@ -81,11 +81,13 @@ def groups():
 # --- RGCN pixels <-> index image ---------------------------------------------------------------------------------
 
 def decode(data):
-    """(index list, width, height, rgcn dict) of an RGCN file; linear and tiled, 4 and 8 bpp."""
+    """(index list, width, height, rgcn dict) of an RGCN file; linear and tiled, 4 and 8 bpp. A pixel stream that
+    is not a whole number of rows (1 px for linear data, 8 for tiled) is zero-padded to one; encode drops the pad."""
     g = nitro_gfx.parse_rgcn(data)
     pix, bits = g["pix"], g["bits"]
     vals = [v for b in pix for v in ((b & 15, b >> 4) if bits == 4 else (b,))]
     w = g["w"] * 8 if g["w"] != 0xFFFF else 256
+    vals += [0] * (-len(vals) % (w * (1 if g["linear"] else 8)))
     h = len(vals) // w
     if g["linear"]:
         return vals, w, h, g
@@ -108,6 +110,7 @@ def encode(data, vals, w, g):
             for k in range(64):
                 tiled[t * 64 + k] = vals[(ty * 8 + k // 8) * w + tx * 8 + k % 8]
         vals = tiled
+    vals = vals[:len(g["pix"]) * (2 if g["bits"] == 4 else 1)]    # the pad decode added
     if g["bits"] == 4:
         raw = bytes(vals[i] | vals[i + 1] << 4 for i in range(0, len(vals), 2))
     else:
