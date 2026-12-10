@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10, review fixes 0642f97).
+- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10, review fixes 0642f97; session g fixed
+  A/B/C below; next: book_gallery leftovers, then the full re-tour and VQA gate).
   **Phase 8 so far (2026-12-10):** `warp_all.py --rom build/seitokai_en.nds --states -j 3` on the English build
   (sha1 6f1036ef): 265/265 scenes land (room_1002_99 timed out under load at -j 3, ok alone:
   `work/qa/warp_all_en_retry/`); proofs and sheets `work/qa/warp_all_en/`, states `work/states/`. The proof sheets
@@ -77,7 +78,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
   screen (`work/qa/c99_jp`): waive its tour/warp sheets with that reason. **(C)** list regenerated on the current
   script: 167 ids (`work/one_word2.tsv`, findings `work/qa/one_word_findings.tsv`); `tools/tl_sync.py --write` first
   (19 script-only rewraps copied into work/tl), then `tools/fix_run.py work/qa/one_word_findings.tsv --tag ow -j 2`
-  (resumable; foreground chunks). Build ca12dbc1 (signs) predates (A) and (C).
+  (resumable; foreground chunks). **Done:** 166 lines rewrapped, wording unchanged (checked), committed 2548a3b;
+  re-checks all fixed except room10_1 (controller verdict `work/qa/story/verdicts/room10_1.ow2.tsv`: 1003_01:0116
+  "My." stands alone as the JP's あら。 does; 1003_02:0120 scream split restored to the JP split, the one KEEP in
+  `tools/one_word.py`). Story gate: 42/42 current, 0 not ok. `tools/one_word.py` exits 0 (run `groups.py` first).
+  Note: chunked `timeout` runs of fix_run cut re-check agents ("re-check gave no verdict"): delete that chapter's
+  `verdicts/<ch>.<tag>.tsv` + `reports/<ch>.<tag>.recheck.md` and re-run.
+  **Build now: `build/seitokai_en.nds` sha1 dd8fffd0, smoke ok** (signs + rotated fix + rewraps). build/strings.tsv
+  may be from a test ROM (tour.py rewrites it): the next tour on build/ rewrites it again.
+  **Next (fresh worker):** (1) book_gallery leftovers (the フェイス/ボイス/サウンド/シーン tabs and 脳内描写！, see
+  `docs/gfx_groups.md`), then rebuild; (2) full re-tour on the final build in foreground chunks (`timeout 580 python
+  -X utf8 tools/tour.py -j 2 --resume`, ~8 chunks), check the logs' ROT keys are all #700/#995 lines and look at a few
+  ROT shots (rotate 90); (3) `qa_gate init` + `vqa_run.py`, fix, repeat until `qa_gate check` exits 0 (waive the
+  chara_99_01_3_000 sheets: stub file, see (B)); then textcover, inkbox, stress saves (phase-8 done-when).
   `warp_all.py` needs `--rom build/seitokai_en.nds`: its default is the JP ROM.
   **Next:** (0) finish/review the last graphics groups; (1) fix (A) rotated text, (B), (C); (2) rebuild, full re-tour
   on the final build in foreground chunks (`timeout 580 python -X utf8 tools/tour.py -j 2 --resume`; the build
