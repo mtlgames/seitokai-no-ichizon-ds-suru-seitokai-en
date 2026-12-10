@@ -49,6 +49,10 @@ PATCHES = [
     (0x02091EFC, "mov r1, #0xc", "mov r1, #1"),
     (0x02092040, "bl #0x2014edc", 12),               # epithet
     (0x02092044, "mov r1, #0xc", "mov r1, #1"),
+    # unlock notice (CSecretOpenWindow): the text setter 0x02034320 stores strlen at +0x6c, the only reader
+    # (0x0203462C) draws at centre - len*12/4; store 2 * the pixel width instead (inkbox 18/45 -> centred)
+    (0x0203433C, "bl #0x2014edc", 12),
+    (0x02034630, "mov r0, #0xc", "mov r0, #1"),
 ]
 
 # Entry table: HOOK_AT+0 the layout hook, +4 / +8 the name-plate width hooks, +12 the slot-card width hook
