@@ -53,9 +53,10 @@ PANEL_BANK, BUTTON_BANK = 0, 2
 
 # TEX_01 panel jobs per jp label: (panel, anchor, x, baseline) in panel coordinates (panel k starts at y 64k)
 PANEL_TEXT = {
-    "セーブしますか?": (0, "ms", 104, 23), "ロードしますか?": (1, "ms", 104, 23),
-    "セーブ中": (2, "rs", 115, 34), "セーブしました": (3, "ms", 104, 34),
-}
+    "セーブしますか?": (0, "ms", 101, 23), "ロードしますか?": (1, "ms", 101, 23),
+    "セーブ中": (2, "rs", 115, 34), "セーブしました": (3, "ms", 101, 34),
+}   # centred prompts at panel x 101 = screen x 128 (panel at cell offset -101): the JP ink is centred there
+    # (inkbox on the load prompt: JP margins 48/49; at x 104 the English sat 3 px right, 44/38)
 BUTTON_X = {"する": 65, "しない": 131}     # centre of the highlight box on the panel (box (50,33,30,17) / (110,33,42,17))
 BUTTON_BASE = 45                          # panel baseline of Yes / No (box rows 33..49)
 PANEL_CLEAR = (12, 6, 184, 46)            # x 12..195, y 6..51 of each panel: flat yellow but for the Japanese
