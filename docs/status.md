@@ -2,8 +2,44 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10, review fixes 0642f97; session g fixed
-  A/B/C below; next: book_gallery leftovers, then the full re-tour and VQA gate).
+- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10, review fixes 0642f97; session h: all
+  graphics groups done, 3 centring bugs fixed, stress save; **a full re-tour is RUNNING**, see session h below).
+  **Session 2026-12-10 (h), read first:**
+  - book_gallery **done** (d256c45): `gfx.decode` zero-pads a partial last row, so Book_Interface (tab cells,
+    "Imagine!") and the Doodles thumbnail are in `gfx/book_gallery.tsv`; every tab seen English on warp book_voice.
+    Every row of `docs/gfx_groups.md` is now done (or keep).
+  - **Re-tour on build f4e11cd3** (= `build/seitokai_en.nds`, built 16:29 with book_gallery, before the fixes below).
+    Old tour moved to `work/qa/tour_9456` (its manifest.tsv; verdicts stay in `work/qa/verdicts`). The tour runs
+    in an Orca keep-open terminal titled "tour (phase 8)": `python -X utf8 tools/tour.py -j 3 --resume` -> log
+    `work/qa/tour_f4e1c.log`; when it ends it writes `work/qa/tour_f4e1c.done` ("TOUR_EXIT n"). ~69/193 done at
+    handover, about 1.5 h left. **Do not start another tour and do not write build/seitokai_en.nds until that file
+    exists** (the --resume stamp is the ROM's size+mtime; test builds go to `--out work/build_test/...`). If the
+    terminal died (no python tour.py process, no .done), re-run the same command (foreground: `timeout 580 ...`
+    chunks; it resumes).
+  - Then: (1) ROT check: `grep ROT work/qa/tour/*/log.txt` keys all #700/#995 lines, look at a few ROT shots
+    (`sheet.py --rotate`). (2) Gate: `cp work/qa/tour_9456/manifest.tsv work/qa/tour/manifest.tsv` (unchanged sheets
+    keep their verdicts, changed ones lose them), then BEFORE any rebuild `qa_gate.py init work/qa/tour/manifest.tsv
+    work/qa/tour --build build/seitokai_en.nds`, then `python -X utf8 tools/vqa_run.py work/qa/tour/manifest.tsv
+    work/qa/verdicts -j 3` (foreground rounds), fix issues, re-check. (3) Rebuild `build/` (picks up the 3 fixes
+    below: none draws in a dialogue box, so the tour sheets stay valid) and `qa_gate.py waive work/qa/tour/manifest.tsv
+    "backup prompt panels, unlock notices, book list centring only: no dialogue-box change; each inkbox-checked"`;
+    smoke the build. (4) textcover (`textcover.py work/qa/tour build/strings.tsv --waive docs/text_unshown.tsv`:
+    the waiver file does not exist yet; choice branches via `tour.py --pick N --out work/qa/tour_pickN`).
+  - **Centring fixed** (each measured with inkbox against the JP ROM's shot): save/load prompt panels "Save the
+    game?" / "Load the game?" / "Game saved." (`tools/gfx_backup.py` panel x 104 -> 101; 44/38 -> 41/41, JP 48/49);
+    unlock notices "Sugisaki Chapter added!" / "Hekiyou Beauty File added!" (code centred by byte count; vwf.py
+    PATCHES at 0x0203433C/0x02034630; 18/45 -> 32/31, 38/36); book list entries (vwf.py 0x0209ACD8/DC; 0/16 ->
+    7/7). Sweep for other byte-count centring: none left (docs/re/fonts.md §VWF end). Choice boxes are left-aligned
+    in the original (no check). Other centred boxes already passed: name plate, slot-card epithets (all 20), menu
+    labels. Test build with all fixes: `work/build_test/seitokai_en.nds` (ed3c63e7).
+  - **Stress save:** `tools/debug/make_stress.py` -> `work/saves/stress_slots.dsv` (4 used slots, 4/1, 12/4, 3/4,
+    10/3; levels 1 / 99). Seen: load screen with all 4 cards (`work/qa/stress_load/z.png`), slot 2 loaded on 12/4,
+    status "Month 12 Week 4", Harem Vision (a heart, no number), save prompt -> Saving -> Game saved
+    (`work/qa/ib_save`). Playtime offset not found (P+0x508 and the two header words before P are "used" flags);
+    its digits are fixed width. Routes that work: `--var SCENE='load' --var "AFTER='60 -;8 right;40 -;8 a;90 -;8
+    left;40 -;8 a;1000 -;8 x;150 -'"` (confirm boxes default to No: press left before A). The `menu_save` warp
+    scene ignores A on the slots (use the load route + X > Save instead). Stress sheets still need the VQA gate:
+    put the shots in a manifest (e.g. `work/qa/stress/`) with `qa_gate init ... --glob "*.png"`.
   **Phase 8 so far (2026-12-10):** `warp_all.py --rom build/seitokai_en.nds --states -j 3` on the English build
   (sha1 6f1036ef): 265/265 scenes land (room_1002_99 timed out under load at -j 3, ok alone:
   `work/qa/warp_all_en_retry/`); proofs and sheets `work/qa/warp_all_en/`, states `work/states/`. The proof sheets
@@ -86,7 +122,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `verdicts/<ch>.<tag>.tsv` + `reports/<ch>.<tag>.recheck.md` and re-run.
   **Build now: `build/seitokai_en.nds` sha1 dd8fffd0, smoke ok** (signs + rotated fix + rewraps). build/strings.tsv
   may be from a test ROM (tour.py rewrites it): the next tour on build/ rewrites it again.
-  **Next (fresh worker):** (1) book_gallery leftovers (the フェイス/ボイス/サウンド/シーン tabs and 脳内描写！, see
+  **Next (session g's list; (1) and the tour start are done, see session h above):** (1) book_gallery leftovers (the フェイス/ボイス/サウンド/シーン tabs and 脳内描写！, see
   `docs/gfx_groups.md`), then rebuild; (2) full re-tour on the final build in foreground chunks (`timeout 580 python
   -X utf8 tools/tour.py -j 2 --resume`, ~8 chunks), check the logs' ROT keys are all #700/#995 lines and look at a few
   ROT shots (rotate 90); (3) `qa_gate init` + `vqa_run.py`, fix, repeat until `qa_gate check` exits 0 (waive the
