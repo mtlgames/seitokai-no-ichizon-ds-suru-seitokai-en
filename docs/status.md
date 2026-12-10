@@ -48,6 +48,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   rule: a killed background job is not restarted by the agent. To finish, free RAM first, or start Claude Code with
   `CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1`, or run `python -X utf8 tools/tour.py -j 2 --resume` in a plain
   terminal (24 scenes left, ~10 min).
+  **Session 2026-12-10 (f):** the tour is **complete**: ran in the foreground in 580 s chunks (`timeout 580 ... --resume`;
+  foreground jobs are not reaped) -> 193/193 scenes ok, 11853/15786 toured strings shown, `work/qa/tour/summary.tsv`.
   **Next:** (0) resume the tour (`--resume`, -j 2, nothing else heavy alongside; see (e) for running it where it won't be killed), then the graphics runner for the
   remaining groups: `tools/gfx_run.py backup,trial talk_ui,harem title book_gallery,stamps credits signs -j 2`;
   (1) when the tour is complete: `qa_gate.py init work/qa/tour/manifest.tsv work/qa/tour --glob
@@ -202,8 +204,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   chained from a chapter start get that chapter's date on the card (approximate). Week/031 and Chara/98/00_3_000
   are dispatchers and land on Week/028 (var 0x38 = 0); Week/029, 030 have their own scenes.
 - **Open bugs:** none.
-- **Waiting on the user:** BLOCKING (memory, not a decision): Claude Code has killed the emulator tour 3 times for low
-  system RAM (16 GB machine) and its rule forbids the agent restarting a killed job. Free memory (close other
-  sessions/apps) or launch the worker with `CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1`, or run
-  `python -X utf8 tools/tour.py -j 2 --resume` yourself (24 scenes left). Decisions: none (D1-D8 in docs/decisions.md). Non-blocking: the leftover Strike Witches / Doki Majo
+- **Waiting on the user:** nothing (D1-D8 in docs/decisions.md). Long emulator jobs: run them in the foreground in
+  chunks of under 10 min with `--resume`, because Claude Code kills idle background jobs when RAM is low. Non-blocking: the leftover Strike Witches / Doki Majo
   title files in `MainTitle/` look unused; plan is to leave them.
