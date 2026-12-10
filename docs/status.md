@@ -4,7 +4,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; left: textcover only, coverage chain
   running).
-  **Session 2026-12-10 (m), read first.** Build unchanged (**e8a41d13**). The chain was at pick1 33/116 at 20:10.
+  **Session 2026-12-10 (n), read first.** At 20:30 the first chain was stopped in pick1 (it would have run
+  pick2..if0 before dbg, then again after) and the follow-up chain started at once in Orca keep-open terminal
+  "cover chain 2 (phase 8)": `cover.py --passes dbg,trial2,pick1,pick2,pick3,if1,if0 -j 3 > chain2.log`, then
+  `trialcover.py --resheet > resheet.log`, then it writes `work/qa/cover/chain.done`. The 26 pick1 chara dirs run
+  without taps had their `_done.txt` removed (7 tapped ones kept). After the first `dbg` textcover: 15665/19187.
+  Next once chain.done exists: resheet trial2 (`--resheet --out work/qa/cover/trial2`), textcover, VQA (below).
+  **Session 2026-12-10 (m).** Build unchanged (**e8a41d13**). The chain was at pick1 33/116 at 20:10.
   - **Trial sheets were unreviewable:** they cropped tour.py's bottom strip, but the trial's text is a band across
     mid-screen (trial_00) or a rotated box down the left edge (trial_01). The first VQA chunks said so (20 issues
     "not reviewable"). `tools/trialcover.py` now makes full-frame sheets (5x4 a page) and has `--resheet` (rebuild
