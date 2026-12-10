@@ -10,6 +10,9 @@ reads them all together.
   ifV      tools/tour.py --if V (every If forced) on scenes that still have unshown text
   dbg      tools/tour.py --debugger: the plain tour again under the interpreter (the JIT's exec hooks miss lines,
            often a scene's first; pick/if passes always use the interpreter), scenes with unshown text only
+  X-tag    a pass again into its own dir, e.g. dbg-c, pick1-c (re-runs after a textlog.lua fix: before 2026-12-11
+           textlog hashed the Choice's option objects, +0x1C, instead of its option texts, +0x20, so no Choice option
+           was ever logged)
 Each pass resumes (--resume); the gap list is recomputed before each tour pass (work/qa/cover/gaps.txt).
 Ends with the textcover report: python -X utf8 $SKILL/scripts/textcover.py work/qa/cover build/strings.tsv
     --waive docs/text_unshown.tsv
@@ -62,8 +65,9 @@ def main():
                                  "--gaps", str(COVER / "gaps.txt"), "--out", str(COVER / ps)])
         else:
             textcover()
-            opt = (["--pick", ps[4:]] if ps.startswith("pick") else ["--debugger"] if ps == "dbg"
-                   else ["--if", ps[2:]])
+            kind = ps.split("-")[0]   # "pick1-c": --pick 1 again, logs in work/qa/cover/pick1-c
+            opt = (["--pick", kind[4:]] if kind.startswith("pick") else ["--debugger"] if kind == "dbg"
+                   else ["--if", kind[2:]])
             subprocess.run(PY + [str(ROOT / "tools/tour.py"), *opt, "--gaps", str(COVER / "gaps.txt"),
                                  "--out", str(COVER / ps), "-j", str(a.j), "--resume"])
     sys.exit(textcover())

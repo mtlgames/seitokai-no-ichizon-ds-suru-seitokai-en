@@ -1,7 +1,7 @@
 -- Text coverage hook (references/emulator-qa.md §Text coverage): log "TEXT <hex key>" once per distinct script string
 -- the game runs, key = tools/strings.py key() of the string's bytes (the game's own parsed copy, NUL-ended).
 --   Msg / MsgEx execute 0x0207DAB0 (r0 = command: +0x20 name ptr when +0x18 != 0, +0x24 text ptr; docs/re/script.md)
---   Choice execute 0x0207668C (r0 = command: +0x14 u8 n, +0x1C array of n option ptrs)
+--   Choice execute 0x0207668C (r0 = command: +0x14 u8 n, +0x20 array of n option text ptrs)
 --   emu.py ... --script tools/debug/warp.lua --script tools/lua/textlog.lua
 local seen = {}
 local MOD = 2147483647
@@ -54,7 +54,9 @@ end)
 
 L.on_exec(0x0207668C, function()
   local o = memory.getregister("arm9.r0")
-  local n, arr = memory.readbyte(o + 0x14), memory.readdword(o + 0x1C)
+  -- +0x18/+0x1C are other per-option arrays (option objects; logging those hashed 0x020B.. vtables, so no option
+  -- ever matched strings.tsv); +0x20 is the array of option text pointers (checked in game, Chara/00/01_3_000)
+  local n, arr = memory.readbyte(o + 0x14), memory.readdword(o + 0x20)
   if arr < 0x02000000 or arr >= 0x02400000 then return end
   for k = 0, n - 1 do log(memory.readdword(arr + 4 * k)) end
   if TL_CHOICE_ARR ~= arr then   -- TL_CHOICE_AT / TL_CHOICE_N: warp.lua CHOICE_PICK

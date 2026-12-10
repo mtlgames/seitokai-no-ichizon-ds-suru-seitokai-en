@@ -174,8 +174,11 @@ L.on_frame(function(f)
     else
       if memory.readdword(G + 0x5150) == 0 and pr == 4 then
         state = "landed"; landed_at = f; L.log("WARP_LANDED f" .. f .. " script")
-      elseif sc.kind == "script" and pr ~= 4 then
-        apply_script()                                              -- WeekStart may rewrite them; keep ours
+      elseif sc.kind == "script" and pr ~= 4 and memory.readdword(G + 0x5150) ~= 0 then
+        -- WeekStart may rewrite them; keep ours. Not once the flag is 0: AdvTalk has loaded the script while the proc
+        -- id still names the old proc for a frame, and re-applying set the flag again, so the scene played but never
+        -- "landed" (room_0502_00, chara_19_01_3_000 under --debugger with the blank save)
+        apply_script()
         -- a week with no WeekStart entry goes to the map (proc 5); send it to AdvTalk, which loads ours
         if next_req() == 5 then request(4) end
       end
