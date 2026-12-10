@@ -4,7 +4,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; left: textcover only, coverage chain
   running).
-  **Session 2026-12-10 (l), read first.** Build unchanged: `build/seitokai_en.nds` **e8a41d13**.
+  **Session 2026-12-10 (m), read first.** Build unchanged (**e8a41d13**). The chain was at pick1 33/116 at 20:10.
+  - **Trial sheets were unreviewable:** they cropped tour.py's bottom strip, but the trial's text is a band across
+    mid-screen (trial_00) or a rotated box down the left edge (trial_01). The first VQA chunks said so (20 issues
+    "not reviewable"). `tools/trialcover.py` now makes full-frame sheets (5x4 a page) and has `--resheet` (rebuild
+    from existing t*.png, no emulator). The resheet ran through trial_20 and was then killed by Claude Code for low
+    system memory: **re-run `python -X utf8 tools/trialcover.py --resheet` after chain.done** (all packs, idempotent;
+    trial2 passes write to their own out dir: resheet that too with `--out`). Stale trial verdicts/chunks deleted.
+  - **Memory:** 15.5 GB box; the chain's 3 emulators leave ~4.7 GB, and any extra job (VQA reviewers, resheet) got
+    reaped. Run VQA only after the chain ends, `-j 2`, and use `--size 10` for trial sheets (they are 1290x1544).
+  **Session 2026-12-10 (l).** Build unchanged: `build/seitokai_en.nds` **e8a41d13**.
   - **Coverage chain** (same Orca terminal, `tools/cover.py -j 3`): trial pass done (textcover 15124/19187), pick1
     started 19:39. When `work/qa/cover/chain.done` exists run, in a keep-open terminal:
     `rm work/qa/cover/pick1/chara_*_01_3_000/_done.txt` (pick1 started before the touch taps below), then

@@ -6,7 +6,8 @@ MASH_TEXT / SHOT_TEXT, as in tools/tour.py.
     python -X utf8 tools/trialcover.py [--rom build/seitokai_en.nds] [--only REGEX] [-j 3] [--out work/qa/cover/trial]
         [--if 0|1]   (also force every If's condition: a second pass for units whose text sits behind an If)
 
-Per pack <out>/trial_NN/: log.txt (TEXT / UNIT lines), t*.png and sheet*.png (message box crops, tools/tour.py BOX).
+Per pack <out>/trial_NN/: log.txt (TEXT / UNIT lines), t*.png and sheet*.png (full frames, 20 a page: the box
+moves by pack). `--resheet` rebuilds only the sheets.
 Coverage: textcover.py <out-parent> build/strings.tsv (the tour and these runs together). Exit 1 if a run failed.
 """
 import argparse
@@ -40,6 +41,17 @@ def units(data, name, only=None):
     return ",".join(f"{i}:{n}" for _, i, n in sorted(out))
 
 
+def make_sheet(d):
+    """Full frames, 20 a page: the trial's message box moves by pack (a band across the middle, a rotated box down
+    the left edge of the bottom screen...), so tools/tour.py's bottom-strip crop misses it."""
+    for f in d.glob("sheet*.png"):
+        f.unlink()
+    if any(d.glob("t*.png")):
+        subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/sheet.py"), str(d / "t*.png"),
+                        "--div", "1", "--cols", "5", "--max", "20", "--changed", "0.01",
+                        "--out", str(d / "sheet.png")], capture_output=True, check=False)
+
+
 def run(rom, out, nn, ulist, force_if, mash, resume=False):
     scene = f"trial_{nn:02d}"
     d = out / scene
@@ -65,11 +77,7 @@ def run(rom, out, nn, ulist, force_if, mash, resume=False):
            *(["--var", f"IF_FORCE={force_if}"] if force_if is not None else []),
            "--frames", str(frames), "--timeout", "3600"]
     p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
-    shots = sorted(d.glob("t*.png"))
-    if shots:
-        subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/sheet.py"), str(d / "t*.png"),
-                        "--crop", "0,302,256,82", "--div", "1", "--cols", "4", "--max", "40", "--changed", "0.01",
-                        "--out", str(d / "sheet.png")], capture_output=True, check=False)
+    make_sheet(d)
     log = (d / "log.txt").read_text(encoding="utf-8", errors="replace") if (d / "log.txt").exists() else ""
     ok = "UNITS_DONE" in log and p.returncode == 0
     texts = len(re.findall(r"^TEXT ", log, re.M))
@@ -90,8 +98,14 @@ def main():
     ap.add_argument("--resume", action="store_true", help="reuse packs finished on this same ROM file and --if")
     ap.add_argument("--gaps", help="file of string ids still unshown (tools/cover.py's gaps.txt): queue only the "
                                    "units holding one, and skip packs with none")
+    ap.add_argument("--resheet", action="store_true", help="only rebuild sheet*.png from the shots in <out>/trial_*")
     a = ap.parse_args()
     out = Path(a.out)
+    if a.resheet:
+        for d in sorted(out.glob("trial_*")):
+            make_sheet(d)
+            print(d.name, len(list(d.glob("sheet*.png"))), flush=True)
+        return
     rom = extract.load_rom()
     gap = None
     if a.gaps:
