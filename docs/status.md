@@ -2,9 +2,44 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; session i: the re-tour gate passes,
-  left: textcover, the seal stamps, the stress sheets in the gate, the epithet list).
-  **Session 2026-12-10 (i), read first.** Build now `build/seitokai_en.nds` **e8a41d13** (smoke ok, check.py green).
+- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; session j: stress gate + epithet list
+  done; left: textcover (coverage chain running), the seal stamps).
+  **Session 2026-12-10 (j), read first.** Build unchanged: `build/seitokai_en.nds` **e8a41d13**.
+  - **Stress gate passes:** `qa_gate check work/qa/stress/manifest.tsv work/qa/stress/verdicts` = 14/14 ok. Sheets:
+    `s1_menus` (slot 1, 4/1, lv 1: route = the s2 route without the first `8 right;40 -`), `s2_menus` (slot 2,
+    12/4, lv 99), `epi_full/sheet.png` (all 20 epithets unlocked + an open card, zoom 2). The 4 VQA issues were
+    one-shot load frames in black fades: controller verdicts `controller_p8_session_j.tsv` (JP ROM shows the same
+    brown band at f4000, `work/qa/stress/cmp_trans.png`; a re-shoot every 2 frames fades clean on both ROMs,
+    `dense_cmp.png`).
+  - **Epithet unlock bytes found:** G+0x508F..G+0x50A2 (0x020CAB0F.., one byte per epithet, read by 0x020222B0 when
+    the list opens; G+0x508E read just before). Probe `tools/lua/epithets_all.lua` sets all 20.
+  - **Text coverage tooling** (6958 strings unshown after the tour; gates: trial-pack RandJump 2802, Choice 1200,
+    eye contact ~1300, unrun pack units/script starts ~300, If ~200):
+    - `tools/lua/branchpick.lua`: RAND_PICK (RandJump rand at 0x02079520 r0), IF_FORCE (If result 0x02077CF4 r0),
+      EYE_PICK (SetEyeContact B8 target getter 0x02081EF0: pick byte +0x2C, rotated per use; the interpreter asks
+      once at the end of the default branch, so the forced eye branch plays after it). Rooms: B8 arms up to 4
+      touch targets (labels), the default branch plays, then a Choice whose option 1 ("look around more") loops back.
+    - `tools/lua/trialcover.lua` + `tools/trialcover.py`: the trial's unit loader 0x02036E60(trial, idx, mode),
+      idx in r6 at 0x02036EBC (after remap) is swapped for a queue of every (unit, rand k); touches every 330
+      frames (the trial ignores touches while a unit's text runs). `--gaps` = only units still unshown.
+      Forcing #999 (clear) works: `work/qa/stamp999` (white fade then week card; no seal seen).
+    - `tools/tour.py --pick N` now also sets EYE_PICK; `--if V`; `--gaps FILE`; branch runs get 2x frames.
+    - `tools/cover.py`: chain tour (copies tour logs) -> trial -> pick1..3 -> if1 -> if0, recomputing
+      `work/qa/cover/gaps.txt` before each; report = `textcover.py work/qa/cover build/strings.tsv --waive
+      docs/text_unshown.tsv` (waiver file exists, empty).
+    - **Running** in the Orca keep-open terminal "cover (phase 8)": `python -X utf8 tools/cover.py -j 3` ->
+      `work/qa/cover/chain.log`, writes `work/qa/cover/chain.done` ("COVER_EXIT n") at the end (several hours).
+      It started before the trialcover budget fix: packs whose queue did not finish (trial_01: 73/119) report FAIL
+      but their logs count. **Next:** when chain.done exists, run `python -X utf8 tools/cover.py --passes
+      trial2,pick1,pick2,pick3` (gap reruns), then look at what is left by gate kind (scratch approach: per unshown
+      id, the label block it sits in and the ops that reference it) and either add runs or waive with reasons
+      (`docs/text_unshown.tsv`, id<TAB>reason: only what is shown unreachable, e.g. a label nothing references).
+      Then VQA the new sheets: `qa_gate init work/qa/cover/manifest.tsv work/qa/cover --glob "*/*/sheet*.png"
+      --build build/seitokai_en.nds`, `tools/vqa_run.py work/qa/cover/manifest.tsv work/qa/cover/verdicts -j 3`.
+  - **Stamps still open:** the trial seal (CharaFace*_05 region (192,0)) did not show on a forced #999 clear; the
+    round icon at the trial's bottom-right is a cow-face item icon, not the seal. Ideas: the gallery (proc 19) may
+    show cleared heroines with the seal (needs its unlock flags); find which code draws the (192,0) cell.
+  **Session 2026-12-10 (i):** Build now `build/seitokai_en.nds` **e8a41d13** (smoke ok, check.py green).
   - **Tour gate passes:** full re-tour on f4e11cd3 finished (193/193, 11853/15786 strings shown). `qa_gate check
     work/qa/tour/manifest.tsv work/qa/verdicts` exits 0: 617 sheets ok (vqa_run + 3 controller verdicts in
     `work/qa/verdicts/controller_p8_session_i.tsv`: credits ghosting = scroll frames, same on JP `work/qa/staff_jp`;

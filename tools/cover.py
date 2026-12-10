@@ -5,6 +5,7 @@ reads them all together.
 
   tour     copies the dialogue tour's logs (work/qa/tour/*/log.txt) into work/qa/cover/tour
   trial    tools/trialcover.py: every trial pack unit with every RandJump branch
+  trialN   (N >= 2) the same, only the units that still hold unshown text (--gaps), into work/qa/cover/trialN
   pickN    tools/tour.py --pick N (choice option N, eye contact N, rotating) on scenes that still have unshown text
   ifV      tools/tour.py --if V (every If forced) on scenes that still have unshown text
 Each pass resumes (--resume); the gap list is recomputed before each tour pass (work/qa/cover/gaps.txt).
@@ -53,6 +54,10 @@ def main():
                 shutil.copy2(log, d / "log.txt")
         elif ps == "trial":
             subprocess.run(PY + [str(ROOT / "tools/trialcover.py"), "-j", str(a.j), "--resume"])
+        elif ps.startswith("trial"):   # trial2, trial3..: only the units still holding unshown text, logs kept apart
+            textcover()
+            subprocess.run(PY + [str(ROOT / "tools/trialcover.py"), "-j", str(a.j), "--resume",
+                                 "--gaps", str(COVER / "gaps.txt"), "--out", str(COVER / ps)])
         else:
             textcover()
             opt = ["--pick", ps[4:]] if ps.startswith("pick") else ["--if", ps[2:]]

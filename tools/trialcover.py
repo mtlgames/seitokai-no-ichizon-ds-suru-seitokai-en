@@ -27,10 +27,13 @@ import script as sc  # noqa: E402
 LAST = (998, 999)
 
 
-def units(data, name):
-    """'idx:n,..' for trialcover.lua: every unit with its widest RandJump (1 if none), end units last"""
+def units(data, name, only=None):
+    """'idx:n,..' for trialcover.lua: every unit (or those in `only`) with its widest RandJump (1 if none), end
+    units last"""
     out = []
     for idx, s in sc.parse_file(name, data):
+        if only is not None and idx not in only:
+            continue
         n = max([b[0] for op, parts in s.cmds if op == 0x31
                  for b in [b"".join(p for p in parts if isinstance(p, bytes))]] or [1])
         out.append((idx in LAST, idx, n))
@@ -51,7 +54,8 @@ def run(rom, out, nn, ulist, force_if, mash, resume=False):
         f.unlink()
     n = ulist.count(":")
     q = sum(int(x.split(":")[1]) for x in ulist.split(","))
-    frames = 1500 + 480 * (q + 4) + 2000   # trial_00: 117 units in 47k frames (a unit's text can span touches)
+    # the trial ignores touches while a unit's text runs: trial_00 took ~400 frames a unit, trial_01 ~830
+    frames = 1500 + 1000 * (q + 4) + 2000
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(rom), "--out", str(d),
            "--debugger", "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{scene}'",
            "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1",
@@ -84,15 +88,26 @@ def main():
     ap.add_argument("--if", dest="force_if", type=int, choices=(0, 1))
     ap.add_argument("--mash", type=int, default=40)
     ap.add_argument("--resume", action="store_true", help="reuse packs finished on this same ROM file and --if")
+    ap.add_argument("--gaps", help="file of string ids still unshown (tools/cover.py's gaps.txt): queue only the "
+                                   "units holding one, and skip packs with none")
     a = ap.parse_args()
     out = Path(a.out)
     rom = extract.load_rom()
+    gap = None
+    if a.gaps:
+        gap = {}
+        for i in Path(a.gaps).read_text(encoding="utf-8").split():
+            m = re.match(r"Trial/PackScript(\d+)#(\d+):", i)
+            if m:
+                gap.setdefault(int(m.group(1)), set()).add(int(m.group(2)))
     jobs = []
     for nn in range(23):
         if a.only and not re.search(a.only, f"trial_{nn:02d}"):
             continue
+        if gap is not None and nn not in gap:
+            continue
         name = f"_Data/Script/Trial/PackScript{nn:02d}.dat"
-        jobs.append((nn, units(bytes(rom.getFileByName(name)), name)))
+        jobs.append((nn, units(bytes(rom.getFileByName(name)), name, None if gap is None else gap[nn])))
     bad = 0
     with ThreadPoolExecutor(a.j) as ex:
         futs = [ex.submit(run, a.rom, out, nn, ul, a.force_if, a.mash, a.resume) for nn, ul in jobs]
