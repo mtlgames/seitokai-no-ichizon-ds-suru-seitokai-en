@@ -2,9 +2,34 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; session k: stamps done; left: textcover
-  only, coverage chain running).
-  **Session 2026-12-10 (k), read first.** Build unchanged: `build/seitokai_en.nds` **e8a41d13**.
+- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; left: textcover only, coverage chain
+  running).
+  **Session 2026-12-10 (l), read first.** Build unchanged: `build/seitokai_en.nds` **e8a41d13**.
+  - **Coverage chain** (same Orca terminal, `tools/cover.py -j 3`): trial pass done (textcover 15124/19187), pick1
+    started 19:39. When `work/qa/cover/chain.done` exists run, in a keep-open terminal:
+    `rm work/qa/cover/pick1/chara_*_01_3_000/_done.txt` (pick1 started before the touch taps below), then
+    `python -X utf8 tools/cover.py --passes dbg,trial2,pick1,pick2,pick3,if1,if0 -j 3` (each resumes; gap scenes only).
+  - **Found and fixed in the tools** (commit 910bf0e):
+    - **JIT misses exec hooks** (QA fork too): textlog missed many scenes' first line (~300 "entry" gaps) and
+      branchpick hooks missed calls. Branch runs (`tour.py --pick/--if`) now pass `--debugger` (fast enough: 13k
+      frames 39 s); `tour.py --debugger` / cover pass `dbg` re-tours gap scenes under the interpreter.
+    - **Switch (op 73)** `u8 src, u16 var, n; n x {u8 kind, s16 value, u8 label}` also branches to labels (execute
+      slot 2 0x0207F764 clears +0x20, 0x0207F834 picks the first entry with kind 0 and value == the source's value or
+      kind 1 = default; next = +0x20). `branchpick.lua SWITCH_PICK` (rotating; `SWITCH_FIXED` in trialcover) forces
+      it; `tour.py --pick N` sets it, `trialcover.py` queues each unit up to its widest RandJump or Switch.
+    - **Touch mode**: Chara/*/01_3_000 stop at LoadLiteTouch (op BE; a TOUCH button). One tap on the heroine (128,60)
+      reloads the script; its If at command 6 goes to the Switch on the touch result (source 0x2D). `tour.py` taps
+      every 900 frames from f3000 in files with op BE (`tools/lua/taps.lua`). Test: chara_03 --pick 2 81/121 (was 50).
+    - `tools/reach.py`: static control flow (Jump, If a/b, Choice, RandJump, Eye entry byte 1, Switch entry byte 3).
+      Checked against the logs: no line it calls dead was shown. Only 5 lines are dead (Chara/27/01_3_000 label 3,
+      waived in `docs/text_unshown.tsv`). `reach.py --gaps work/qa/cover/gaps.txt` counts gaps by gate; after the
+      trial pass: Eye 1274, Choice 1220, Jump-only 394, entry 300 (JIT), If 235+69 trial, Switch 134+179 trial,
+      fall 167, RandJump 73 trial.
+  - **Then:** textcover again; for what is left use `reach.py --gaps` by gate, add runs or waive only proven
+    unreachable lines; VQA the new cover sheets (`qa_gate init work/qa/cover/manifest.tsv work/qa/cover --glob
+    "*/*/sheet*.png" --build build/seitokai_en.nds`, `tools/vqa_run.py work/qa/cover/manifest.tsv
+    work/qa/cover/verdicts -j 3`).
+  **Session 2026-12-10 (k).** Build unchanged: `build/seitokai_en.nds` **e8a41d13**.
   - **Stamps done** (docs/gfx_groups.md stamps row): the EyeCatch stamp is the stamp wipe into a room, seen English
     under an unfaded black (`tools/lua/unfade.lua`, `work/qa/stamp_unfade/zoom.png`); the CharaFace*_05 seal is a
     texture part the game never draws (real clear via `tools/lua/trialclear.lua`, `work/qa/trialclear/clr.png`;
