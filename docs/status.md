@@ -50,19 +50,34 @@ Updated at the end of every session. Keep it to what the next session needs; his
   terminal (24 scenes left, ~10 min).
   **Session 2026-12-10 (f):** the tour is **complete**: ran in the foreground in 580 s chunks (`timeout 580 ... --resume`;
   foreground jobs are not reaped) -> 193/193 scenes ok, 11853/15786 toured strings shown, `work/qa/tour/summary.tsv`.
-  **Next:** (0) resume the tour (`--resume`, -j 2, nothing else heavy alongside; see (e) for running it where it won't be killed), then the graphics runner for the
-  remaining groups: `tools/gfx_run.py backup,trial talk_ui,harem title book_gallery,stamps credits signs -j 2`;
-  (1) when the tour is complete: `qa_gate.py init work/qa/tour/manifest.tsv work/qa/tour --glob
-  "*sheet*.png" --build build/seitokai_en.nds`, then `tools/vqa_run.py work/qa/tour/manifest.tsv
-  work/qa/verdicts -j 4` in the background; fix issues (rewrap), rebuild, re-tour those scenes, re-init, re-review;
+  Gate: `qa_gate init` (628 sheets, build 94566945) + `vqa_run.py -j 3` (2 foreground rounds, ~15 min) -> 100 issue
+  sheets, list `work/qa/vqa_issues.tsv`. Causes: "Magiru-sensei" plates off-centre (52, the pre-hook build; fixed by
+  the centring hooks, seen centred on 4d7f79c9), sideways banner still JP (tour build predates the gfx; English now),
+  harem/talk_ui banners (groups now done), 16 one-word last lines (rewrapped), "I-I" stammer read as "H" (hyphen gets
+  a blank column before the bar, `tools/font.py`; 3 lines rewrapped for the +1 px), week_011 empty box (fine on the
+  new build). Spot re-tour of 6 scenes (`work/qa/tour_check`, verdicts `work/qa/verdicts_check`) confirmed these and
+  found: **(A) rotated sideways text is broken** (every Trial #700 unit + PackScript19#995: glyph pitch, lost spaces,
+  clipped M/W, runs off screen; findings + next steps in `docs/re/fonts.md` §Rotated; textlog.lua now logs `ROT`);
+  **(B) chara_99_01_3_000 never loads after its warp** (black tiles, garbage strips; check on the JP ROM: warp bug?);
+  **(C) 162 more one-word last lines** that fit on the line above (prev line not ending a sentence): regenerate
+  with the snippet idea in this session (work/text.tsv, `\n` = break, lint.line_px of prev+" "+last <= px), list in
+  `work/one_word.tsv`; rewrap pass via translator agents (Edit tool only), lint after.
+  Graphics: backup, trial, talk_ui, harem done (D15-reviewed, seen in game except trial's game over), build
+  fcfa2620; agents for title, book_gallery+stamps, credits, signs started (`work/gfx_run2.log`): read each new
+  `tools/gfx_<group>.py` per D15 before building/committing; commit with `GFX_ONLY=<reviewed groups>` while any
+  agent is still writing (the pre-commit gfx test reads every gfx/*.tsv).
+  `warp_all.py` needs `--rom build/seitokai_en.nds`: its default is the JP ROM.
+  **Next:** (0) finish/review the last graphics groups; (1) fix (A) rotated text, (B), (C); (2) rebuild, full re-tour
+  on the final build in foreground chunks (`timeout 580 python -X utf8 tools/tour.py -j 2 --resume`; the build
+  changed, so every scene re-runs), check the logs' ROT keys against #700/#995, `qa_gate init`, `vqa_run.py`
+  (re-review changed sheets), fix, repeat until `qa_gate check` exits 0;
   (2) `textcover.py work/qa/tour build/strings.tsv`: add choice-branch runs (A takes the default option) and
   waivers for the rest; (3) graphics redraws by group (`docs/gfx_groups.md`; no nested workers: headless
   `claude -p` agents as in D10 with `docs/graphics-brief.md`, or one group at a time in the main thread; the menu
   group needs the label-centring check in game first); (4) inkbox on choice and centred menu boxes; stress saves;
   menus/screens sheets from warp_all into the gate. Note: the gfx build changes build/seitokai_en.nds, so the gate's
-  recorded build hash changes after any graphics rebuild (re-tour or `qa_gate waive` with the reason). Graphics text is still
-  Japanese: status screen (PocketBook_*), the 20 nickname cards and emblems (Title_*), menu labels, Book tabs
-  (docs/re/graphics.md, phase 8 redraws). The arm9 epithets (One-Way Street...) were not seen on screen yet: find where
+  recorded build hash changes after any graphics rebuild (re-tour or `qa_gate waive` with the reason). Which graphics are
+  still Japanese: `docs/gfx_groups.md` (status column). The arm9 epithets (One-Way Street...) were not seen on screen yet: find where
   they draw. Mottos draw in the load-screen ticker (seen, relocated, ok).
   Phase-7 notes: save-slot dates stay "Mo.04 / Wk.2" (34 px field; D4 flagged cut; relocation now allows longer
   strings if phase 8 widens the field). The full-width digit and "．" glyph tables stay (keep_jp.txt): check that
