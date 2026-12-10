@@ -17,6 +17,7 @@ PAD = 0x60  # "`": blank, zero advance. The encoder pads odd single-byte runs wi
 
 
 HYPHEN = 0x2D
+LOWER_J = 0x6A  # its hook ("#..#" / ".##.") put 3 blank columns before the stem: "reject" read "re ject" (phase 8 VQA)
 
 # Font1010ROT90's ASCII is 4 px wide upright, so M/W/m/w drew as H/H/n/u ("Hore", "sone"). These 5 px upright
 # shapes (9 rows, baseline row 8, lowercase from row 2 like its "o") replace them, turned into the font's layout.
@@ -62,6 +63,10 @@ def tighten(f: NFTR, rotated: bool = False):
             # with 1 px each side "I-I" (stammers) drew as #.##.# and read "H": one more blank column before the bar
             f.set_bitmap(g, [[0] + list(r[:-1]) for r in f.bitmap(g)])
             f.set_width(g, 0, gw + 1, gw + 2)
+        elif code == LOWER_J and gw == 4:
+            # drop the blank column 1: the hook becomes "#.#" / ".#." and the stem sits 1 px closer to the letter before
+            f.set_bitmap(g, [[r[0]] + list(r[2:]) + [0] for r in f.bitmap(g)])
+            f.set_width(g, 0, gw - 1, gw)
         else:
             f.set_width(g, 0, gw, gw + 1)
 
