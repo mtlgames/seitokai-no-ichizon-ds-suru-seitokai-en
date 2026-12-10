@@ -4,7 +4,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; left: textcover only, coverage chain
   running).
-  **Session 2026-12-11 (o), read first.** Chain 2 ended 05:56: textcover 18158/19187, 1026 failing. Two tool bugs
+  **Session 2026-12-11 (p).** DeSmuME **hangs at random** under the chain (0 CPU, all threads waiting, no dialog;
+  chara_15/26/29 froze 06:54-07:17, chain 2's two exit-124 timeouts were the same; a rerun of the scene is fine).
+  Each hang held a slot for emu.py's 3600 s timeout. Session p ran a watchdog (Monitor loop: kill any DeSmuME whose
+  CPU time grows < 1 s in 180 s); killed scenes log FAIL without `_done.txt`, so re-run the pass with its resume.
+  **Session 2026-12-11 (o).** Chain 2 ended 05:56: textcover 18158/19187, 1026 failing. Two tool bugs
   found and fixed (aa96c40): (1) **textlog.lua never logged a Choice option**: it hashed the option *objects*
   (Choice +0x1C) instead of the option texts (+0x20); 639 of the 1026 gaps were options (only 3 of 642 ever
   "seen"). (2) **warp.lua never landed** room_0502_00 / chara_19_01_3_000 under --debugger: AdvTalk cleared G+0x5150
