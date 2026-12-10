@@ -70,6 +70,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `gfx/signs.tsv` + `tools/gfx_signs.py` exist, they are NOT reviewed: read per D15, `gfx.py check --group signs`,
   build, see in game, commit). Commit with `GFX_ONLY=<reviewed groups>` while any unreviewed gfx/*.tsv exists (the
   pre-commit gfx test reads every one).
+  **Session 2026-12-10 (g):** signs group reviewed (D15), sunset-gate residue fixed, all 10 pictures seen in game
+  (`tools/gfx_seen.py`, `docs/gfx_groups.md`), committed 9bdaf31. **(A) rotated text fixed** (2406536: ROT90 advance
+  along glyph rows, 5 px M/W/m/w; `docs/re/fonts.md` §Rotated; seen on a torture line). **(B) is not a bug:**
+  Chara/99/01_3_000.dat is a 10-byte stub (one op 9C, no text, no background); the JP ROM shows the same black
+  screen (`work/qa/c99_jp`): waive its tour/warp sheets with that reason. **(C)** list regenerated on the current
+  script: 167 ids (`work/one_word2.tsv`, findings `work/qa/one_word_findings.tsv`); `tools/tl_sync.py --write` first
+  (19 script-only rewraps copied into work/tl), then `tools/fix_run.py work/qa/one_word_findings.tsv --tag ow -j 2`
+  (resumable; foreground chunks). Build ca12dbc1 (signs) predates (A) and (C).
   `warp_all.py` needs `--rom build/seitokai_en.nds`: its default is the JP ROM.
   **Next:** (0) finish/review the last graphics groups; (1) fix (A) rotated text, (B), (C); (2) rebuild, full re-tour
   on the final build in foreground chunks (`timeout 580 python -X utf8 tools/tour.py -j 2 --resume`; the build
