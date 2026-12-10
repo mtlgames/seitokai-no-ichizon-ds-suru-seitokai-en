@@ -8,6 +8,8 @@ reads them all together.
   trialN   (N >= 2) the same, only the units that still hold unshown text (--gaps), into work/qa/cover/trialN
   pickN    tools/tour.py --pick N (choice option N, eye contact N, rotating) on scenes that still have unshown text
   ifV      tools/tour.py --if V (every If forced) on scenes that still have unshown text
+  dbg      tools/tour.py --debugger: the plain tour again under the interpreter (the JIT's exec hooks miss lines,
+           often a scene's first; pick/if passes always use the interpreter), scenes with unshown text only
 Each pass resumes (--resume); the gap list is recomputed before each tour pass (work/qa/cover/gaps.txt).
 Ends with the textcover report: python -X utf8 $SKILL/scripts/textcover.py work/qa/cover build/strings.tsv
     --waive docs/text_unshown.tsv
@@ -60,7 +62,8 @@ def main():
                                  "--gaps", str(COVER / "gaps.txt"), "--out", str(COVER / ps)])
         else:
             textcover()
-            opt = ["--pick", ps[4:]] if ps.startswith("pick") else ["--if", ps[2:]]
+            opt = (["--pick", ps[4:]] if ps.startswith("pick") else ["--debugger"] if ps == "dbg"
+                   else ["--if", ps[2:]])
             subprocess.run(PY + [str(ROOT / "tools/tour.py"), *opt, "--gaps", str(COVER / "gaps.txt"),
                                  "--out", str(COVER / ps), "-j", str(a.j), "--resume"])
     sys.exit(textcover())

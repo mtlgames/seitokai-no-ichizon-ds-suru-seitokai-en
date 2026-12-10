@@ -28,14 +28,14 @@ LAST = (998, 999)
 
 
 def units(data, name, only=None):
-    """'idx:n,..' for trialcover.lua: every unit (or those in `only`) with its widest RandJump (1 if none), end
-    units last"""
+    """'idx:n,..' for trialcover.lua: every unit (or those in `only`) with its widest RandJump or Switch (1 if
+    none), end units last"""
     out = []
     for idx, s in sc.parse_file(name, data):
         if only is not None and idx not in only:
             continue
-        n = max([b[0] for op, parts in s.cmds if op == 0x31
-                 for b in [b"".join(p for p in parts if isinstance(p, bytes))]] or [1])
+        n = max([parts[0][0] for op, parts in s.cmds if op == 0x31] +
+                [parts[0][3] for op, parts in s.cmds if op == 0x73] or [1])
         out.append((idx in LAST, idx, n))
     return ",".join(f"{i}:{n}" for _, i, n in sorted(out))
 

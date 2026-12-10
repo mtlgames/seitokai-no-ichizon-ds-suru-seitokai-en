@@ -32,15 +32,17 @@ import warp_all  # noqa: E402
 
 PICK = 0   # --pick
 FORCE_IF = None   # --if
+DEBUGGER = False   # --debugger
 
 
 def branch_files(pick, force_if):
-    """sources (_Data/Script/...dat) with a Choice or eye contact (--pick) or an If (--if); None: no filter"""
+    """sources (_Data/Script/...dat) with a Choice, eye contact or Switch (--pick) or an If (--if); None: no
+    filter"""
     if not pick and force_if is None:
         return None
     import extract
     import script as sc
-    want = ({sc.CHOICE, 0xB8} if pick else set()) | ({0x02} if force_if is not None else set())
+    want = ({sc.CHOICE, 0xB8, 0x73} if pick else set()) | ({0x02} if force_if is not None else set())
     rom = extract.load_rom()
     return {p for p, data in extract.nitro_files(rom, "_Data/Script/").items() if p.endswith(".dat")
             and any(op in want for _, s in sc.parse_file(p, data) for op, _ in s.cmds)}
@@ -70,16 +72,32 @@ def done(d, rom):
         str(Path(rom).stat().st_mtime_ns)
 
 
-def run(rom, out, scene, sav, frames, mash, keys, resume=False):
+def touch_files():
+    """sources with LoadLiteTouch (op BE: Chara/*/01_3_000): the script waits in a touch mode (TOUCH button) until
+    the heroine is touched, then reloads and a Switch on the touch result (source 0x2D) picks the branch"""
+    import extract
+    import script as sc
+    rom = extract.load_rom()
+    return {p for p, data in extract.nitro_files(rom, "_Data/Script/").items() if p.endswith(".dat")
+            and any(op == 0xBE for _, s in sc.parse_file(p, data) for op, _ in s.cmds)}
+
+
+def run(rom, out, scene, sav, frames, mash, keys, resume=False, touch=False):
     d = out / scene
     if resume and done(d, rom):
         return (scene,) + tally(d, 0, "", keys)
+    # touch-mode scenes: tap the heroine every 900 frames (tools/lua/taps.lua; one tap ends the touch mode)
+    taps = ";".join(f"{f}:128,60" for f in range(3000, frames, 900)) if touch else ""
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(rom), "--out", str(d),
            "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{scene}'",
-           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1", *(["--var", f"CHOICE_PICK={PICK}", "--var", f"EYE_PICK={PICK}"] if PICK else []),
+           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1", *(["--var", f"CHOICE_PICK={PICK}", "--var", f"EYE_PICK={PICK}", "--var", f"SWITCH_PICK={PICK}"] if PICK else []),
            *(["--var", f"IF_FORCE={FORCE_IF}"] if FORCE_IF is not None else []),
            "--script", str(ROOT / "tools/lua/textlog.lua"), "--script", str(ROOT / "tools/lua/branchpick.lua"),
-           "--frames", str(frames), "--timeout", "3600"]
+           "--frames", str(frames), "--timeout", "3600",
+           # branch forcing needs the interpreter: under the JIT, exec hooks miss calls (seen: Switch 0x0207F764
+           # and an If at f1252 never fired on chara_03_01_3_000, both fire with --debugger)
+           *(["--debugger"] if DEBUGGER or PICK or FORCE_IF is not None else []),
+           *(["--script", str(ROOT / "tools/lua/taps.lua"), "--var", f"TAPS='{taps}'"] if taps else [])]
     if sav != "none":
         cmd += ["--sav", str(ROOT / f"work/saves/{sav}.dsv")]
     for f in list(d.glob("t*.png")) + list(d.glob("sheet*.png")) + [d / "_done.txt"]:
@@ -107,16 +125,20 @@ def main():
     ap.add_argument("--resume", action="store_true",
                     help="reuse scenes already toured ok on this same ROM file (size + mtime stamp)")
     ap.add_argument("--pick", type=int, default=0,
-                    help="take option N (0-based, wraps) at every choice and every eye contact (op B8, "
-                         "tools/lua/branchpick.lua EYE_PICK); only scenes whose file has either")
+                    help="take option N (0-based, wraps) at every choice, eye contact (op B8, "
+                         "tools/lua/branchpick.lua EYE_PICK) and Switch (op 73, SWITCH_PICK, rotating); only "
+                         "scenes whose file has one")
     ap.add_argument("--if", dest="force_if", type=int, choices=(0, 1),
                     help="force every If (op 02) condition to 0 or 1 (branchpick.lua IF_FORCE); only scenes whose "
                          "file has an If")
+    ap.add_argument("--debugger", action="store_true",
+                    help="run DeSmuME's interpreter (emu.py --debugger): under the JIT the textlog hook misses some "
+                         "lines, often a scene's first (always on with --pick/--if)")
     ap.add_argument("--gaps", help="file of string ids still unshown (textcover.py's NEVER SHOWN ids, one a line): "
                                    "only scenes whose file has one")
     a = ap.parse_args()
-    global PICK, FORCE_IF
-    PICK, FORCE_IF = a.pick, a.force_if
+    global PICK, FORCE_IF, DEBUGGER
+    PICK, FORCE_IF, DEBUGGER = a.pick, a.force_if, a.debugger
     branchy = branch_files(a.pick, a.force_if)
     if a.gaps:
         gap = {"_Data/Script/" + i.strip().split("#")[0].rsplit(":", 1)[0] + ".dat"
@@ -126,6 +148,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     strings.main()
     docs = insert.load_docs()
+    touchy = touch_files()
     keys, budget = {}, {}   # script source -> [key of each string], frames to page through it
     for source, ents in docs:
         if branchy is not None and source not in branchy:
@@ -142,10 +165,10 @@ def main():
         if branchy is not None and src not in keys:
             continue
         sav = (re.search(r"\bsav=(\w+)", s[2]) or [None, "blank"])[1]
-        todo.append((s[0], sav, keys.get(src, []), budget.get(src, 3000)))
+        todo.append((s[0], sav, keys.get(src, []), budget.get(src, 3000), src in touchy))
     rows = []
     with ThreadPoolExecutor(a.j) as ex:
-        futs = [ex.submit(run, a.rom, out, t[0], t[1], t[3], a.mash, t[2], a.resume) for t in todo]
+        futs = [ex.submit(run, a.rom, out, t[0], t[1], t[3], a.mash, t[2], a.resume, t[4]) for t in todo]
         for f in as_completed(futs):
             rows.append(f.result())
             print(f"[{len(rows)}/{len(todo)}] " + "\t".join(rows[-1]), flush=True)

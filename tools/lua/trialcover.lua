@@ -1,8 +1,9 @@
 -- Trial text coverage: each time the trial (mini-game) runs a unit of its PackScriptNN (0x02036E60(trial, idx, mode):
 -- remaps idx, then looks it up in the pack's {size, index} table at trial+0xDBC and loads it via 0x0207B5BC), replace
 -- the index at 0x02036EBC (r6, after the remap) with the next entry of a queue, so a run of touches plays every unit
--- with every RandJump branch. Use with tools/lua/branchpick.lua (RAND_PICK is set here per queue entry).
---   UNITS="idx:n,idx:n,.."  each unit and its widest RandJump (n = 1: none); the queue is every (idx, k < n).
+-- with every RandJump and Switch branch. Use with tools/lua/branchpick.lua (RAND_PICK and SWITCH_PICK are set here
+-- per queue entry).
+--   UNITS="idx:n,idx:n,.."  each unit and its widest RandJump or Switch (n = 1: none); the queue is every (idx, k < n).
 --   tools/trialcover.py builds the list from the pack and drives the touches.
 -- Log: "UNIT <idx> <k> f<frame>" per forced load, "UNITS_DONE f<frame>" when the queue runs out.
 local q = {}
@@ -16,6 +17,7 @@ L.on_exec(0x02036EBC, function()
   local e = q[pos]
   memory.setregister("arm9.r6", e[1])
   RAND_PICK = e[2]
+  SWITCH_PICK, SWITCH_FIXED = e[2], true
   L.log(string.format("UNIT %d %d f%d", e[1], e[2], L.frame))
   if pos == #q then done_at = L.frame; L.log(string.format("UNITS_DONE f%d", L.frame)) end
 end)

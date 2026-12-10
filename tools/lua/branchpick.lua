@@ -11,8 +11,32 @@
 --                 default branch ends (seen: lr 0x0207C6F4, pick still 0xFF with no touch); the pick is set to
 --                 (k + uses so far) % (valid entries), so a run that loops back through "look around more" (Choice
 --                 option 1 in the rooms) visits every character.
--- Log lines: "RAND <k> of <n> f<frame>", "IF <forced> was <r0> f<frame>", "EYE <k> of <n> was <pick>" (200 each).
-local nr, ni, ne = 0, 0, 0
+--   SWITCH_PICK=k Switch (op 73: u8 source, u16 var, n; n x {u8 kind, s16 value, u8 label}) execute 0x0207F834:
+--                 0x0207F844 gets the value into r0; the loop takes the first entry (6 bytes each at [cmd+0x1C],
+--                 n at cmd+0x18) with kind 0 and value == r0, or kind 1 (default). At 0x0207F848 r0 is replaced by
+--                 the value of entry (k + uses so far) % n, or by -32768 (no entry: the default or fall-through)
+--                 when that entry is a default (SWITCH_FIXED=true: entry k % n, no rotation). Rooms use it after a proposal (source 0x28), trial packs' #890 on
+--                 var 0x14, Chara/*/01_3_000 (source 0x2D), the week dispatchers (vars 0x37/0x38/0x68).
+-- Log lines: "RAND <k> of <n> f<frame>", "IF <forced> was <r0> f<frame>", "EYE <k> of <n> was <pick>",
+-- "SWITCH <k> of <n> was <r0> f<frame>" (200 each).
+local nr, ni, ne, ns = 0, 0, 0, 0
+L.on_exec(0x0207F848, function()
+  if SWITCH_PICK == nil then return end
+  local o = memory.getregister("arm9.r5")
+  local n = memory.readbyte(o + 0x18)
+  if n == 0 then return end
+  local k = (SWITCH_PICK + (SWITCH_FIXED and 0 or ns)) % n
+  local e = memory.readdword(o + 0x1C) + 6 * k
+  local was = memory.getregister("arm9.r0")
+  local v = 0xFFFF8000   -- -32768 as the 32-bit register value
+  if memory.readbyte(e) == 0 then
+    v = memory.readword(e + 2)
+    if v >= 0x8000 then v = v + 0xFFFF0000 end   -- ldrsh: sign-extended
+  end
+  memory.setregister("arm9.r0", v)
+  ns = ns + 1
+  if ns <= 200 then L.log(string.format("SWITCH %d of %d was %d f%d", k, n, was, L.frame)) end
+end)
 L.on_exec(0x02081EF0, function()
   if EYE_PICK == nil then return end
   local o = memory.getregister("arm9.r0")
