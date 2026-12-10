@@ -1,0 +1,65 @@
+"""cover.py: the text-coverage chain (phase 8). Every run logs into work/qa/cover/<pass>/<scene>/log.txt; textcover.py
+reads them all together.
+
+    python -X utf8 tools/cover.py [--passes trial,pick1,pick2,pick3,if1,if0] [-j 3]
+
+  tour     copies the dialogue tour's logs (work/qa/tour/*/log.txt) into work/qa/cover/tour
+  trial    tools/trialcover.py: every trial pack unit with every RandJump branch
+  pickN    tools/tour.py --pick N (choice option N, eye contact N, rotating) on scenes that still have unshown text
+  ifV      tools/tour.py --if V (every If forced) on scenes that still have unshown text
+Each pass resumes (--resume); the gap list is recomputed before each tour pass (work/qa/cover/gaps.txt).
+Ends with the textcover report: python -X utf8 $SKILL/scripts/textcover.py work/qa/cover build/strings.tsv
+    --waive docs/text_unshown.tsv
+"""
+import argparse
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+from skill import SKILL  # noqa: E402
+
+COVER = ROOT / "work/qa/cover"
+PY = [sys.executable, "-X", "utf8"]
+
+
+def textcover():
+    p = subprocess.run(PY + [str(Path(SKILL) / "scripts/textcover.py"), str(COVER), str(ROOT / "build/strings.tsv"),
+                             "--waive", str(ROOT / "docs/text_unshown.tsv")],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    ids = [ln.split()[2] for ln in p.stdout.splitlines() if ln.startswith("NEVER SHOWN")]
+    (COVER / "gaps.txt").write_text("".join(i + "\n" for i in ids), encoding="utf-8")
+    tail = (p.stdout.strip().splitlines() or [""])[-1]
+    print("textcover:", tail, flush=True)
+    return p.returncode
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--passes", default="tour,trial,pick1,pick2,pick3,if1,if0")
+    ap.add_argument("-j", type=int, default=3)
+    a = ap.parse_args()
+    COVER.mkdir(parents=True, exist_ok=True)
+    if not (ROOT / "docs/text_unshown.tsv").exists():
+        (ROOT / "docs/text_unshown.tsv").write_text("", encoding="utf-8")
+    for ps in a.passes.split(","):
+        print("pass", ps, flush=True)
+        if ps == "tour":
+            for log in (ROOT / "work/qa/tour").glob("*/log.txt"):
+                d = COVER / "tour" / log.parent.name
+                d.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(log, d / "log.txt")
+        elif ps == "trial":
+            subprocess.run(PY + [str(ROOT / "tools/trialcover.py"), "-j", str(a.j), "--resume"])
+        else:
+            textcover()
+            opt = ["--pick", ps[4:]] if ps.startswith("pick") else ["--if", ps[2:]]
+            subprocess.run(PY + [str(ROOT / "tools/tour.py"), *opt, "--gaps", str(COVER / "gaps.txt"),
+                                 "--out", str(COVER / ps), "-j", str(a.j), "--resume"])
+    sys.exit(textcover())
+
+
+if __name__ == "__main__":
+    main()

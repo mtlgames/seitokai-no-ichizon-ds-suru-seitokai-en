@@ -31,6 +31,19 @@ import strings  # noqa: E402
 import warp_all  # noqa: E402
 
 PICK = 0   # --pick
+FORCE_IF = None   # --if
+
+
+def branch_files(pick, force_if):
+    """sources (_Data/Script/...dat) with a Choice or eye contact (--pick) or an If (--if); None: no filter"""
+    if not pick and force_if is None:
+        return None
+    import extract
+    import script as sc
+    want = ({sc.CHOICE, 0xB8} if pick else set()) | ({0x02} if force_if is not None else set())
+    rom = extract.load_rom()
+    return {p for p, data in extract.nitro_files(rom, "_Data/Script/").items() if p.endswith(".dat")
+            and any(op in want for _, s in sc.parse_file(p, data) for op, _ in s.cmds)}
 BOX = "0,302,256,82"  # message box + name plate on the bottom screen (y 110..192 of 192)
 
 
@@ -63,8 +76,9 @@ def run(rom, out, scene, sav, frames, mash, keys, resume=False):
         return (scene,) + tally(d, 0, "", keys)
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(rom), "--out", str(d),
            "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{scene}'",
-           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1", *(["--var", f"CHOICE_PICK={PICK}"] if PICK else []),
-           "--script", str(ROOT / "tools/lua/textlog.lua"),
+           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1", *(["--var", f"CHOICE_PICK={PICK}", "--var", f"EYE_PICK={PICK}"] if PICK else []),
+           *(["--var", f"IF_FORCE={FORCE_IF}"] if FORCE_IF is not None else []),
+           "--script", str(ROOT / "tools/lua/textlog.lua"), "--script", str(ROOT / "tools/lua/branchpick.lua"),
            "--frames", str(frames), "--timeout", "3600"]
     if sav != "none":
         cmd += ["--sav", str(ROOT / f"work/saves/{sav}.dsv")]
@@ -93,27 +107,39 @@ def main():
     ap.add_argument("--resume", action="store_true",
                     help="reuse scenes already toured ok on this same ROM file (size + mtime stamp)")
     ap.add_argument("--pick", type=int, default=0,
-                    help="take option N (0-based, wraps) at every choice; only scenes whose file has choices")
+                    help="take option N (0-based, wraps) at every choice and every eye contact (op B8, "
+                         "tools/lua/branchpick.lua EYE_PICK); only scenes whose file has either")
+    ap.add_argument("--if", dest="force_if", type=int, choices=(0, 1),
+                    help="force every If (op 02) condition to 0 or 1 (branchpick.lua IF_FORCE); only scenes whose "
+                         "file has an If")
+    ap.add_argument("--gaps", help="file of string ids still unshown (textcover.py's NEVER SHOWN ids, one a line): "
+                                   "only scenes whose file has one")
     a = ap.parse_args()
-    global PICK
-    PICK = a.pick
+    global PICK, FORCE_IF
+    PICK, FORCE_IF = a.pick, a.force_if
+    branchy = branch_files(a.pick, a.force_if)
+    if a.gaps:
+        gap = {"_Data/Script/" + i.strip().split("#")[0].rsplit(":", 1)[0] + ".dat"
+               for i in Path(a.gaps).read_text(encoding="utf-8").split() if ":" in i}
+        branchy = gap if branchy is None else branchy & gap
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     strings.main()
     docs = insert.load_docs()
     keys, budget = {}, {}   # script source -> [key of each string], frames to page through it
     for source, ents in docs:
-        if a.pick and not any(e.get("kind") == "choice" for e in ents):
+        if branchy is not None and source not in branchy:
             continue
         rs = list(strings.rows([(source, ents)]))
         keys[source] = [k for _, k, _ in rs]
-        budget[source] = int(1500 + sum(max(a.mash, 40 + 2.4 * n) for _, _, n in rs))
+        # branch runs loop back through the scene (eye contact rotation): twice the frames
+        budget[source] = int(1500 + (1 if branchy is None else 2) * sum(max(a.mash, 40 + 2.4 * n) for _, _, n in rs))
     todo = []
     for s in warp_all.scenes():
         if s[1] != "script" or not re.search(a.only, s[0]):
             continue
         src = s[3].strip()
-        if a.pick and src not in keys:
+        if branchy is not None and src not in keys:
             continue
         sav = (re.search(r"\bsav=(\w+)", s[2]) or [None, "blank"])[1]
         todo.append((s[0], sav, keys.get(src, []), budget.get(src, 3000)))
