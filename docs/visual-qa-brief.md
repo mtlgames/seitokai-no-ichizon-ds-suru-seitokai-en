@@ -37,6 +37,9 @@ Standing non-bugs, `ok`:
 - Japanese in graphics that are still being redrawn (`docs/gfx_groups.md` rows marked todo): the メモ / アイコンタクト
   buttons, the week card (月 / 週), menu and status labels;
 - a blank or black tile where the script runs an effect with no text;
+- trial sheets (`work/qa/cover/trialnew`, full frames of the mini-games, one shot per line picked by
+  `tools/trial_sheets.py`): a tile with no text or an empty band (the line was up between two shots), and the
+  text band's place, which moves by pack (mid-screen, or rotated down the left edge);
 - anything identical in the original's sheet.
 
 ## Verdicts
