@@ -11,7 +11,8 @@
 --                 the resolved target of valid entry i (0 = unused). The interpreter calls it once, when the
 --                 default branch ends (seen: lr 0x0207C6F4, pick still 0xFF with no touch); the pick is set to
 --                 (k + uses so far) % (valid entries), so a run that loops back through "look around more" (Choice
---                 option 1 in the rooms) visits every character.
+--                 option 1 in the rooms) visits every character. EYE_PICK<0 leaves it alone: Room/0404_00's entries
+--                 all end the scene, only the untouched pick runs on to the proposal If.
 --   SWITCH_PICK=k Switch (op 73: u8 source, u16 var, n; n x {u8 kind, s16 value, u8 label}) execute 0x0207F834:
 --                 0x0207F844 gets the value into r0; the loop takes the first entry (6 bytes each at [cmd+0x1C],
 --                 n at cmd+0x18) with kind 0 and value == r0, or kind 1 (default). At 0x0207F848 r0 is replaced by
@@ -45,6 +46,11 @@ L.on_exec(0x02081EF0, function()
   local n = 0
   while n < 4 and memory.readdword(o + 0x34 + 4 * n) ~= 0 do n = n + 1 end
   if n == 0 then return end
+  if EYE_PICK < 0 then   -- leave the pick alone (0xFF: no eye contact; the default branch's own flow goes on)
+    ne = ne + 1
+    if ne <= 200 then L.log(string.format("EYE none of %d was %d f%d", n, was, L.frame)) end
+    return
+  end
   local k = (EYE_PICK + ne) % n
   memory.writebyte(o + 0x2C, k)
   ne = ne + 1
