@@ -91,7 +91,7 @@ def run(rom, out, scene, sav, frames, mash, keys, resume=False, touch=False):
     taps = ";".join(f"{f}:128,60" for f in range(3000, frames, 900)) if touch else ""
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(rom), "--out", str(d),
            "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{scene}'",
-           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1", *(["--var", f"CHOICE_PICK={PICK if CHOICE is None else CHOICE}", "--var", f"EYE_PICK={PICK}",
+           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1", *(["--var", f"CHOICE_PICK={PICK if CHOICE is None else CHOICE if len(CHOICE) == 1 else repr(CHOICE)}", "--var", f"EYE_PICK={PICK}",
              "--var", f"SWITCH_PICK={PICK}"] if PICK else []),
            *(["--var", f"IF_FORCE={FORCE_IF}" if len(FORCE_IF) == 1 else f"IF_FORCE='{FORCE_IF}'"]
              if FORCE_IF is not None else []),
@@ -131,10 +131,12 @@ def main():
                     help="take option N (0-based, wraps) at every choice, eye contact (op B8, "
                          "tools/lua/branchpick.lua EYE_PICK) and Switch (op 73, SWITCH_PICK, rotating); only "
                          "scenes whose file has one")
-    ap.add_argument("--choice", type=int,
-                    help="with --pick: take option N at choices instead of --pick's N. A Room's propose/leave-it "
-                         "Choice comes only after an eye-contact branch, so --pick 1 / 3 always left it and "
-                         "--pick 2 never got there: --pick 1 --choice 0 reaches the proposal")
+    ap.add_argument("--choice", type=lambda s: s if re.fullmatch(r"\d+", s) else
+                    ap.error("--choice takes digits, e.g. 0 or 20"),
+                    help="with --pick: take option N at choices instead of --pick's N, or with several digits "
+                         "(20) digit i at the i-th choice, cycling. A Room's propose/leave-it Choice comes only "
+                         "after an eye-contact branch, so --pick 1 / 3 always left it and --pick 2 never got "
+                         "there: --pick 1 --choice 0 reaches the proposal")
     ap.add_argument("--if", dest="force_if", type=lambda s: s if re.fullmatch(r"[01]+", s) else
                     ap.error("--if takes 0, 1 or a pattern such as 001"),
                     help="force every If (op 02) condition to 0 or 1 (branchpick.lua IF_FORCE), or with a pattern "

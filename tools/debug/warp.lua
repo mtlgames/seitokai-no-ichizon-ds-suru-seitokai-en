@@ -242,11 +242,19 @@ L.on_frame(function(f)
       if f >= due then
         -- CHOICE_PICK=k (with textlog.lua): at a choice that came up since the last press, move the cursor down k
         -- times (wrapping at the option count) before A, so a run takes option k's branch
+        -- CHOICE_PICK='20' (a string of digits): the i-th choice takes digit i, cycling (Week/016: option 2 at
+        -- the first Choice, then 0 at the second; a constant 2 loops back to the first)
         if CHOICE_PICK and TL_CHOICE_AT and TL_CHOICE_AT > (WARP_LAST_PRESS or 0) then
-          for _ = 1, CHOICE_PICK % math.max(TL_CHOICE_N or 1, 1) do L.press("down", 6); L.press("-", 6) end
-          L.log(string.format("CHOICE_PICK %d of %d f%d", CHOICE_PICK % math.max(TL_CHOICE_N or 1, 1),
-                              TL_CHOICE_N or 0, f))
-          WARP_LAST_PRESS = f + 12 * CHOICE_PICK
+          local cp = CHOICE_PICK
+          if type(cp) == "string" then
+            WARP_NCHOICE = (WARP_NCHOICE or 0) + 1
+            local i = (WARP_NCHOICE - 1) % #cp + 1
+            cp = tonumber(cp:sub(i, i))
+          end
+          local k = cp % math.max(TL_CHOICE_N or 1, 1)
+          for _ = 1, k do L.press("down", 6); L.press("-", 6) end
+          L.log(string.format("CHOICE_PICK %d of %d f%d", k, TL_CHOICE_N or 0, f))
+          WARP_LAST_PRESS = f + 12 * k
         else
           WARP_LAST_PRESS = f
         end
