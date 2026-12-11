@@ -1,8 +1,12 @@
-"""For each unwaived gap: the branch decisions on a shortest path from command 0 to its command (BFS over
-(command) with decisions recorded). Ops: C=Choice option, I=If result (1 = first label), E=eye entry,
-S=Switch entry (d = default/fall), R=RandJump."""
+"""gap_paths.py: for each unwaived line of work/qa/cover/gaps.txt, the branch decisions on a shortest path from
+command 0 to its command (BFS), to pick tour.py forcing (--choice 021 --if 01 --eye/--switch):
+
+    python -X utf8 tools/gap_paths.py    # "<id> I1@6 S2@233 C1@339": If at 6 true, Switch entry 2, option 1
+
+C = Choice option, I = If result (1 = first label), E = eye entry, S = Switch entry (Sd = default/fall),
+R = RandJump. Static: an If's real result and Room eye loops may differ at runtime."""
 import sys, os, collections
-ROOT = r"C:/Users/nathan/Documents/translation/seitokai-no-ichizon-ds-suru-seitokai-en"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT + "/tools")
 os.chdir(ROOT)
 import extract, script as sc
