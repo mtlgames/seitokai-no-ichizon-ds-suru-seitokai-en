@@ -13,7 +13,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   **Chain 4** started 13:17 in Orca keep-open terminal "cover chain 4 (phase 8)": `sh work/qa/cover/chain4.sh`
   (passes dbg-c,pick2-c (resume = the FAIL reruns),pick1c0,pick3c0,pick5c0,trial3 -> `chain4.log`, then
   `chain4.done`). Keep a hang watchdog on it (kill a DeSmuME whose CPU grows < 1 s in 180 s; resume re-runs it).
-  **Next once chain4.done:** textcover; `reach.py --gaps work/qa/cover/gaps.txt` by gate; Eye gaps in Theme/000,
+  pick1c0 gave +7 (301 failing): its Switch entry 1 is the one the mashed theme select gives anyway; pick3c0 /
+  pick5c0 force entries 0 / 2. **Chain 5** waits for chain4.done in terminal "cover chain 5 (phase 8)":
+  `sh work/qa/cover/chain5.sh` = passes pick4 (eye entry 0 of a 4-entry B8: Theme/000/000 label 0b), if001, if01,
+  if10 (new: `--if 001` / IF_FORCE='001' forces the i-th If to digit i, 476278a; Theme/000/000 label 05 = If 0,0,1)
+  -> `chain5.log`, `chain5.done`.
+  **Next once chain5.done:** textcover; `reach.py --gaps work/qa/cover/gaps.txt` by gate; Eye gaps in Theme/000,
   006 /000 and Room/0503_00 (more eye picks? EYE_PICK rotates per use); Choice gaps in Chara/*/01_3_000 (touch
   mode); then resheet trial2 and VQA (below).
   **Session 2026-12-11 (q).** Chain 3 progress: dbg-c 99/102 (chara_15/26/29 FAIL = the hangs), pick1-c 45/45,
