@@ -2,8 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; textcover passes; left: visual QA of the
-  coverage runs' new message-box frames, `work/qa/cover/new`).
+- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; textcover passes; left: VQA of the trial
+  sheets only, `work/qa/cover/trialnew`, then phase 8 is done).
+  **Build 53f56ae9** (`build/seitokai_en.nds`, 22:10, smoke ok). Gates at 22:12, all exit 0: textcover 19159/19187
+  + 28 waived; qa_gate tour (617), stress (14), cover/new (111), cover/x10 (18), story (42). tour/stress/cover-new
+  carry a build waiver for 53f56ae9 (6 changed lines, each re-toured and reviewed).
+  **Next: the trial VQA.** `python -X utf8 tools/vqa_run.py work/qa/cover/trialnew/manifest.tsv
+  work/qa/cover/trialnew/verdicts -j 2 --size 10` (166 sheets, 17 chunks; Claude Code reaped it for low memory at
+  ~22:10 before its first chunk: run it in an Orca keep-open terminal, not a Claude background shell). Then
+  `qa_gate check` on it, fix any issue (re-run `chapters.py` + story `qa_gate init` + `story_run.py --only <ch>` for
+  every changed line: a changed line costs its chapter its story verdict; `tl_sync.py --write` first), and phase 8 is
+  done. The old `work/qa/cover/manifest.tsv` (388 trial sheets of the earlier full-frame pages) is superseded by
+  trialnew.
+  **Session 2026-12-11 (s), later.** Cover VQA 110 ok + 1 issue (sheet_94, "upper-/classmen" hyphen split):
+  rewrapped Room/0701_99:0071, re-toured (x9), verdict `fixed`. That cost room07 its story verdict: `story_run.py
+  --only room07` found 5 Important (Mafuyu's nursing lines named her as the patient and broke the scene's twist;
+  Kurimu's whines; Mafuyu's register), fixed and re-checked `fixed` (old reports in `work/qa/story/old_s/`). Trial
+  sheets: `tools/trial_sheets.py` keeps one shot per trial line (3305 lines -> 166 sheets): segments between the log's
+  UNIT frames, and in each the shot with the most new near-white pixels against the segment's median. About 1 tile in
+  4 still shows no text (the line was up between two shots); the VQA brief now calls that ok.
   **Session 2026-12-11 (s).** Chains 6 and 7 ended 21:04: textcover 5 failing, all behind a Room's proposal Switch
   (0404_00, 0503_00, 1002_00). Cause: the eye-contact entry forced by --pick jumped to a scene end (0404: every
   entry; 0503: entry 3; 1002: entry 0); only the unpicked eye (0xFF) runs the default branch on to If -> propose ->
