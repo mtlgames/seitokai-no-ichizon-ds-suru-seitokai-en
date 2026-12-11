@@ -18,7 +18,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `sh work/qa/cover/chain5.sh` = passes pick4 (eye entry 0 of a 4-entry B8: Theme/000/000 label 0b), if001, if01,
   if10 (new: `--if 001` / IF_FORCE='001' forces the i-th If to digit i, 476278a; Theme/000/000 label 05 = If 0,0,1)
   -> `chain5.log`, `chain5.done`.
-  **Next once chain5.done:** textcover; `reach.py --gaps work/qa/cover/gaps.txt` by gate; Eye gaps in Theme/000,
+  Chain 4 ended 15:40: pick3c0 +4, pick5c0 -> 201 failing, trial3 -> 181. Waived the 25 lines of the three
+  0xFFFFFFFF placeholder scripts (Chara/00/00_0_000 debug menu, Theme/000/900, Chara/10/01_0_000) -> 148 failing
+  during pick4. New choice patterns (286d215): `--choice 20` = digit i at the i-th choice (Week/016 needs 2 then
+  0/1). **Chain 6** waits for chain5.done in terminal "cover chain 6 (phase 8)": `sh work/qa/cover/chain6.sh` =
+  pick2c1 (Chara/11, 15 01_3_000 label 08: Switch entry 0/2 then option 1), pick1c20, pick1c21, pick3c2 ->
+  `chain6.log`, `chain6.done`.
+  **Next once chain6.done:** textcover; `reach.py --gaps work/qa/cover/gaps.txt` by gate; Eye gaps in Theme/000,
   006 /000 and Room/0503_00 (more eye picks? EYE_PICK rotates per use); Choice gaps in Chara/*/01_3_000 (touch
   mode); then resheet trial2 and VQA (below).
   **Session 2026-12-11 (q).** Chain 3 progress: dbg-c 99/102 (chara_15/26/29 FAIL = the hangs), pick1-c 45/45,
