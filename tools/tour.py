@@ -32,6 +32,7 @@ import warp_all  # noqa: E402
 
 PICK = 0   # --pick
 CHOICE = None   # --choice (default: PICK)
+EYE = SWITCH = None   # --eye, --switch (default: PICK)
 FORCE_IF = None   # --if
 DEBUGGER = False   # --debugger
 
@@ -91,8 +92,8 @@ def run(rom, out, scene, sav, frames, mash, keys, resume=False, touch=False):
     taps = ";".join(f"{f}:128,60" for f in range(3000, frames, 900)) if touch else ""
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(rom), "--out", str(d),
            "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{scene}'",
-           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1", *(["--var", f"CHOICE_PICK={PICK if CHOICE is None else CHOICE if len(CHOICE) == 1 else repr(CHOICE)}", "--var", f"EYE_PICK={PICK}",
-             "--var", f"SWITCH_PICK={PICK}"] if PICK else []),
+           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1", *(["--var", f"CHOICE_PICK={PICK if CHOICE is None else CHOICE if len(CHOICE) == 1 else repr(CHOICE)}", "--var", f"EYE_PICK={PICK if EYE is None else EYE}",
+             "--var", f"SWITCH_PICK={PICK if SWITCH is None else SWITCH}"] if PICK else []),
            *(["--var", f"IF_FORCE={FORCE_IF}" if len(FORCE_IF) == 1 else f"IF_FORCE='{FORCE_IF}'"]
              if FORCE_IF is not None else []),
            "--script", str(ROOT / "tools/lua/textlog.lua"), "--script", str(ROOT / "tools/lua/branchpick.lua"),
@@ -137,6 +138,9 @@ def main():
                          "(20) digit i at the i-th choice, cycling. A Room's propose/leave-it Choice comes only "
                          "after an eye-contact branch, so --pick 1 / 3 always left it and --pick 2 never got "
                          "there: --pick 1 --choice 0 reaches the proposal")
+    ap.add_argument("--eye", type=int, help="with --pick: EYE_PICK instead of --pick's N")
+    ap.add_argument("--switch", type=int, help="with --pick: SWITCH_PICK instead of --pick's N (Room/1004_00 "
+                                               "needs eye entry 0 then Switch entry 1)")
     ap.add_argument("--if", dest="force_if", type=lambda s: s if re.fullmatch(r"[01]+", s) else
                     ap.error("--if takes 0, 1 or a pattern such as 001"),
                     help="force every If (op 02) condition to 0 or 1 (branchpick.lua IF_FORCE), or with a pattern "
@@ -147,8 +151,8 @@ def main():
     ap.add_argument("--gaps", help="file of string ids still unshown (textcover.py's NEVER SHOWN ids, one a line): "
                                    "only scenes whose file has one")
     a = ap.parse_args()
-    global PICK, FORCE_IF, DEBUGGER, CHOICE
-    PICK, FORCE_IF, DEBUGGER, CHOICE = a.pick, a.force_if, a.debugger, a.choice
+    global PICK, FORCE_IF, DEBUGGER, CHOICE, EYE, SWITCH
+    PICK, FORCE_IF, DEBUGGER, CHOICE, EYE, SWITCH = a.pick, a.force_if, a.debugger, a.choice, a.eye, a.switch
     branchy = branch_files(a.pick, a.force_if)
     if a.gaps:
         gap = {"_Data/Script/" + i.strip().split("#")[0].rsplit(":", 1)[0] + ".dat"

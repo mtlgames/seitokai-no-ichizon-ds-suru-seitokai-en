@@ -8,7 +8,8 @@ reads them all together.
   trialN   (N >= 2) the same, only the units that still hold unshown text (--gaps), into work/qa/cover/trialN
   pickN    tools/tour.py --pick N (choice option N, eye contact N, rotating) on scenes that still have unshown text
   pickNcK  --pick N --choice K: eye/switch pick N but choice option K (a Room's proposal Choice follows an eye
-           branch, so pick1/pick3 always took option 1 there)
+           branch, so pick1/pick3 always took option 1 there); K may be a pattern (001: digit i at the i-th
+           choice); pickNcKiV also forces Ifs (V = 0, 1 or a pattern)
   ifV     tools/tour.py --if V (every If forced) on scenes that still have unshown text
   dbg      tools/tour.py --debugger: the plain tour again under the interpreter (the JIT's exec hooks miss lines,
            often a scene's first; pick/if passes always use the interpreter), scenes with unshown text only
@@ -69,10 +70,10 @@ def main():
         else:
             textcover()
             kind = ps.split("-")[0]   # "pick1-c": --pick 1 again, logs in work/qa/cover/pick1-c
-            # "pick1c0": --pick 1 --choice 0 (eye/switch pick 1, choice option 0)
-            pk = re.fullmatch(r"pick(\d+)(?:c(\d+))?", kind)
-            opt = ((["--pick", pk[1]] + (["--choice", pk[2]] if pk[2] else [])) if pk
-                   else ["--debugger"] if kind == "dbg" else ["--if", kind[2:]])
+            # "pick1c0": --pick 1 --choice 0 (eye/switch pick 1, choice option 0); "pick1c001i1": also --if 1
+            pk = re.fullmatch(r"pick(\d+)(?:c(\d+))?(?:i([01]+))?", kind)
+            opt = ((["--pick", pk[1]] + (["--choice", pk[2]] if pk[2] else []) + (["--if", pk[3]] if pk[3] else []))
+                   if pk else ["--debugger"] if kind == "dbg" else ["--if", kind[2:]])
             subprocess.run(PY + [str(ROOT / "tools/tour.py"), *opt, "--gaps", str(COVER / "gaps.txt"),
                                  "--out", str(COVER / ps), "-j", str(a.j), "--resume"])
     sys.exit(textcover())
