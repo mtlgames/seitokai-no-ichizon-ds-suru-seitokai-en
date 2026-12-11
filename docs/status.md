@@ -4,6 +4,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; left: textcover only, coverage chain
   running).
+  **Session 2026-12-11 (q).** Chain 3 progress: dbg-c 99/102 (chara_15/26/29 FAIL = the hangs), pick1-c 45/45,
+  pick2-c 43/44 (theme_000_099 FAIL), at 11:44 pick3-c 40/42; if1-c and if0-c still to run. textcover before
+  pick3-c: **18867/19187, 317 failing** (`reach.py --gaps`: 0 unreachable; fall 93, Eye 88, Choice 58, If 35, trial
+  RandJump 16, Switch 14, entry 8, Choice+Jump 3, Jump 1, trial entry 1; most in Room/0502_00 26, Room/0503_00 24,
+  Chara/00/00_0_000 16, Theme/000/000 15). This session's PowerShell watchdog (scratchpad, same rule as p's) was
+  reaped for low memory at ~11:40 with no kills logged, so it handed back. Next agent: same "Next once chain3.done"
+  list below; re-run the 4 FAIL scenes (resume re-runs them), then triage "fall" gaps (labels reached only by
+  fall-through: probably runs that ran out of frames).
   **Session 2026-12-11 (p).** DeSmuME **hangs at random** under the chain (0 CPU, all threads waiting, no dialog;
   chara_15/26/29 froze 06:54-07:17, chain 2's two exit-124 timeouts were the same; a rerun of the scene is fine).
   Each hang held a slot for emu.py's 3600 s timeout. Session p ran a watchdog (Monitor loop: kill any DeSmuME whose
