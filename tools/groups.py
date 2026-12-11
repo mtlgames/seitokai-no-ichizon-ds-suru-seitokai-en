@@ -8,7 +8,11 @@ game, with a shot); $SKILL/scripts/boxes.py work/text.tsv docs/boxes.tsv checks 
 tools/lint.py checks every English line against its group's pixel budget.
 
 Groups (docs/boxes.tsv has the measurements and where each one is drawn):
-  msg / trial_msg     op 03 Msg text (Trial/ packs separately: the trial screen)
+  msg                 op 03 Msg text (Trial/ packs: the four trial_* groups below)
+  trial_msg           unit #700 of an upright trial pack: green window on the bottom screen
+  trial_band          other units of an upright trial pack: purple band across the top screen
+  trial_green         unit #700 of a sideways pack (ROT_PACKS): green box down the bottom screen's left edge
+  trial_rot           other units of a sideways pack: purple band down the top screen's left edge
   msgex               op A9 MsgEx text (inner voice lines)
   name                op 03 Msg speaker-name override (drawn in the name plate)
   choice              op 2F Choice options
@@ -71,6 +75,19 @@ def arm9_group(off):
     raise KeyError(f"arm9:{off:06X} has no group: add it to groups.ARM9")
 
 
+# Trial packs drawn sideways (hold the DS sideways, Font1010ROT90): every line of these packs draws rotated, found
+# from the textlog ROT keys of the trial cover runs (work/qa/cover/trial: the other packs log no ROT line at all).
+ROT_PACKS = {f"Trial/PackScript{n:02d}" for n in (1, 3, 5, 10, 13, 17, 19, 20, 21, 22)}
+
+
+def trial_group(base, idx):
+    """Unit #700 (the talk before and after the touching) = the green window on the bottom screen, the other units
+    = the purple band on the top screen; sideways in ROT_PACKS packs."""
+    if base in ROT_PACKS:
+        return "trial_green" if idx == 700 else "trial_rot"
+    return "trial_msg" if idx == 700 else "trial_band"
+
+
 def script_groups(rom):
     """{entry id: group} for every script string, numbered as extract.script_entries numbers them"""
     out = {}
@@ -94,7 +111,7 @@ def script_groups(rom):
                     elif op == 0xA9:
                         out[f"{uid}:{n:04d}"] = "msgex"
                     elif op in (sc.MSG, sc.MSG2):
-                        out[f"{uid}:{n:04d}"] = "trial_msg" if trial else "msg"
+                        out[f"{uid}:{n:04d}"] = trial_group(base, idx) if trial else "msg"
                     else:
                         raise KeyError(f"{uid}:{n:04d}: text in op {op:#x} has no group")
     return out

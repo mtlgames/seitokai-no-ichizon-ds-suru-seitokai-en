@@ -88,7 +88,13 @@ than ROT90 for every letter, so lint is conservative there. Box: ~184 px from li
 
 ### Findings before the fix
 
-Which strings: every Trial pack's unit **#700** (23 packs) and PackScript19 **#995** draw rotated (`Msg+0x6A4 != 0`,
+**Corrected 2026-12-11 (session t):** the rule below was wrong. The trial cover runs' ROT keys show that rotation is
+per pack: every line of PackScript01, 03, 05, 10, 13, 17, 19, 20, 21, 22 draws rotated (unit #700 in a green box down
+the bottom screen's left edge, the other units in a purple band down the top screen's left edge), and no line of
+the other 13 packs does (#700 there is the upright green window, the rest a purple band across the top screen).
+`tools/groups.py` ROT_PACKS / trial_group; budgets in docs/boxes.tsv (trial_rot 186 px x 2, trial_green 176 x 3,
+trial_band 228 x 2, trial_msg 228 x 3), lint measures rotated groups with the shipped ROT90 advances (`font=rot`).
+Old finding: every Trial pack's unit **#700** (23 packs) and PackScript19 **#995** draw rotated (`Msg+0x6A4 != 0`,
 Font1010ROT90). Found at runtime: `tools/lua/textlog.lua` now logs `ROT <key>` when the current message lays out in
 rotated mode (hook at the layout step 0x02072820, sl = Msg). Checked on room_0404_01, room_0501_00, theme_008_000
 (`work/qa/rot_test/`): every ROT line is a #700 line (plus 19#995), every #700 line shown is ROT. #995 in the other

@@ -39,7 +39,11 @@ Standing non-bugs, `ok`:
 - a blank or black tile where the script runs an effect with no text;
 - trial sheets (`work/qa/cover/trialnew`, full frames of the mini-games, one shot per line picked by
   `tools/trial_sheets.py`): a tile with no text or an empty band (the line was up between two shots), and the
-  text band's place, which moves by pack (mid-screen, or rotated down the left edge);
+  text band's place, which moves by pack (mid-screen, or rotated down the left edge); a translucent dark strip
+  over the top ~25 px of both screens is an emulator artifact of parallel runs (docs/skill-gotchas.md): letters
+  under it are dimmed, not cut (sideways text always starts at y=3), so judge the rest of the line;
+  budgets: sideways band 2 lines, ending by y=188; sideways green box 3 lines (the page arrow sitting on line 3
+  is the game's own: JP does it too); upright band 2 lines;
 - anything identical in the original's sheet.
 
 ## Verdicts

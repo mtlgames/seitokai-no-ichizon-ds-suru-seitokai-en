@@ -103,7 +103,7 @@
    "id": "Trial/PackScript03#5:0005",
    "speaker": "",
    "jp": "な、なによぉ……。[n]そんなに見られたら恥ずかしいよ……。",
-   "en": "Wh-What is it...?[n]It's embarrassing when you stare like that...",
+   "en": "Wh-What is it...?[n]It's embarrassing when you stare...",
    "status": "done"
   },
   {
@@ -628,7 +628,7 @@
    "id": "Trial/PackScript03#114:0005",
    "speaker": "",
    "jp": "……はあ。[n]スカートの中にあるわけ無いでしょ？",
-   "en": "...Sigh.[n]There's no way it's under my skirt, is there?",
+   "en": "...Sigh.[n]It's not going to be under my skirt.",
    "status": "done"
   },
   {
@@ -1027,7 +1027,7 @@
    "id": "Trial/PackScript03#995:0012",
    "speaker": "",
    "jp": "……もう一緒に探してくれないの？",
-   "en": "...Aren't you going to help me look anymore?",
+   "en": "...Aren't you helping me look anymore?",
    "status": "done"
   },
   {

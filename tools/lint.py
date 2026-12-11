@@ -6,7 +6,8 @@ Every English string ("en" in script/**.json) is checked against its text group'
 (groups: tools/groups.py). Budgets are key=value words in the note column:
   px=N      pixel budget per line: the sum of the shipped font's advances (tools/font.py tighten) of the line
   lines=N   most lines per box (stored [n] breaks)
-  font=1212 | 1010   which font draws the group (default 1212); full-width characters advance 12 / 10 px
+  font=1212 | 1010 | rot   which font draws the group (default 1212); full-width characters advance 12 / 10 px;
+            rot = Font1010ROT90 (sideways trial text), advances as tools/font.py tightens it (ink rows + 1)
   bytes=N   most bytes per line (Msg line buffer: 54, docs/re/fonts.md)
 Errors: a line over px or bytes, a string over lines, an [n] count that breaks the 2-byte layout (insert.even pads
 it, so only widths are checked here). A group with English but no budget is an error too: measure it first
@@ -22,7 +23,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
 BOXES = ROOT / "docs" / "boxes.tsv"
-FONT_FILES = {"1212": ("_Data/font/Font1212.NFTR", 12), "1010": ("_Data/font/Font1010.NFTR", 10)}
+FONT_FILES = {"1212": ("_Data/font/Font1212.NFTR", 12), "1010": ("_Data/font/Font1010.NFTR", 10),
+              "rot": ("_Data/font/Font1010ROT90.NFTR", 10)}  # rot: sideways text, advance along the rows
 TOKEN = re.compile(r"\[(n|c:[0-9A-Fa-f]{2}|\$[0-9A-Fa-f]{2})\]")
 
 
@@ -48,7 +50,7 @@ def advance_tables(rom):
     out = {}
     for key, (name, full) in FONT_FILES.items():
         f = NFTR(rom.getFileByName(name))
-        font.tighten(f)
+        font.tighten(f, rotated=key == "rot")
         adv = {}
         for c in list(range(0x20, 0x7F)) + list(range(0xA1, 0xE0)):
             g = f.cmap.get(c)

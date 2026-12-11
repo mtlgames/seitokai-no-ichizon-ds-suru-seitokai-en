@@ -334,7 +334,7 @@
    "id": "Trial/PackScript17#15:0019",
    "speaker": "",
    "jp": "えっと……。[n]耳は大丈夫ですから他を……。",
-   "en": "Um...[n]Mafuyu's ears are fine, so somewhere else...",
+   "en": "Um...[n]Mafuyu's ears are fine, so elsewhere...",
    "status": "done"
   },
   {
@@ -425,7 +425,7 @@
    "id": "Trial/PackScript17#102:0005",
    "speaker": "",
    "jp": "あぅ……。[n]先輩のせいで目が痛いです。",
-   "en": "Auu...[n]Mafuyu's eye hurts because of you, Senpai.",
+   "en": "Auu... Senpai,[n]Mafuyu's eye hurts because of you.",
    "status": "done"
   },
   {
@@ -523,7 +523,7 @@
    "id": "Trial/PackScript17#110:0019",
    "speaker": "",
    "jp": "やめてください……。[n]そこは大丈夫って言いましたよね？",
-   "en": "Please stop...[n]Mafuyu said that part was fine, didn't she?",
+   "en": "Please stop...[n]Mafuyu said that part was fine, right?",
    "status": "done"
   },
   {
@@ -663,7 +663,7 @@
    "id": "Trial/PackScript17#700:0014",
    "speaker": "杉崎鍵",
    "jp": "俺の右手は、すでに湿布の能力を[n]取得している。この手を傷にかざせば、[n]傷はたちどころに！！",
-   "en": "My right hand has already acquired[n]the power of the compress. Hold it[n]over a wound and the wound instantly...!!",
+   "en": "My right hand has already acquired[n]the power of the compress. Hold it[n]over a wound, and it instantly...!!",
    "status": "done"
   },
   {
@@ -817,7 +817,7 @@
    "id": "Trial/PackScript17#901:0019",
    "speaker": "",
    "jp": "触らないでください！[n]手を触れなくても治せるはずです！",
-   "en": "Please don't touch![n]You should be able to heal without touching!",
+   "en": "Please don't touch![n]You can heal it without touching!",
    "status": "done"
   },
   {
@@ -880,7 +880,7 @@
    "id": "Trial/PackScript17#998:0005",
    "speaker": "",
    "jp": "やっぱり嘘だったんですね？[n]先輩……見損ないました。",
-   "en": "So it was a lie after all?[n]Senpai... Mafuyu's lost all respect for you.",
+   "en": "So it was a lie after all?[n]Senpai... Mafuyu's lost all respect.",
    "status": "done"
   },
   {

@@ -488,7 +488,7 @@
    "id": "Trial/PackScript05#23:0019",
    "speaker": "",
    "jp": "なーに？[n]キー君、なにか変な期待してない？",
-   "en": "What is it?[n]Key-kun, are you expecting something odd?",
+   "en": "What is it?[n]Key-kun, expecting something odd?",
    "status": "done"
   },
   {
@@ -558,7 +558,7 @@
    "id": "Trial/PackScript05#103:0005",
    "speaker": "",
    "jp": "…はぁ。[n]キー君。覚悟はできているわよね？",
-   "en": "...Sigh.[n]Key-kun. You're prepared for this, I trust?",
+   "en": "...Sigh.[n]Key-kun. You're prepared, I trust?",
    "status": "done"
   },
   {
@@ -572,7 +572,7 @@
    "id": "Trial/PackScript05#103:0019",
    "speaker": "",
    "jp": "いつまで調子に乗ってるのかしら？[n]いい加減にしないと、怒るわよ？",
-   "en": "How long are you going to get carried away?[n]Keep this up and I'll get angry.",
+   "en": "How long will you get carried away?[n]Keep this up and I'll get angry.",
    "status": "done"
   },
   {
@@ -628,7 +628,7 @@
    "id": "Trial/PackScript05#107:0012",
    "speaker": "",
    "jp": "もういいかしら？　何度、[n]同じところ塗れば気が済むのかしら？",
-   "en": "Are you done yet? How many times[n]will you do the same spot until you're happy?",
+   "en": "Are you done yet? How many times[n]must you do the same spot?",
    "status": "done"
   },
   {
@@ -761,7 +761,7 @@
    "id": "Trial/PackScript05#116:0019",
    "speaker": "",
    "jp": "嫌がっているのに、まだやるなんて…。[n]最低よ、キー君。見損なったわ。",
-   "en": "Still going when I've said I don't like it...[n]You're the worst, Key-kun. I misjudged you.",
+   "en": "Still going when I said I don't like it...[n]How awful, Key-kun. I misjudged you.",
    "status": "done"
   },
   {
@@ -852,7 +852,7 @@
    "id": "Trial/PackScript05#123:0005",
    "speaker": "",
    "jp": "…はぁ。もうやめてほしいんだけど…[n]伝わっていないようね…。",
-   "en": "...Sigh. I'd like you to stop...[n]but it doesn't seem to be getting through...",
+   "en": "...Sigh. I'd like you to stop...[n]but it doesn't seem to get through...",
    "status": "done"
   },
   {
@@ -943,7 +943,7 @@
    "id": "Trial/PackScript05#127:0012",
    "speaker": "",
    "jp": "サイテー。[n]調子に乗るなと言ったはずよ……。",
-   "en": "The worst.[n]I believe I told you not to get carried away...",
+   "en": "The worst.[n]I told you not to get carried away...",
    "status": "done"
   },
   {
@@ -1076,7 +1076,7 @@
    "id": "Trial/PackScript05#700:0017",
    "speaker": "紅葉知弦",
    "jp": "ふふふ……。[n]じゃあ、しっかり塗ってちょうだいね。",
-   "en": "Fufufu......[n]Then do a thorough job of it, won't you?",
+   "en": "Fufufu......[n]Then do a thorough job, won't you?",
    "status": "done"
   },
   {
@@ -1293,7 +1293,7 @@
    "id": "Trial/PackScript05#905:0019",
    "speaker": "",
    "jp": "いい加減にしなさい。[n]それともわざと怒られたいのかしら？",
-   "en": "That's quite enough.[n]Or do you want to make me angry on purpose?",
+   "en": "That's quite enough.[n]Or do you want me angry on purpose?",
    "status": "done"
   },
   {

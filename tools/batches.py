@@ -80,10 +80,10 @@ def budget(group):
 def advance(font):
     """(ASCII/katakana byte -> px, full-width px) for font 1212 / 1010, cached from the ROM's tightened font."""
     if "adv" not in _cache:
-        if not ADVANCE.exists():
-            sys.path.insert(0, str(ROOT / "tools"))
-            import extract
-            import lint
+        sys.path.insert(0, str(ROOT / "tools"))
+        import lint
+        if not ADVANCE.exists() or set(lint.FONT_FILES) - set(json.loads(ADVANCE.read_text(encoding="utf-8"))):
+            import extract   # missing, or written before a font was added to lint.FONT_FILES
             tables = lint.advance_tables(extract.load_rom())
             ADVANCE.parent.mkdir(parents=True, exist_ok=True)
             ADVANCE.write_text(json.dumps({k: [{str(c): w for c, w in a.items()}, f] for k, (a, f) in tables.items()}),

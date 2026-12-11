@@ -111,7 +111,8 @@ def marker_text(docs=None):
 # all the same width in each font), so the last character still drawn reads as a pixel width:
 # "C5" = 2 segments + 5 characters = 21 characters.
 RULER = "".join(c + "23456789" for c in "ABCDEFGHJKLMNOP")
-RULER_LINES = {"msg": 4, "trial_msg": 4, "msgex": 4, "dialog": 4, "motto": 2, "proposal_slogan": 2,
+RULER_LINES = {"msg": 4, "trial_msg": 4, "trial_band": 4, "trial_rot": 4, "trial_green": 4, "msgex": 4, "dialog": 4, "motto": 2,
+               "proposal_slogan": 2,
                "proposal_aside": 2}
 RULER_KEEP = {"date"}   # format strings (%d): keep the original
 RULER_LINE_BYTES = 54   # Msg line buffer 0x38 bytes (docs/re/fonts.md)

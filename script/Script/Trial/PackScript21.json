@@ -103,7 +103,7 @@
    "id": "Trial/PackScript21#4:0019",
    "speaker": "",
    "jp": "…！？　な、なんでもないよ…。[n]うん…。か、看病だもんね。大丈夫…。",
-   "en": "...!? I-it's nothing...[n]Yeah... Y-you're nursing me, right?[n]It's fine...",
+   "en": "...!? I-it's nothing...[n]Y-you're nursing me, right? It's fine...",
    "status": "done"
   },
   {
@@ -117,7 +117,7 @@
    "id": "Trial/PackScript21#5:0012",
    "speaker": "",
    "jp": "！？[n]そんなとこ看病しなくていいから…。",
-   "en": "!?[n]You don't need to nurse a place like that...",
+   "en": "!?[n]You don't need to nurse a spot like that...",
    "status": "done"
   },
   {
@@ -159,7 +159,7 @@
    "id": "Trial/PackScript21#7:0012",
    "speaker": "",
    "jp": "やっぱり、杉崎君は優しいね…。[n]ボクの思ったとおりの人だ…！",
-   "en": "You really are kind, Sugisaki-kun...[n]You're just the person I thought you were...!",
+   "en": "You really are kind, Sugisaki-kun...[n]Just the person I thought you were...!",
    "status": "done"
   },
   {
@@ -712,7 +712,7 @@
    "id": "Trial/PackScript21#114:0012",
    "speaker": "",
    "jp": "そ、それも、看病…なんだよね…？",
-   "en": "Th-that's part of nursing... too... right...?",
+   "en": "Th-that's part of nursing too... right...?",
    "status": "done"
   },
   {
@@ -943,14 +943,14 @@
    "id": "Trial/PackScript21#700:0018",
    "speaker": "杉崎鍵",
    "jp": "（き、気分が悪いのって、まさか……。[n]　あ、あれ？　声が出ない……？）",
-   "en": "(Th-the one who's feeling sick... no way...[n]H-huh? My voice won't come out...?)",
+   "en": "(Th-the one feeling sick... no way...[n]H-huh? My voice won't come out...?)",
    "status": "done"
   },
   {
    "id": "Trial/PackScript21#700:0021",
    "speaker": "中目黒善樹",
    "jp": "嬉しいな、[n]杉崎君が看病してくれるなんて……。",
-   "en": "I'm so happy...[n]that you'd look after me, Sugisaki-kun...",
+   "en": "I'm so happy...[n]that you'd nurse me, Sugisaki-kun...",
    "status": "done"
   },
   {
