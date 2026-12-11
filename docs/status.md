@@ -24,7 +24,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   0/1). **Chain 6** waits for chain5.done in terminal "cover chain 6 (phase 8)": `sh work/qa/cover/chain6.sh` =
   pick2c1 (Chara/11, 15 01_3_000 label 08: Switch entry 0/2 then option 1), pick1c20, pick1c21, pick3c2 ->
   `chain6.log`, `chain6.done`.
-  **Next once chain6.done:** textcover; `reach.py --gaps work/qa/cover/gaps.txt` by gate; Eye gaps in Theme/000,
+  Chain 5: pick4 -> 75 failing, if001 -> 69, if01 -> 49. New `tools/gap_paths.py` prints, per gap, the branch
+  decisions on a shortest path (e.g. `C0@25 C2@57 I1@81 C1@100`); `tour.py --eye/--switch` override --pick
+  per kind; cover passes `pickNcKiV`. **Chain 7** waits for chain6.done in terminal "cover chain 7 (phase 8)":
+  `sh work/qa/cover/chain7.sh` = 20 single-scene runs from those recipes (logs `work/qa/cover/x7/<run>/`),
+  then `chain7.cover.txt` (textcover) and `chain7.done`.
+  **Next once chain7.done:** textcover; `reach.py --gaps work/qa/cover/gaps.txt` by gate; Eye gaps in Theme/000,
   006 /000 and Room/0503_00 (more eye picks? EYE_PICK rotates per use); Choice gaps in Chara/*/01_3_000 (touch
   mode); then resheet trial2 and VQA (below).
   **Session 2026-12-11 (q).** Chain 3 progress: dbg-c 99/102 (chara_15/26/29 FAIL = the hangs), pick1-c 45/45,
