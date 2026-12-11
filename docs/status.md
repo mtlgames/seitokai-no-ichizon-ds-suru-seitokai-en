@@ -4,6 +4,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; left: textcover only, coverage chain
   running).
+  **Session 2026-12-11 (r).** Chain 3 ended 13:15: textcover **18876/19187, 308 failing** (FAIL scenes: dbg-c
+  chara_15/26/29 hangs, pick2-c theme_000_099). Found why Room proposals were never shown: a Room's propose/leave-it
+  Choice comes only after an eye branch and `--pick N` set Choice = Eye = Switch = N, so pick1/pick3 always left it
+  and pick2's eye branch never reached it. Fixed (e746f20): `tour.py --choice K`, cover pass `pickNcK`; and
+  `reach.gates` now counts a Switch entry whose label is the next command (the 93 "fall" gaps were all the
+  proposal Switch: gates now Switch 107, Eye 88, Choice 58, If 26, trial RandJump 16, entry 8, Choice+Jump 3).
+  **Chain 4** started 13:17 in Orca keep-open terminal "cover chain 4 (phase 8)": `sh work/qa/cover/chain4.sh`
+  (passes dbg-c,pick2-c (resume = the FAIL reruns),pick1c0,pick3c0,pick5c0,trial3 -> `chain4.log`, then
+  `chain4.done`). Keep a hang watchdog on it (kill a DeSmuME whose CPU grows < 1 s in 180 s; resume re-runs it).
+  **Next once chain4.done:** textcover; `reach.py --gaps work/qa/cover/gaps.txt` by gate; Eye gaps in Theme/000,
+  006 /000 and Room/0503_00 (more eye picks? EYE_PICK rotates per use); Choice gaps in Chara/*/01_3_000 (touch
+  mode); then resheet trial2 and VQA (below).
   **Session 2026-12-11 (q).** Chain 3 progress: dbg-c 99/102 (chara_15/26/29 FAIL = the hangs), pick1-c 45/45,
   pick2-c 43/44 (theme_000_099 FAIL), at 11:44 pick3-c 40/42; if1-c and if0-c still to run. textcover before
   pick3-c: **18867/19187, 317 failing** (`reach.py --gaps`: 0 unreachable; fall 93, Eye 88, Choice 58, If 35, trial
