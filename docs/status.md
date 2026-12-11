@@ -2,8 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; left: textcover only, coverage chain
-  running).
+- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; textcover passes; left: visual QA of the
+  coverage runs' new message-box frames, `work/qa/cover/new`).
+  **Session 2026-12-11 (s).** Chains 6 and 7 ended 21:04: textcover 5 failing, all behind a Room's proposal Switch
+  (0404_00, 0503_00, 1002_00). Cause: the eye-contact entry forced by --pick jumped to a scene end (0404: every
+  entry; 0503: entry 3; 1002: entry 0); only the unpicked eye (0xFF) runs the default branch on to If -> propose ->
+  Switch. New `tour.py --eye -1` (branchpick EYE_PICK<0 leaves it) and `--switch-fixed` (SWITCH_FIXED, no rotation);
+  chain 8 (`work/qa/cover/chain8.sh`, runs in `x8/`) -> **textcover 19159/19187 shown, 28 waived, 0 failing**.
+  Claude Code reaped chain 8's shell for low memory, but a1/a3's emulators finished and logged; a2 (1002_00) died,
+  and its lines were shown anyway. `tools/hang_watchdog.ps1 -Until <file>` is the hang watchdog (kills a DeSmuME
+  whose CPU grows < 1 s in 180 s).
+  **Cover VQA, scoped:** reviewing all 10k cover sheets (~1000 review calls) is out of proportion: most repeat lines
+  the tour gate passed. `tools/cover_pick.py` picks the fewest run dirs whose logs show every key the tour did not
+  (6587 keys: 397 dirs, 185k shots); `tools/cover_sheets.py` keeps only shots showing the message box whose box crop
+  (name-plate background and advance arrow masked) differs from every tour shot -> `work/qa/cover/new/f*.png`
+  (`frames.tsv` maps each to its shot), sheets of 40. Left out on purpose: no-box shots (CGs, credits, the save
+  screen's scrolling motto: 14k crops, one per scroll step), all covered by earlier gates, and trial screens (no
+  message box: their own full-frame sheets, `work/qa/cover/manifest.tsv` = 388 trial sheets + `verdicts/`). Gate:
+  `qa_gate init work/qa/cover/new/manifest.tsv work/qa/cover/new --glob "sheet*.png" --build build/seitokai_en.nds`,
+  `tools/vqa_run.py work/qa/cover/new/manifest.tsv work/qa/cover/new/verdicts -j 2`.
   **Session 2026-12-11 (r).** Chain 3 ended 13:15: textcover **18876/19187, 308 failing** (FAIL scenes: dbg-c
   chara_15/26/29 hangs, pick2-c theme_000_099). Found why Room proposals were never shown: a Room's propose/leave-it
   Choice comes only after an eye branch and `--pick N` set Choice = Eye = Switch = N, so pick1/pick3 always left it
