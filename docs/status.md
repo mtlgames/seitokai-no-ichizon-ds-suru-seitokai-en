@@ -2,18 +2,31 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, in progress (phase 7 done 2026-12-10; textcover passes; left: VQA of the trial
-  sheets only, `work/qa/cover/trialnew`, then phase 8 is done).
-  **Build 53f56ae9** (`build/seitokai_en.nds`, 22:10, smoke ok). Gates at 22:12, all exit 0: textcover 19159/19187
-  + 28 waived; qa_gate tour (617), stress (14), cover/new (111), cover/x10 (18), story (42). tour/stress/cover-new
-  carry a build waiver for 53f56ae9 (6 changed lines, each re-toured and reviewed).
-  **Next: the trial VQA.** `python -X utf8 tools/vqa_run.py work/qa/cover/trialnew/manifest.tsv
-  work/qa/cover/trialnew/verdicts -j 2 --size 10` (166 sheets, 17 chunks; Claude Code reaped it for low memory at
-  ~22:10 before its first chunk: run it in an Orca keep-open terminal, not a Claude background shell). Then
-  `qa_gate check` on it, fix any issue (re-run `chapters.py` + story `qa_gate init` + `story_run.py --only <ch>` for
-  every changed line: a changed line costs its chapter its story verdict; `tl_sync.py --write` first), and phase 8 is
-  done. The old `work/qa/cover/manifest.tsv` (388 trial sheets of the earlier full-frame pages) is superseded by
-  trialnew.
+- **Phase:** 9. Release, not started (phase 8 done 2026-12-12).
+  **Build 6448ea17** (`build/seitokai_en.nds`, 2026-12-11 ~23:45, smoke ok). Gates at 2026-12-12 01:10, all exit 0:
+  textcover 19159/19187 + 28 waived (`build/strings.tsv` regenerated: run `tools/strings.py` after every text change,
+  its keys follow the English bytes); boxes.py 0 problems; lint 0; qa_gate trial (`work/qa/cover/trialnew`, 166,
+  verdicts in its `verdicts/`), tour (617, verdicts `work/qa/verdicts`), stress (14), cover/new (111), cover/x10 (18),
+  story (42). tour/stress/cover-new/cover-x10 carry a build waiver for 6448ea17 (trial lines only).
+  The old `work/qa/cover/manifest.tsv` (388 trial sheets of the earlier full-frame pages) is superseded by trialnew;
+  don't gate on it.
+  **Next (phase 9):** there is no `tools/release.py` yet, though AGENTS.md names it: write it per
+  `references/pipeline.md` §Release (xdelta patch + re-apply verify; it runs `qa_gate.py check` on every manifest
+  above, textcover, boxes.py, then `jp_left.py`; debug tool off in the release build; README hashes; zip = patch +
+  README). Check `docs/polish.md` has no unticked line. Never `gh release create`.
+  **Session 2026-12-12 (t).** Trial VQA (166 sheets) found sideways text running off its band and 3-line strings in
+  2-line bands. Cause: the trial packs draw four boxes, all linted as `trial_msg` (228 px x 3). The textlog ROT keys
+  show rotation is per pack (01 03 05 10 13 17 19 20 21 22), not unit #700 (docs/re/fonts.md corrected). New groups
+  (`tools/groups.py` trial_group): trial_msg = upright #700 green window 228x3, trial_band = upright top band 228x2,
+  trial_green = sideways #700 box 176x3, trial_rot = sideways band 186x2; lint `font=rot` = shipped ROT90 advances
+  (shots `docs/boxes/trial_*.png`). 43 lines refitted (ab14996 + 17#102:0005). The 13 changed packs re-run on the new
+  builds (old runs in `work/qa/cover/old_trial_s*`, trial4 = gap pass for 05#905). Trial story chapters trial_1-5
+  re-checked: all ok. Ruled the game's own: the page arrow on line 3 of the sideways green box (JP 3rd lines reach
+  it too) and garbage tiles at the Santa pack's landing (original ROM: `work/qa/jp03`). An emulator artifact, not the
+  game: a translucent dark band over the top ~25 px in runs started 3 at a time (the same pack alone has none;
+  docs/skill-gotchas.md). `tools/trial_sheets.py` now skips log keys the current build no longer has (shots of old
+  text). A DeSmuME hang killed trial_22 once: the watchdog terminal of the first rerun never started (keep
+  `hang_watchdog.ps1` in its own terminal and check it prints).
   **Session 2026-12-11 (s), later.** Cover VQA 110 ok + 1 issue (sheet_94, "upper-/classmen" hyphen split):
   rewrapped Room/0701_99:0071, re-toured (x9), verdict `fixed`. That cost room07 its story verdict: `story_run.py
   --only room07` found 5 Important (Mafuyu's nursing lines named her as the patient and broke the scene's twist;

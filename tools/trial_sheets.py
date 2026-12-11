@@ -75,6 +75,10 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     for f in list(out.glob("f*.png")) + list(out.glob("sheet*.png")):
         f.unlink()
+    # keys follow the English bytes: a run on an older build logs keys of lines since rewritten; skip those (their
+    # shots show the old text), so every line is shot from a run that showed its current text
+    current = {ln.split("\t")[1].strip() for ln in (ROOT / "build/strings.tsv").read_text(encoding="utf-8").splitlines()
+               if "\t" in ln}
     seen, rows, nokey = set(), [], 0
     for d in sorted((ROOT / "work/qa/cover").glob("trial*/trial_*")):
         log = d / "log.txt"
@@ -82,7 +86,7 @@ def main():
             continue
         shots = sorted((int(p.stem[1:]), p) for p in d.glob("t*.png"))
         for s, e, keys in segments(log):
-            new = [k for k in dict.fromkeys(keys) if k not in seen]
+            new = [k for k in dict.fromkeys(keys) if k not in seen and k in current]
             if not new:
                 continue
             seg = [p for f, p in shots if s <= f < e]
