@@ -4,7 +4,8 @@
 --                 #0xff`, r4 = command: +0x14 u8 n) r0 is replaced by k % n. Global RAND_PICK may be changed by
 --                 other probes between commands (tools/lua/trialcover.lua does).
 --   IF_FORCE=0|1  If (op 02) execute 0x02077CDC: the condition tree's result returns in r0 at 0x02077CF4 (stored to
---                 +0x24; slot 5 0x02077D34 then picks +0x1C when set, else +0x20); replaced by IF_FORCE.
+--                 +0x24; slot 5 0x02077D34 then picks +0x1C when set, else +0x20); replaced by IF_FORCE, or
+--                 with IF_FORCE='001' (string) by its digits in turn, cycling.
 --   EYE_PICK=k    SetEyeContact (op B8: the player looks at one of up to 4 characters; u8 u8 n; n x {slot, label, ?})
 --                 next-target getter 0x02081EF0 (r0 = command): +0x2C u8 = the pick (0xFF while none), +0x34 + 4i =
 --                 the resolved target of valid entry i (0 = unused). The interpreter calls it once, when the
@@ -61,7 +62,11 @@ end)
 L.on_exec(0x02077CF4, function()
   if IF_FORCE == nil then return end
   local was = memory.getregister("arm9.r0")
-  memory.setregister("arm9.r0", IF_FORCE)
+  -- IF_FORCE='001' (a string of 0/1): the i-th If executed gets digit i, cycling. Reaches a label behind a
+  -- chain of Ifs (Theme/000/000 label 05: If 70, 72 false then If 74 true), which all-0 / all-1 never do.
+  local v = IF_FORCE
+  if type(v) == "string" then v = tonumber(v:sub(ni % #v + 1, ni % #v + 1)) end
+  memory.setregister("arm9.r0", v)
   ni = ni + 1
-  if ni <= 200 then L.log(string.format("IF %d was %d f%d", IF_FORCE, was, L.frame)) end
+  if ni <= 200 then L.log(string.format("IF %d was %d f%d", v, was, L.frame)) end
 end)
