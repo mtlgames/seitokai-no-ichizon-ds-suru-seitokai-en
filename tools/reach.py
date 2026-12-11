@@ -123,10 +123,12 @@ def gates():
             by = {}
             for i, (op, parts) in enumerate(s.cmds):
                 if op in KIND:
-                    fall = i + 1 if op in (0xB8, 0x73) else None   # their fall-through is not a branch target
-                    for t in succ(s.cmds, i, where):
-                        if t != fall:
-                            by.setdefault(t, set()).add(KIND[op])
+                    ts = succ(s.cmds, i, where)
+                    if op in (0xB8, 0x73) and i + 1 < len(s.cmds):
+                        ts = ts[:-1]   # their fall-through (appended last) is not a branch target; an entry's
+                        #                label can still be the next command (Room/1104_00 Switch -> label 09)
+                    for t in ts:
+                        by.setdefault(t, set()).add(KIND[op])
             lab = None
             for n, (op, parts) in enumerate(s.cmds):
                 if op == 0x00:

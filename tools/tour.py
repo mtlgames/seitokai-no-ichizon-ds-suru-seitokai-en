@@ -31,6 +31,7 @@ import strings  # noqa: E402
 import warp_all  # noqa: E402
 
 PICK = 0   # --pick
+CHOICE = None   # --choice (default: PICK)
 FORCE_IF = None   # --if
 DEBUGGER = False   # --debugger
 
@@ -90,7 +91,8 @@ def run(rom, out, scene, sav, frames, mash, keys, resume=False, touch=False):
     taps = ";".join(f"{f}:128,60" for f in range(3000, frames, 900)) if touch else ""
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(rom), "--out", str(d),
            "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{scene}'",
-           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1", *(["--var", f"CHOICE_PICK={PICK}", "--var", f"EYE_PICK={PICK}", "--var", f"SWITCH_PICK={PICK}"] if PICK else []),
+           "--var", f"MASH_TEXT={mash}", "--var", "SHOT_TEXT=1", *(["--var", f"CHOICE_PICK={PICK if CHOICE is None else CHOICE}", "--var", f"EYE_PICK={PICK}",
+             "--var", f"SWITCH_PICK={PICK}"] if PICK else []),
            *(["--var", f"IF_FORCE={FORCE_IF}"] if FORCE_IF is not None else []),
            "--script", str(ROOT / "tools/lua/textlog.lua"), "--script", str(ROOT / "tools/lua/branchpick.lua"),
            "--frames", str(frames), "--timeout", "3600",
@@ -128,6 +130,10 @@ def main():
                     help="take option N (0-based, wraps) at every choice, eye contact (op B8, "
                          "tools/lua/branchpick.lua EYE_PICK) and Switch (op 73, SWITCH_PICK, rotating); only "
                          "scenes whose file has one")
+    ap.add_argument("--choice", type=int,
+                    help="with --pick: take option N at choices instead of --pick's N. A Room's propose/leave-it "
+                         "Choice comes only after an eye-contact branch, so --pick 1 / 3 always left it and "
+                         "--pick 2 never got there: --pick 1 --choice 0 reaches the proposal")
     ap.add_argument("--if", dest="force_if", type=int, choices=(0, 1),
                     help="force every If (op 02) condition to 0 or 1 (branchpick.lua IF_FORCE); only scenes whose "
                          "file has an If")
@@ -137,8 +143,8 @@ def main():
     ap.add_argument("--gaps", help="file of string ids still unshown (textcover.py's NEVER SHOWN ids, one a line): "
                                    "only scenes whose file has one")
     a = ap.parse_args()
-    global PICK, FORCE_IF, DEBUGGER
-    PICK, FORCE_IF, DEBUGGER = a.pick, a.force_if, a.debugger
+    global PICK, FORCE_IF, DEBUGGER, CHOICE
+    PICK, FORCE_IF, DEBUGGER, CHOICE = a.pick, a.force_if, a.debugger, a.choice
     branchy = branch_files(a.pick, a.force_if)
     if a.gaps:
         gap = {"_Data/Script/" + i.strip().split("#")[0].rsplit(":", 1)[0] + ".dat"

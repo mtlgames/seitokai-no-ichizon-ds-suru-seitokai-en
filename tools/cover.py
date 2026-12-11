@@ -7,7 +7,9 @@ reads them all together.
   trial    tools/trialcover.py: every trial pack unit with every RandJump branch
   trialN   (N >= 2) the same, only the units that still hold unshown text (--gaps), into work/qa/cover/trialN
   pickN    tools/tour.py --pick N (choice option N, eye contact N, rotating) on scenes that still have unshown text
-  ifV      tools/tour.py --if V (every If forced) on scenes that still have unshown text
+  pickNcK  --pick N --choice K: eye/switch pick N but choice option K (a Room's proposal Choice follows an eye
+           branch, so pick1/pick3 always took option 1 there)
+  ifV     tools/tour.py --if V (every If forced) on scenes that still have unshown text
   dbg      tools/tour.py --debugger: the plain tour again under the interpreter (the JIT's exec hooks miss lines,
            often a scene's first; pick/if passes always use the interpreter), scenes with unshown text only
   X-tag    a pass again into its own dir, e.g. dbg-c, pick1-c (re-runs after a textlog.lua fix: before 2026-12-11
@@ -18,6 +20,7 @@ Ends with the textcover report: python -X utf8 $SKILL/scripts/textcover.py work/
     --waive docs/text_unshown.tsv
 """
 import argparse
+import re
 import shutil
 import subprocess
 import sys
@@ -66,8 +69,10 @@ def main():
         else:
             textcover()
             kind = ps.split("-")[0]   # "pick1-c": --pick 1 again, logs in work/qa/cover/pick1-c
-            opt = (["--pick", kind[4:]] if kind.startswith("pick") else ["--debugger"] if kind == "dbg"
-                   else ["--if", kind[2:]])
+            # "pick1c0": --pick 1 --choice 0 (eye/switch pick 1, choice option 0)
+            pk = re.fullmatch(r"pick(\d+)(?:c(\d+))?", kind)
+            opt = ((["--pick", pk[1]] + (["--choice", pk[2]] if pk[2] else [])) if pk
+                   else ["--debugger"] if kind == "dbg" else ["--if", kind[2:]])
             subprocess.run(PY + [str(ROOT / "tools/tour.py"), *opt, "--gaps", str(COVER / "gaps.txt"),
                                  "--out", str(COVER / ps), "-j", str(a.j), "--resume"])
     sys.exit(textcover())
