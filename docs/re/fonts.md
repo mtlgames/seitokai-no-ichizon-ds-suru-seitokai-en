@@ -90,6 +90,10 @@ originals read as H/n. Seen in game: torture line in PackScript05#700:0000 on ro
 (`work/rot/tour2/room_0404_01/t0079*.png`, rotate 90): proportional, spaces kept, M/W/m/w distinct. Test:
 `tests/test_insert.py::test_rotated_font_advances_along_rows`. Lint measures these lines with Font1212, which is wider
 than ROT90 for every letter, so lint is conservative there. Box: ~184 px from line start to the box edge.
+**Corrected 2026-12-14 (RC1 playtest):** CWDH left is *not* only cross-axis: it also shifts the glyph along the
+reading axis. ! ( 1 : ; I [ i | have left 2 (every other ASCII glyph 1), so with advance = ink rows + 1 they touched
+the next letter ("Santa-lke", "Kur" + "im" fused, `work/qa/playtest/map_1201/0050.png`). Advance is now
+left + ink rows (unchanged for left 1; i goes 2 -> 3); 6 trial_rot lines refitted to the 186 px band.
 
 ### Findings before the fix
 

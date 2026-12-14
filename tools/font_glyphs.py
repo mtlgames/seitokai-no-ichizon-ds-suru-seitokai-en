@@ -63,9 +63,10 @@ SMALL = {
     "x": (3, "#...#|.#.#.|.#.#.|..#..|.#.#.|.#.#.|#...#"),
     "y": (3, "#...#|#...#|#...#|#...#|.####|....#|#...#|.###."),
     "z": (3, "#####|....#|...#.|..#..|.#...|#....|#####"),
-    # quotes shaped like the full-width ’ ” (the originals were acute accents: "you´re")
+    # ' shaped like the full-width ’ (the original was an acute accent: "you´re"). " is straight: one ASCII code
+    # opens and closes quotes, and a ” shape made every opening quote read as a closing one (playtest 2026-12-14)
     "'": (0, "##|##|.#|#."),
-    '"': (0, "##.##|##.##|.#..#|#..#."),
+    '"': (0, "#.#|#.#|#.#"),
 }
 
 

@@ -74,8 +74,9 @@ def test_vwf_patch():
 
 
 def test_rotated_font_advances_along_rows():
-    """Font1010ROT90 (the sideways #700 units): advance = ink rows + 1, not the cross-axis CWDH width + 1 (that drew
-    English on a ~8-10 px pitch); M/W/m/w are the 5 px wide shapes; the VWF rotated table follows the font."""
+    """Font1010ROT90 (the sideways #700 units): advance = CWDH left + ink rows, not the cross-axis CWDH width + 1
+    (that drew English on a ~8-10 px pitch); left shifts along the reading axis, so i (left 2) needs 3 or it fuses
+    into the next letter; M/W/m/w are the 5 px wide shapes; the VWF rotated table follows the font."""
     import font
     import vwf
     rom = extract.load_rom()
@@ -83,7 +84,7 @@ def test_rotated_font_advances_along_rows():
     font.apply(rom)
     f = NFTR(rom.getFileByName(vwf.FONT_ROT))
     w = {c: f.width(f.cmap[ord(c)]) for c in "oiMm "}
-    assert w["o"] == (1, 7, 5) and w["i"][2] == 2 and w["M"][2] == 6 and w["m"][2] == 6 and w[" "][2] == font.SPACE
+    assert w["o"] == (1, 7, 5) and w["i"] == (2, 9, 3) and w["M"][2] == 6 and w["m"][2] == 6 and w[" "][2] == font.SPACE
     up = [orig.bitmap(orig.cmap[ord("o")])[r] for r in range(9)]
     assert f.bitmap(f.cmap[ord("o")]) == up   # untouched glyphs keep their bitmaps
     assert vwf.width_table(f, vwf.CELL_ROT)[ord("m")] == 6

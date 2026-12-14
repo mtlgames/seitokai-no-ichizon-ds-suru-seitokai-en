@@ -23,6 +23,19 @@ gfx/backup.tsv rows; jp and en hold the labels of one file separated by " / " (s
   core, thick orange outline, pale halo) sits bottom right (00, 02, 04, 06) or bottom left (01, 03, 05, 07) over the
   art. Its pixels (orange and warm tints, grown 4 px) are rebuilt by diffusing the surrounding art in, then the
   English is drawn the same way (white fill, 2 px orange outline, soft white halo).
+  The BG rows carry four labels (jp / en in the " / " format, as the seal rows): the logo, then the seal's ring top,
+  ring second text and centre word (SEAL_KEYS order). Besides the logo, each BG shows a faint watermark of the school
+  seal behind the character (centre (91, 96) in the odd files, (165, 96) in the even ones; inner ring r 49..53, ring
+  band r 53..79.5, outer rings r >= 81, all kept): 私立碧陽学園 and 生徒会 clockwise round the band, a small Latin
+  line along the bottom between two thin rings (r 60.5 and 72, kept), 公認 in the disc. It is a flat, semi-opaque
+  tint (a different colour per file, WM_INK) over the blinds / room art. Cleaning (_wm_pass, before the logo):
+  strokes are found by colour (projection on the room -> ink line, plus a fringe), only inside the band and disc,
+  never on the character's side of its blue shadow (_wm_char_side); each stroke pixel is restored by linear
+  interpolation along its row between the nearest clean pixels (the blinds are horizontal; ring lines are skipped
+  over), wide blobs by diffusion. The English (HEKIYOU ACADEMY over the kanji arc, STUDENT COUNCIL over the 生徒会 +
+  Latin arc, both clockwise, tops outward, cap 9 px inside the lane, a dot between them; APPROVED with two rules in
+  the disc) is laid over the restored art at the seal's own opacity (WM_K) and tint, where it is not covered by the
+  character, and mapped to the indices the area used. The Latin line is cleared (the new text sits in its lane).
 Everything is drawn in RGB and mapped to the nearest colour among the indices the original area used.
 `python -X utf8 tools/gfx_backup.py widths` prints the ink box of each English label (for the centring check).
 """
@@ -88,6 +101,30 @@ LOGO_CLS = (14, 900)
 LOGO_BASES = (171, 187)
 LOGO_FILL, LOGO_EDGE, LOGO_GLOW = (255, 255, 255), (255, 148, 49), (255, 246, 240)
 LOGO_STROKE, LOGO_GROW = 2, 4
+
+# Watermark seal on the BGs (see the docstring): centre by side (odd files: seal on the left), per file the flat ink
+# colour of the seal and the room colour under it (k-means of the 公認 area), ring radii, the lane of the Latin line.
+BG_N = {p: int(p[-8]) for p in BGS}                      # ..._BG_0N_s.NCGR
+WM_CENTRE = {1: (91.0, 96.0), 0: (165.0, 96.0)}
+WM_INK = {0: (43, 162, 164), 1: (152, 123, 203), 2: (164, 121, 116), 3: (177, 134, 188), 4: (87, 109, 191),
+          5: (162, 164, 197), 6: (166, 148, 96), 7: (174, 109, 152)}
+WM_ROOM = {0: (95, 94, 136), 1: (102, 106, 156), 2: (99, 94, 134), 3: (111, 112, 161), 4: (106, 104, 145),
+           5: (109, 113, 162), 6: (103, 99, 138), 7: (107, 109, 158)}
+WM_DISC = 49.0                   # centre disc (the inner ring is r 49..53)
+WM_BAND = (53.0, 79.5)           # lettering band (the outer rings start at r 81)
+WM_LANE_TH = (100, 240)          # degrees clockwise from the top: where the Latin line ran, between two thin rings
+WM_LANE_LINES = ((59.5, 61.5), (71.5, 73.5))
+WM_LANE = (61.5, 71.5)           # radii between those rings: the Latin letters (thin, so a lower ink threshold)
+WM_THR, WM_THR_LANE, WM_S_MAX, WM_RES = 0.5, 0.35, 1.7, 35
+WM_FRINGE_S = 0.1                # a stroke's antialiased edge: next to a stroke pixel and at least this inked
+WM_DRAW_CHROMA = 14              # no lettering on neutral pixels (max - min of r, g, b below this: jacket, hair, white)
+WM_SHADOW_X = 60                 # the shadow lies at x >= 60 (odd files) / x <= 255 - 60 (even files)
+WM_SHADOW_RUN = 6               # px of consecutive shadow colour that mark the character's shadow (not a hair strand)
+WM_K = 0.75                     # opacity of the seal ink over the art (strokes: o = (1 - k) u + k tint)
+WM_EM, WM_BASE = 12.8, 62.2      # ring lettering: em (cap 9 px) and baseline radius, inside the lane
+WM_ARCS = (316, 136)             # centre angle of the top text (the kanji arc) and of the second (生徒会 + Latin arc)
+WM_DOTS = (46, 226)              # a dot between the two texts at both gaps
+WM_SPAN = 150                    # degrees a ring text may span at most
 
 STYLE = dict(pal=lambda path: ("_Data/BackUp/Backup_OBJ.NCLR" if path == SEAL_OBJ
                                else path.rsplit(".", 1)[0] + ".NCLR"), rect=(0, 0, 256, 256), rotate=0,
@@ -229,17 +266,37 @@ def _seal_size(texts, band, disc):
         if all(_arc_len(f, t, cap * SS) / SS <= arc for t in texts[:2] if t):
             ring = size
             break
-    mid = None
-    for size in range(24, 3, -1):
-        f = gfx.font(size * SS, 900)
-        b = f.getbbox(texts[2] or "H", anchor="ls")
-        cap, wide = (b[3] - b[1]) / SS, (b[2] - b[0]) / SS
-        if cap / 2 + 1 < disc and wide + 2 <= 2 * math.sqrt(disc ** 2 - (cap / 2 + 1) ** 2):
-            mid = size
-            break
+    mid = _centre_size(texts[2], disc)
     if ring is None or mid is None:
         raise SystemExit(f"gfx_backup: seal texts {texts} do not fit band {band} / disc {disc}")
     return ring, mid
+
+
+def _centre_size(text, disc):
+    """The biggest Nunito 900 size (px) whose centre word fits the disc, or None."""
+    for size in range(24, 3, -1):
+        f = gfx.font(size * SS, 900)
+        b = f.getbbox(text or "H", anchor="ls")
+        cap, wide = (b[3] - b[1]) / SS, (b[2] - b[0]) / SS
+        if cap / 2 + 1 < disc and wide + 2 <= 2 * math.sqrt(disc ** 2 - (cap / 2 + 1) ** 2):
+            return size
+    return None
+
+
+def _seal_centre(d, cx, cy, disc, text, mid):
+    """The centre word (size `mid`) and a rule above and below it across the disc, as on a stamp (supersampled
+    draw `d`, cx / cy / disc in supersampled px except `disc`, which is in image px)."""
+    fm = gfx.font(mid * SS, 900)
+    bm = fm.getbbox("H", anchor="ls")
+    mcap = bm[3] - bm[1]
+    d.text((cx, cy + mcap / 2), text, font=fm, anchor="ms", fill=255)
+    gap, thick = mcap / 2 + max(SS * 1.5, mcap * 0.35), max(SS, mcap * 0.14)
+    rd = disc * SS - SS * 2
+    for sign in (-1, 1):
+        y = cy + sign * (gap + thick / 2)
+        if abs(y - cy) + thick < rd:
+            half = math.sqrt(rd ** 2 - (abs(y - cy) + thick / 2) ** 2)
+            d.rectangle((cx - half, y - thick / 2, cx + half, y + thick / 2), fill=255)
 
 
 def _arc_len(f, text, cap):
@@ -282,18 +339,7 @@ def _seal_mask(size, centre, disc, band, texts):
         px, py = cx + rmid * math.sin(theta), cy - rmid * math.cos(theta)
         d.ellipse((px - dot, py - dot, px + dot, py + dot), fill=255)
     if texts[2]:
-        fm = gfx.font(mid * SS, 900)
-        bm = fm.getbbox("H", anchor="ls")
-        mcap = bm[3] - bm[1]
-        d.text((cx, cy + mcap / 2), texts[2], font=fm, anchor="ms", fill=255)
-        # a rule above and below the word, across the disc (as on a stamp)
-        gap, thick = mcap / 2 + max(SS * 1.5, mcap * 0.35), max(SS, mcap * 0.14)
-        rd = disc * SS - SS * 2
-        for sign in (-1, 1):
-            y = cy + sign * (gap + thick / 2)
-            if abs(y - cy) + thick < rd:
-                half = math.sqrt(rd ** 2 - (abs(y - cy) + thick / 2) ** 2)
-                d.rectangle((cx - half, y - thick / 2, cx + half, y + thick / 2), fill=255)
+        _seal_centre(d, cx, cy, disc, texts[2], mid)    # a rule above and below the word, across the disc
     return big.resize((w, h), Image.BOX)
 
 
@@ -432,8 +478,227 @@ def _logo_lines(text):
     return text.split("|") if "|" in text else [text]
 
 
+# --- BG: the watermark seal ---------------------------------------------------------------------------------------
+
+def _wm_geometry(n):
+    return WM_CENTRE[n % 2]
+
+
+def _wm_pixels(rgb, w, h, n):
+    """Per pixel (flat lists) of one BG: radius r and angle th (degrees, 0 = top, clockwise) from the seal centre,
+    s (0 = room, 1 = the seal's flat ink colour, along the room -> ink line), res (distance off that line), and
+    shadow (the character's flat blue shadow, which lies over the seal)."""
+    cx, cy = _wm_geometry(n)
+    ink, room = WM_INK[n], WM_ROOM[n]
+    dv = [a - b for a, b in zip(ink, room)]
+    dd = sum(v * v for v in dv)
+    rr, th, ss, res, shadow = [], [], [], [], []
+    for i, c in enumerate(rgb):
+        x, y = i % w + .5 - cx, i // w + .5 - cy
+        rr.append(math.hypot(x, y))
+        th.append(math.degrees(math.atan2(x, -y)) % 360)
+        t = [a - b for a, b in zip(c, room)]
+        s = sum(a * b for a, b in zip(t, dv)) / dd
+        ss.append(s)
+        res.append(math.sqrt(max(0.0, sum(a * a for a in t) - s * s * dd)))
+        shadow.append(c[2] > 125 and c[0] < 52 and c[2] - c[0] > 85 and c[1] < 100)   # (16..49, 57..74, 139..164)
+    return rr, th, ss, res, shadow
+
+
+def _dilate1(m, w, h):
+    out = list(m)
+    for i in range(w * h):
+        if m[i]:
+            x, y = i % w, i // w
+            for yy in range(max(0, y - 1), min(h, y + 2)):
+                for xx in range(max(0, x - 1), min(w, x + 2)):
+                    out[yy * w + xx] = True
+    return out
+
+
+def _wm_char_side(shadow, w, h, n):
+    """The pixels on the character's side of its blue shadow: per row, from the shadow's first run (WM_SHADOW_RUN px)
+    on the character's side of the screen to that screen edge (odd files: character right; even: left). The shadow
+    lies between the room and the character, so nothing of the seal shows there."""
+    side = [False] * (w * h)
+    for y in range(h):
+        runs, x = [], 0
+        while x < w:
+            if shadow[y * w + x]:
+                x0 = x
+                while x < w and shadow[y * w + x]:
+                    x += 1
+                if x - x0 >= WM_SHADOW_RUN and (x0 >= WM_SHADOW_X if n % 2 else x - 1 <= w - 1 - WM_SHADOW_X):
+                    runs.append((x0, x - 1))     # (the dark blue bars at the screen edges are not the shadow)
+            else:
+                x += 1
+        if not runs:
+            continue
+        if n % 2:
+            for xx in range(runs[0][0], w):
+                side[y * w + xx] = True
+        else:
+            for xx in range(0, runs[-1][1] + 1):
+                side[y * w + xx] = True
+    return side
+
+
+def _wm_classify(rgb, w, h, n):
+    """Flags of the watermark pass: erase (seal strokes to restore: ring lettering, Latin line, centre word, never
+    the rings), draw (a pixel where the seal shows through: not the character), and the data the fill needs."""
+    rr, th, ss, res, shadow = _wm_pixels(rgb, w, h, n)
+    N = w * h
+    side = _wm_char_side(shadow, w, h, n)
+    shadow = [shadow[i] or side[i] for i in range(N)]       # the character's side counts as shadow: no seal there
+    core, zone = [False] * N, [False] * N
+    for i in range(N):
+        r, t = rr[i], th[i]
+        in_lane = WM_LANE_TH[0] <= t <= WM_LANE_TH[1]
+        if r < WM_DISC or WM_BAND[0] <= r < WM_BAND[1]:
+            zone[i] = True
+            if in_lane and any(a <= r < b for a, b in WM_LANE_LINES):
+                zone[i] = False                  # the two thin rings the Latin line sat between
+        if not zone[i] or shadow[i]:
+            continue
+        lane = in_lane and WM_LANE[0] <= r < WM_LANE[1]
+        thr = WM_THR_LANE if lane else WM_THR
+        if ss[i] > thr and ss[i] < WM_S_MAX and res[i] < (WM_RES + 10 if lane else WM_RES):
+            core[i] = True
+    grown = _dilate1(core, w, h)
+    erase = [core[i] or (grown[i] and zone[i] and WM_FRINGE_S < ss[i] < WM_S_MAX and res[i] < WM_RES + 35
+                         and not shadow[i]) for i in range(N)]
+    kept = [ss[i] > WM_THR and ss[i] < WM_S_MAX and res[i] < WM_RES and not shadow[i] and not erase[i]
+            for i in range(N)]
+    valid = [not erase[i] and not kept[i] and not shadow[i] and res[i] < 60 and ss[i] < WM_THR for i in range(N)]
+    draw = [(not shadow[i] and ss[i] < WM_S_MAX and max(rgb[i]) - min(rgb[i]) >= WM_DRAW_CHROMA) or erase[i]
+            or kept[i] for i in range(N)]
+    return dict(r=rr, erase=erase, core=core, kept=kept, valid=valid, draw=draw)
+
+
+def _wm_fill(rgb, w, h, c, maxd=14):
+    """Restore the erased pixels: linear interpolation along the row between the nearest clean pixels (the blinds are
+    horizontal bands; ring lines are skipped over, the character's shadow stops the search). Returns (colours, the
+    pixels no row reached)."""
+    erase, kept, valid = c["erase"], c["kept"], c["valid"]
+    out = [tuple(float(v) for v in p) for p in rgb]
+    left = [False] * (w * h)
+
+    def scan(y, x, dx):
+        for k in range(1, maxd + 1):
+            xs = x + dx * k
+            if not 0 <= xs < w:
+                return None
+            j = y * w + xs
+            if erase[j] or kept[j]:
+                continue
+            return (k, rgb[j]) if valid[j] else None
+        return None
+
+    for i in range(w * h):
+        if not erase[i]:
+            continue
+        y, x = divmod(i, w)
+        a, b = scan(y, x, -1), scan(y, x, 1)
+        if a and b:
+            t = a[0] / (a[0] + b[0])
+            out[i] = tuple(p * (1 - t) + q * t for p, q in zip(a[1], b[1]))
+        elif a or b:
+            out[i] = tuple(float(v) for v in (a or b)[1])
+        else:
+            left[i] = True
+    if any(left):                                # wide blobs: diffuse the surrounding art in
+        img = Image.new("RGB", (w, h))
+        img.putdata([tuple(int(round(v)) for v in p) for p in out])
+        mask = Image.new("L", (w, h))
+        mask.putdata([255 if f else 0 for f in left])
+        dif = _inpaint(img, mask).tobytes()
+        for i in range(w * h):
+            if left[i]:
+                out[i] = tuple(float(v) for v in dif[3 * i:3 * i + 3])
+    return out
+
+
+def _wm_mask(size, centre, texts):
+    """L mask (0..255) of the English watermark lettering: ring texts (both clockwise, tops outward, along the lane
+    the Latin line used), a dot between them, the centre word with its two rules."""
+    w, h = size
+    big = Image.new("L", (w * SS, h * SS), 0)
+    cx, cy = centre[0] * SS, centre[1] * SS
+    f = gfx.font(round(WM_EM * SS), 900)
+    b = f.getbbox("H", anchor="ls")
+    cap = b[3] - b[1]
+    rmid = (WM_BASE * SS + cap / 2)
+    for text, mid_deg in zip(texts[:2], WM_ARCS):
+        if not text:
+            continue
+        total = _arc_len(f, text, cap)
+        span = math.degrees(total / rmid)
+        if span > WM_SPAN:
+            raise SystemExit(f"gfx_backup: watermark ring text '{text}' spans {span:.0f} deg (max {WM_SPAN})")
+        pos = -total / 2
+        for ch in text:
+            adv = f.getlength(ch)
+            theta = math.radians(mid_deg) + (pos + adv / 2) / rmid
+            pos += adv + SEAL_TRACK * cap
+            if ch == " ":
+                continue
+            t = int(WM_EM * SS * 3)
+            tile = Image.new("L", (t, t), 0)
+            ImageDraw.Draw(tile).text((t / 2, t / 2 + cap / 2), ch, font=f, anchor="ms", fill=255)
+            tile = tile.rotate(-math.degrees(theta), resample=Image.BICUBIC)
+            px, py = cx + rmid * math.sin(theta), cy - rmid * math.cos(theta)
+            big.paste(255, (int(round(px - t / 2)), int(round(py - t / 2))), tile)
+    d = ImageDraw.Draw(big)
+    dot = max(1.2 * SS, cap * 0.22)
+    for deg in WM_DOTS:
+        theta = math.radians(deg)
+        px, py = cx + rmid * math.sin(theta), cy - rmid * math.cos(theta)
+        d.ellipse((px - dot, py - dot, px + dot, py + dot), fill=255)
+    if texts[2]:
+        mid = _centre_size(texts[2], WM_DISC - 1)
+        if mid is None:
+            raise SystemExit(f"gfx_backup: watermark centre word '{texts[2]}' does not fit the disc")
+        _seal_centre(d, cx, cy, WM_DISC - 1, texts[2], mid)
+    return big.resize((w, h), Image.BOX)
+
+
+def _wm_pass(vals, w, h, pal, n, texts):
+    """The BG's watermark seal with English lettering: the Japanese strokes are restored (_wm_fill), the lettering is
+    laid over the restored art with the seal's own tint (opacity WM_K, colour estimated from the strokes erased)."""
+    rgb = [pal[v] for v in vals]
+    c = _wm_classify(rgb, w, h, n)
+    clean = _wm_fill(rgb, w, h, c)
+    cores = [i for i in range(w * h) if c["core"][i] and c["erase"][i]]
+    o = [sum(rgb[i][k] for i in cores) / len(cores) for k in range(3)]
+    u = [sum(clean[i][k] for i in cores) / len(cores) for k in range(3)]
+    tint = [min(255.0, max(0.0, (o[k] - (1 - WM_K) * u[k]) / WM_K)) for k in range(3)]
+    mask = _wm_mask((w, h), _wm_geometry(n), texts).tobytes()
+    area = [i for i in range(w * h) if c["r"][i] < WM_BAND[1] + 1]
+    used = sorted({vals[i] for i in area})
+    cache, out = {}, list(vals)
+    for i in area:
+        a = mask[i] / 255 * WM_K if c["draw"][i] else 0.0
+        if not c["erase"][i] and a < 0.02:
+            continue
+        col = tuple(clean[i][k] * (1 - a) + tint[k] * a for k in range(3))
+        key = tuple(int(v) // 2 for v in col)
+        if key not in cache:
+            cache[key] = min(used, key=lambda v: sum((p - q) ** 2 for p, q in zip(pal[v], col)))
+        out[i] = cache[key]
+    return out
+
+
+def _bg_texts(row):
+    """(logo text, [seal top, seal bottom, centre]) of a BG row (labels in the jp order of SEAL_KEYS after the logo)."""
+    got = dict(_labels(row))
+    return got["生徒会の一存"], _seal_texts(row)
+
+
 def _redraw_bg(data, pal, row):
     vals, w, h, g = gfx.decode(data)
+    logo_en, seal_texts = _bg_texts(row)
+    if any(seal_texts):
+        vals = _wm_pass(vals, w, h, pal, BG_N[row["path"]], seal_texts)
     (x0, y0, rw, rh), cx = LOGO[BGS[row["path"]]]
     region = Image.new("RGB", (rw, rh))
     region.putdata([pal[vals[(y0 + j) * w + x0 + i]] for j in range(rh) for i in range(rw)])
@@ -444,9 +709,9 @@ def _redraw_bg(data, pal, row):
     core.putdata([255 if inside[k] and _is_logo(raw[3 * k:3 * k + 3]) else 0 for k in range(rw * rh)])
     unknown = core.filter(ImageFilter.MaxFilter(2 * LOGO_GROW + 1))
     art = _inpaint(region, unknown)
-    lines = _logo_lines(row["en"])
+    lines = _logo_lines(logo_en)
     f = gfx.font(*LOGO_CLS)
-    assert len(lines) == len(LOGO_BASES), f"gfx_backup: logo wants {len(LOGO_BASES)} lines: {row['en']}"
+    assert len(lines) == len(LOGO_BASES), f"gfx_backup: logo wants {len(LOGO_BASES)} lines: {logo_en}"
     txt = Image.new("L", (rw, rh), 0)
     td = ImageDraw.Draw(txt)
     for line, base in zip(lines, LOGO_BASES):
@@ -488,7 +753,10 @@ def rects(row):
     if row["path"] == SEAL_OBJ:
         return [(0, 0, 256, 192)]               # the file is the three seals and nothing else
     if row["path"] in BGS:
-        return [LOGO[BGS[row["path"]]][0]]
+        cx, cy = _wm_geometry(BG_N[row["path"]])
+        e = int(WM_BAND[1]) + 2                 # the watermark pass works on r < band end + 1
+        return [LOGO[BGS[row["path"]]][0]] + ([(int(cx) - e, int(cy) - e, 2 * e, 2 * e)]
+                                              if any(_bg_texts(row)[1]) else [])
     return []
 
 

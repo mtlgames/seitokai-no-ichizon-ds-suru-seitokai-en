@@ -29,6 +29,9 @@ WIDE_ROT = {
     "W": ["#...#", "#...#", "#...#", "#...#", "#...#", "#.#.#", "#.#.#", "##.##", "#...#"],
     "m": [".....", ".....", "####.", "#.#.#", "#.#.#", "#.#.#", "#.#.#", "#.#.#", "#.#.#"],
     "w": [".....", ".....", "#...#", "#...#", "#...#", "#.#.#", "#.#.#", "#.#.#", ".#.#."],
+    # its ' and " are slanted strokes ("It´ll"): the dialogue font's ’ and straight " (decisions D19)
+    "'": ["##", "##", ".#", "#.", "..", "..", "..", "..", ".."],
+    '"': ["#.#", "#.#", "#.#", "...", "...", "...", "...", "...", "..."],
 }
 
 
@@ -75,9 +78,11 @@ def tighten(f: NFTR, rotated: bool = False, letters: bool = False):
             f.set_width(g, 0, 0, SPACE)
         elif rotated:
             # Font1010ROT90 stores each glyph turned: the ink runs down the bitmap rows (the reading/advance axis,
-            # packed from row 0) and CWDH left/width are the 9 px cross axis. Keep those; advance = ink rows + 1.
+            # packed from row 0). CWDH left still shifts the glyph along the reading axis: ! ( 1 : ; I [ i | have
+            # left 2 (the rest 1) and with advance = ink rows + 1 they fused into the next letter ("Santa-lke",
+            # playtest 2026-12-14). Advance = left + ink rows, so every glyph ends 1 px before the next one's ink.
             rows = [i for i, r in enumerate(f.bitmap(g)) if any(r)]
-            f.set_width(g, left, gw, (rows[-1] + 2) if rows else adv)
+            f.set_width(g, left, gw, (left + rows[-1] + 1) if rows else adv)
         elif code == HYPHEN and not rotated:
             # with 1 px each side "I-I" (stammers) drew as #.##.# and read "H": one more blank column before the bar
             f.set_bitmap(g, [[0] + list(r[:-1]) for r in f.bitmap(g)])
