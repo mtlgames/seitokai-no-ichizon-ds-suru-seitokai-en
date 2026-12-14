@@ -19,7 +19,7 @@
    "id": "Other/Room/0701_99:0026",
    "speaker": "杉崎鍵",
    "jp": "しかし、これは書いてもいいのか……？[n]フラグ折れたりしないか？[n]くっ……どうする、俺！",
-   "en": "But is it okay to write this...?[n]Won't it break a flag?[n]Ngh... What'll it be, me!",
+   "en": "But is it okay to write this...?[n]Won't it break a flag?[n]Ngh... What do I do, me?!",
    "status": "done"
   },
   {
@@ -33,7 +33,7 @@
    "id": "Other/Room/0701_99:0029.c1",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": "Write it as it was",
+   "en": "Write it as it happened",
    "status": "done"
   },
   {
@@ -110,7 +110,7 @@
    "id": "Other/Room/0701_99:0068.c1",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": "Write it as it was",
+   "en": "Write it as it happened",
    "status": "done"
   },
   {
@@ -166,7 +166,7 @@
    "id": "Other/Room/0701_99:0101.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": "Write it as it was",
+   "en": "Write it as it happened",
    "status": "done"
   },
   {
@@ -201,7 +201,7 @@
    "id": "Other/Room/0701_99:0112",
    "speaker": "杉崎鍵",
    "jp": "適当でいいよな、適当で。[n]適当最高ー。",
-   "en": "Whatever's fine. Whatever.[n]Whatever is the best.",
+   "en": "Whatever's fine. Just wing it.[n]Winging it is the best.",
    "status": "done"
   },
   {
@@ -236,7 +236,7 @@
    "id": "Other/Room/0701_99:0137.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": "Write it as it was",
+   "en": "Write it as it happened",
    "status": "done"
   },
   {

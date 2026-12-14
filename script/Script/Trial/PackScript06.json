@@ -5,7 +5,7 @@
    "id": "Trial/PackScript06#0:0005",
    "speaker": "",
    "jp": "ご主人様……。いけませんわ。[n]このようなこと…。",
-   "en": "Master...... You mustn't.[n]Something like this...",
+   "en": "Master... You mustn't.[n]Something like this...",
    "status": "done"
   },
   {
@@ -47,7 +47,7 @@
    "id": "Trial/PackScript06#1:0019",
    "speaker": "",
    "jp": "ダメですわ、ご主人様。[n]そんなことは……！",
-   "en": "You mustn't, Master.[n]Not something like that......!",
+   "en": "You mustn't, Master.[n]Not something like that...!",
    "status": "done"
   },
   {
@@ -68,14 +68,14 @@
    "id": "Trial/PackScript06#2:0012",
    "speaker": "",
    "jp": "んっ……。ご主人様…。[n]お手が汚れてしまいます……。",
-   "en": "Nn...... Master...[n]You'll dirty your hands......",
+   "en": "Nn... Master...[n]You'll dirty your hands...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#2:0019",
    "speaker": "",
    "jp": "そ、そこは……[n]そこにホコリは……！",
-   "en": "Th-there's...[n]there's no dust there......!",
+   "en": "Th-there's...[n]there's no dust there...!",
    "status": "done"
   },
   {
@@ -89,7 +89,7 @@
    "id": "Trial/PackScript06#3:0012",
    "speaker": "",
    "jp": "そ、そんなこと……。[n]私はどうすれば…。",
-   "en": "S-something like that......[n]What am I to do...",
+   "en": "S-something like that...[n]What am I to do...",
    "status": "done"
   },
   {
@@ -103,7 +103,7 @@
    "id": "Trial/PackScript06#3:0026",
    "speaker": "",
    "jp": "ご主人様……。[n]そのようなところに、ホコリは…。",
-   "en": "Master......[n]There's no dust in a place like that...",
+   "en": "Master...[n]There's no dust in a place like that...",
    "status": "done"
   },
   {
@@ -117,7 +117,7 @@
    "id": "Trial/PackScript06#4:0012",
    "speaker": "",
    "jp": "！？　わ、私は一……。[n]ご主人様、おやめください……。",
-   "en": "!? I-I am...[n]Master, please stop......",
+   "en": "!? I-I am...[n]Master, please stop...",
    "status": "done"
   },
   {
@@ -138,21 +138,21 @@
    "id": "Trial/PackScript06#5:0005",
    "speaker": "",
    "jp": "ご主人様…。[n]私は…私は……。",
-   "en": "Master...[n]I... I......",
+   "en": "Master...[n]I... I...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#5:0012",
    "speaker": "",
    "jp": "…っ！？[n]ご主人様、私は……私は……。",
-   "en": "...!?[n]Master, I...... I......",
+   "en": "...!?[n]Master, I... I...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#5:0019",
    "speaker": "",
    "jp": "ご主人様……。[n]もう、おやめください。お願いです…。",
-   "en": "Master......[n]Please, stop now. I beg you...",
+   "en": "Master...[n]Please, stop now. I beg you...",
    "status": "done"
   },
   {
@@ -166,7 +166,7 @@
    "id": "Trial/PackScript06#6:0012",
    "speaker": "",
    "jp": "だ、ダメです……。[n]ご主人様、おやめください…。",
-   "en": "N-no......[n]Master, please stop...",
+   "en": "N-no...[n]Master, please stop...",
    "status": "done"
   },
   {
@@ -180,7 +180,7 @@
    "id": "Trial/PackScript06#7:0005",
    "speaker": "",
    "jp": "ご主人様……。私のために……。[n]で、でも……。",
-   "en": "Master...... For my sake......[n]B-but......",
+   "en": "Master... For my sake...[n]B-but...",
    "status": "done"
   },
   {
@@ -194,14 +194,14 @@
    "id": "Trial/PackScript06#7:0019",
    "speaker": "",
    "jp": "そ、そんなこと……。[n]ホコリなら、自分でとれますので…。",
-   "en": "S-something like that......[n]I can brush off the dust myself...",
+   "en": "S-something like that...[n]I can brush off the dust myself...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#8:0005",
    "speaker": "",
    "jp": "い、いけませんわ。[n]見つめないでください……。",
-   "en": "Y-you mustn't.[n]Please don't stare at me......",
+   "en": "Y-you mustn't.[n]Please don't stare at me...",
    "status": "done"
   },
   {
@@ -215,14 +215,14 @@
    "id": "Trial/PackScript06#8:0019",
    "speaker": "",
    "jp": "だ、ダメです……。ご主人様…。[n]あまり見ないでください…。",
-   "en": "N-no...... Master...[n]Please don't look at me so much...",
+   "en": "N-no... Master...[n]Please don't look at me so much...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#9:0005",
    "speaker": "",
    "jp": "んっ……。そんなふうに[n]見つめられては困ります…。",
-   "en": "Nn...... I don't know what to do[n]when you gaze at me like that...",
+   "en": "Nn... I don't know what to do[n]when you gaze at me like that...",
    "status": "done"
   },
   {
@@ -250,35 +250,35 @@
    "id": "Trial/PackScript06#10:0012",
    "speaker": "",
    "jp": "い、いけませんわ。[n]私のことなどお気になさらず……。",
-   "en": "Y-you mustn't.[n]Please don't trouble yourself over me......",
+   "en": "Y-you mustn't.[n]Please don't trouble yourself over me...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#10:0019",
    "speaker": "",
    "jp": "こ、ここには、[n]ホコリはございません……。",
-   "en": "Th-there's no dust[n]here, I assure you......",
+   "en": "Th-there's no dust[n]here, I assure you...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#11:0005",
    "speaker": "",
    "jp": "んっ……。ご主人様の手…、[n]汚れてしまいます…。",
-   "en": "Nn...... Your hands, Master...[n]they'll get dirty...",
+   "en": "Nn... Your hands, Master...[n]they'll get dirty...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#11:0012",
    "speaker": "",
    "jp": "ご主人様…。[n]私は…ご主人様に使える身です……。",
-   "en": "Master...[n]I am... here to serve you, Master......",
+   "en": "Master...[n]I am... here to serve you, Master...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#11:0019",
    "speaker": "",
    "jp": "私はメイドですもの…。[n]目を掛けていただいても……。",
-   "en": "I am only a maid, after all...[n]Even if you favor me so......",
+   "en": "I am only a maid, after all...[n]Even if you favor me so...",
    "status": "done"
   },
   {
@@ -292,7 +292,7 @@
    "id": "Trial/PackScript06#14:0012",
    "speaker": "",
    "jp": "ご主人様…。[n]どうかお気になさらず……。",
-   "en": "Master...[n]Please, don't trouble yourself......",
+   "en": "Master...[n]Please, don't trouble yourself...",
    "status": "done"
   },
   {
@@ -306,35 +306,35 @@
    "id": "Trial/PackScript06#14:0026",
    "speaker": "",
    "jp": "ご主人様…。[n]おやめください……。",
-   "en": "Master...[n]Please stop......",
+   "en": "Master...[n]Please stop...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#15:0005",
    "speaker": "",
    "jp": "だ、ダメです……。そのようなところに[n]お手をおいては、汚れてしまいます…。",
-   "en": "N-no...... If you put your hands[n]in a place like that, they'll get dirty...",
+   "en": "N-no... If you put your hands[n]in a place like that, they'll get dirty...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#15:0012",
    "speaker": "",
    "jp": "い、いけませんわ。[n]服が破れてしまいますわ……。",
-   "en": "Y-you mustn't.[n]You'll tear my clothes......",
+   "en": "Y-you mustn't.[n]You'll tear my clothes...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#15:0019",
    "speaker": "",
    "jp": "ダメです…。お手をお放し下さい。[n]これでは掃除ができません……。",
-   "en": "No... Please let go.[n]I can't clean like this......",
+   "en": "No... Please let go.[n]I can't clean like this...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#15:0026",
    "speaker": "",
    "jp": "汚れている……？[n]申し訳ございません、ご主人様。",
-   "en": "It's dirty......?[n]My deepest apologies, Master.",
+   "en": "It's dirty...?[n]My deepest apologies, Master.",
    "status": "done"
   },
   {
@@ -355,21 +355,21 @@
    "id": "Trial/PackScript06#16:0019",
    "speaker": "",
    "jp": "そ、そこのホコリは自分で取れます…。[n]だから、どうか、お手を……。",
-   "en": "I-I can get the dust there myself...[n]So please, your hand......",
+   "en": "I-I can get the dust there myself...[n]So please, your hand...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#17:0005",
    "speaker": "",
    "jp": "だ、ダメです……。[n]リボンから手をお放しください…。",
-   "en": "N-no......[n]Please let go of my ribbon...",
+   "en": "N-no...[n]Please let go of my ribbon...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#17:0012",
    "speaker": "",
    "jp": "だ、ダメです……。ご主人様、[n]リボンをほどかないでください…。",
-   "en": "N-no...... Master,[n]please don't untie my ribbon...",
+   "en": "N-no... Master,[n]please don't untie my ribbon...",
    "status": "done"
   },
   {
@@ -390,28 +390,28 @@
    "id": "Trial/PackScript06#18:0012",
    "speaker": "",
    "jp": "きゃっ！　ご、ご主人様…。[n]エプロンは汚れております……。",
-   "en": "Eek! M-Master...[n]My apron is dirty......",
+   "en": "Eek! M-Master...[n]My apron is dirty...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#18:0019",
    "speaker": "",
    "jp": "ご主人様…。ダメですわ。[n]ホコリなら、自分で……。",
-   "en": "Master... You mustn't.[n]If it's dust, I can do it myself......",
+   "en": "Master... You mustn't.[n]If it's dust, I can do it myself...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#19:0005",
    "speaker": "",
    "jp": "ご主人様、おやめください。[n]紐がほどけてしまいます……。",
-   "en": "Master, please stop.[n]The strings will come undone......",
+   "en": "Master, please stop.[n]The strings will come undone...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#19:0012",
    "speaker": "",
    "jp": "エプロンの汚れ……？[n]掃除を終えたら着替えますので……。",
-   "en": "My apron is dirty......?[n]I'll change once I finish cleaning......",
+   "en": "My apron is dirty...?[n]I'll change once I finish cleaning...",
    "status": "done"
   },
   {
@@ -432,7 +432,7 @@
    "id": "Trial/PackScript06#20:0012",
    "speaker": "",
    "jp": "水仕事で冷えております……。[n]申し訳ございません……。",
-   "en": "They're cold from washing up......[n]I'm terribly sorry......",
+   "en": "They're cold from washing up...[n]I'm terribly sorry...",
    "status": "done"
   },
   {
@@ -446,7 +446,7 @@
    "id": "Trial/PackScript06#21:0005",
    "speaker": "",
    "jp": "ご主人様……。荒れた手が、[n]恥ずかしゅうございます……。",
-   "en": "Master...... I'm ashamed of[n]how rough my hands are......",
+   "en": "Master... I'm ashamed of[n]how rough my hands are...",
    "status": "done"
   },
   {
@@ -467,7 +467,7 @@
    "id": "Trial/PackScript06#100:0005",
    "speaker": "",
    "jp": "ご主人様……？[n]もう汚れておりませんわ。",
-   "en": "Master......?[n]It's no longer dirty.",
+   "en": "Master...?[n]It's no longer dirty.",
    "status": "done"
   },
   {
@@ -516,28 +516,28 @@
    "id": "Trial/PackScript06#102:0012",
    "speaker": "",
    "jp": "ご主人様……、[n]まだホコリがおありだとでも……？",
-   "en": "Master......[n]are you saying there's still dust......?",
+   "en": "Master...[n]are you saying there's still dust...?",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#102:0019",
    "speaker": "",
    "jp": "おやめください！[n]いくらご主人様でも……。",
-   "en": "Please stop![n]Even if you are my master......",
+   "en": "Please stop![n]Even if you are my master...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#103:0005",
    "speaker": "",
    "jp": "いくらご主人様といえども、[n]納得がまいりません……。",
-   "en": "Even if you are my master,[n]I cannot accept this......",
+   "en": "Even if you are my master,[n]I cannot accept this...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#103:0012",
    "speaker": "",
    "jp": "ご主人様……、ほどほどになさった[n]ほうがよろしいかと……。",
-   "en": "Master...... I believe it would be best[n]to exercise some moderation......",
+   "en": "Master... I believe it would be best[n]to exercise some moderation...",
    "status": "done"
   },
   {
@@ -600,7 +600,7 @@
    "id": "Trial/PackScript06#107:0012",
    "speaker": "",
    "jp": "……はぁ。ご主人様がこのような方が、[n]だったなんて……。",
-   "en": "......Sigh. To think my master[n]was this sort of person......",
+   "en": "...Sigh. To think my master[n]was this sort of person...",
    "status": "done"
   },
   {
@@ -621,7 +621,7 @@
    "id": "Trial/PackScript06#108:0012",
    "speaker": "",
    "jp": "触らないで下さいませ。[n]いくらご主人様とはいえ……。",
-   "en": "Please don't touch me.[n]Even if you are my master......",
+   "en": "Please don't touch me.[n]Even if you are my master...",
    "status": "done"
   },
   {
@@ -677,7 +677,7 @@
    "id": "Trial/PackScript06#112:0005",
    "speaker": "",
    "jp": "痛いです……。[n]なぜ、そのようなことを……。",
-   "en": "It hurts......[n]Why would you do that......",
+   "en": "It hurts...[n]Why would you do that...",
    "status": "done"
   },
   {
@@ -705,7 +705,7 @@
    "id": "Trial/PackScript06#113:0012",
    "speaker": "",
    "jp": "おやめください……！[n]先ほどからなにをなさって…。",
-   "en": "Please stop......![n]What have you been doing all this time...",
+   "en": "Please stop...![n]What have you been doing all this time...",
    "status": "done"
   },
   {
@@ -719,7 +719,7 @@
    "id": "Trial/PackScript06#116:0005",
    "speaker": "",
    "jp": "……はぁ。ご主人様、おやめください。[n]お戯れはここまでです。",
-   "en": "......Sigh. Master, please stop.[n]That's enough fooling around.",
+   "en": "...Sigh. Master, please stop.[n]That's enough fooling around.",
    "status": "done"
   },
   {
@@ -740,7 +740,7 @@
    "id": "Trial/PackScript06#117:0005",
    "speaker": "",
    "jp": "……これ以上私を[n]不安にさせないでください…。",
-   "en": "......Please don't make me[n]any more uneasy than this...",
+   "en": "...Please don't make me[n]any more uneasy than this...",
    "status": "done"
   },
   {
@@ -754,7 +754,7 @@
    "id": "Trial/PackScript06#117:0019",
    "speaker": "",
    "jp": "なにをお考えなのでしょう？[n]お気持ちがわかりません……。",
-   "en": "What could you be thinking?[n]I don't understand your feelings......",
+   "en": "What could you be thinking?[n]I don't understand your feelings...",
    "status": "done"
   },
   {
@@ -768,7 +768,7 @@
    "id": "Trial/PackScript06#118:0012",
    "speaker": "",
    "jp": "このようなことをなされると、[n]ご主人様の社会的地位が……。",
-   "en": "If you do things like this,[n]your social standing, Master......",
+   "en": "If you do things like this,[n]your social standing, Master...",
    "status": "done"
   },
   {
@@ -782,14 +782,14 @@
    "id": "Trial/PackScript06#119:0005",
    "speaker": "",
    "jp": "リボンに触らないで下さい…。[n]その…メイドの仕事では……。",
-   "en": "Please don't touch my ribbon...[n]That's... not part of a maid's job......",
+   "en": "Please don't touch my ribbon...[n]That's... not part of a maid's job...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#119:0012",
    "speaker": "",
    "jp": "…リボンには、[n]触れていただいては困ります……。",
-   "en": "...I'd rather you didn't[n]touch my ribbon......",
+   "en": "...I'd rather you didn't[n]touch my ribbon...",
    "status": "done"
   },
   {
@@ -824,7 +824,7 @@
    "id": "Trial/PackScript06#121:0005",
    "speaker": "",
    "jp": "……はぁ。ご主人様、[n]一言、言わせてください。最低ですね。",
-   "en": "......Sigh. Master, allow me one word.[n]You are the worst.",
+   "en": "...Sigh. Master, allow me one word.[n]You are the worst.",
    "status": "done"
   },
   {
@@ -845,14 +845,14 @@
    "id": "Trial/PackScript06#122:0005",
    "speaker": "",
    "jp": "……はぁ。[n]いえ、なんでもありませんわ…。",
-   "en": "......Sigh.[n]No, it's nothing...",
+   "en": "...Sigh.[n]No, it's nothing...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#122:0012",
    "speaker": "",
    "jp": "信じておりましたのに……。",
-   "en": "And I believed in you......",
+   "en": "And I believed in you...",
    "status": "done"
   },
   {
@@ -873,7 +873,7 @@
    "id": "Trial/PackScript06#123:0012",
    "speaker": "",
    "jp": "お手をお離しください。[n]お願いです……。",
-   "en": "Please take your hands away.[n]I beg you......",
+   "en": "Please take your hands away.[n]I beg you...",
    "status": "done"
   },
   {
@@ -929,21 +929,21 @@
    "id": "Trial/PackScript06#700:0020",
    "speaker": "紅葉知弦",
    "jp": "そのようなこと……。[n]い、いけませんわ、ご主人様……。",
-   "en": "Something like that......[n]Y-you mustn't, Master......",
+   "en": "Something like that...[n]Y-you mustn't, Master...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#890:0007",
    "speaker": "",
    "jp": "ご、ご主人様……。",
-   "en": "M-Master......",
+   "en": "M-Master...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#890:0015",
    "speaker": "",
    "jp": "い、いけません！[n]いくらご主人様でも……。",
-   "en": "Y-you mustn't![n]Even if you are my master......",
+   "en": "Y-you mustn't![n]Even if you are my master...",
    "status": "done"
   },
   {
@@ -964,7 +964,7 @@
    "id": "Trial/PackScript06#890:0040",
    "speaker": "",
    "jp": "い、いけません！[n]まだお仕事が……。",
-   "en": "Y-you mustn't![n]I still have work to do......",
+   "en": "Y-you mustn't![n]I still have work to do...",
    "status": "done"
   },
   {
@@ -978,7 +978,7 @@
    "id": "Trial/PackScript06#890:0061",
    "speaker": "",
    "jp": "ご、ご主人様、[n]おやめください……。",
-   "en": "M-Master,[n]please stop......",
+   "en": "M-Master,[n]please stop...",
    "status": "done"
   },
   {
@@ -992,14 +992,14 @@
    "id": "Trial/PackScript06#890:0082",
    "speaker": "",
    "jp": "んんっ。[n]そこまでにしてください……。",
-   "en": "Nnn.[n]Please stop there......",
+   "en": "Nnn.[n]Please stop there...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#890:0090",
    "speaker": "",
    "jp": "ああっ。[n]お気持ちがわかりません……。",
-   "en": "Ahh.[n]I don't understand your feelings......",
+   "en": "Ahh.[n]I don't understand your feelings...",
    "status": "done"
   },
   {
@@ -1020,35 +1020,35 @@
    "id": "Trial/PackScript06#900:0005",
    "speaker": "",
    "jp": "ご主人様、私はご主人様を[n]信用できなくなるかもしれません……。",
-   "en": "Master, I may soon be unable[n]to trust you......",
+   "en": "Master, I may soon be unable[n]to trust you...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#900:0012",
    "speaker": "",
    "jp": "お願いしておりますのに……。[n]愛想がつきかけております……。",
-   "en": "Even though I'm asking you......[n]I'm close to giving up on you......",
+   "en": "Even though I'm asking you...[n]I'm close to giving up on you...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#900:0019",
    "speaker": "",
    "jp": "なぜ、やめてくださらないのです！[n]ご主人様、もう終わりに……。",
-   "en": "Why won't you stop![n]Master, let's end this......",
+   "en": "Why won't you stop![n]Master, let's end this...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#901:0005",
    "speaker": "",
    "jp": "……かようなことを[n]なさる方がご主人様だなんて…。",
-   "en": "......To think one who does[n]such things is my master...",
+   "en": "...To think one who does[n]such things is my master...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#901:0012",
    "speaker": "",
    "jp": "ご主人様……？[n]ことの善悪がお分かりにならなくて？",
-   "en": "Master......?[n]Can you not tell right from wrong?",
+   "en": "Master...?[n]Can you not tell right from wrong?",
    "status": "done"
   },
   {
@@ -1069,14 +1069,14 @@
    "id": "Trial/PackScript06#995:0012",
    "speaker": "",
    "jp": "あの……。ご主人様…。[n]私をおいていかれたのですか…？",
-   "en": "Um...... Master...[n]Have you left me behind...?",
+   "en": "Um... Master...[n]Have you left me behind...?",
    "status": "done"
   },
   {
    "id": "Trial/PackScript06#995:0019",
    "speaker": "",
    "jp": "あの……。ご主人様…。[n]ご主人様…？",
-   "en": "Um...... Master...[n]Master...?",
+   "en": "Um... Master...[n]Master...?",
    "status": "done"
   },
   {
@@ -1090,7 +1090,7 @@
    "id": "Trial/PackScript06#999:0006",
    "speaker": "",
    "jp": "ああっ、ご主人様……！[n]一生お仕えいたします！",
-   "en": "Ahh, Master......![n]I'll serve you for the rest of my life!",
+   "en": "Ahh, Master...![n]I'll serve you for the rest of my life!",
    "status": "done"
   }
  ]

@@ -75,14 +75,14 @@
    "id": "Chara/18/01_3_000:0051",
    "speaker": "椎名真冬",
    "jp": "熱が。",
-   "en": "In fever.",
+   "en": "Mafuyu's fever.",
    "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0054",
    "speaker": "杉崎鍵",
    "jp": "熱！？[n]それ伸び悩んでるほうがよくない？[n]っていうか風邪なの？",
-   "en": "Fever!? Isn't a plateau good there?[n]Wait, do you have a cold?",
+   "en": "Fever!? Isn't it better if THAT plateaus?[n]Wait, do you have a cold?",
    "status": "done"
   },
   {
@@ -96,7 +96,7 @@
    "id": "Chara/18/01_3_000:0062",
    "speaker": "椎名真冬",
    "jp": "あわよくば高熱で早退して[n]昨日買ったＲＰＧを少しでも[n]進めたいのですが、熱が上がらず……。",
-   "en": "Mafuyu hoped to go home early with[n]a high fever and play the RPG she[n]bought yesterday, but it won't go up...",
+   "en": "Mafuyu hoped to go home early with a[n]high fever and play the RPG she bought[n]yesterday, but the fever won't go up...",
    "status": "done"
   },
   {
@@ -145,7 +145,7 @@
    "id": "Chara/18/01_3_000:0084.c1",
    "kind": "choice",
    "jp": "ＢＬ関係の悪寒",
-   "en": "I sense a BL chill",
+   "en": "Bad feeling: it's BL",
    "status": "done"
   },
   {
@@ -229,7 +229,7 @@
    "id": "Chara/18/01_3_000:0130",
    "speaker": "椎名真冬",
    "jp": "さすが先輩。愛の力ですね！[n]先輩と真冬はＢＬの見えない鎖で[n]繋がっているのかもしれません。",
-   "en": "As expected of Senpai. The power of[n]love! Maybe Senpai and Mafuyu are[n]bound by an invisible chain of BL.",
+   "en": "That's Senpai for you. The power of[n]love! Maybe Senpai and Mafuyu are[n]bound by an invisible chain of BL.",
    "status": "done"
   },
   {
@@ -250,7 +250,7 @@
    "id": "Chara/18/01_3_000:0141",
    "speaker": "杉崎鍵",
    "jp": "ああ、モードに入っちゃったみたいだ。",
-   "en": "Ah, looks like she's gone into her mode.",
+   "en": "Uh-oh, she's off in her own world.",
    "status": "done"
   },
   {
@@ -313,7 +313,7 @@
    "id": "Chara/18/01_3_000:0177",
    "speaker": "椎名真冬",
    "jp": "真冬の悩みというのは[n]ですね……。",
-   "en": "What Mafuyu is worried about is...",
+   "en": "What Mafuyu is worried[n]about is...",
    "status": "done"
   },
   {
@@ -362,7 +362,7 @@
    "id": "Chara/18/01_3_000:0204",
    "speaker": "椎名真冬",
    "jp": "愛は人間にとって[n]試練でしかないのでしょうか！",
-   "en": "Is love nothing but a trial[n]for humanity!",
+   "en": "Is love nothing but a trial[n]for humanity?!",
    "status": "done"
   },
   {
@@ -516,14 +516,14 @@
    "id": "Chara/18/01_3_000:0285",
    "speaker": "椎名真冬",
    "jp": "一生相容れることがないのです。",
-   "en": "We can never be reconciled[n]as long as we live.",
+   "en": "We'll never be compatible,[n]as long as we live.",
    "status": "done"
   },
   {
    "id": "Chara/18/01_3_000:0288",
    "speaker": "杉崎鍵",
    "jp": "俺も最近、[n]真冬ちゃんと相容れる自信が[n]なくなりつつあるよ……。",
-   "en": "Lately, I'm losing confidence[n]that I can reconcile with you[n]too, Mafuyu-chan...",
+   "en": "Lately, I'm not so sure we're[n]compatible either, Mafuyu-chan...",
    "status": "done"
   },
   {

@@ -257,7 +257,7 @@
    "id": "Other/Room/0904_00:0192",
    "speaker": "桜野くりむ",
    "jp": "ふふん。どうかしら？[n]計画性がばっちりで有能な生徒会長って[n]見直したでしょ？",
-   "en": "Hmhm. How about that? You see now[n]what a capable president I am, with[n]a perfect plan, right?",
+   "en": "Hmhm. How about that? A capable[n]president with a perfect plan! You see[n]me in a whole new light now, right?",
    "status": "done"
   },
   {
@@ -628,7 +628,7 @@
    "id": "Other/Room/0904_00:0504",
    "speaker": "杉崎鍵",
    "jp": "手抜かりって何ですか！[n]俺は最後の一人になるまで[n]必死に抵抗したんです！！",
-   "en": "What do you mean, sloppy!?[n]I fought it tooth and nail till[n]I was the last one standing!!",
+   "en": "What do you mean, sloppy!?[n]I fought it tooth and nail, right[n]up until I was the last holdout!!",
    "status": "done"
   },
   {
@@ -950,7 +950,7 @@
    "id": "Other/Room/0904_00:0695",
    "speaker": "杉崎鍵",
    "jp": "（知弦さんの人生相談も気になる。[n]　深夏の執事喫茶もしっかり見たい。[n]　真冬ちゃんとお化け屋敷も……）",
-   "en": "(I'm curious about Chizuru-san's life[n]counseling. I want a good look at[n]Minatsu's butler cafe. And Mafuyu-chan...)",
+   "en": "(Chizuru-san's counseling intrigues me.[n]I really want to see Minatsu's butler cafe.[n]And Mafuyu-chan's haunted house...)",
    "status": "done"
   },
   {
@@ -971,7 +971,7 @@
    "id": "Other/Room/0904_00:0702.c1",
    "kind": "choice",
    "jp": "知弦さんに人生相談だな",
-   "en": "Life counseling with Chizuru",
+   "en": "Life counseling with Chizuru-san",
    "status": "done"
   },
   {
@@ -985,14 +985,14 @@
    "id": "Other/Room/0904_00:0704.c0",
    "kind": "choice",
    "jp": "深夏の執事喫茶はガチだ",
-   "en": "Minatsu's butler cafe, for real",
+   "en": "Minatsu's butler cafe, for sure",
    "status": "done"
   },
   {
    "id": "Other/Room/0904_00:0704.c1",
    "kind": "choice",
    "jp": "真冬ちゃんとお化け屋敷だな",
-   "en": "Haunted house with Mafuyu",
+   "en": "Haunted house with Mafuyu-chan",
    "status": "done"
   },
   {

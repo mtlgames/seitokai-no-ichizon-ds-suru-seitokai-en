@@ -63,7 +63,7 @@
   {
    "id": "arm9:0B2478",
    "jp": "碧陽美少女ファイルが追加されました",
-   "en": "Hekiyou Beauty File added!",
+   "en": "Hekiyou Beauties File added!",
    "bytes": 34,
    "ptrs": [
     "033A1C"
@@ -323,7 +323,7 @@
   {
    "id": "arm9:0BDD80",
    "jp": "純情可憐",
-   "en": "Pure and Lovely",
+   "en": "Pure Heart",
    "bytes": 8,
    "ptrs": [
     "0BE838"
@@ -343,7 +343,7 @@
   {
    "id": "arm9:0BDD98",
    "jp": "天真爛漫",
-   "en": "Carefree Innocent",
+   "en": "Innocent Soul",
    "bytes": 8,
    "ptrs": [
     "0BE83C"
@@ -473,7 +473,7 @@
   {
    "id": "arm9:0BDEC8",
    "jp": "（時には沈黙の美学を追究せよ！）",
-   "en": "(Sometimes, pursue the beauty of silence!)",
+   "en": "(At times, seek the beauty of silence!)",
    "bytes": 32,
    "ptrs": [
     "0BE948"
@@ -483,7 +483,7 @@
   {
    "id": "arm9:0BDEEC",
    "jp": "事件に大きいも小さいもないのよ！",
-   "en": "No incident is too big or too small!",
+   "en": "There's no such thing as a big or small incident!",
    "bytes": 32,
    "ptrs": [
     "0BE900"
@@ -493,7 +493,7 @@
   {
    "id": "arm9:0BDFE8",
    "jp": "人は常に前を向いて歩くべきなのよ！",
-   "en": "People should always walk facing forward!",
+   "en": "People should always keep moving forward!",
    "bytes": 34,
    "ptrs": [
     "0BE908"
@@ -503,7 +503,7 @@
   {
    "id": "arm9:0BE030",
    "jp": "頭で書くんじゃないの！　心で描くのよ！",
-   "en": "Don't write with your head! Draw with your heart!",
+   "en": "Don't write with your head! Write from the heart!",
    "bytes": 38,
    "ptrs": [
     "0BE8CC"
@@ -523,7 +523,7 @@
   {
    "id": "arm9:0BE080",
    "jp": "何事も、見かけで判断してはいけないのよ！",
-   "en": "Never judge anything by its appearance!",
+   "en": "Never judge a book by its cover!",
    "bytes": 40,
    "ptrs": [
     "0BE8FC"
@@ -663,7 +663,7 @@
   {
    "id": "arm9:0BE320",
    "jp": "勇気というものは、誰の心にも必ずあるものなのよ！",
-   "en": "Everyone has courage in their heart, no matter who!",
+   "en": "Courage lives in every single heart!",
    "bytes": 48,
    "ptrs": [
     "0BE8F4"
@@ -823,7 +823,7 @@
   {
    "id": "arm9:0BE6A0",
    "jp": "他人との触れ合いやぶつかり合いがあってこそ、人は成長していくのよ！",
-   "en": "People grow through touching and clashing with others!",
+   "en": "People grow by connecting and clashing with others!",
    "bytes": 66,
    "ptrs": [
     "0BE8B8"
@@ -863,7 +863,7 @@
   {
    "id": "arm9:0BE7BC",
    "jp": "どんなに無駄と思えることでも、それは経験として着実に人を成長させるのよ！",
-   "en": "Even things that seem pointless help people grow as experience!",
+   "en": "Even the most pointless-seeming things make you grow through experience!",
    "bytes": 72,
    "ptrs": [
     "0BE8E0"

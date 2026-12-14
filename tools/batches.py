@@ -82,8 +82,11 @@ def advance(font):
     if "adv" not in _cache:
         sys.path.insert(0, str(ROOT / "tools"))
         import lint
-        if not ADVANCE.exists() or set(lint.FONT_FILES) - set(json.loads(ADVANCE.read_text(encoding="utf-8"))):
-            import extract   # missing, or written before a font was added to lint.FONT_FILES
+        # the font is built by these: a cache older than any of them holds the old advances (D16 redraw)
+        src = max((ROOT / "tools" / f).stat().st_mtime for f in ("font.py", "font_glyphs.py", "lint.py"))
+        if (not ADVANCE.exists() or ADVANCE.stat().st_mtime < src
+                or set(lint.FONT_FILES) - set(json.loads(ADVANCE.read_text(encoding="utf-8")))):
+            import extract   # missing, stale, or written before a font was added to lint.FONT_FILES
             tables = lint.advance_tables(extract.load_rom())
             ADVANCE.parent.mkdir(parents=True, exist_ok=True)
             ADVANCE.write_text(json.dumps({k: [{str(c): w for c, w in a.items()}, f] for k, (a, f) in tables.items()}),
@@ -233,12 +236,13 @@ def problems(entry, en, terms):
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if m[0] in FREE else m[0], en).replace("\\n", " ").split()).lower()
     plate = box_of(entry) in PLATES  # D9: plates carry given names only, so a surname in the JP needn't show
+    term = "term" not in waived  # waived: the JP term is a common noun here (先生 = the nurse) or a name English drops
     for jps, ens, avoid in terms:
-        if not plate and any(has_term(jp_plain, j) for j in jps) and not any(" ".join(e.split()).lower() in en_terms for e in ens):
+        if term and not plate and any(has_term(jp_plain, j) for j in jps) and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", en)]
     for jp_form, en_form in HONORIFICS.items():
-        if jp_form in jp_plain and en_form.lower() not in en.lower():
+        if term and jp_form in jp_plain and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")
     return out + width_problems(entry, en)
 

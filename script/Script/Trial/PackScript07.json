@@ -54,14 +54,14 @@
    "id": "Trial/PackScript07#2:0012",
    "speaker": "",
    "jp": "……！？　なに…変な感じ…。[n]なに…これっ…！！",
-   "en": "......!? What... this feels strange...[n]What... is this...!!",
+   "en": "...!? What... this feels strange...[n]What... is this...!!",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#2:0019",
    "speaker": "",
    "jp": "ダメよ……。[n]そんなところには、ないわ…。",
-   "en": "No......[n]It's not in a place like that...",
+   "en": "No...[n]It's not in a place like that...",
    "status": "done"
   },
   {
@@ -96,7 +96,7 @@
    "id": "Trial/PackScript07#4:0005",
    "speaker": "",
    "jp": "ふふ……。[n]そんなところじゃないわ……。",
-   "en": "Fufu......[n]It's not anywhere like that......",
+   "en": "Fufu...[n]It's not anywhere like that...",
    "status": "done"
   },
   {
@@ -117,21 +117,21 @@
    "id": "Trial/PackScript07#5:0005",
    "speaker": "",
    "jp": "あっ……。そこにはないわね…。[n]早くみつけて…。",
-   "en": "Ah...... It's not there, is it...[n]Find it soon...",
+   "en": "Ah... It's not there, is it...[n]Find it soon...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#5:0012",
    "speaker": "",
    "jp": "ダメよ……。[n]そんなところじゃないわね……。",
-   "en": "No......[n]It's not anywhere like that......",
+   "en": "No...[n]It's not anywhere like that...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#5:0019",
    "speaker": "",
    "jp": "キー君、どこを探してるの？[n]そんな簡単じゃないわよ……？",
-   "en": "Key-kun, where are you looking?[n]It's not that easy, you know......?",
+   "en": "Key-kun, where are you looking?[n]It's not that easy, you know...?",
    "status": "done"
   },
   {
@@ -145,7 +145,7 @@
    "id": "Trial/PackScript07#6:0012",
    "speaker": "",
    "jp": "見直したわ。[n]髪型が気になるなんて……。",
-   "en": "I'm impressed.[n]Interested in my hairstyle......",
+   "en": "I'm impressed.[n]Interested in my hairstyle...",
    "status": "done"
   },
   {
@@ -159,7 +159,7 @@
    "id": "Trial/PackScript07#7:0005",
    "speaker": "",
    "jp": "意外と大胆なのね？[n]ふふふ……。",
-   "en": "You're surprisingly bold, aren't you?[n]Fufufu......",
+   "en": "You're surprisingly bold, aren't you?[n]Fufufu...",
    "status": "done"
   },
   {
@@ -173,7 +173,7 @@
    "id": "Trial/PackScript07#7:0019",
    "speaker": "",
    "jp": "かくれんぼの気分……？[n]そうかもね。",
-   "en": "Feels like hide-and-seek......?[n]Maybe it does.",
+   "en": "Feels like hide-and-seek...?[n]Maybe it does.",
    "status": "done"
   },
   {
@@ -215,7 +215,7 @@
    "id": "Trial/PackScript07#9:0012",
    "speaker": "",
    "jp": "あらあら。そんなふうに見つめられたら[n]ちょっと困るわ……。",
-   "en": "My, my. If you gaze at me like that,[n]I'm a little at a loss......",
+   "en": "My, my. If you gaze at me like that,[n]I'm a little at a loss...",
    "status": "done"
   },
   {
@@ -257,7 +257,7 @@
    "id": "Trial/PackScript07#11:0012",
    "speaker": "",
    "jp": "うふふ。キー君がねぇ……。[n]でも、悪くないわよ。",
-   "en": "Ufufu. Key-kun, of all people......[n]But it's not bad.",
+   "en": "Ufufu. Key-kun, of all people...[n]But it's not bad.",
    "status": "done"
   },
   {
@@ -271,7 +271,7 @@
    "id": "Trial/PackScript07#12:0005",
    "speaker": "",
    "jp": "……！？[n]そこにないのは分かってるわよね？",
-   "en": "......!?[n]You know it's not there, don't you?",
+   "en": "...!?[n]You know it's not there, don't you?",
    "status": "done"
   },
   {
@@ -292,21 +292,21 @@
    "id": "Trial/PackScript07#13:0005",
    "speaker": "",
    "jp": "こら……。[n]わざとかしら？　怒られたいの？",
-   "en": "Hey, now......[n]Is that on purpose? Want to be scolded?",
+   "en": "Hey, now...[n]Is that on purpose? Want to be scolded?",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#13:0012",
    "speaker": "",
    "jp": "……くすぐったい。[n]そこにはないわよ？",
-   "en": "......That tickles.[n]It's not there, you know?",
+   "en": "...That tickles.[n]It's not there, you know?",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#13:0019",
    "speaker": "",
    "jp": "キー君、首はくすぐったいわ。[n]そこにはないじゃないの……。",
-   "en": "Key-kun, my neck is ticklish.[n]It's not even there......",
+   "en": "Key-kun, my neck is ticklish.[n]It's not even there...",
    "status": "done"
   },
   {
@@ -341,14 +341,14 @@
    "id": "Trial/PackScript07#15:0012",
    "speaker": "",
    "jp": "なーに？　どうしたの？[n]袖の中？　ありえないわね……。",
-   "en": "Hmm? What's the matter?[n]In my sleeve? Hardly......",
+   "en": "Hmm? What's the matter?[n]In my sleeve? Hardly...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#15:0019",
    "speaker": "",
    "jp": "こーら。[n]そこじゃないと思うわ……。",
-   "en": "Hey, now.[n]I don't think it's there......",
+   "en": "Hey, now.[n]I don't think it's there...",
    "status": "done"
   },
   {
@@ -418,21 +418,21 @@
    "id": "Trial/PackScript07#21:0005",
    "speaker": "",
    "jp": "こーら。[n]早く探さないとしらないわよ……？",
-   "en": "Hey, now.[n]If you don't hurry, I won't answer for it......",
+   "en": "Hey, now.[n]If you don't hurry, I won't answer for it...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#21:0012",
    "speaker": "",
    "jp": "うふふ。それもいいけど、[n]目的を忘れてないかしら……？",
-   "en": "Ufufu. That's nice too, but[n]haven't you forgotten why we're here......?",
+   "en": "Ufufu. That's nice too, but[n]haven't you forgotten why we're here...?",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#21:0019",
    "speaker": "",
    "jp": "あら？　キー君……？[n]まさか諦めたわけじゃないわよね？",
-   "en": "Oh? Key-kun......?[n]Surely you haven't given up?",
+   "en": "Oh? Key-kun...?[n]Surely you haven't given up?",
    "status": "done"
   },
   {
@@ -460,56 +460,56 @@
    "id": "Trial/PackScript07#101:0005",
    "speaker": "",
    "jp": "もうあきらめるの？[n]だらしないわね……。",
-   "en": "Giving up already?[n]How pathetic......",
+   "en": "Giving up already?[n]How pathetic...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#101:0012",
    "speaker": "",
    "jp": "……ガッカリね。[n]キー君がこんな男だったなんて。",
-   "en": "......How disappointing.[n]To think you were this kind of man, Key-kun.",
+   "en": "...How disappointing.[n]To think you were this kind of man, Key-kun.",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#101:0019",
    "speaker": "",
    "jp": "キー君、みつからなければ[n]ハーレムも夢のまた夢……。ふふ。",
-   "en": "Key-kun, if you can't find it, your[n]harem stays a distant dream...... Fufu.",
+   "en": "Key-kun, if you can't find it, your[n]harem stays a distant dream... Fufu.",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#102:0005",
    "speaker": "",
    "jp": "もうそろそろタイムアップね……。[n]残念……。",
-   "en": "Time's almost up......[n]What a pity......",
+   "en": "Time's almost up...[n]What a pity...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#102:0012",
    "speaker": "",
    "jp": "……はぁ。キー君、あなたの[n]そういう姿、見たくなかったわ。",
-   "en": "......Sigh. Key-kun, I didn't want[n]to see you like this.",
+   "en": "...Sigh. Key-kun, I didn't want[n]to see you like this.",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#102:0019",
    "speaker": "",
    "jp": "……はぁ。[n]もう少し、手際よく探せないのかしら？",
-   "en": "......Sigh.[n]Can't you search a little more efficiently?",
+   "en": "...Sigh.[n]Can't you search a little more efficiently?",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#103:0005",
    "speaker": "",
    "jp": "これ以上は、お仕置きを[n]覚悟しておくのね……。",
-   "en": "Any more than this, and you'd better[n]be ready for a punishment......",
+   "en": "Any more than this, and you'd better[n]be ready for a punishment...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#103:0012",
    "speaker": "",
    "jp": "怒るわよ？　もう終わり……。[n]いいわね？",
-   "en": "I'll get angry, you know? It's over......[n]All right?",
+   "en": "I'll get angry, you know? It's over...[n]All right?",
    "status": "done"
   },
   {
@@ -544,7 +544,7 @@
    "id": "Trial/PackScript07#106:0005",
    "speaker": "",
    "jp": "……はぁ。もうやめてくれる？[n]聞いてるの？",
-   "en": "......Sigh. Would you stop now?[n]Are you listening?",
+   "en": "...Sigh. Would you stop now?[n]Are you listening?",
    "status": "done"
   },
   {
@@ -558,42 +558,42 @@
    "id": "Trial/PackScript07#106:0019",
    "speaker": "",
    "jp": "……はぁ。[n]メモも満足に探せないなんて…。",
-   "en": "......Sigh.[n]Can't even find a memo properly...",
+   "en": "...Sigh.[n]Can't even find a memo properly...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#107:0005",
    "speaker": "",
    "jp": "キー君……？[n]お遊びはほどほどにね……。",
-   "en": "Key-kun......?[n]Don't play around too much......",
+   "en": "Key-kun...?[n]Don't play around too much...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#107:0012",
    "speaker": "",
    "jp": "……はぁ。[n]がっかりね……。",
-   "en": "......Sigh.[n]How disappointing......",
+   "en": "...Sigh.[n]How disappointing...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#107:0019",
    "speaker": "",
    "jp": "……はぁ。[n]真面目に探す気あるのかしら…。",
-   "en": "......Sigh.[n]Do you even intend to search seriously...",
+   "en": "...Sigh.[n]Do you even intend to search seriously...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#108:0005",
    "speaker": "",
    "jp": "これ以上は、お仕置きを[n]覚悟しておくのね……。",
-   "en": "Any more than this, and you'd better[n]be ready for a punishment......",
+   "en": "Any more than this, and you'd better[n]be ready for a punishment...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#108:0012",
    "speaker": "",
    "jp": "真剣に探しているのかしら？[n]怪しいわね……。",
-   "en": "Are you really searching seriously?[n]How suspicious......",
+   "en": "Are you really searching seriously?[n]How suspicious...",
    "status": "done"
   },
   {
@@ -621,14 +621,14 @@
    "id": "Trial/PackScript07#110:0019",
    "speaker": "",
    "jp": "見てるヒマがあるなら[n]探しなさいよ……。",
-   "en": "If you have time to stare,[n]then search......",
+   "en": "If you have time to stare,[n]then search...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#111:0005",
    "speaker": "",
    "jp": "……いつまで見ているの？[n]そろそろ、終わりにするわよ？",
-   "en": "......How long will you keep looking?[n]I'm going to end this soon.",
+   "en": "...How long will you keep looking?[n]I'm going to end this soon.",
    "status": "done"
   },
   {
@@ -642,7 +642,7 @@
    "id": "Trial/PackScript07#111:0019",
    "speaker": "",
    "jp": "どうやら私の言うことが[n]聞けないようね……？",
-   "en": "It seems you can't[n]do as I say......?",
+   "en": "It seems you can't[n]do as I say...?",
    "status": "done"
   },
   {
@@ -677,7 +677,7 @@
    "id": "Trial/PackScript07#113:0012",
    "speaker": "",
    "jp": "……ガッカリね。[n]しつこい男は嫌われるわよ？",
-   "en": "......How disappointing.[n]Nobody likes a pushy man, you know?",
+   "en": "...How disappointing.[n]Nobody likes a pushy man, you know?",
    "status": "done"
   },
   {
@@ -698,14 +698,14 @@
    "id": "Trial/PackScript07#116:0012",
    "speaker": "",
    "jp": "……いつまでやってるつもり？[n]楽しいのかしら？　ふーん…。",
-   "en": "......How long do you plan to keep this up?[n]Having fun? Hmm...",
+   "en": "...How long do you plan to keep this up?[n]Having fun? Hmm...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#116:0019",
    "speaker": "",
    "jp": "ふーん、そういうことするんだ……。[n]あきれるわね……。",
-   "en": "Hmm, so that's what you do......[n]I'm appalled......",
+   "en": "Hmm, so that's what you do...[n]I'm appalled...",
    "status": "done"
   },
   {
@@ -726,14 +726,14 @@
    "id": "Trial/PackScript07#117:0019",
    "speaker": "",
    "jp": "キー君、[n]しつこいわよ……。",
-   "en": "Key-kun,[n]you're being persistent......",
+   "en": "Key-kun,[n]you're being persistent...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#118:0005",
    "speaker": "",
    "jp": "……はぁ。それで？[n]キー君は、なにがしたいの？",
-   "en": "......Sigh. And?[n]What is it you want to do, Key-kun?",
+   "en": "...Sigh. And?[n]What is it you want to do, Key-kun?",
    "status": "done"
   },
   {
@@ -789,7 +789,7 @@
    "id": "Trial/PackScript07#120:0019",
    "speaker": "",
    "jp": "あのねぇ……！　真面目に探す気[n]あるのかしら？　疑わしいわね…。",
-   "en": "Look......! Do you even intend[n]to search seriously? I have my doubts...",
+   "en": "Look...! Do you even intend[n]to search seriously? I have my doubts...",
    "status": "done"
   },
   {
@@ -803,14 +803,14 @@
    "id": "Trial/PackScript07#121:0012",
    "speaker": "",
    "jp": "あのねぇ……、[n]私が喜んでるとでも？",
-   "en": "Look......[n]Do you think I'm enjoying this?",
+   "en": "Look...[n]Do you think I'm enjoying this?",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#121:0019",
    "speaker": "",
    "jp": "……ガッカリね。[n]なにがしたいのかしら？",
-   "en": "......How disappointing.[n]What are you trying to do?",
+   "en": "...How disappointing.[n]What are you trying to do?",
    "status": "done"
   },
   {
@@ -838,7 +838,7 @@
    "id": "Trial/PackScript07#125:0005",
    "speaker": "",
    "jp": "……いつまでやっているの？[n]怒るわよ？　もう終わり！",
-   "en": "......How long will you keep this up?[n]I'll get angry. That's it, we're done!",
+   "en": "...How long will you keep this up?[n]I'll get angry. That's it, we're done!",
    "status": "done"
   },
   {
@@ -852,7 +852,7 @@
    "id": "Trial/PackScript07#125:0019",
    "speaker": "",
    "jp": "ふーん、そういうことするんだ……。[n]本当、サイテーね。",
-   "en": "Hmm, so that's what you do......[n]Really, you're the worst.",
+   "en": "Hmm, so that's what you do...[n]Really, you're the worst.",
    "status": "done"
   },
   {
@@ -866,7 +866,7 @@
    "id": "Trial/PackScript07#128:0012",
    "speaker": "",
    "jp": "……ガッカリね。[n]過大評価だったかしら……？",
-   "en": "......How disappointing.[n]Did I overestimate you......?",
+   "en": "...How disappointing.[n]Did I overestimate you...?",
    "status": "done"
   },
   {
@@ -880,14 +880,14 @@
    "id": "Trial/PackScript07#129:0005",
    "speaker": "",
    "jp": "サイテー……。[n]なにがしたいか分からないわ。",
-   "en": "The worst......[n]I can't tell what you're trying to do.",
+   "en": "The worst...[n]I can't tell what you're trying to do.",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#129:0012",
    "speaker": "",
    "jp": "やめてくれるかしら？[n]お遊びはほどほどにね……。",
-   "en": "Would you stop?[n]Don't play around too much......",
+   "en": "Would you stop?[n]Don't play around too much...",
    "status": "done"
   },
   {
@@ -901,7 +901,7 @@
    "id": "Trial/PackScript07#700:0002",
    "speaker": "紅葉知弦",
    "jp": "キー君……知りたくない？",
-   "en": "Key-kun...... don't you want to know?",
+   "en": "Key-kun... don't you want to know?",
    "status": "done"
   },
   {
@@ -943,7 +943,7 @@
    "id": "Trial/PackScript07#700:0022",
    "speaker": "紅葉知弦",
    "jp": "フフッ、素直ね……いいわよΩ",
-   "en": "Ufufu, how honest...... Very wellΩ",
+   "en": "Ufufu, how honest... Very wellΩ",
    "status": "done"
   },
   {
@@ -964,21 +964,21 @@
    "id": "Trial/PackScript07#700:0031",
    "speaker": "杉崎鍵",
    "jp": "……どうしました。",
-   "en": "......What's wrong?",
+   "en": "...What's wrong?",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#700:0034",
    "speaker": "紅葉知弦",
    "jp": "公式を書いたメモが……[n]どこにしまったのかしら？",
-   "en": "The memo with the formula on it......[n]Where did I put it?",
+   "en": "The memo with the formula on it...[n]Where did I put it?",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#700:0037",
    "speaker": "紅葉知弦",
    "jp": "……一緒に探してくれる？",
-   "en": "......Will you help me look for it?",
+   "en": "...Will you help me look for it?",
    "status": "done"
   },
   {
@@ -992,7 +992,7 @@
    "id": "Trial/PackScript07#700:0045",
    "speaker": "紅葉知弦",
    "jp": "どこにいっちゃったのかしら……。[n]うふふっ、ちゃんと探してね？",
-   "en": "Where could it have gone......[n]Ufufu, search carefully, won't you?",
+   "en": "Where could it have gone...[n]Ufufu, search carefully, won't you?",
    "status": "done"
   },
   {
@@ -1034,7 +1034,7 @@
    "id": "Trial/PackScript07#890:0053",
    "speaker": "",
    "jp": "だ、ダメよ。[n]そんなことじゃ試験に……。",
-   "en": "N-no.[n]At this rate, the exam......",
+   "en": "N-no.[n]At this rate, the exam...",
    "status": "done"
   },
   {
@@ -1055,7 +1055,7 @@
    "id": "Trial/PackScript07#890:0082",
    "speaker": "",
    "jp": "ああっ。[n]まったく……。",
-   "en": "Ahh.[n]Honestly......",
+   "en": "Ahh.[n]Honestly...",
    "status": "done"
   },
   {
@@ -1083,14 +1083,14 @@
    "id": "Trial/PackScript07#900:0005",
    "speaker": "",
    "jp": "ドサクサにまぎれて……。[n]サイテーね……。",
-   "en": "Sneaking that in while you're at it......[n]How low......",
+   "en": "Sneaking that in while you're at it...[n]How low...",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#900:0012",
    "speaker": "",
    "jp": "……ガッカリだわ。やっぱり、[n]そういう男なのね……。",
-   "en": "......How disappointing. So you're[n]that kind of man after all......",
+   "en": "...How disappointing. So you're[n]that kind of man after all...",
    "status": "done"
   },
   {
@@ -1104,42 +1104,42 @@
    "id": "Trial/PackScript07#901:0005",
    "speaker": "",
    "jp": "やめてくれるかしら……？[n]怒るわよ？",
-   "en": "Would you stop......?[n]I'll get angry, you know?",
+   "en": "Would you stop...?[n]I'll get angry, you know?",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#901:0012",
    "speaker": "",
    "jp": "残念だわ……。[n]怒られるまで分からないようね。",
-   "en": "What a pity......[n]It seems you won't learn until I get angry.",
+   "en": "What a pity...[n]It seems you won't learn until I get angry.",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#901:0019",
    "speaker": "",
    "jp": "サイテー。[n]……ガッカリね。",
-   "en": "The worst.[n]......How disappointing.",
+   "en": "The worst.[n]...How disappointing.",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#901:0026",
    "speaker": "",
    "jp": "あのねぇ……、[n]調子に乗らないっ！",
-   "en": "Look......[n]Don't get carried away!",
+   "en": "Look...[n]Don't get carried away!",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#902:0005",
    "speaker": "",
    "jp": "キー君……、[n]調子に乗りすぎじゃないかしら？",
-   "en": "Key-kun......[n]aren't you getting a bit too carried away?",
+   "en": "Key-kun...[n]aren't you getting a bit too carried away?",
    "status": "done"
   },
   {
    "id": "Trial/PackScript07#902:0012",
    "speaker": "",
    "jp": "真剣に探しているのかしら？[n]怪しいわね……。",
-   "en": "Are you really searching seriously?[n]How suspicious......",
+   "en": "Are you really searching seriously?[n]How suspicious...",
    "status": "done"
   },
   {
@@ -1153,7 +1153,7 @@
    "id": "Trial/PackScript07#903:0005",
    "speaker": "",
    "jp": "キー君……、[n]調子に乗りすぎじゃないかしら？",
-   "en": "Key-kun......[n]aren't you getting a bit too carried away?",
+   "en": "Key-kun...[n]aren't you getting a bit too carried away?",
    "status": "done"
   },
   {
@@ -1167,7 +1167,7 @@
    "id": "Trial/PackScript07#903:0019",
    "speaker": "",
    "jp": "……はぁ。どうやら[n]真面目に探す気なさそうね…。",
-   "en": "......Sigh. It seems you have no[n]intention of searching seriously...",
+   "en": "...Sigh. It seems you have no[n]intention of searching seriously...",
    "status": "done"
   },
   {
@@ -1202,7 +1202,7 @@
    "id": "Trial/PackScript07#999:0006",
    "speaker": "",
    "jp": "これで恋愛問題は満点確実ね。[n]……ふふっ、楽しみにしているわよ？",
-   "en": "Now a perfect score on love is guaranteed.[n]......Fufu, I'm looking forward to it.",
+   "en": "Now a perfect score on love is guaranteed.[n]...Fufu, I'm looking forward to it.",
    "status": "done"
   }
  ]

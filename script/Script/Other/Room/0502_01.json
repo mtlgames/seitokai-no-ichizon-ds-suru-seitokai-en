@@ -33,7 +33,7 @@
    "id": "Other/Room/0502_01:0062",
    "speaker": "藤堂リリシア",
    "jp": "この春から生徒会長として[n]活動されてますが、[n]手ごたえは、全くない……と。",
-   "en": "You've been active as student council[n]president since this spring, and you[n]feel you've achieved nothing at all...",
+   "en": "You've served as council president[n]since this spring, and you feel you've[n]achieved absolutely nothing. Noted.",
    "status": "done"
   },
   {
@@ -47,7 +47,7 @@
    "id": "Other/Room/0502_01:0070",
    "speaker": "藤堂リリシア",
    "jp": "では続いて、[n]会長は実は小学生という疑惑について[n]ひと言。",
-   "en": "Next, a word on the rumour that[n]the President is actually[n]in grade school.",
+   "en": "Next, a word on the rumor that[n]the President is actually[n]in grade school.",
    "status": "done"
   },
   {
@@ -103,7 +103,7 @@
    "id": "Other/Room/0502_01:0112",
    "speaker": "杉崎鍵",
    "jp": "（ひでぇ……[n]　まるでインタビューという名の[n]　イジメだ……）",
-   "en": "(That's brutal...[n]It's bullying wearing[n]an interview's clothes...)",
+   "en": "(That's brutal...[n]It's bullying dressed up[n]as an interview...)",
    "status": "done"
   },
   {
@@ -138,7 +138,7 @@
    "id": "Other/Room/0502_01:0136",
    "speaker": "紅葉知弦",
    "jp": "（あら、そう？[n]　仕方ないわね……）",
-   "en": "(My, is that so?[n]Well, if I must...)",
+   "en": "(Oh, my turn?[n]Well, if I must...)",
    "status": "done"
   },
   {
@@ -236,7 +236,7 @@
    "id": "Other/Room/0502_01:0222",
    "speaker": "藤堂リリシア",
    "jp": "えー、ではお次は[n]副会長のこの方ですわ。",
-   "en": "Ahem, next up is our[n]vice president here.",
+   "en": "Ahem, next we have this lady,[n]the vice president.",
    "status": "done"
   },
   {
@@ -341,7 +341,7 @@
    "id": "Other/Room/0502_01:0315",
    "speaker": "桜野くりむ",
    "jp": "まったく、どこの乙女よ！",
-   "en": "Honestly, what are you, a maiden!?",
+   "en": "Honestly, what are you, some[n]lovesick schoolgirl!?",
    "status": "done"
   },
   {

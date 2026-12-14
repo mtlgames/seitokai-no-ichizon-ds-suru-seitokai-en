@@ -40,7 +40,7 @@
    "id": "Chara/19/01_3_000:0075",
    "speaker": "杉崎鍵",
    "jp": "女子高生とは思えないね。[n]もはやカリスマ主婦の領域。",
-   "en": "That's not very high-schooler-like.[n]You're in charismatic housewife[n]territory now.",
+   "en": "That's not very high-schooler-like.[n]You're in celebrity-housewife[n]territory now.",
    "status": "done"
   },
   {
@@ -194,7 +194,7 @@
    "id": "Chara/19/01_3_000:0171",
    "speaker": "杉崎鍵",
    "jp": "すごい音がしたけど。[n]真冬ちゃんの非力設定はどこへ？",
-   "en": "That made a huge thud. What happened[n]to you being the frail one, Mafuyu-chan?",
+   "en": "That made a huge thud. What happened[n]to your \"frail girl\" setting, Mafuyu-chan?",
    "status": "done"
   },
   {
@@ -495,7 +495,7 @@
    "id": "Chara/19/01_3_000:0393",
    "speaker": "杉崎鍵",
    "jp": "美少女ハーレムは、自力で築き上げて[n]こそ意味がある！　つまり！",
-   "en": "A bishoujo harem only means something[n]if you build it yourself! In short!",
+   "en": "A harem of beautiful girls only[n]means something if you build it[n]yourself! In short!",
    "status": "done"
   },
   {
@@ -705,7 +705,7 @@
    "id": "Chara/19/01_3_000:0531",
    "speaker": "椎名真冬",
    "jp": "玉手箱を開けてしまったのですね。[n]あれほど開けないで、と[n]お願いしましたのに……。",
-   "en": "So you opened the tamatebox.[n]Even though Mafuyu begged you[n]not to open it...",
+   "en": "So you opened the tamatebako.[n]Even though Mafuyu begged you[n]not to open it...",
    "status": "done"
   },
   {
@@ -726,7 +726,7 @@
    "id": "Chara/19/01_3_000:0541",
    "speaker": "椎名真冬",
    "jp": "玉手箱から白い煙、ときたら[n]日本人ならわかりますよね。",
-   "en": "White smoke from a tamatebox...[n]Any Japanese person knows what[n]that means.",
+   "en": "White smoke from a tamatebako...[n]Any Japanese person knows what[n]that means.",
    "status": "done"
   },
   {
@@ -803,7 +803,7 @@
    "id": "Chara/19/01_3_000:0587",
    "speaker": "椎名真冬",
    "jp": "先輩は年をとってなんていません。[n]手の皺とか、よく見てください。",
-   "en": "You haven't aged at all, Senpai.[n]Take a good look at the wrinkles[n]on your hands.",
+   "en": "You haven't aged at all, Senpai.[n]Look closely at your hands.[n]Not a wrinkle, see?",
    "status": "done"
   },
   {
@@ -824,7 +824,7 @@
    "id": "Chara/19/01_3_000:0597",
    "speaker": "椎名真冬",
    "jp": "ごめんなさい。[n]でも、その玉手箱は本物なんですよ。",
-   "en": "Mafuyu's sorry.[n]But that tamatebox is the real thing.",
+   "en": "Mafuyu's sorry.[n]But that tamatebako is the real thing.",
    "status": "done"
   },
   {
@@ -845,14 +845,14 @@
    "id": "Chara/19/01_3_000:0606",
    "speaker": "椎名真冬",
    "jp": "玉手箱には、浦島さんが竜宮城で[n]過ごした怠惰な時間が[n]濃縮されているのです。",
-   "en": "The tamatebox holds all the lazy[n]time Urashima-san spent in the[n]Dragon Palace, condensed.",
+   "en": "The tamatebako holds all the lazy[n]time Urashima-san spent in the[n]Dragon Palace, condensed.",
    "status": "done"
   },
   {
    "id": "Chara/19/01_3_000:0610",
    "speaker": "椎名真冬",
    "jp": "玉手箱を開けた瞬間に、[n]その濃縮された時間が[n]早送りされるのです。",
-   "en": "The moment you open the tamatebox, all[n]that condensed time gets fast-forwarded.",
+   "en": "The moment you open the tamatebako,[n]all that condensed time gets[n]fast-forwarded.",
    "status": "done"
   },
   {

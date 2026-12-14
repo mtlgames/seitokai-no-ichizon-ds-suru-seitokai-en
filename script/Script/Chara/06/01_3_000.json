@@ -362,14 +362,14 @@
    "id": "Chara/06/01_3_000:0246",
    "speaker": "杉崎鍵",
    "jp": "じゃん！　けん！",
-   "en": "Rock! Paper!",
+   "en": "Rock! Paper! Scissors!",
    "status": "done"
   },
   {
    "id": "Chara/06/01_3_000:0249.c0",
    "kind": "choice",
    "jp": "素直にチョキを出す",
-   "en": "Throw scissors, as expected",
+   "en": "Trust her and throw scissors",
    "status": "done"
   },
   {
@@ -397,7 +397,7 @@
    "id": "Chara/06/01_3_000:0252",
    "speaker": "会長以外",
    "jp": "ぽんっ！",
-   "en": "Scissors!",
+   "en": "Shoot!",
    "status": "done"
   },
   {
@@ -593,7 +593,7 @@
    "id": "Chara/06/01_3_000:0358",
    "speaker": "会長以外",
    "jp": "ぽんっ！",
-   "en": "Scissors!",
+   "en": "Shoot!",
    "status": "done"
   },
   {
@@ -803,7 +803,7 @@
    "id": "Chara/06/01_3_000:0471",
    "speaker": "会長以外",
    "jp": "ぽんっ！",
-   "en": "Scissors!",
+   "en": "Shoot!",
    "status": "done"
   },
   {
@@ -859,7 +859,7 @@
    "id": "Chara/06/01_3_000:0501",
    "speaker": "紅葉知弦",
    "jp": "でしょうね。[n]それに、パーを出しておけば、[n]私が宣言どおりに出せばあいこ。",
-   "en": "I'm sure. And with paper, if I threw[n]what I declared, it'd be a tie.",
+   "en": "I thought as much. And with paper, if I[n]threw what I declared, it'd be a tie.",
    "status": "done"
   },
   {

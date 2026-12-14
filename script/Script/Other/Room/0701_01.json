@@ -33,7 +33,7 @@
    "id": "Other/Room/0701_01:0041",
    "speaker": "椎名真冬",
    "jp": "いいですか、会長さん？[n]国語とはすなわち、シナリオです！",
-   "en": "Listen, President.[n]Japanese class is, in essence, scenario!",
+   "en": "Listen, President.[n]Japanese class is all about scenarios!",
    "status": "done"
   },
   {
@@ -68,7 +68,7 @@
    "id": "Other/Room/0701_01:0065",
    "speaker": "桜野くりむ",
    "jp": "うぅ……えっと……、[n]とりあえず先生を殴るでしょうね。",
-   "en": "Ugh... um...[n]I'd probably punch Sensei first.",
+   "en": "Ugh... um... First, I'd probably[n]punch whatever sensei wrote[n]that question.",
    "status": "done"
   },
   {
@@ -187,7 +187,7 @@
    "id": "Other/Room/0701_01:0166",
    "speaker": "椎名深夏",
    "jp": "重いよ！　今のセリフ！！[n]あたしが道を[n]踏み外しちまったみたいじゃねーかっ！",
-   "en": "That's heavy! That line, I mean!![n]You make it sound like I went[n]down the wrong path or somethin'!",
+   "en": "That line's way too heavy!![n]You make it sound like I went[n]down the wrong path or somethin'!",
    "status": "done"
   },
   {
@@ -278,7 +278,7 @@
    "id": "Other/Room/0701_01:0237",
    "speaker": "紅葉知弦",
    "jp": "武力はともかく……、手段を選ばず[n]点数を取りに行くというのは、[n]私も決して否定はしないわよ？",
-   "en": "Force aside... I wouldn't reject[n]going after points by any means[n]necessary either, you know?",
+   "en": "Might aside... I wouldn't reject[n]going after points by any means[n]necessary either, you know?",
    "status": "done"
   },
   {
@@ -320,7 +320,7 @@
    "id": "Other/Room/0701_01:0262",
    "speaker": "紅葉知弦",
    "jp": "『その場で点数を取るためだけ』なら[n]否定はしない、と言ったのよ。",
-   "en": "I said I wouldn't reject it \"just[n]for scoring points on the spot.\"",
+   "en": "I said that IF all you want is points[n]on the spot, I wouldn't reject it.",
    "status": "done"
   },
   {
@@ -488,14 +488,14 @@
    "id": "Other/Room/0701_01:0387",
    "speaker": "桜野くりむ",
    "jp": "ノート！[n]貸してくれるの！？",
-   "en": "Your notes![n]You'll lend them to me!?",
+   "en": "Your notebook![n]You'll lend it to me!?",
    "status": "done"
   },
   {
    "id": "Other/Room/0701_01:0391",
    "speaker": "紅葉知弦",
    "jp": "貸さないわよ。",
-   "en": "I won't.",
+   "en": "Oh, I won't be lending it.",
    "status": "done"
   },
   {

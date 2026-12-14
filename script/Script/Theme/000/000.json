@@ -5,7 +5,7 @@
    "id": "Theme/000/000:0016",
    "speaker": "杉崎鍵",
    "jp": "緊急の議題、それは……[n]あ、ええと……。",
-   "en": "The urgent topic is...[n]Ah, um...",
+   "en": "The emergency topic is...[n]Ah, um...",
    "status": "done"
   },
   {
@@ -33,7 +33,7 @@
    "id": "Theme/000/000:0035",
    "speaker": "杉崎鍵",
    "jp": "いえ、考えてはいたのですが……[n]ええと……。",
-   "en": "No, I did think of something...[n]um...",
+   "en": "No, I was thinking about it,[n]but... well, um...",
    "status": "done"
   },
   {
@@ -68,7 +68,7 @@
    "id": "Theme/000/000:0057",
    "speaker": "杉崎鍵",
    "jp": "なんですか、改まって。[n]しかもフルネームで。",
-   "en": "What is it, so formal?[n]And with my full name, too.",
+   "en": "What's with the formality?[n]And with my full name, too.",
    "status": "done"
   },
   {
@@ -124,7 +124,7 @@
    "id": "Theme/000/000:0118",
    "speaker": "真儀瑠紗鳥",
    "jp": "それにしても……[n]ここでようやく『杉崎提案』とは[n]おまえも貧乏性だな。",
-   "en": "Still... a \"Sugisaki Proposal\"[n]only now, at long last?[n]You're a real penny-pincher.",
+   "en": "Still... a \"Sugisaki Proposal\"[n]only now, at long last?[n]You're a real hoarder.",
    "status": "done"
   },
   {
@@ -565,7 +565,7 @@
    "id": "Theme/000/000:0388",
    "speaker": "杉崎鍵",
    "jp": "だーかーら！[n]ちょっとは話を聞きましょうよ！[n]かなりマジメな議題ですよ！？",
-   "en": "Like I'm say-ing![n]At least listen a little![n]It's a pretty serious topic!",
+   "en": "I'm tel-ling you![n]At least listen a little![n]It's a pretty serious topic!",
    "status": "done"
   },
   {
@@ -859,7 +859,7 @@
    "id": "Theme/000/000:0555",
    "speaker": "紅葉知弦",
    "jp": "（お断りよ。自分でまいた種は[n]　自分で刈り取りなさい）",
-   "en": "(I refuse. You reap[n]what you sow.)",
+   "en": "(I refuse. You sowed those seeds,[n]so reap them yourself.)",
    "status": "done"
   },
   {
@@ -929,7 +929,7 @@
    "id": "Theme/000/000:0597",
    "speaker": "椎名深夏",
    "jp": "（この中じゃ、多分あたしが[n]　一番ノリノリだぞ？）",
-   "en": "(Outta everyone here, I'm probably[n]the most into this, y'know?)",
+   "en": "(Outta everyone here, I'm probably[n]the most fired up, y'know?)",
    "status": "done"
   },
   {
@@ -1195,7 +1195,7 @@
    "id": "Theme/000/000:0762",
    "speaker": "紅葉知弦",
    "jp": "聞くだけムダじゃないかしら？",
-   "en": "I do wonder if it's even worth listening to.",
+   "en": "Wouldn't it be a waste of time[n]to even listen to him?",
    "status": "done"
   },
   {
@@ -1475,7 +1475,7 @@
    "id": "Theme/000/000:0929",
    "speaker": "杉崎鍵",
    "jp": "（がくっ……）",
-   "en": "(*thud*...)",
+   "en": "(*slump*...)",
    "status": "done"
   }
  ]

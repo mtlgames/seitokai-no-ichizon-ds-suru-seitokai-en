@@ -26,7 +26,7 @@
    "id": "Chara/11/01_3_000:0041",
    "speaker": "杉崎鍵",
    "jp": "いえ……。[n]保健室に入っていく後ろ姿が見えたので[n]どうしたのかなと思ったんです。",
-   "en": "No...[n]I saw someone going into the nurse's[n]office and wondered what was up.",
+   "en": "No...[n]I saw you going into the nurse's[n]office and wondered what was up.",
    "status": "done"
   },
   {
@@ -40,7 +40,7 @@
    "id": "Chara/11/01_3_000:0048",
    "speaker": "紅葉知弦",
    "jp": "いいえ、私は本を返しにきたの。[n]保健室の先生から借りていたから。",
-   "en": "No, I came to return a book.[n]I borrowed it from the nurse-sensei.",
+   "en": "No, I came to return a book. I borrowed[n]it from Sensei, the school nurse.",
    "status": "done"
   },
   {
@@ -292,7 +292,7 @@
    "id": "Chara/11/01_3_000:0207",
    "speaker": "紅葉知弦",
    "jp": "あら、ちゃんと『あげてる』じゃない。[n]他には『私が鞭で打ってあげる』とか[n]『オシオキしてあげる』もいいわね。",
-   "en": "My, I'm \"letting\" you, aren't I? There's[n]also \"I'll let you be whipped by me,\" or[n]\"I'll give you a punishment.\" Nice ones.",
+   "en": "My, I'm \"letting\" you, aren't I? I also[n]like \"I'll treat you to a whipping\"[n]and \"I'll give you a punishment.\"",
    "status": "done"
   },
   {
@@ -327,7 +327,7 @@
    "id": "Chara/11/01_3_000:0227",
    "speaker": "杉崎鍵",
    "jp": "はい！？[n]そんな奉仕したくなんて……！！",
-   "en": "Excuse me!?[n]I don't want a service like that...!!",
+   "en": "Excuse me!?[n]I don't want to serve like that...!!",
    "status": "done"
   },
   {
@@ -502,7 +502,7 @@
    "id": "Chara/11/01_3_000:0350",
    "speaker": "杉崎鍵",
    "jp": "どこの銀河の歌姫ですか。",
-   "en": "What are you, some galactic diva?",
+   "en": "What are you, galactic diva Sheryl Nome?",
    "status": "done"
   },
   {
@@ -523,7 +523,7 @@
    "id": "Chara/11/01_3_000:0361",
    "speaker": "紅葉知弦",
    "jp": "出血大サービスのプレゼントよ。[n]さ、どちらを選ぶ？",
-   "en": "It's a present at a bargain-bin price.[n]Now, which will you choose?",
+   "en": "A special service, at a huge loss to me.[n]Now, which will you choose?",
    "status": "done"
   },
   {
@@ -586,7 +586,7 @@
    "id": "Chara/11/01_3_000:0389",
    "speaker": "紅葉知弦",
    "jp": "かわいいわね、キー君。[n]はい、お手。",
-   "en": "You're adorable, Key-kun.[n]Now, paw.",
+   "en": "You're adorable, Key-kun.[n]Now, shake.",
    "status": "done"
   },
   {

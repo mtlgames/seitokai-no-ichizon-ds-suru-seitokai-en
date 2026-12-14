@@ -229,7 +229,7 @@
    "id": "Chara/00/01_3_000:0168",
    "speaker": "杉崎鍵",
    "jp": "（この調子だと、会長は[n]　知らないんだろうな）",
-   "en": "(Judging by how she's acting,[n]the President doesn't know)",
+   "en": "(Judging by how she's acting,[n]the President doesn't know...)",
    "status": "done"
   },
   {
@@ -292,7 +292,7 @@
    "id": "Chara/00/01_3_000:0191",
    "speaker": "桜野くりむ",
    "jp": "……ほえ？",
-   "en": "......Hweh?",
+   "en": "...Hweh?",
    "status": "done"
   },
   {
@@ -369,7 +369,7 @@
    "id": "Chara/00/01_3_000:0247",
    "speaker": "桜野くりむ",
    "jp": "そ……そうよね。世の中には、[n]雨が降ってほしいと思ってる人も[n]たくさんいるわよね！",
-   "en": "R-Right. In this world, there are lots[n]of people who want it to rain, too!",
+   "en": "R-Right. In this world,[n]there are lots of people[n]who want it to rain, too!",
    "status": "done"
   },
   {
@@ -397,7 +397,7 @@
    "id": "Chara/00/01_3_000:0263",
    "speaker": "桜野くりむ",
    "jp": "さっ、はりきって[n]これを吊るしに行くわよ。[n]手伝いなさいっ、杉崎！",
-   "en": "Okay, let's go hang this up[n]with gusto![n]Help me out, Sugisaki!",
+   "en": "Okay, let's go hang this up![n]Full steam ahead![n]Help me out, Sugisaki!",
    "status": "done"
   },
   {
@@ -439,7 +439,7 @@
    "id": "Chara/00/01_3_000:0286",
    "speaker": "杉崎鍵",
    "jp": "でも、等身大にしては小さい[n]ような気が……。[n]あ、会長の等身大だからか。",
-   "en": "Though it seems kinda small[n]for life-size... Oh, right.[n]It's the President's life-size.",
+   "en": "Though it seems kinda small[n]for life-size... Oh, right.[n]It's President-sized.",
    "status": "done"
   },
   {
@@ -565,7 +565,7 @@
    "id": "Chara/00/01_3_000:0357",
    "speaker": "桜野くりむ",
    "jp": "せっかく作ったのに……。[n]三日三晩徹夜したのに……。",
-   "en": "But I made it specially...[n]I pulled three all-nighters...",
+   "en": "But I went to all that trouble...[n]I pulled three all-nighters...",
    "status": "done"
   },
   {

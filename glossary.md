@@ -23,6 +23,8 @@ be in the English; spellings in the Avoid column fail. Terms match whole kanji/k
   the parentheses `( ... )`; drop the indent spaces.
 - Line breaks: the game has no auto-wrap. Every box is at most 3 lines (`[n]` between them), each line within the
   limit in the batch's limit column (228 px for dialogue, about 40 characters). Check with `tools/batches.py fit`.
+- Spelling: American (honor, rumor, favorite, color, realize), as the official anime subtitles and the
+  Lv. 2 Portable translation.
 - Voices: see `docs/style-reference.md`.
 
 ## Characters
@@ -86,7 +88,7 @@ be in the English; spellings in the Avoid column fail. Terms match whole kanji/k
 | 主人様 | master | | ご主人様 in maid talk: "Master" | |
 | オールナイト | All Night | | the council's radio show 『オールナイト全時空』 | |
 | 全時空 | Omniverse | | "All Night Omniverse" (Kurimu's show) | All-Spacetime |
-| 超時空 | Hyperspace | | "All Night Hyperspace" (Ken's version) | |
+| 超時空 | Super Dimension | | "All Night Super Dimension" (Ken's version): the Macross title (超時空要塞マクロス = Super Dimension Fortress Macross), which Ken's "Kira☆" in Theme/001/099 pays off (polish pass 2026-12-14) | Hyperspace |
 | 神時空 | Godspace | | "All Night Godspace" | |
 | ハーレムビジョン | Harem Vision | | the status screen | |
 | ハーレム王 | Harem King | | Ken's self-title | |

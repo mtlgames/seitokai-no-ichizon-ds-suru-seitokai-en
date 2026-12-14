@@ -89,7 +89,7 @@
    "id": "Theme/000/099:0070",
    "speaker": "杉崎鍵",
    "jp": "ノコギリ出してくるところあたり、[n]本気すぎて怖いな……。",
-   "en": "Pulling out a saw is way too serious.[n]That's scary...",
+   "en": "Mentioning a saw, of all things?[n]Way too serious. That's scary...",
    "status": "done"
   },
   {
@@ -271,7 +271,7 @@
    "id": "Theme/000/099:0159.c2",
    "kind": "choice",
    "jp": "反省の意味を込めて事実を書く",
-   "en": "Write the truth, to reflect",
+   "en": "Write the truth as penance",
    "status": "done"
   },
   {

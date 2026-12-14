@@ -1,14 +1,23 @@
 # Lint waivers for tools/batches.py: id<TAB>rule<TAB>reason. Rules: stub (last line under 6 characters),
-# edge (leading/trailing blank differs from the JP). "polish" = still to fix, listed in docs/polish.md.
-Chara/00/01_3_000:0247	stub	polish: orphaned sentence end
-Chara/18/01_3_000:0177	stub	polish: orphaned sentence end
-Other/Room/0902_01:0247	stub	polish: orphaned sentence end
-Other/Room/0902_01:0324	stub	polish: orphaned sentence end
-Other/Room/0902_02:0230	stub	polish: orphaned sentence end
-Other/Week/000:1807	stub	polish: orphaned sentence end
-Other/Week/025:0237	stub	polish: orphaned sentence end
-Other/Week/025:0505	stub	polish: orphaned sentence end
-Theme/000/000:0035	stub	polish: orphaned sentence end
+# edge (leading/trailing blank differs from the JP), term (skip the glossary-name and honorific checks: a common-noun
+# 先生, or a name English needn't repeat). "polish" = still to fix, listed in docs/polish.md.
+Chara/31/01_3_000:0450	term	generic 先生 = a teacher, not an honorific (polish)
+Other/Room/0402_00:0086	term	generic 先生 = a teacher, not an honorific (polish)
+Other/Room/0702_01:0354	term	保健の先生 = the school nurse (polish)
+Chara/28/01_3_000:0247	term	地獄先生 = "Hell Teacher" Nube parody, the manga's official English title (polish)
+Other/Room/0901_99:0148	term	generic 先生 = a teacher, not an honorific (polish)
+Other/Room/0902_00:0341	term	先生 = the artist, not an honorific (polish)
+Chara/36/01_3_000:0305	term	校長先生 = the principal (polish)
+Trial/PackScript21#700:0056	term	保健の先生 = the school nurse (polish)
+Other/Room/0703_01:0403	term	name only added for the glossary check (polish)
+Theme/003/000:1078	term	name only added for the glossary check (polish)
+Theme/003/000:1397	term	name only added for the glossary check (polish)
+Theme/009/001:0161	term	name only added for the glossary check (polish)
+Other/Week/025:0406	term	name only added for the glossary check (polish)
+Other/Week/025:0410	term	name only added for the glossary check (polish)
+Other/Week/025:0444	term	name only added for the glossary check (polish)
+Other/Week/025:0594	term	name only added for the glossary check (polish)
+Other/Week/025:0733	term	name only added for the glossary check (polish)
 Chara/07/01_3_000:0129	stub	short beat on its own line
 Chara/19/01_3_000:0562	stub	short beat on its own line
 Chara/21/01_3_000:0201	stub	short beat on its own line

@@ -33,7 +33,7 @@
    "id": "Other/Room/0902_99:0031.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": "Write it as it happened",
+   "en": "Write it as it was",
    "status": "done"
   },
   {
@@ -229,7 +229,7 @@
    "id": "Other/Room/0902_99:0135.c0",
    "kind": "choice",
    "jp": "ありのままを書く",
-   "en": "Write it as it happened",
+   "en": "Write it as it was",
    "status": "done"
   },
   {
@@ -327,7 +327,7 @@
    "id": "Other/Room/0902_99:0193",
    "speaker": "杉崎鍵",
    "jp": "よし。終了！[n]さて、バイト行くか。",
-   "en": "Okay. Done![n]Now, off to work.",
+   "en": "Okay. Done![n]Now, off to my part-time job.",
    "status": "done"
   }
  ]

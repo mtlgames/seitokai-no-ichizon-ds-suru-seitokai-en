@@ -61,7 +61,7 @@
    "id": "Other/Room/0901_99:0046",
    "speaker": "杉崎鍵",
    "jp": "少しフォローしておくか。[n]人としてどうかと、思うし。",
-   "en": "I'll cover for her a bit.[n]As a human being, it's kind of iffy.",
+   "en": "I'll cover for her a bit.[n]Her habits are kind of questionable[n]for a human being, after all.",
    "status": "done"
   },
   {
@@ -131,7 +131,7 @@
    "id": "Other/Room/0901_99:0079",
    "speaker": "杉崎鍵",
    "jp": "『また一歩、攻略に近づいた！』[n]とも！！",
-   "en": "And add: \"One step closer[n]to winning her over!\"!!",
+   "en": "And add \"One step closer to[n]winning her over!\" too!!",
    "status": "done"
   },
   {
@@ -264,7 +264,7 @@
    "id": "Other/Room/0901_99:0148",
    "speaker": "杉崎鍵",
    "jp": "ここは書かないほうがいいな。[n]さすがにこれを見たら、[n]先生方もショックを受けそうだし。",
-   "en": "Better not to write this one.[n]If the sensei saw it,[n]they'd probably go into shock.",
+   "en": "Better not to write this one.[n]If the teachers saw it,[n]they'd probably go into shock.",
    "status": "done"
   },
   {
@@ -285,7 +285,7 @@
    "id": "Other/Room/0901_99:0162.c0",
    "kind": "choice",
    "jp": "『生徒会長の華麗なる日常』",
-   "en": "\"The President's Dazzling Life\"",
+   "en": "\"The President's Dazzling Days\"",
    "status": "done"
   },
   {

@@ -145,7 +145,7 @@
    "id": "Chara/16/01_3_000:0101",
    "speaker": "椎名深夏",
    "jp": "それでもっ！[n]……あたしが一緒に行きたいんだ。",
-   "en": "Even so![n]...I'm the one who wants to go with her.",
+   "en": "Even so![n]...I'm the one who wants to go with Mom.",
    "status": "done"
   },
   {
@@ -201,14 +201,14 @@
    "id": "Chara/16/01_3_000:0129",
    "speaker": "杉崎鍵",
    "jp": "それに、これからは遠距離恋愛だし、[n]改めて、香澄さんに[n]挨拶をしとかないと……。",
-   "en": "Plus, it'll be a long-distance[n]relationship from here on, so I'll have[n]to properly greet Kasumi-san again...",
+   "en": "Plus, it'll be a long-distance[n]relationship from now on, so I have to[n]pay my respects to Kasumi-san properly...",
    "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0146",
    "speaker": "椎名深夏",
    "jp": "全力でお断りだ！",
-   "en": "Hell no, with everything I've got!",
+   "en": "Hell no, and I mean HELL no!",
    "status": "done"
   },
   {
@@ -271,7 +271,7 @@
    "id": "Chara/16/01_3_000:0208",
    "speaker": "椎名深夏",
    "jp": "………はぁはぁ。[n]ちくしょう……。こんなくだらない[n]やりとりからオサラバできて万々歳だ。",
-   "en": ".........*pant, pant*. Dammit...[n]Good riddance to this kinda stupid[n]back-and-forth. Couldn't be happier.",
+   "en": ".........*pant, pant*. Dammit...[n]Good riddance to this kinda stupid[n]back-and-forth, I say!",
    "status": "done"
   },
   {
@@ -334,21 +334,21 @@
    "id": "Chara/16/01_3_000:0245.c0",
    "kind": "choice",
    "jp": "おまえと離れたくない！！",
-   "en": "I don't want to be apart!!",
+   "en": "I can't be apart from you!!",
    "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0245.c1",
    "kind": "choice",
    "jp": "おまえと離れたくない！！",
-   "en": "I don't want to be apart!!",
+   "en": "I can't be apart from you!!",
    "status": "done"
   },
   {
    "id": "Chara/16/01_3_000:0245.c2",
    "kind": "choice",
    "jp": "おまえと離れたくない！！",
-   "en": "I don't want to be apart!!",
+   "en": "I can't be apart from you!!",
    "status": "done"
   },
   {
@@ -411,7 +411,7 @@
    "id": "Chara/16/01_3_000:0284",
    "speaker": "杉崎鍵",
    "jp": "お得じゃないか！！[n]ますます俺と離れられなくなっただろ？",
-   "en": "What a bargain!![n]Now you can't bear to be apart[n]from me even more, right?",
+   "en": "What a bargain!![n]Now it's even harder for you[n]to leave me, right?",
    "status": "done"
   },
   {
@@ -439,7 +439,7 @@
    "id": "Chara/16/01_3_000:0300",
    "speaker": "杉崎鍵",
    "jp": "そ、そうか……。",
-   "en": "O-Oh, yeah...?",
+   "en": "I-I see...",
    "status": "done"
   },
   {

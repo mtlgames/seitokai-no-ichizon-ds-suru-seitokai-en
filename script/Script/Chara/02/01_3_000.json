@@ -117,7 +117,7 @@
    "id": "Chara/02/01_3_000:0067",
    "speaker": "桜野くりむ",
    "jp": "ちょうどいいわ。悩む暇があるなら、[n]私の脳トレにつきあいなさい！",
-   "en": "Perfect timing. If you've got time[n]to worry, help me train my brain!",
+   "en": "Perfect timing. If you've got time[n]to worry, keep me company while[n]I train my brain!",
    "status": "done"
   },
   {
@@ -397,7 +397,7 @@
    "id": "Chara/02/01_3_000:0232.c1",
    "kind": "choice",
    "jp": "獅子の子落としの心境で耐える",
-   "en": "Endure like a lion parent",
+   "en": "Endure, like a lion with its cub",
    "status": "done"
   },
   {
@@ -432,7 +432,7 @@
    "id": "Chara/02/01_3_000:0244",
    "speaker": "桜野くりむ",
    "jp": "しゃわんないでっ！",
-   "en": "Don't tush me!",
+   "en": "Don't tutch me!",
    "status": "done"
   },
   {
@@ -544,7 +544,7 @@
    "id": "Chara/02/01_3_000:0296",
    "speaker": "杉崎鍵",
    "jp": "（やっぱりいいんだよな、コレで）",
-   "en": "(Yeah, this is how it should be.)",
+   "en": "(Yeah, this is how it should be)",
    "status": "done"
   },
   {
@@ -733,7 +733,7 @@
    "id": "Chara/02/01_3_000:0434",
    "speaker": "紅葉知弦",
    "jp": "社会人予備軍として、キー君の考え方は[n]間違ってはいないわ。",
-   "en": "As someone about to join society,[n]your thinking isn't wrong, Key-kun.",
+   "en": "For someone headed into the working[n]world, your thinking isn't wrong, Key-kun.",
    "status": "done"
   },
   {
