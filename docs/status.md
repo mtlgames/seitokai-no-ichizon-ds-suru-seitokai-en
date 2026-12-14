@@ -18,8 +18,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   strokes). Font1212 A-Z a-z ' " are now hand-drawn in the game's full-width style (`tools/font_glyphs.py`); text
   ~1% wider; 9 lines refitted (lint 0, check.py green, `build/strings.tsv` regenerated, one room scene shot in
   game). **The visual gates above (tour, stress, cover, trial, story) were shot with the old letters**: before
-  release, re-run at least a sample of each (or record a waiver per manifest) on the new build. Font1010 (menus,
-  9x9) keeps the game's letters; redraw it the same way if the user wants.
+  release, re-run at least a sample of each (or record a waiver per manifest) on the new build. Font1010 is never
+  loaded (arm9 names only Font1212 and Font1010ROT90; filling its letters solid changed nothing on screen); menu
+  and status-screen labels are image redraws (tools/gfx_*), not a font.
   **Session 2026-12-12 (t).** Trial VQA (166 sheets) found sideways text running off its band and 3-line strings in
   2-line bands. Cause: the trial packs draw four boxes, all linted as `trial_msg` (228 px x 3). The textlog ROT keys
   show rotation is per pack (01 03 05 10 13 17 19 20 21 22), not unit #700 (docs/re/fonts.md corrected). New groups

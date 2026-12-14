@@ -3,7 +3,7 @@
 | File | Cell | Glyphs | Encoding | Notes |
 |---|---|---|---|---|
 | `Font1212.NFTR` | 11x11, 1 bpp, baseline 10, max width 12 | 7,111 | Shift-JIS (FINF enc 2) | **guess: dialogue font** (dialogue glyphs look ~12 px) |
-| `Font1010.NFTR` | 9x9, 1 bpp, max width 10 | 7,111 | Shift-JIS | **guess: menus / small text** |
+| `Font1010.NFTR` | 9x9, 1 bpp, max width 10 | 7,111 | Shift-JIS | **unused** (2026-12-14): arm9/overlays name only Font1212 and Font1010ROT90; a build with its letters filled solid looked the same in room and map scenes |
 | `Font1010ROT90.NFTR` | 9x9, rotated (CGLP rot 2) | 7,111 | Shift-JIS | for the "hold the DS sideways" screens |
 
 All three map **ASCII 0x20-0x7E** (CMAP type 0 block) and half-width katakana 0xA1-0xDF, and their CWDH holds
