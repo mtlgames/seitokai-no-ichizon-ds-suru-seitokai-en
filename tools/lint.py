@@ -50,7 +50,7 @@ def advance_tables(rom):
     out = {}
     for key, (name, full) in FONT_FILES.items():
         f = NFTR(rom.getFileByName(name))
-        font.tighten(f, rotated=key == "rot")
+        font.tighten(f, rotated=key == "rot", letters=name == font.LETTERS_FONT)
         adv = {}
         for c in list(range(0x20, 0x7F)) + list(range(0xA1, 0xE0)):
             g = f.cmap.get(c)

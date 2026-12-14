@@ -89,6 +89,28 @@ def test_rotated_font_advances_along_rows():
     assert vwf.width_table(f, vwf.CELL_ROT)[ord("m")] == 6
 
 
+def test_dialogue_letters_redrawn():
+    """Font1212 A-Z a-z ' " are tools/font_glyphs.py's shapes (advance = width + 1); digits keep the game's
+    glyphs; Font1010 keeps its own letters; the VWF table follows the redrawn advances."""
+    import font
+    import font_glyphs
+    import vwf
+    rom = extract.load_rom()
+    orig = NFTR(rom.getFileByName(font.LETTERS_FONT))
+    small_orig = NFTR(rom.getFileByName("_Data/font/Font1010.NFTR"))
+    font.apply(rom)
+    f = NFTR(rom.getFileByName(font.LETTERS_FONT))
+    shapes = font_glyphs.glyphs(f.cell_w, f.cell_h)
+    for ch in "AMWmwgj'":
+        cell, w = shapes[ch]
+        assert f.bitmap(f.cmap[ord(ch)]) == cell and f.width(f.cmap[ord(ch)]) == (0, w, w + 1)
+    assert f.width(f.cmap[ord("M")])[2] == 8 and f.width(f.cmap[ord("o")])[2] == 6
+    assert f.bitmap(f.cmap[ord("5")]) == orig.bitmap(orig.cmap[ord("5")])
+    small = NFTR(rom.getFileByName("_Data/font/Font1010.NFTR"))
+    assert small.bitmap(small.cmap[ord("M")]) == small_orig.bitmap(small_orig.cmap[ord("M")])
+    assert vwf.width_table(f, 12)[ord("m")] == 8
+
+
 def test_qa_unknown_id_fails(docs):
     with pytest.raises(ValueError, match="not found"):
         insert.apply(extract.load_rom(), insert.en_text, qa={"nope:0000": "x"}, docs=docs)

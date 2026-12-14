@@ -60,6 +60,11 @@ fonts, so it costs nothing where a string is drawn whole. The arm9 dialog string
 `backup_init`); the padded English draws cleanly there (`work/qa/p7r/bi_zoom.png`). The error dialogs share that
 box; no scene forces them yet.
 
+**Letters redrawn (2026-12-14, D16).** Font1212's A-Z a-z ' " are now hand-drawn (`tools/font_glyphs.py`, applied
+by `font.tighten(letters=True)`): the original half-width shapes had doubled stems and an acute apostrophe. Same
+rows (caps 0-9, x-height 3-9, descenders to 10), mostly 5 px; M W m w 7 px (advance 8), so the ruler skips M.
+Verified in game (`work/qa/font_eval/warp2/zoom.png`).
+
 Result: proportional English with correct punctuation; "The quick brown fox, jumps over the lazy dog." (45 chars)
 fits one line. Limits: per-line buffer 0x38 bytes (keep lines <= 54 bytes, **guess** for the terminator), the
 pixel width of the box (measured in the width gate, `docs/boxes.tsv`). Names, choices and other whole strings are

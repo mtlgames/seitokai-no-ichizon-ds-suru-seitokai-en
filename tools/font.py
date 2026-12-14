@@ -3,15 +3,18 @@
 ASCII glyphs in the game's NFTR fonts are packed bitmaps (ink from column 0) with a CWDH triple (left, width,
 advance); the original advance is 6 for every ASCII glyph (a fixed half-width pitch). tighten() gives each glyph
 advance = left + width + 1, which makes the ASCII proportional if the renderer honours CWDH advances.
+In the dialogue font the letters and quotes are replaced first by cleaner hand-drawn ones (tools/font_glyphs.py).
 """
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import font_glyphs  # noqa: E402
 from nftr import NFTR  # noqa: E402
 
 FONTS = ["_Data/font/Font1212.NFTR", "_Data/font/Font1010.NFTR", "_Data/font/Font1010ROT90.NFTR"]
+LETTERS_FONT = FONTS[0]   # dialogue font: A-Z a-z ' " redrawn (tools/font_glyphs.py)
 SPACE = 3   # advance of the ASCII space
 PAD = 0x60  # "`": blank, zero advance. The encoder pads odd single-byte runs with it (text is read in 2-byte units)
 
@@ -39,7 +42,21 @@ def turn(upright, cell_w, cell_h):
     return rot
 
 
-def tighten(f: NFTR, rotated: bool = False):
+def redraw(f: NFTR):
+    """Font1212: A-Z a-z ' " -> the hand-drawn shapes of tools/font_glyphs.py; returns the codes redrawn"""
+    done = set()
+    for ch, (cell, w) in font_glyphs.glyphs(f.cell_w, f.cell_h).items():
+        g = f.cmap[ord(ch)]
+        ink = max(max(r) for r in f.bitmap(g))
+        f.set_bitmap(g, [[ink * v for v in r] for r in cell])
+        f.set_width(g, 0, w, w + 1)
+        done.add(ord(ch))
+    return done
+
+
+def tighten(f: NFTR, rotated: bool = False, letters: bool = False):
+    """letters: redraw A-Z a-z ' " first (redraw(); the dialogue font LETTERS_FONT only, its 11x11 cell)"""
+    redrawn = redraw(f) if letters else set()
     if rotated:
         for ch, up in WIDE_ROT.items():
             g = f.cmap[ord(ch)]
@@ -49,6 +66,8 @@ def tighten(f: NFTR, rotated: bool = False):
     for code in range(0x20, 0x7F):
         g = f.cmap[code]
         left, gw, adv = f.width(g)
+        if code in redrawn:
+            continue
         if code == PAD:
             f.set_width(g, 0, 0, 0)
             f.set_bitmap(g, [[0] * f.cell_w for _ in range(f.cell_h)])
@@ -74,7 +93,7 @@ def tighten(f: NFTR, rotated: bool = False):
 def apply(rom, log=None):
     for path in FONTS:
         f = NFTR(rom.getFileByName(path))
-        tighten(f, rotated="ROT90" in path)
+        tighten(f, rotated="ROT90" in path, letters=path == LETTERS_FONT)
         rom.setFileByName(path, f.save())
     if log:
         log(f"font: tightened ASCII in {len(FONTS)} fonts")

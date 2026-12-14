@@ -108,9 +108,9 @@ def marker_text(docs=None):
 
 # Ruler build (build.py --ruler): every string becomes a ruler, to measure where each box clips. Segments are a
 # letter A.. then the digits 2-9 (1 is narrower): 6 px per character in Font1212, 5 in Font1010 (A, B.. and 2-9 are
-# all the same width in each font), so the last character still drawn reads as a pixel width:
-# "C5" = 2 segments + 5 characters = 21 characters.
-RULER = "".join(c + "23456789" for c in "ABCDEFGHJKLMNOP")
+# all the same width in each font; I is narrow, M is 7 px in Font1212's redrawn letters), so the last character still
+# drawn reads as a pixel width: "C5" = 2 segments + 5 characters = 21 characters.
+RULER = "".join(c + "23456789" for c in "ABCDEFGHJKLNOPQ")
 RULER_LINES = {"msg": 4, "trial_msg": 4, "trial_band": 4, "trial_rot": 4, "trial_green": 4, "msgex": 4, "dialog": 4, "motto": 2,
                "proposal_slogan": 2,
                "proposal_aside": 2}
