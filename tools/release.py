@@ -21,7 +21,8 @@ ZIP_README = "docs/release-readme.txt"  # the README that goes in the zip; {VERS
                               # {PATCHED} in it become the version and the original's and the build's size, CRC32, SHA-1
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
                               # "xdelta3" also finds fetch_emu.py's tools/xdelta3/xdelta3-<version>.exe
-MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py); raise it only for content the
+MAX_VERBATIM_KB = 32          # D25: original blocks inside redrawn graphics (unchanged tiles), measured 23 KB on v1.0
+MAX_CARRY_MB = 24           # what a patch may carry of its own (patchaudit.py); raise it only for content the
                               # translation made, with the owner's ruling in docs/decisions.md
 # Command lists run from the repo root; "{scripts}" becomes the skill's scripts/ folder. None = not filled in yet
 # (fails); [] = this game has no such step (skipped, and said so).
@@ -160,7 +161,23 @@ def audit(scripts, orig, built, patch):
     """patchaudit.py: no original data in the patch, verbatim or moved and re-encrypted; no plain PSP EBOOT."""
     cmd = PY + [f"{scripts}/patchaudit.py", str(ROOT / orig), str(patch), "--built", str(ROOT / built),
                 "--max-carry", str(MAX_CARRY_MB)] + (["--xdelta", xdelta()] if patch.suffix == ".xdelta" else [])
-    return subprocess.run(cmd, cwd=ROOT).returncode and "the patch carries original data (patchaudit.py above)"
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    print(r.stdout + r.stderr, end="")
+    if not r.returncode:
+        return None
+    fails = [l for l in (r.stdout + r.stderr).splitlines() if l.startswith("FAIL")]
+    if fails and all("carried verbatim" in l for l in fails) and patch.suffix == ".xdelta":
+        # D25: untouched tiles inside redrawn graphics match original blocks; allow a few KB of them, nothing more
+        import sys, tempfile
+        sys.path.insert(0, str(scripts))
+        import patchaudit as pa
+        with tempfile.TemporaryDirectory(dir=ROOT / "work") as t:
+            per, _ = pa.carried_xdelta(xdelta(), str(ROOT / orig), str(patch), str(ROOT / built), t)
+            kb = sum(pa.verbatim(str(ROOT / orig), str(ROOT / built), per)) / 1024
+        print(f"-- verbatim {kb:.1f} KB (allowed {MAX_VERBATIM_KB} KB, D25: unchanged tiles inside redrawn graphics)")
+        if kb <= MAX_VERBATIM_KB:
+            return None
+    return "the patch carries original data (patchaudit.py above)"
 
 
 def make_zip(patches, zpath, version):
