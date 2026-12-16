@@ -83,8 +83,8 @@ def tour(scripts):
     if not mans:
         return "no work/qa/**/manifest.tsv: run the visual tour and story pass first"
     story = ROOT / "work/qa/story/manifest.tsv"
-    if story.exists() and (ROOT / "tools/batches.py").exists():  # stale parts passed 116 unreviewed rephrasings (gloria)
-        for cmd in (PY + ["tools/batches.py", "chapters"],
+    if story.exists() and (ROOT / "tools/chapters.py").exists():  # stale parts passed 116 unreviewed rephrasings (gloria)
+        for cmd in (PY + ["tools/chapters.py"],   # this repo's chapter writer (the asset's batches.py has none)
                     PY + [f"{scripts}/qa_gate.py", "init", str(story), "work/qa/story/chapters", "--glob", "*.txt"]):
             if subprocess.run(cmd, cwd=ROOT).returncode:
                 return f"regenerating the story pass parts failed: {' '.join(map(str, cmd[3:5]))}"

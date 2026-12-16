@@ -75,7 +75,7 @@
    "id": "Chara/18/01_3_000:0051",
    "speaker": "椎名真冬",
    "jp": "熱が。",
-   "en": "Mafuyu's fever.",
+   "en": "Fever.",
    "status": "done"
   },
   {
@@ -145,7 +145,7 @@
    "id": "Chara/18/01_3_000:0084.c1",
    "kind": "choice",
    "jp": "ＢＬ関係の悪寒",
-   "en": "Something BL-related, right?",
+   "en": "Bad feeling: it's BL",
    "status": "done"
   },
   {
@@ -502,7 +502,7 @@
    "id": "Chara/18/01_3_000:0277",
    "speaker": "椎名真冬",
    "jp": "もうなにを信じて生きていけばいいか[n]わかりません。",
-   "en": "Mafuyu no longer knows what[n]to believe in anymore.",
+   "en": "Mafuyu no longer knows[n]what to believe in.",
    "status": "done"
   },
   {
@@ -607,7 +607,7 @@
    "id": "Chara/18/01_3_000:0351",
    "speaker": "椎名真冬",
    "jp": "真冬が書き込んだことに、[n]『そうだそうだ』とか『ごもっとも』と[n]サクラをやってくだされば十分です。",
-   "en": "Just reply to Mafuyu's posts with[n]\"Yeah, yeah!\" or \"So true!\" Being her[n]shill would be plenty.",
+   "en": "Just reply to Mafuyu's posts with[n]\"Yeah, yeah!\" or \"So true!\" Being her[n]plant would be plenty.",
    "status": "done"
   },
   {

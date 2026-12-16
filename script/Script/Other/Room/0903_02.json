@@ -376,7 +376,7 @@
    "id": "Other/Room/0903_02:0287",
    "speaker": "杉崎鍵",
    "jp": "あ！　そうこうしている間に、[n]敵がやってきたぞサマー！！",
-   "en": "Ah! While we were at it, an enemy[n]showed up, Summer!!",
+   "en": "Ah! While we were messing around, an[n]enemy showed up, Summer!!",
    "status": "done"
   },
   {
@@ -621,7 +621,7 @@
    "id": "Other/Room/0903_02:0434",
    "speaker": "紅葉知弦",
    "jp": "だって私が使う魔法よ？",
-   "en": "Well, it's a spell I use, isn't it?",
+   "en": "Well, it's MY spell, after all.",
    "status": "done"
   },
   {
@@ -740,7 +740,7 @@
    "id": "Other/Room/0903_02:0545",
    "speaker": "椎名真冬",
    "jp": "待ち疲れてしまったんですね……。",
-   "en": "She got tired of waiting...",
+   "en": "She wore herself out waiting...",
    "status": "done"
   },
   {

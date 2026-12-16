@@ -141,7 +141,7 @@ the one-scene or context-dependent ones. Keep them when a line comes back for po
   思惑 Ulterior Motives, 悲愛 Tragic Love, 〇〇のテーマ "<Name>'s Theme"; backgrounds 廊下 Hallway, 体育館 Gym, 屋上
   Rooftop, 生徒玄関 School Entrance, 校庭 Schoolyard, 校門前 School Gate, 電算室 Computer Room, 伝説のもみの木 Legendary
   Fir, 妄想中 Daydreaming, 星空 Starry Sky; voice lists 会話NN Conversation NN, システムNN System NN, 妄想ボイスNN
-  Daydream Voice NN, タイトルコール Title Call, 格言NN Motto NN; faces 恍惚 Ecstatic, 尊大 Haughty, 尊敬 Admiring, 意地悪
+  Daydream Voice NN, タイトルコール Title Call, 格言NN Quote NN (the President's book quotes); faces 恍惚 Ecstatic, 尊大 Haughty, 尊敬 Admiring, 意地悪
   Mean, 懇願 Pleading, 驚き Surprised, 笑い Laughing, 燃え Fired Up, 企み Scheming.
 - Titles: 『せい☆ぞん』 Sei☆Zon; 『内臓破裂』 Ruptured Organs (Mafuyu's blog); 『深夏ズ・ブート・キャンプ』 Minatsu's Boot
   Camp; ふつおた Reg-Mail; ラクラククエスト Easy-Peasy Quest; 真儀瑠の一存 "Magiru's Discretion"; 杉崎の愚の三日間
@@ -153,4 +153,6 @@ the one-scene or context-dependent ones. Keep them when a line comes back for po
 - Words: 社長 -> CEO (never "President"); 主任 -> Chief; 受け/攻め -> uke/seme; ドＳ/ドＭ -> hardcore sadist/masochist;
   俺の嫁 -> my waifu; 甘酸っぱい (Ken on Zenki) -> "So sappy!"; 煮物 -> stew; アホ毛 -> cowlick; 大和撫子 -> Yamato
   Nadeshiko; 道民 -> Hokkaido people; 禁則事項です -> "That's classified information."; 続きはwebで -> "to be continued on
-  the web!"; 夏休みボケ -> summer airheads (ボケ/ツッコミ = airhead / straight man); 適当に書く -> "Write it as I see fit".
+  the web!"; 夏休みボケ -> summer airheads (ボケ/ツッコミ = airhead / straight man); 適当に書く -> "Write whatever" (D24: the
+  Room minutes' 34 lines and their 適当 = "what fits" pun); Theme/006/099 and 007/099 keep "Write it as I see fit",
+  which 007/099's own "as I see fit ... properly and appropriately" pun is built on.

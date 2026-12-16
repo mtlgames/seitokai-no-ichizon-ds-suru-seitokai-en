@@ -131,7 +131,7 @@
    "id": "Other/Room/1002_99:0087.c0",
    "kind": "choice",
    "jp": "適当に書く",
-   "en": "Write it any old way",
+   "en": "Write whatever",
    "status": "done"
   },
   {
@@ -152,7 +152,7 @@
    "id": "Other/Room/1002_99:0091",
    "speaker": "杉崎鍵",
    "jp": "まぁ、適当でいいかな。",
-   "en": "Eh, any old way should be fine.",
+   "en": "Eh, whatever's fine, I guess.",
    "status": "done"
   },
   {
