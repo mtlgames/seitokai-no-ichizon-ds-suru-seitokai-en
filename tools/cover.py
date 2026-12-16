@@ -36,7 +36,8 @@ PY = [sys.executable, "-X", "utf8"]
 
 
 def textcover():
-    p = subprocess.run(PY + [str(Path(SKILL) / "scripts/textcover.py"), str(COVER), str(ROOT / "build/strings.tsv"),
+    # all of work/qa, as release.py counts it: the tour and trial re-runs of a later RC live outside work/qa/cover
+    p = subprocess.run(PY + [str(Path(SKILL) / "scripts/textcover.py"), str(ROOT / "work/qa"), str(ROOT / "build/strings.tsv"),
                              "--waive", str(ROOT / "docs/text_unshown.tsv")],
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     ids = [ln.split()[2] for ln in p.stdout.splitlines() if ln.startswith("NEVER SHOWN")]

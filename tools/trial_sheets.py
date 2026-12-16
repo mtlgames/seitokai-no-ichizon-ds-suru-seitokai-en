@@ -70,6 +70,9 @@ def text_shots(seg, n):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", default=str(ROOT / "work/qa/cover/trialnew"))
+    ap.add_argument("--src", default="work/qa/cover/trial*",
+                    help="glob (from the repo root) of the trialcover run dirs to read; a re-shoot after a font "
+                         "change names only its own runs, or old runs' shots of unchanged keys win")
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -80,7 +83,7 @@ def main():
     current = {ln.split("\t")[1].strip() for ln in (ROOT / "build/strings.tsv").read_text(encoding="utf-8").splitlines()
                if "\t" in ln}
     seen, rows, nokey = set(), [], 0
-    for d in sorted((ROOT / "work/qa/cover").glob("trial*/trial_*")):
+    for d in sorted(ROOT.glob(f"{a.src}/trial_*")):
         log = d / "log.txt"
         if not log.exists() or d.parent.name == out.name:
             continue

@@ -2,7 +2,40 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, not started (phase 8 done 2026-12-12).
+- **Phase:** 9. Release in progress (v1.0). **Session 2026-12-14 (v), "prepare release as v1.0":**
+  - Tooling: `tools/release.py` (from the skill asset; steps build, check --slow, smoke, `tools/jpscan.py` (every
+    built string, 0 Japanese), textcover, boxes, `tools/debug_off.py` (release build == rebuild from source)),
+    README filled (hashes, credits), zip README `docs/release-readme.txt`, `docs/playtester-brief.md`,
+    xdelta3 in `tools/xdelta3/` (gitignored).
+  - Polish pass: all 660 lines of `docs/polish.md` ticked (645 fixed, 15 waived); rulings D17-D18.
+  - RC1 (ef5451d9, `build/rc1.nds`): stress VQA 25/25 ok (`work/qa/stress_rc`); story gate 42/42; nine agent
+    playtests (`work/qa/playtest/<name>`: prologue, title_full, trial_02, map_0402..1201). Their findings fixed in
+    8b3e2b3 (D19-D21): straight `"`, rotated-font spacing (CWDH left counts along the reading axis), rotated ' ",
+    "Stylus Hand", English watermark seal in Backup_BG_00..07_s, 34 lines. Ruled not bugs: Daydream View "ＬＬ" is
+    the original art; epithet card "<John Doe> [John Doe]" repeats because the JP reading is ジョン・ドウ; trials
+    with no visible clear condition (timer-based, as the original).
+  - **RC2 = d4bafd05** (`build/rc2.nds`, = build/seitokai_en.nds at 8b3e2b3). Full tour running detached into
+    `work/qa/tour` (log `tour.log`, `tour.done` when finished; RC1's killed partial tour is `work/qa/tour_rc1_partial`).
+    **Next:** `qa_gate.py init work/qa/tour/manifest.tsv work/qa/tour --glob "*sheet*.png" --build
+    build/seitokai_en.nds`, `tools/vqa_run.py work/qa/tour/manifest.tsv work/qa/tour/verdicts -j 2`; textcover
+    (856 changed lines unshown before the tour) and `--runs-for` re-runs for the rest; cover/new, cover/x10,
+    cover/trialnew are stale (font change): re-shoot or waive with a reason; then `tools/release.py --version 1.0`.
+    Retired manifests (renamed `.retired`): cover/manifest.tsv, cover/old_trialnew_s, tour_9456, tour_check,
+    vqa_test, stress/manifest.tsv, tour_old_6448, stress_rc/manifest.tsv.
+  - **Session 2026-12-15 (w), release gates on RC2 d4bafd05:** tour 193/193 (4 emulator crashes redone with
+    `--resume`; pass-1 summary `work/qa/tour/summary_pass1.tsv`), manifest 537 sheets. Stress re-shot as
+    `work/qa/stress_rc2` (same routes/save as RC1, sheets `--cols 4 --div 1 --max 8 --changed 0.02`), 24 sheets.
+    VQA of both: `vqa_run.py` (logs `vqa.log` in each dir). D22: cover/new and cover/x10 waived (glyph-only);
+    trial re-shot: `tools/trialcover.py -j 2 --out work/qa/trial_rc2/trial` (log `work/qa/trial_rc2.log`), then
+    `tools/trial_sheets.py --src "work/qa/trial_rc2/trial*" --out work/qa/trial_rc2/sheets` (new `--src`), init
+    + vqa `--size 10`, retire `cover/trialnew/manifest.tsv`. textcover before the trial pass: 335 unshown (206
+    Trial, ~130 branch lines): after it, `tools/cover.py --passes pick1-r2,...` for the rest (new `-r2` dirs).
+    Then `tools/release.py --version 1.0`.
+    VQA done: stress_rc2 24/24 ok; tour 535 ok + 2 issues fixed in script (Room/0904_00:0659 and Week/000 line
+    1324 rewrapped; lint 0) but **not yet built** (the trial run reads build/seitokai_en.nds): after it, build, re-tour
+    `--only "room_0904_00|week_000"`, re-init the tour manifest and VQA the changed sheets. 3 room_1003_01 sheets
+    the reviewer skipped were controller-reviewed ok.
+  Earlier (phase 8 done 2026-12-12):
   **Build 6448ea17** (`build/seitokai_en.nds`, 2026-12-11 ~23:45, smoke ok). Gates at 2026-12-12 01:10, all exit 0:
   textcover 19159/19187 + 28 waived (`build/strings.tsv` regenerated: run `tools/strings.py` after every text change,
   its keys follow the English bytes); boxes.py 0 problems; lint 0; qa_gate trial (`work/qa/cover/trialnew`, 166,
