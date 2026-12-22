@@ -20,8 +20,9 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = 0x02000000
 WRITES = []   # (ram address, new bytes, writer)
 # header fields ndspy's save() recomputes from the new layout: arm9 ROM offset/size, arm7 ROM offset/size, FNT/FAT/
-# overlay-table offsets and sizes, icon/banner offset, total ROM size, header CRC16. Everything else must match.
-HEADER_FREE = [(0x20, 0x24), (0x2C, 0x34), (0x3C, 0x60), (0x68, 0x6C), (0x80, 0x84), (0x15E, 0x160)]
+# overlay-table offsets and sizes, icon/banner offset, total ROM size; plus the reserved bytes 0xBE that build.py sets
+# to keep the dump's header CRC16. Everything else, the CRC included, must match.
+HEADER_FREE = [(0x20, 0x24), (0x2C, 0x34), (0x3C, 0x60), (0x68, 0x6C), (0x80, 0x84), (0xBE, 0xC0)]
 BANNER_FREE = [(0x02, 0x04), (0x240, 0x840)]   # CRC16, the 6 title slots (datafiles.banner_rebuild)
 
 

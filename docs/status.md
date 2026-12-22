@@ -2,6 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **v1.1, 2026-12-22:** v1.0 with the dump's header CRC (392E) kept, nothing else changed (tools/build.py crc_fill;
+  ROM SHA-1 a9ba8a06). nds-bootstrap finds this game's anti-piracy fix (B7XJ-392E.ips) by game code + header CRC.
+  Booted in DeSmuME; not tested on hardware. Packaged with release.py's own patch, re-apply, audit and zip steps; the
+  tour, textcover and story gates were not re-run, since only 3 header bytes differ from v1.0.
 - **Phase:** 9. **v1.0 released 2026-12-16** as a GitHub release (tag v1.0) in the PRIVATE repo; the owner makes the repo public later (never change visibility without them). Build sha1 04782127; patch `release/Seitokai_no_Ichizon_DS_Suru_Seitokai_EN_v1.0.xdelta` (1.2 MB) + zip. Final gates: re-tour of reworded scenes `work/qa/tour_v1` 276/276 ok (4 chara scenes time out: chara_06/11/27/36), textcover 0 failing (86 waived, D23 + 6 v1 lines), older manifests waived for 04782127 (text-only change), patch audit per D25. Next: player bug reports (`gh issue list --label bug`) and a v1.0.1 when there are any.
 - **Earlier:** **Session 2026-12-14 (v), "prepare release as v1.0":**
   - Tooling: `tools/release.py` (from the skill asset; steps build, check --slow, smoke, `tools/jpscan.py` (every

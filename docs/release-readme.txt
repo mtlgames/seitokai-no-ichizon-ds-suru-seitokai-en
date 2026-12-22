@@ -35,6 +35,8 @@ What is translated
 
 Changes
 -------
+v1.1  The ROM's header checksum now matches the original Japanese ROM. Some flashcart menus and nds-bootstrap use
+      it to recognise a game. Text and graphics are the same as v1.0. Not tested on real DS hardware.
 v1.0  First release.
 
 Known issues

@@ -10,13 +10,17 @@ Pipeline: check the dump (rom.sha1) -> unpack with ndspy -> apply edits (tools/i
 untranslated entries keep their original bytes) -> repack -> fix ndspy's two non-exact spots (docs/re/rom.md):
   - save() writes the ROM size word into the zero gap at 0x1000: restore the original 4 bytes;
   - save() does not pad to the cartridge size: pad with 0xFF up to len(orig).
+The header CRC keeps the dump's value (flashcart menus and nds-bootstrap look a game up by it): the reserved header
+bytes 0xBE absorb the difference (crc_fill).
 """
 import argparse
 import hashlib
+import struct
 import sys
 from pathlib import Path
 
 import ndspy.rom
+from ndspy._common import crc16
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -33,10 +37,25 @@ def unpack(data: bytes) -> ndspy.rom.NintendoDSRom:
     return ndspy.rom.NintendoDSRom(data)
 
 
+def crc_fill(head, tail, want):
+    """The 2 bytes that make the header CRC-16 of head + them + tail equal `want`."""
+    def back(c, bits):  # undo `bits` zero-input steps
+        for _ in range(bits):
+            c = ((c ^ 0xA001) << 1 | 1) if c & 0x8000 else c << 1
+        return c
+    for b in reversed(tail):
+        want = back(want, 8) ^ b
+    return (back(want, 16) ^ crc16(head)).to_bytes(2, "little")
+
+
 def repack(rom: ndspy.rom.NintendoDSRom, orig: bytes) -> bytes:
-    """ndspy save() plus the two fixes that make an unedited repack byte-identical."""
+    """ndspy save() plus the two fixes that make an unedited repack byte-identical, and the dump's header CRC."""
     out = bytearray(rom.save())
     out[0x1000:0x1004] = orig[0x1000:0x1004]
+    if orig[0xBE:0xC0] != b"\0\0":
+        sys.exit("reserved header bytes 0xBE are in use: can't keep the dump's header CRC there")
+    out[0xBE:0xC0] = crc_fill(out[:0xBE], out[0xC0:0x15E], struct.unpack_from("<H", orig, 0x15E)[0])
+    struct.pack_into("<H", out, 0x15E, crc16(out[:0x15E]))
     if len(out) > len(orig):
         sys.exit(f"built ROM is {len(out):#x} bytes, over the {len(orig):#x}-byte cartridge")
     out += b"\xFF" * (len(orig) - len(out))
